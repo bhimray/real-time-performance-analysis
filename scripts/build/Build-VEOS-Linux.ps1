@@ -4,8 +4,9 @@ param(
 )
 $ErrorActionPreference = 'Stop'
 $ProjectRoot = (Resolve-Path -LiteralPath $ProjectRoot).Path
-$cmake = Join-Path $ProjectRoot 'dependencies/cmake/cmake-3.31.8-windows-x86_64/bin/cmake.exe'
-$source = Join-Path $ProjectRoot 'dependencies/acados-v054'
+$localConfig = & (Join-Path $PSScriptRoot 'Read-LocalBuildConfig.ps1') -ProjectRoot $ProjectRoot
+$cmake = $localConfig.cmake_executable
+$source = $localConfig.acados_root
 $output = Join-Path $ProjectRoot 'buildVEOS/linux'
 $build = Join-Path $output 'acados'
 $install = Join-Path $output 'install'

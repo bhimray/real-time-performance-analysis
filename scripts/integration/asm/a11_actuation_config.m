@@ -5,7 +5,6 @@ function options = a11_actuation_config()
 % then enable deliberately. No change to the five-state controller or solver.
 
 options.hold.max_age_s = 0.10; % Initial policy: at most two controller periods.
-options.hold.fallback_max_age_s = 0.05;
 options.hold.u_min = [-9000;-9000;-6000];
 options.hold.u_max = [4500;9000;6000];
 options.hold.accepted_statuses = [0;0;0;0]; % Fixed-length list; only first count entries used.

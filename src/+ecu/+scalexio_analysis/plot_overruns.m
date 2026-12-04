@@ -3,8 +3,12 @@ function fig = plot_overruns(record,visible)
 if nargin < 2, visible = "on"; end
 timing = record.timing;
 time = seconds(timing.Time);
-[fig,layout] = plot_layout('SCALEXIO task timing and overruns',3,1,visible);
-axesList = gobjects(3,1);
+% Preserve original recording doubles when the readable timing view has them.
+if ismember('recorded_time_s',timing.Properties.VariableNames)
+    time=timing.recorded_time_s;
+end
+[fig,layout] = plot_layout('SCALEXIO task timing and overruns',5,1,visible);
+axesList = gobjects(5,1);
 axesList(1) = nexttile(layout);
 ax = axesList(1);
 hold(ax,'on');
@@ -27,5 +31,9 @@ plot(ax,time,1000*timing.sample_interval_s,'.');
 yline(ax,1000*timing.Properties.UserData.NominalPeriod_s,'k--');
 grid(ax,'on'); ylabel(ax,'Sample interval [ms]');
 xlabel(ax,'Recorded time [s]');
+axesList(4)=nexttile(layout);
+axesList(5)=nexttile(layout);
+ecu.scalexio_analysis.plot_turnaround_difference(time,timing.solver_time_s, ...
+    timing.task2_turnaround_time_s,Axes=axesList(4:5));
 linkaxes(axesList,'x');
 end

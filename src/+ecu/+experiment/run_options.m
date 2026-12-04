@@ -38,14 +38,9 @@ options.maximum_controller_steps = Inf;
 options.save_results = true;
 options.output_root = fullfile(projectRoot, 'results', 'week02');
 
-localFile = fullfile(projectRoot, 'config', 'local.json');
-
-if isfile(localFile)
-    local = jsondecode(fileread(localFile));
-
-    if isfield(local, 'external_results_root') && ~isempty(local.external_results_root)
-        options.output_root = fullfile(local.external_results_root, 'week02');
-    end
+local = ecu.read_local_config(projectRoot, false);
+if isfield(local, 'external_results_root') && ~isempty(local.external_results_root)
+    options.output_root = fullfile(local.external_results_root, 'week02');
 end
 
 end

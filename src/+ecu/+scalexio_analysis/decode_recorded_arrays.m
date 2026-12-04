@@ -3,6 +3,7 @@ function record=decode_recorded_arrays(record,step)
 % Native tables remain authoritative. These views do not resample signals.
 % Current model: nx=5, nu=3, np=19, N=40, five nonlinear constraints.
 d=record.channelDictionary;
+record.initialization=ecu.scalexio_analysis.read_initialization_snapshots(record);
 record.horizon=struct('Available',false,'Reason',"Complete prediction channels were not recorded.");
 record.traffic=struct('Available',false);
 record.solverHistory=struct('Available',false);

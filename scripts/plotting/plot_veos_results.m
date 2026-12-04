@@ -5,9 +5,17 @@ addpath(fullfile(projectRoot, 'scripts'), ...
         fullfile(projectRoot, 'config'));
 
 recordingFolder = fullfile(projectRoot, 'results', 'VEOS');
-sourceFile = fullfile(recordingFolder, 'rec1_022.mat');
-convertedFile = fullfile(recordingFolder, 'rec1_024_readable.mat');
-croppedFile = fullfile(recordingFolder, 'rec1_024_cropped.mat');
+recordingName = 'rec1_032_cold';
+sourceFile = fullfile(recordingFolder, [recordingName '.mat']);
+convertedFile = fullfile(recordingFolder, [recordingName '_readable.mat']);
+croppedFile = fullfile(recordingFolder, [recordingName '_cropped.mat']);
+
+% Cold-start recordings use the _cold suffix. Other recordings go to warm.
+startFolder = 'warm';
+if endsWith(recordingName, '_cold', 'IgnoreCase', true)
+    startFolder = 'cold';
+end
+plotFolder = fullfile(recordingFolder, startFolder);
 
 if ~isfile(convertedFile)
     convert_veos_recording(sourceFile, convertedFile);
@@ -17,7 +25,7 @@ data = load(convertedFile, 'signals', 'channelDictionary');
 channelDictionary = data.channelDictionary;
 
 % Times are on the original ControlDesk recording clock.
-start_s = 1.45;
+start_s = 0;
 maneuver_dur = 12.0;
 assert(maneuver_dur > 0, 'Maneuver duration must be positive.');
 stop_s = start_s + maneuver_dur;
@@ -38,5 +46,6 @@ horizon = ecu.veos_analysis.align_recorded_horizon(signals, channelDictionary);
 
 save(croppedFile, 'signals', 'channelDictionary', 'horizon', '-v7.3');
 
-ecu.veos_analysis.plot_veos_run(croppedFile);
-ecu.veos_analysis.plot_collision_avoidance_paper(croppedFile);
+ecu.veos_analysis.plot_veos_run(croppedFile, OutputDirectory=plotFolder);
+ecu.veos_analysis.plot_collision_avoidance_paper(croppedFile, ...
+    OutputStem=fullfile(plotFolder, 'veos_collision_avoidance_paper'));

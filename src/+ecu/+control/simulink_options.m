@@ -20,11 +20,11 @@ for output = 1:numel(outputNames)
     options.outputs.(outputNames{output}) = 0;
 end
 
-%% Enable measurements, horizon parameters, bounds and primal guesses
+%% Enable measurements, horizon parameters, bounds and warm-start guesses
 
 enabledInputs = {
     'lbx_0', 'ubx_0', 'parameter_traj', ...
-    'lh_0', 'uh_0', 'lh', 'uh', 'x_init', 'u_init'
+    'lh_0', 'uh_0', 'lh', 'uh', 'x_init', 'u_init', 'pi_init', 'slacks_init'
 };
 
 for input = 1:numel(enabledInputs)

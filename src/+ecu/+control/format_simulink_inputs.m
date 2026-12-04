@@ -7,6 +7,8 @@ function ports = format_simulink_inputs( ...
 %
 %   Each trajectory column represents one prediction node. Flattening with
 %   (:) therefore places all entries of stage zero before stage one.
+%   Optional warmStart.pi, .sl and .su are 5-by-N matrices; .lam is the
+%   packed stage-major vector. Omitted fields use zero initialization.
 
 % Dimensions are compile-time constants for the baseline Simulink interface.
 if coder.target('MATLAB')
@@ -65,6 +67,29 @@ ports.uh = reshape(upperBounds(:, 2:end), 5 * (N - 1), 1);
 
 ports.x_init = warmStart.x(:);
 ports.u_init = warmStart.u(:);
+
+% No terminal multiplier or slack entries in this five-state controller.
+lamSize = 36 + 26 * (N - 1);
+ports.pi_init = zeros(5 * N, 1);
+ports.slacks_init = zeros(10 * N, 1);
+ports.lam_init = zeros(lamSize, 1);
+
+if isfield(warmStart, 'pi')
+    validateattributes(warmStart.pi, {'double'}, {'size', [5, N], 'finite', 'real'});
+    ports.pi_init = warmStart.pi(:);
+end
+if isfield(warmStart, 'lam')
+    validateattributes(warmStart.lam, {'double'}, {'size', [lamSize, 1], 'finite', 'real'});
+    ports.lam_init = warmStart.lam;
+end
+assert(isfield(warmStart, 'sl') == isfield(warmStart, 'su'), ...
+    'Provide both lower and upper warm-start slacks.');
+if isfield(warmStart, 'sl') && isfield(warmStart, 'su')
+    validateattributes(warmStart.sl, {'double'}, {'size', [5, N], 'finite', 'real'});
+    validateattributes(warmStart.su, {'double'}, {'size', [5, N], 'finite', 'real'});
+    % Each column is [sl_stage; su_stage], as expected by slacks_init.
+    ports.slacks_init = reshape([warmStart.sl; warmStart.su], 10 * N, 1);
+end
 
 end
 

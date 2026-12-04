@@ -8,7 +8,9 @@ report.release_matches = strcmp(report.matlab_release, report.expected_release);
 report.simulink_installed = ~isempty(ver('simulink'));
 report.simulink_license_available = license('test','Simulink');
 report.acados_on_path = ~isempty(which('AcadosOcpSolver'));
-report.local_configuration_present = isfile(fullfile(root,'config','local.json'));
+[~, localConfigFile] = ecu.read_local_config(root, false);
+report.local_configuration_present = ~isempty(localConfigFile);
+report.local_configuration_file = localConfigFile;
 report.compiler = 'Unconfigured';
 try
     c = mex.getCompilerConfigurations('C','Selected');
