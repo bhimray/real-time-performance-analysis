@@ -49,3 +49,9 @@ report = validate_project_organization();
 The current folder audit is in docs/validation/folder_organization_validation.json.
 Previous run data and validation reports retain the paths recorded at creation;
 they are historical evidence, not the authoritative current folder map.
+## Agent documentation
+
+Start at [docs/README.md](README.md). Root [ARCHITECTURE.md](../ARCHITECTURE.md)
+owns architecture. Design documents, plans, generated evidence, specifications,
+and references use their indexed subdirectories. Prior moved Markdown paths
+redirect to the canonical document. MATLAB paths and project metadata are unchanged.

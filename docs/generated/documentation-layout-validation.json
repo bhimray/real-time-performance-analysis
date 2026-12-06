@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-06",
+  "moved_files": {
+    "docs/ARCHITECTURE.md": "ARCHITECTURE.md",
+    "PLANS.md": "docs/PLANS.md",
+    "docs/agent-engineering/DESIGN.md": "docs/design-docs/agent-engineering.md",
+    "docs/agent-engineering/plans/001-adoption.md": "docs/exec-plans/active/001-adoption.md",
+    "docs/agent-engineering/plans/002-agent-instructions.md": "docs/exec-plans/completed/002-agent-instructions.md",
+    "docs/agent-engineering/plans/003-project-migration.md": "docs/exec-plans/completed/003-project-migration.md",
+    "docs/agent-engineering/mcp_probe.py": "scripts/validation/mcp_probe.py",
+    "docs/agent-engineering/evidence/2026-12-06-connection.md": "docs/generated/agent-engineering/2026-12-06-connection.md",
+    "docs/agent-engineering/evidence/mcp-probe-stderr.log": "docs/generated/agent-engineering/mcp-probe-stderr.log",
+    "docs/agent-engineering/evidence/mcp-probe.json": "docs/generated/agent-engineering/mcp-probe.json",
+    "docs/agent-engineering/evidence/native-mcp-verification.json": "docs/generated/agent-engineering/native-mcp-verification.json"
+  },
+  "original_sha256": {
+    "ARCHITECTURE.md": "d166961d9708e159b5a6ec093be7e3e6c37095d4e769289cdc079530291c4da2",
+    "docs/PLANS.md": "2cf1d9d41805b593a21390774ba9d47c073f11a78959d0d13fb21c9f4f410073",
+    "docs/design-docs/agent-engineering.md": "9cb8930a6a2d42341f3b66088fb7916f28416f709ab543f6fc33027070090685",
+    "docs/exec-plans/active/001-adoption.md": "317cd7e055f20f7bcf80e25ebcdec9e68f8e4420bcd66518baef748988e57bc7",
+    "docs/exec-plans/completed/002-agent-instructions.md": "f9fb57fc13ad37a8b5f2a413a6faa01bc978372a41c3d7d4ea2a5daa31c95999",
+    "docs/exec-plans/completed/003-project-migration.md": "b4c23bc1e9a0968fd0ed2b998bf9b2e0264652d5c9826f63a0dbd4ff6c1f84b2",
+    "scripts/validation/mcp_probe.py": "125f8f1b2549885cf4b2ad77a827feece44519e7aad6ec1f7c4fd5618fcf70e5",
+    "docs/generated/agent-engineering/2026-12-06-connection.md": "01afeecefa1f780d27a5bcddd5101fba8b44d18de4fad30b4d030daf08901112",
+    "docs/generated/agent-engineering/mcp-probe-stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/generated/agent-engineering/mcp-probe.json": "0fe9f542a5f10d31467d2fd45e5efa197ce44131fb3417e81d40706f274e0967",
+    "docs/generated/agent-engineering/native-mcp-verification.json": "9aa4570468dcfda2c12e7b71023c4a8ca1a4cfd15110b30d42f3b77dca9e33f3"
+  },
+  "checked_markdown_files": 30,
+  "broken_links": [],
+  "backup": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\build\\archive\\2026-12-06-documentation-layout",
+  "scope": "documentation only; no model simulation",
+  "coding_standards": "Found relocated user file in docs/agent-engineering; moved intact to docs/references/matlab-coding-standards.md and updated current entry instructions."
+}

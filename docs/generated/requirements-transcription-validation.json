@@ -1,0 +1,21 @@
+{
+  "source": "Bimlendra_assignment_v5.pdf",
+  "sha256": "433e829443a53430f4edf39a4406d91469bc09f01d489065fe8e15acda3da270",
+  "source_bytes": 825963,
+  "pages": 47,
+  "transcribed_page_count": 47,
+  "tables": 12,
+  "unresolved_replacement_glyphs": 0,
+  "markdown_bytes": 136325,
+  "coverage": "Full page-ordered transcription, all source sections and work blocks present.",
+  "visual_review": "All 47 pages rendered and reviewed in 12 sheets; page 24 additionally inspected at full size.",
+  "implementation_compliance": "Not assessed; no model or solver changes.",
+  "editorial_notes": 5,
+  "numeric_token_coverage_gaps": [],
+  "checked_markdown_files": 7,
+  "broken_links": [],
+  "pdf_unchanged": true,
+  "output": "docs/references/requirements.md",
+  "output_sha256": "7c5fcfa1b0aedf249e1d7032c9853303299f5889361fa732341d15cd49023de6",
+  "pdf_annotations": "13 highlights; all annotation comment text empty. Highlighted source text is included; colors are not transcribed."
+}

@@ -4,8 +4,10 @@ addpath(fullfile(projectRoot, 'scripts'), ...
         fullfile(projectRoot, 'src'), ...
         fullfile(projectRoot, 'config'));
 
-recordingFolder = fullfile(projectRoot, 'results', 'VEOS');
-recordingName = 'rec1_032_cold';
+a6_cold = 'a6/cold/';
+a6_warm = 'a6/warm/';
+recordingFolder = fullfile(projectRoot, 'results', 'VEOS', a6_warm);
+recordingName = 'rec1_041_warm';
 sourceFile = fullfile(recordingFolder, [recordingName '.mat']);
 convertedFile = fullfile(recordingFolder, [recordingName '_readable.mat']);
 croppedFile = fullfile(recordingFolder, [recordingName '_cropped.mat']);

@@ -1,0 +1,16 @@
+# Execution plans
+
+- [Completed working-baseline policy](completed/007-working-baseline-policy.md): current implementation and deviation register.
+- [Audit closed with reduced scope](completed/006-implementation-v5-audit.md): chat findings only; not a completed full conformance audit.
+
+- [Completed assignment reference](completed/005-assignment-requirements.md): transcription and verification.
+
+- [Planning conventions](../PLANS.md)
+- [Active adoption plan](active/001-adoption.md)
+- [Completed instruction design](completed/002-agent-instructions.md)
+- [Completed project migration](completed/003-project-migration.md)
+- [Completed documentation structure](completed/004-documentation-structure.md)
+- [Technical debt](tech-debt-tracker.md)
+
+Create substantial plans in active/. Move them to completed/ only after their
+acceptance checks pass, and update this index. Execution plans preserve history.

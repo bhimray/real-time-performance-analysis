@@ -1,10 +1,11 @@
-function [signals, channelDictionary, recordMetadata, horizon, initialization] = ...
+function [signals, channelDictionary, recordMetadata, horizon, initialization, a6] = ...
     convert_veos_recording(inputFile, outputFile)
 %CONVERT_VEOS_RECORDING Convert a ControlDesk X/Y MAT export for plotting.
 % Known ASM channels get group prefixes. Other numeric channels are kept
 % under an other_ prefix and can be identified in channelDictionary.
 % Output defaults to <recording>_readable.mat in the current folder.
 % Data starts at the first solver update with both fellows active (time zero).
+% The optional A6 timetable keeps launch and warm-start signals on their native clock.
 
 arguments
     inputFile (1,1) string
@@ -156,14 +157,20 @@ for k = 1:channelCount
 end
 
 % Detect solver updates before cropping so the first retained solve is preserved.
-assert(any(originalNames == "P[18][40]") && any(originalNames == "x_pred[4][40]"), ...
-    'The recording needs the prediction and traffic channels to find the maneuver start.');
+assert(any(originalNames == "P[18][40]"), ...
+    'The recording needs the horizon parameters to find the maneuver start.');
 horizon = ecu.veos_analysis.align_recorded_horizon(signals, channelDictionary);
 initialization = decode_initialization(signals, channelDictionary, timeBases, clockRows);
+a6 = read_a6_measurements(signals, channelDictionary, clockRows);
 [signals, horizon, initialization, recordMetadata] = ...
     crop_to_maneuver(signals, horizon, initialization, recordMetadata);
+if height(a6) > 0
+    startTime = seconds(recordMetadata.Maneuver.SourceStartTime_s);
+    a6 = a6(a6.Time >= startTime, :);
+    a6.Time = a6.Time - startTime;
+end
 save(outputFile, 'signals', 'channelDictionary', 'recordMetadata', 'horizon', ...
-    'initialization', '-v7.3');
+    'initialization', 'a6', '-v7.3');
 fprintf('Verified and saved %d channels across %d timestamps to:\n%s\n', ...
     width(signals), height(signals), outputFile);
 end
@@ -185,8 +192,10 @@ signals = signals(signals.Properties.RowTimes >= startTime, :);
 signals.Properties.RowTimes = signals.Properties.RowTimes - startTime;
 
 solveRows = firstSolve:numel(horizon.Time_s);
-for field = ["X", "U", "P", "ObstacleSlack", "ObstacleMargin"]
-    horizon.(field) = horizon.(field)(:,:,solveRows);
+for field = ["X", "U", "P", "ObstacleSlack", "ObstacleMargin", "XGuess", "UGuess"]
+    if isfield(horizon, field)
+        horizon.(field) = horizon.(field)(:,:,solveRows);
+    end
 end
 for field = ["SolverStatus", "SolverCost", "ActiveAtSolve"]
     horizon.(field) = horizon.(field)(solveRows);
@@ -204,8 +213,10 @@ horizon.TrafficActiveStart_s = horizon.TrafficTime_s(find(horizon.TrafficActive,
 if initialization.Available
     keep = seconds(initialization.Time_s) >= startTime;
     for field = ["pi_before_solve", "lam_before_solve", "sl_before_solve", ...
-            "su_before_solve", "pi_after_solve"]
-        initialization.(field) = initialization.(field)(:,keep);
+            "su_before_solve", "pi_after_solve", "lam_after_solve"]
+        if isfield(initialization, field)
+            initialization.(field) = initialization.(field)(:,keep);
+        end
     end
     for field = ["PiBefore", "PiAfter", "SlBefore", "SuBefore"]
         initialization.(field) = initialization.(field)(:,:,keep);
@@ -228,6 +239,28 @@ for clock = 1:numel(metadata.X)
 end
 
 fprintf('Maneuver time zero is source solve %d at %.6f s.\n', firstSolve, start_s);
+end
+
+function a6 = read_a6_measurements(signals, dictionary, clockRows)
+% Keep every native measurement, including repeats between solver updates.
+a6 = timetable();
+channels = dictionary(dictionary.Group == "A6 measurements", :);
+if isempty(channels)
+    return
+end
+clock = unique(channels.XIndex);
+assert(isscalar(clock), 'A6 launch measurements must share one clock.');
+a6 = signals(clockRows{clock}, cellstr(channels.SignalName));
+
+% Group xLaunch components in acados state order.
+stateChannels = startsWith(channels.SignalName, "x_launch_");
+stateNames = "x_launch_" + ["lateral_error_m", "heading_error_rad", ...
+    "speed_error_mps", "lateral_velocity_mps", "yaw_rate_radps"];
+if any(stateChannels)
+    assert(all(ismember(stateNames, channels.SignalName)), 'Incomplete xLaunch measurement.');
+    a6.x_launch = a6{:, cellstr(stateNames)};
+    a6 = removevars(a6, cellstr(stateNames));
+end
 end
 
 function initialization = decode_initialization(signals, dictionary, timeBases, clockRows)
@@ -260,6 +293,14 @@ name = "other_" + rawName;
 group = "Other";
 unit = "";
 wheel = ["FL", "FR", "RL", "RR"];
+stateNames = ["lateral_error_m", "heading_error_rad", "speed_error_mps", ...
+    "lateral_velocity_mps", "yaw_rate_radps"];
+stateUnits = ["m", "rad", "m/s", "m/s", "rad/s"];
+
+launchState = regexp(char(rawName), '^xLaunch\[([0-4])\]$', 'tokens', 'once');
+solverInput = regexp(char(rawName), ...
+    '^solverInputs\.(pi_init|lam_init|slacks_init)\[(\d+)\]$', 'tokens', 'once');
+returnedSlack = regexp(char(rawName), '^Out1\[(\d+)\]$', 'tokens', 'once');
 
 torque = regexp(char(rawName), '^(brake|drive)_torque_Nm\[([0-3])\]$', ...
     'tokens', 'once');
@@ -268,7 +309,28 @@ state = regexp(char(rawName), '^solverInputs\.lbx_0\[([0-4])\]$', ...
 command = regexp(char(rawName), '^command_Outport_1\[([0-2])\]$', ...
     'tokens', 'once');
 
-if ~isempty(torque)
+if rawName == "sLaunch" && endsWith(path, "/predict_one_step_state")
+    name = "s_launch";
+    group = "A6 measurements";
+    unit = "m";
+elseif ~isempty(launchState) && endsWith(path, "/predict_one_step_state")
+    index = str2double(launchState{1}) + 1;
+    name = "x_launch_" + stateNames(index);
+    group = "A6 measurements";
+    unit = stateUnits(index);
+elseif rawName == "In1" && endsWith(path, "/shiftSteps")
+    name = "shift_steps";
+    group = "A6 measurements";
+elseif rawName == "In1" && endsWith(path, "/planUsable")
+    name = "plan_usable";
+    group = "A6 measurements";
+elseif ~isempty(solverInput) && endsWith(path, "/assemble_problem")
+    name = "solver_" + string(solverInput{1}) + "_i" + compose('%04d', str2double(solverInput{2}));
+    group = "Solver initialization inputs";
+elseif ~isempty(returnedSlack) && endsWith(path, "/telemetry_unwrapped/slack_values")
+    name = "solver_slacks_after_solve_i" + compose('%04d', str2double(returnedSlack{1}));
+    group = "Solver diagnostics";
+elseif ~isempty(torque)
     index = str2double(torque{2}) + 1;
     name = "act_" + string(torque{1}) + "_" + wheel(index) + "_Nm";
     group = "Actuation commands";
@@ -278,11 +340,8 @@ elseif rawName == "steering_wheel_deg"
     group = "Actuation commands";
     unit = "deg";
 elseif ~isempty(state)
-    names = ["lateral_error_m", "heading_error_rad", "speed_error_mps", ...
-        "lateral_velocity_mps", "yaw_rate_radps"];
-    stateUnits = ["m", "rad", "m/s", "m/s", "rad/s"];
     index = str2double(state{1}) + 1;
-    name = "mpc_lbx0_" + names(index);
+    name = "mpc_lbx0_" + stateNames(index);
     group = "MPC initial state bounds";
     unit = stateUnits(index);
 elseif ~isempty(command)
