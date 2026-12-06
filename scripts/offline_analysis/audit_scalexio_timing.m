@@ -3,7 +3,7 @@ function folder = audit_scalexio_timing(projectRoot)
 % The profiler layout is observed little-endian 44-byte records, not a vendor
 % format specification. TickSeconds=1e-9 is the existing inferred scale.
 if nargin<1, projectRoot=fileparts(fileparts(fileparts(mfilename('fullpath')))); end
-base=fullfile(projectRoot,'results','SCALEXIO');
+base=fullfile(ecu.io.legacyResults(string(projectRoot)),'SCALEXIO');
 loaded=load(fullfile(base,'rec1_012.mat'));
 raw=loaded.rec1_012; y=raw.Y;
 names=string({y.Name}); paths=string({y.Path});

@@ -174,3 +174,35 @@ in a new chat, re-read this file, docs/PLANS.md, and the active plan; verify liv
 before continuing. Files survive as external records only if saved and re-read.
 Update the context index and conflicting current-status summaries as evidence
 changes. Retain historical evidence with its date.
+
+## Reproducible workflow and storage contract (2026-12-06)
+
+Read [REPRODUCING_RESULTS.md](docs/REPRODUCING_RESULTS.md) and the
+[dated refactor record](refactor/refactor_2026-12-06.md) before changing runners,
+paths, offline analysis, or result storage. These standing user decisions persist:
+
+- All scientific data/results use `ecu.io.dataRoot`, default `data/`, with optional
+  one-root `data_root` in the existing local profile. Categorize new runs by
+  S3a/S3b/S4/S5/S6/S7/S8a/S8b, experiment and unique run ID. Shared inputs live under
+  shared; historical files remain under legacy. Do not invent another output root.
+- Allocate new runs with `ecu.io.runDirectory`; never overwrite raw recordings,
+  saved references/labels, or prior runs. Legacy compatibility junctions are for
+  old saved paths and read-only reproduction, never new output defaults.
+- Retain VEOS-named multi-record/sample stages as the S3b reference workflow.
+  Public orchestration takes explicit inputs, shares one study directory, and
+  flows prepare -> replay -> reference -> compare -> labels -> plots/report.
+  Keep numerical/reference/label semantics separate from orchestration cleanup.
+- `startup_project` discovers current/future maintained subfolders, excluding
+  data/generated/archive/vendor trees. Never use genpath on the whole checkout.
+- Preserve uncommitted/untracked work before cleanup. Remove duplicate code only
+  after replacement checks, recoverable preservation and reference searches.
+- All blocks must be discoverable, but an unimplemented block must say so. Saved
+  figures/labels and native smoke tests do not establish assignment completion.
+- Use bounded searches, compact evidence and targeted checks to control token and
+  compute cost. Re-read durable plan progress rather than replaying the full chat.
+
+The absolute project location above identifies this machine's source checkout.
+For a cloned checkout, compute paths using ecu.project.root and ecu.io.dataRoot;
+do not hard-code the original Windows location into runnable code. Previously
+tracked baseline fixtures and comparison evidence are tracked at their physical
+data paths; all additional large run data remains excluded from ordinary Git.

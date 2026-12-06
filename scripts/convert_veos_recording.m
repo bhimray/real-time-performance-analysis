@@ -3,7 +3,7 @@ function [signals, channelDictionary, recordMetadata, horizon, initialization, a
 %CONVERT_VEOS_RECORDING Convert a ControlDesk X/Y MAT export for plotting.
 % Known ASM channels get group prefixes. Other numeric channels are kept
 % under an other_ prefix and can be identified in channelDictionary.
-% Output defaults to <recording>_readable.mat in the current folder.
+% Output defaults to a new S3b run under the configured data root.
 % Data starts at the first solver update with both fellows active (time zero).
 % The optional A6 timetable keeps launch and warm-start signals on their native clock.
 
@@ -18,10 +18,10 @@ addpath(fullfile(projectRoot, 'src'));
 assert(isfile(inputFile), 'Recording file not found: %s', inputFile);
 if outputFile == ""
     [~, inputName] = fileparts(inputFile);
-    outputFile = fullfile(pwd, inputName + "_readable.mat");
+    run = ecu.io.runDirectory("S3b", "veos-readable", Inputs=inputFile);
+    outputFile = fullfile(run, "processed", inputName + "_readable.mat");
 end
-% assert(~isfile(outputFile) && ~isfolder(outputFile), ...
-%     'Choose a new output file. This converter will not overwrite %s.', outputFile);
+ecu.io.assertNewFile(outputFile);
 [~, ~, extension] = fileparts(outputFile);
 assert(strcmpi(extension, '.mat'), 'Output filename must end in .mat.');
 

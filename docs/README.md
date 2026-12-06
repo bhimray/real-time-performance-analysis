@@ -18,3 +18,9 @@ Start with [agent instructions](../AGENTS.md) and [architecture](../ARCHITECTURE
 
 Category indexes link existing technical guides without duplicating their contents.
 Historical evidence is dated and does not establish current runtime behavior.
+
+## Reproduce and refactor
+
+- [Reproduce existing results](REPRODUCING_RESULTS.md)
+- [Current folder ownership](FOLDER_GUIDE.md)
+- [Dated refactor plan and evidence](../refactor/refactor_2026-12-06.md)

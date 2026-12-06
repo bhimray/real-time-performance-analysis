@@ -1,4 +1,4 @@
-function record = export_scalexio_readable(inputFile, outputFolder)
+function record = export_scalexio_readable(inputFile, outputFolder, options)
 % Preserve native clocks; export readable MAT, one CSV per clock, and RTOS views.
 % Requires the source project's scripts/convert_scalexio_recording.m.
 % Overwrite=true refreshes the named exports in an existing folder.
@@ -9,7 +9,7 @@ arguments
 end
 assert(~isfile(outputFolder) && (options.Overwrite || ~isfolder(outputFolder)), ...
     'Choose a new output folder or enable Overwrite.');
-projectRoot=fileparts(fileparts(fileparts(inputFile)));
+projectRoot=fileparts(fileparts(mfilename('fullpath')));
 addpath(fullfile(projectRoot,'scripts'),'-begin');
 if ~isfolder(outputFolder), mkdir(outputFolder); end
 record=convert_scalexio_recording(inputFile,fullfile(outputFolder,'record_readable.mat'), ...

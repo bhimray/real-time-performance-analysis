@@ -32,7 +32,10 @@ for name=["manifest.json","run_manifest.json"]
     end
 end
 directory=options.OutputDirectory;
-if directory=="", directory=fullfile(runDirectory,'plots','w2'); end
+if directory==""
+    outputRun = ecu.io.runDirectory("S3a", "saved-run-figures", Inputs=runPath);
+    directory = fullfile(outputRun,"figures");
+end
 if ~isfolder(directory), mkdir(directory); end
 % Each function below is reusable with prepared arrays, without file loading.
 previous=get(groot,'DefaultFigureVisible');

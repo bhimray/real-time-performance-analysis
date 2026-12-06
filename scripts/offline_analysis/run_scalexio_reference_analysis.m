@@ -2,7 +2,7 @@
 % Full run: no caller variables needed. Compilation occurs only for new builds.
 projectRoot=fileparts(fileparts(fileparts(mfilename('fullpath'))));
 addpath(fullfile(projectRoot,'src'),fullfile(projectRoot,'scripts','offline_analysis'));
-file=fullfile(projectRoot,'results','SCALEXIO','rec1_012_readable','record_readable.mat');
+file=fullfile(ecu.io.legacyResults(string(projectRoot)),'SCALEXIO','rec1_012_readable','record_readable.mat');
 manifest=jsondecode(fileread(fullfile(projectRoot,'buildSCALEXIO','build_manifest.json')));
 config=manifest.config;
 sampleIndices=42;
@@ -22,7 +22,7 @@ for position=1:numel(sampleIndices)
         references{position}.ReferenceStatus,references{position}.Route,references{position}.Branch);
 end
 sourceFile=string(file);
-outputFolder=fullfile(projectRoot,'results','offline_reference');
+outputFolder=fullfile(ecu.io.runDirectory("S3b", "scalexio-reference"), "processed");
 if ~isfolder(outputFolder), mkdir(outputFolder); end
 [~,recordingName]=fileparts(fileparts(file));
 outputFile=fullfile(outputFolder,string(recordingName)+"_"+referenceProfile+"_references.mat");

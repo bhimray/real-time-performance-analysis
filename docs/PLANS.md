@@ -44,3 +44,14 @@ do not invent numerical tolerances or declare them met without measurement.
 On completion, retain the plan and evidence links, record remaining debt, and
 update the context index. Do not silently convert historical evidence into a
 claim about the current model or installed toolchain.
+
+## Latest verified reproducibility refactor
+
+The completed dated record is [refactor/refactor_2026-12-06.md](../refactor/refactor_2026-12-06.md).
+Read its preservation, progress and validation evidence when resuming. Plans that
+change code, analysis or paths must check requirements.md, the baseline/deviation
+register, MATLAB coding standards and REPRODUCING_RESULTS.md. Preserve the current
+model baseline; data stays under the central resolver in S3a-S8b run bundles.
+VEOS multi-record/sample stages are the maintained S3b path. Never overwrite old
+raw/reference/label output. Describe missing capabilities honestly and keep the
+next runnable step, checks, limitations and source/build identity in the plan.

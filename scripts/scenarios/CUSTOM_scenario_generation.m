@@ -42,7 +42,7 @@ instance.draws.curvature_choice_index = [];
 
 % Write the lane reference used by buildHorizon.
 projectRoot = char(currentProject().RootFolder);
-outputDir = fullfile(projectRoot, 'scenarios', 'a6', 'fixed_test');
+outputDir = fullfile(ecu.io.dataRoot(string(projectRoot)), "shared", "scenarios", 'a6', 'fixed_test');
 station = (0:0.01:500).';
 files = ecu.scenario.save_lane_data(instance, station, outputDir);
 disp(files)

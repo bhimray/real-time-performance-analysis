@@ -1,3 +1,11 @@
+# Current storage update — 2026-12-06
+
+The [reproduction guide](REPRODUCING_RESULTS.md) governs current storage.
+`ecu.io.dataRoot` resolves one scientific-data root. New runs have unique folders;
+identical experiment settings never replace previous outputs. Simulation retains
+the data/metadata file contract described below, inside those unique directories.
+Historical replacement statements below describe the pre-refactor implementation.
+
 # Run and build records
 
 The runtime writer is implemented in `src/+ecu/+logging/save_run.m`.

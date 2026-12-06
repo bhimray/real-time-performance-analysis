@@ -1,0 +1,317 @@
+{
+  "date": "2026-12-06",
+  "filesChecked": 68,
+  "errors": 0,
+  "warnings": 0,
+  "remainingInformationalNotices": "Legacy scalar-length suggestions and obsolete suppression; plot axes are intentionally created separately for each figure.",
+  "results": [
+    {
+      "file": "startup_project.m",
+      "code_issues": []
+    },
+    {
+      "file": "src/+ecu/+project/root.m",
+      "code_issues": []
+    },
+    {
+      "file": "src/+ecu/+project/setupPaths.m",
+      "code_issues": []
+    },
+    {
+      "file": "src/+ecu/+io/dataRoot.m",
+      "code_issues": []
+    },
+    {
+      "file": "src/+ecu/+io/runDirectory.m",
+      "code_issues": []
+    },
+    {
+      "file": "src/+ecu/+io/assertNewFile.m",
+      "code_issues": []
+    },
+    {
+      "file": "scripts/project_startup.m",
+      "code_issues": []
+    },
+    {
+      "file": "src/+ecu/read_local_config.m",
+      "code_issues": []
+    },
+    {
+      "file": "workflows/offline_analysis/reference_study/step01_prepare_veos_samples.m",
+      "code_issues": []
+    },
+    {
+      "file": "workflows/offline_analysis/reference_study/step02_replay_veos_samples.m",
+      "code_issues": []
+    },
+    {
+      "file": "workflows/offline_analysis/reference_study/step03_reference_veos_samples.m",
+      "code_issues": []
+    },
+    {
+      "file": "workflows/offline_analysis/reference_study/step05_compare_veos_reference_project.m",
+      "code_issues": []
+    },
+    {
+      "file": "workflows/offline_analysis/reference_study/step06_test_veos_robust_qp.m",
+      "code_issues": []
+    },
+    {
+      "file": "src/+ecu/+offline_analysis/labelVeosRecording.m",
+      "code_issues": []
+    },
+    {
+      "file": "workflows/offline_analysis/reference_study/run_veos_sample_labels.m",
+      "code_issues": []
+    },
+    {
+      "file": "workflows/offline_analysis/reference_study/plot_veos_replay_samples.m",
+      "code_issues": []
+    },
+    {
+      "file": "src/+ecu/+offline_analysis/replay_veos_samples.m",
+      "code_issues": []
+    },
+    {
+      "file": "workflows/runS3b.m",
+      "code_issues": []
+    },
+    {
+      "file": "src/+ecu/+offline_analysis/save_results.m",
+      "code_issues": []
+    },
+    {
+      "file": "src/+ecu/+experiment/run_options.m",
+      "code_issues": []
+    },
+    {
+      "file": "src/+ecu/+simulation/prepare_vehicle.m",
+      "code_issues": []
+    },
+    {
+      "file": "src/+ecu/+io/legacyResults.m",
+      "code_issues": []
+    },
+    {
+      "file": "src/+ecu/+experiment/run_instance.m",
+      "code_issues": []
+    },
+    {
+      "file": "src/+ecu/+simulation/prepare_run_directory.m",
+      "code_issues": []
+    },
+    {
+      "file": "src/+ecu/+simulation/run.m",
+      "code_issues": []
+    },
+    {
+      "file": "scripts/run_convert_scalexio_readable.m",
+      "code_issues": []
+    },
+    {
+      "file": "scripts/run_convert_veo_readable.m",
+      "code_issues": []
+    },
+    {
+      "file": "scripts/run_decode_scalexio_profiler.m",
+      "code_issues": []
+    },
+    {
+      "file": "scripts/run_plot_scalexio_profiler.m",
+      "code_issues": []
+    },
+    {
+      "file": "scripts/run_plot_veos_a6.m",
+      "code_issues": []
+    },
+    {
+      "file": "scripts/run_prediction_horizon.m",
+      "code_issues": []
+    },
+    {
+      "file": "scripts/run_scalexio_prediction_analysis.m",
+      "code_issues": []
+    },
+    {
+      "file": "scripts/run_scalexio_prediction_animation.m",
+      "code_issues": []
+    },
+    {
+      "file": "scripts/run_scalexio_realtime.m",
+      "code_issues": []
+    },
+    {
+      "file": "scripts/offline_analysis/audit_scalexio_timing.m",
+      "code_issues": [
+        {
+          "description": "To improve performance, use 'isscalar' instead of length comparison.",
+          "end_column": 22,
+          "fixable": true,
+          "line": 49,
+          "severity": "info",
+          "start_column": 8
+        }
+      ]
+    },
+    {
+      "file": "scripts/offline_analysis/run_scalexio_multiplier_dashboard.m",
+      "code_issues": []
+    },
+    {
+      "file": "scripts/offline_analysis/run_scalexio_offline_analysis.m",
+      "code_issues": []
+    },
+    {
+      "file": "scripts/offline_analysis/run_scalexio_reference_analysis.m",
+      "code_issues": []
+    },
+    {
+      "file": "scripts/plotting/generate_traj_animation.m",
+      "code_issues": []
+    },
+    {
+      "file": "scripts/plotting/plot_veos_results.m",
+      "code_issues": []
+    },
+    {
+      "file": "workflows/offline_analysis/reference_study/plot_veos_reference_residuals.m",
+      "code_issues": [
+        {
+          "description": "Calling AXES(h) in a loop can be slow. Consider moving the call to AXES outside the loop.",
+          "end_column": 17,
+          "fixable": false,
+          "line": 42,
+          "severity": "info",
+          "start_column": 14
+        }
+      ]
+    },
+    {
+      "file": "workflows/inventoryResults.m",
+      "code_issues": []
+    },
+    {
+      "file": "src/+ecu/+project/blockReport.m",
+      "code_issues": []
+    },
+    {
+      "file": "workflows/runS4.m",
+      "code_issues": []
+    },
+    {
+      "file": "workflows/runS5.m",
+      "code_issues": []
+    },
+    {
+      "file": "workflows/runS6.m",
+      "code_issues": []
+    },
+    {
+      "file": "workflows/runS7.m",
+      "code_issues": []
+    },
+    {
+      "file": "workflows/runS8a.m",
+      "code_issues": []
+    },
+    {
+      "file": "workflows/runS8b.m",
+      "code_issues": []
+    },
+    {
+      "file": "workflows/runS3a.m",
+      "code_issues": []
+    },
+    {
+      "file": "tests/offline_analysis/test_refactor.m",
+      "code_issues": []
+    },
+    {
+      "file": "scripts/convert_veos_recording.m",
+      "code_issues": []
+    },
+    {
+      "file": "tests/offline_analysis/test_veos_batch.m",
+      "code_issues": []
+    },
+    {
+      "file": "src/+ecu/+io/resolveInput.m",
+      "code_issues": []
+    },
+    {
+      "file": "scripts/export_scalexio_readable.m",
+      "code_issues": []
+    },
+    {
+      "file": "scripts/convert_scalexio_recording.m",
+      "code_issues": [
+        {
+          "description": "To improve performance, use 'isscalar' instead of length comparison.",
+          "end_column": 21,
+          "fixable": true,
+          "line": 175,
+          "severity": "info",
+          "start_column": 8
+        }
+      ]
+    },
+    {
+      "file": "scripts/plotting/plot_matlab_run.m",
+      "code_issues": []
+    },
+    {
+      "file": "tests/offline_analysis/test_saved_reproduction.m",
+      "code_issues": []
+    },
+    {
+      "file": "scripts/scenarios/CUSTOM_scenario_generation.m",
+      "code_issues": []
+    },
+    {
+      "file": "scripts/scenarios/export_a6_lanes.m",
+      "code_issues": []
+    },
+    {
+      "file": "scripts/scenarios/generate_a6_scenarios.m",
+      "code_issues": [
+        {
+          "description": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "end_column": 56,
+          "fixable": true,
+          "line": 101,
+          "severity": "info",
+          "start_column": 46
+        }
+      ]
+    },
+    {
+      "file": "scripts/scenarios/load_scenario_2_model.m",
+      "code_issues": []
+    },
+    {
+      "file": "src/+ecu/+control/prepare_controller.m",
+      "code_issues": []
+    },
+    {
+      "file": "experiments/week02/comparison/compare_w2_reproducibility.m",
+      "code_issues": []
+    },
+    {
+      "file": "experiments/week02/plots/run_w2_plots.m",
+      "code_issues": []
+    },
+    {
+      "file": "experiments/week02/plots/animate_motion.m",
+      "code_issues": []
+    },
+    {
+      "file": "src/+ecu/+analysis/SCALEXIO/run_plot_scalexio_data.m",
+      "code_issues": []
+    },
+    {
+      "file": "tests/offline_analysis/test_offline_analysis.m",
+      "code_issues": []
+    }
+  ]
+}

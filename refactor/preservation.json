@@ -1,0 +1,8 @@
+{
+  "snapshot": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance_preservation\\2026-12-06",
+  "source_archive_files": 17205,
+  "data_files_hashed": 637,
+  "preservation_commit": "b31ce9ace8a4a719a3fbbc4e02fb7af718ac658f",
+  "refactor_branch": "refactor/reproducible-workflows-2026-12-06",
+  "data_storage": "Original files preserved; central migration follows with hash verification."
+}

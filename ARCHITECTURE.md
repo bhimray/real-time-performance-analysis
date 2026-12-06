@@ -24,3 +24,13 @@ Shared controller/model modules must not depend on VEOS, SCALEXIO or AURELION pa
 Keep build outputs isolated by platform and configuration fingerprint. Generated acados libraries must match the target compiler and CPU. Desktop binaries are not deployment evidence.
 Measure solver, full controller step, and later ECU scheduling/communication timing separately. Record logging overhead and clock source. Visualization timing must not silently enter controller execution measurements.
 AURELION connection and synchronization are unconfirmed; no transport or clock ownership is assumed.
+
+## Reproducibility boundary, 2026-12-06
+
+Public `workflows/runS*` functions configure and orchestrate reusable `src/+ecu`
+modules. VEOS reference stages take one explicit study directory. Numerical
+controller, model, scenario, reference-selection and label kernels keep the accepted
+baseline. Infrastructure owns path discovery (`ecu.project`) and scientific storage
+(`ecu.io`). New runs are unique; historical data is immutable. Generated solvers
+remain separate from scientific data. No new target deployment is authorized.
+See docs/FOLDER_GUIDE.md, docs/REPRODUCING_RESULTS.md and the dated refactor plan.

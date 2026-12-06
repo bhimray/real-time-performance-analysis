@@ -1,3 +1,10 @@
+> **Current reproducibility entry (2026-12-06):** Run `startup_project` from this
+> checkout, then follow [docs/REPRODUCING_RESULTS.md](docs/REPRODUCING_RESULTS.md).
+> All scientific results now live under `data/`; old `results/` and `scenarios/`
+> paths are compatibility junctions. VEOS offline stages are in `workflows/`.
+> Historical examples below retain their original context; the linked guide
+> governs current storage and repetition behavior. Model/numerical baseline is retained.
+
 # Real-Time NMPC for Vehicle Collision Avoidance
 
 An acados controller running in **dSPACE VEOS** commands steering and four-wheel drive/brake torques in **ASM Traffic**. The project connects nonlinear predictive control, tire-friction-limited allocation, and recorded-data analysis so individual solver decisions can be traced to the vehicle response.

@@ -33,3 +33,15 @@ Thumbs.db
 # Keep local dependency checkouts and unrelated tools outside the project index.
 /dependencies/acados-v054/
 /dependencies/openjdk21/
+
+# Central scientific data and compatibility junctions (2026-12-06 refactor)
+/data/
+/results/
+/scenarios/
+*.asv
+*.backup_*
+/buildVEOS/
+/buildSCALEXIO/
+
+# Local compatibility junction; physical evidence is tracked under data/legacy.
+/experiments/week02/comparison/results/

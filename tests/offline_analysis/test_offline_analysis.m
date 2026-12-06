@@ -4,7 +4,7 @@ addpath(fullfile(projectRoot,'src'),fullfile(projectRoot,'config'), ...
     fullfile(projectRoot,'scripts','offline_analysis'), ...
     fullfile(projectRoot,'tests','offline_analysis'));
 config=controller_config();
-file=fullfile(projectRoot,'results','SCALEXIO','rec1_012_readable','record_readable.mat');
+file=fullfile(ecu.io.legacyResults(string(projectRoot)),'SCALEXIO','rec1_012_readable','record_readable.mat');
 data=ecu.offline_analysis.import_data(file,config);
 assert(numel(data.Records)==395);
 assert(all(isnan(data.Records(1).RecordedU(:,1))));
@@ -32,7 +32,7 @@ folder=ecu.offline_analysis.save_results(results,parent);
 saved=load(fullfile(folder,'offline_results.mat'));
 assert(isequaln(saved.results.Trials,results.Trials));
 assert(isfile(fullfile(folder,'summary.csv')));
-legacyFile=fullfile(projectRoot,'results','week02','F1_0001_dcf642a4','data','F1_0001_dcf642a4__run.mat');
+legacyFile=fullfile(ecu.io.legacyResults(string(projectRoot)),'week02','F1_0001_dcf642a4','data','F1_0001_dcf642a4__run.mat');
 legacy=ecu.offline_analysis.import_data(legacyFile);
 assert(numel(legacy.Records)==160);
 assert(isequal(size(legacy.Records(1).RecordedX),[5 41]));

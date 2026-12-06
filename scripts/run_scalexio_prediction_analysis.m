@@ -1,9 +1,9 @@
 % Existing static prediction analysis plus a per-snapshot diagnostic CSV.
 projectRoot=fileparts(fileparts(mfilename('fullpath')));
 addpath(fullfile(projectRoot,'src'),'-begin');
-recordingFile=fullfile(projectRoot,'results','SCALEXIO','rec1_012_readable','record_readable.mat');
+recordingFile=fullfile(ecu.io.legacyResults(string(projectRoot)),'SCALEXIO','rec1_012_readable','record_readable.mat');
 loaded=load(recordingFile,'record'); record=loaded.record;
-outputFolder=fullfile(projectRoot,'results','SCALEXIO','rec1_012_prediction_replay');
+outputFolder=fullfile(ecu.io.runDirectory("S3b", "scalexio-prediction-analysis"), "processed");
 if ~isfolder(outputFolder), mkdir(outputFolder); end
 h=record.horizon;
 maxSlack=reshape(max(max(h.ObstacleSlack,[],1),[],2),[],1);

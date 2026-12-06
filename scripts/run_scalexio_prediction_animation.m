@@ -1,9 +1,9 @@
 % Interactive SCALEXIO trajectory + prediction replay. Run from any folder.
 projectRoot=fileparts(fileparts(mfilename('fullpath')));
 addpath(fullfile(projectRoot,'src'),'-begin');
-recordingFile=fullfile(projectRoot,'results','SCALEXIO','rec1_012_readable','record_readable.mat');
-outputFolder=fullfile(projectRoot,'results','SCALEXIO','rec1_012_prediction_replay');
-profilerFolder=fullfile(projectRoot,'results','SCALEXIO','Profile_2026_11_24_23_25_03_decoded');
+recordingFile=fullfile(ecu.io.legacyResults(string(projectRoot)),'SCALEXIO','rec1_012_readable','record_readable.mat');
+outputFolder=fullfile(ecu.io.runDirectory("S3b", "scalexio-prediction-animation"), "processed");
+profilerFolder=fullfile(ecu.io.legacyResults(string(projectRoot)),'SCALEXIO','Profile_2026_11_24_23_25_03_decoded');
 replayFigure=ecu.scalexio_analysis.prediction_horizon.animate_prediction_horizon(recordingFile, ...
     Panels=[ ...
     "distance_step", ...

@@ -1,0 +1,14 @@
+[
+  {
+    "original": "C:\\Users\\rayyu\\OneDrive\\Documents\\ChatGPT\\Project Dspace\\tmp\\refactor-2026-12-06\\tpe8ca7bd2_759d_42da_8ba2_1cd57fec114f",
+    "files": 20,
+    "current": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\refactor-validation\\2026-12-06\\native-two-record-fixture",
+    "sha256_after_move_verified": true
+  },
+  {
+    "original": "C:\\Users\\rayyu\\OneDrive\\Documents\\ChatGPT\\Project Dspace\\tmp\\refactor-2026-12-06\\reproduction",
+    "files": 32,
+    "current": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\refactor-validation\\2026-12-06\\saved-reproduction",
+    "sha256_after_move_verified": true
+  }
+]

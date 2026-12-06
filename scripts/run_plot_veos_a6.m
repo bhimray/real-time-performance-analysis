@@ -2,7 +2,7 @@
 projectRoot = fileparts(fileparts(mfilename('fullpath')));
 addpath(fullfile(projectRoot, 'src'));
 
-readableFile = fullfile(projectRoot, 'results', 'VEOS', 'A6', ...
+readableFile = fullfile(ecu.io.legacyResults(string(projectRoot)), 'VEOS', 'A6', ...
     'rec1_041_warm_readable.mat'); % Use rec1_042_cold_readable.mat for the cold run.
 timeWindow_s = [0 1]; % Set to [] to show the full recording.
 

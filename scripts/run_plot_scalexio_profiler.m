@@ -1,10 +1,10 @@
-% Plot extracted profiler data separately from ControlDesk signals.
-projectRoot=fileparts(fileparts(mfilename('fullpath')));
-addpath(fullfile(projectRoot,'src'),'-begin');
-if ~exist('profile','var')||~isstruct(profile)||~isfield(profile,'executions')
-    outputFolder=fullfile(projectRoot,'results','SCALEXIO','Profile_2026_11_24_23_25_03_decoded');
-    loadedProfile=load(fullfile(outputFolder,'profiler_readable.mat'),'profile');
-    profile=loadedProfile.profile;
+function run = run_plot_scalexio_profiler(decodedFile)
+%RUN_PLOT_SCALEXIO_PROFILER Plot an explicit decoded profile into a separate new run.
+    arguments
+        decodedFile (1,1) string
+    end
+    assert(isfile(decodedFile), 'Pass a saved profiler_readable.mat file.');
+    saved = load(decodedFile,"profile");
+    run = ecu.io.runDirectory("S3b", "scalexio-profiler-plots", Inputs=decodedFile);
+    ecu.profiler_analysis.plot_results(saved.profile,fullfile(run,"figures"));
 end
-assert(exist('outputFolder','var')==1,'Set outputFolder to the decoded profile folder.');
-profilerFigures=ecu.profiler_analysis.plot_results(profile,fullfile(outputFolder,'figures'));

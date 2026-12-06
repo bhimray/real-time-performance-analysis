@@ -13,7 +13,7 @@ end
 
 if nargin < 2
     projectRoot = char(currentProject().RootFolder);
-    outputDirectory = fullfile(projectRoot, 'scenarios', 'a6', 'lanes_0p01m');
+    outputDirectory = fullfile(ecu.io.dataRoot(string(projectRoot)), "shared", "scenarios", 'a6', 'lanes_0p01m');
 end
 
 files = repmat(struct('mat_file', '', 'csv_file', ''), 1, 4);

@@ -1,9 +1,9 @@
 % COMPARE_W2_REPRODUCIBILITY Compare the two saved F1 instance 1 runs.
 project=currentProject(); root=string(project.RootFolder);
 name="F1_I0001_mu0p9_cap200_T8";
-firstDirectory=fullfile(root,"results","simulink","w2",name);
-secondDirectory=fullfile(root,"results","simulink","w2_2run",name);
-outputDirectory=fullfile(root,"experiments","week02","comparison","results");
+firstDirectory=fullfile(ecu.io.legacyResults(string(root)),"simulink","w2",name);
+secondDirectory=fullfile(ecu.io.legacyResults(string(root)),"simulink","w2_2run",name);
+outputDirectory=fullfile(ecu.io.runDirectory("S3a","reproducibility-comparison"),"processed");
 
 if ~isfolder(outputDirectory), mkdir(outputDirectory); end
 

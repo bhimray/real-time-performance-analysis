@@ -33,7 +33,7 @@ end
 
 config = jsondecode(fileread(configFile));
 pathFields = {'acados_root', 'casadi_root', 'mingw_root', ...
-    'external_build_root', 'external_results_root', 'cmake_executable'};
+    'external_build_root', 'external_results_root', 'data_root', 'cmake_executable'};
 for index = 1:numel(pathFields)
     field = pathFields{index};
     if isfield(config, field)

@@ -28,8 +28,9 @@ end
 assert(isfile(inputFile),'ecu:RecordingMissing','Missing recording: %s.',inputFile);
 inputFile = string(java.io.File(char(inputFile)).getCanonicalPath());
 if outputFile == ""
-    [folder,name] = fileparts(inputFile);
-    outputFile = fullfile(folder,name + "_readable.mat");
+    [~,name] = fileparts(inputFile);
+    run = ecu.io.runDirectory("S3b", "scalexio-readable", Inputs=inputFile);
+    outputFile = fullfile(run,"processed",name + "_readable.mat");
 end
 outputFile = string(java.io.File(char(outputFile)).getCanonicalPath());
 assert(~strcmpi(inputFile, outputFile), 'Output must differ from the raw recording.');

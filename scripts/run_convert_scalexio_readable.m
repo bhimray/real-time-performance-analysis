@@ -3,10 +3,10 @@
 % beside the original recording, in the <recording>_readable folder.
 projectRoot=fileparts(fileparts(mfilename('fullpath')));
 addpath(fullfile(projectRoot,'scripts'),'-begin');
-inputFile=fullfile(projectRoot,'results','SCALEXIO','rec1_013.mat');
+inputFile=fullfile(ecu.io.legacyResults(string(projectRoot)),'SCALEXIO','rec1_013.mat');
 [inputFolder,recordingName]=fileparts(inputFile);
-outputFolder=fullfile(inputFolder,string(recordingName)+"_readable");
-record=export_scalexio_readable(inputFile,outputFolder,Overwrite=true);
+outputFolder=fullfile(ecu.io.runDirectory("S3b", "scalexio-readable", Inputs=string(inputFile)), "processed", "readable");
+record=export_scalexio_readable(inputFile,outputFolder,Overwrite=false);
 
 % Native controller timestamps; no interpolation across recording gaps.
 figure('Name','Measured lateral error');

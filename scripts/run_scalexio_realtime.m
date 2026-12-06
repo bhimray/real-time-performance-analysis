@@ -2,7 +2,7 @@
 % Edit these settings only; plotting and channel lookup are in the function.
 root = fileparts(fileparts(mfilename("fullpath")));
 addpath(fullfile(root,"src"));
-sourceFile = fullfile(root,'results','SCALEXIO','rec1_012.mat');
+sourceFile = fullfile(ecu.io.legacyResults(string(root)),'SCALEXIO','rec1_012.mat');
 addpath(fileparts(mfilename('fullpath')));
 
 groups = ["timing","counters","solver","motion"];

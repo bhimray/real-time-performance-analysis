@@ -1,5 +1,5 @@
 projectRoot = char(currentProject().RootFolder);
-caseDir = fullfile(projectRoot, 'scenarios', 'a6', 'fixed_test');
+caseDir = fullfile(ecu.io.dataRoot(string(projectRoot)), "shared", "scenarios", 'a6', 'fixed_test');
 
 % Column 1 is selected by roadFamilyId = 1, column 2 by roadFamilyId = 2.
 caseFiles = {

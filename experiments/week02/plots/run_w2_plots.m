@@ -13,7 +13,7 @@ runDirectory = fullfile( ...
 
 groupsDirectory = fullfile(runDirectory, "data", "groups");
 
-outputDirectory = fullfile(runDirectory);
+outputDirectory = fullfile(ecu.io.runDirectory("S3a","saved-group-figures"),"figures");
 
 runDirectory = fileparts(fileparts(groupsDirectory));
 

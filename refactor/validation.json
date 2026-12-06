@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-06",
+  "branch": "refactor/reproducible-workflows-2026-12-06",
+  "preservation_commit": "b31ce9ace8a4a719a3fbbc4e02fb7af718ac658f",
+  "native_veos_batch": "passed",
+  "saved_reproduction": "passed",
+  "checks": {
+    "matlab_mcp": "R2026a Update 5; native evaluation and Code Analyzer calls succeeded",
+    "existing_offline_regression": "passed: 395 SCALEXIO + 160 MATLAB records; reset/cap/start wiring, comparison masks, plots, persistence and failed-trial preservation",
+    "storage_and_paths": "passed: unique runs, traversal rejection, overwrite refusal, maintained path exclusions, future subfolder discovery and package support folders",
+    "saved_veos_reproduction": {
+      "recordings": 13,
+      "labels": 84,
+      "comparison": "isequaln labels, histories and per-solve label/error summaries"
+    },
+    "native_fixture": {
+      "recordings": 2,
+      "events_per_recording": 1,
+      "reference_variant_files": 12,
+      "stages": [
+        "replay",
+        "MIRROR",
+        "PROJECT",
+        "ROBUST/100",
+        "conditional ROBUST/200",
+        "labels",
+        "replay plots",
+        "reference or explicitly unresolved-attempt plots"
+      ],
+      "solver_builds": "existing compiled caches only; serial; no solver rebuild"
+    },
+    "batch_accounting": "passed: two saved recordings, one solve/labeled event each, zero processing errors; CSV checked with explicit comma delimiter",
+    "s3a_reproduction": "passed: saved MATLAB closed-loop run exported four figure groups",
+    "code_analyzer": {
+      "matlab_files": 68,
+      "errors": 0,
+      "warnings": 0,
+      "informational_notices": 4,
+      "details": "code-analyzer.json"
+    },
+    "migration": {
+      "scientific_files_sha256_verified": 643,
+      "additional_comparison_artifacts_verified": 14
+    },
+    "protected_source": {
+      "byte_identical_files": 82,
+      "storage_expression_only": "src/+ecu/+control/prepare_controller.m",
+      "verification": "Restoring only the original scenario-path expression reproduces its preserved source exactly, ignoring CRLF/LF."
+    },
+    "final_model_state": "nmpc_controller remains dirty=on, simulation=stopped; no model save/reset",
+    "final_startup": "passed: retained VEOS functions resolve in workflows after duplicate removal",
+    "final_existing_regression": "passed after replacing test input aliases with the central resolver",
+    "simulation_storage_lock": "passed: concurrent same-identity run rejected; cleanup releases lock; repeated completed run gets a different directory and prior output survives"
+  },
+  "corrected_check_failures": [
+    "Native stage execution and labels passed, then an initial plot assertion expected an accepted reference. The fixture legitimately had an unresolved result. Plotting now shows the stored attempt with an unresolved label; reference acceptance and numerical results are unchanged. The corrected plot check passed.",
+    "An ad hoc CSV assertion used delimiter inference on long Windows paths. The file was valid comma-delimited CSV; explicitly reading the comma delimiter passed.",
+    "Temporary path-discovery fixture removal initially emitted path-removal notices. Cleanup now restores the previous path before deleting its owned temporary directory."
+  ],
+  "limitations": [
+    "No full campaign, new simulation, instrument certificate, or target real-time compliance claim.",
+    "S4-S8 entry points report not_implemented; their research protocols were not implemented by this refactor.",
+    "Current five-state/N40/physical-input baseline and recorded DEV/GAP entries remain retained.",
+    "Large scientific data is preserved locally with checksums and excluded from ordinary Git. A new machine needs the data tree and native dependencies/caches for solver execution.",
+    "Existing unresolved reference outcomes and status/iteration-accounting limitations are preserved."
+  ],
+  "approval_review": "Early cleanup was rejected before functional verification. Originals were retained; after native and all-saved-study checks passed, evidence-gated cleanup was approved and completed.",
+  "cleanup": "32 duplicate/moved legacy scripts and editor backups removed after archive/source hash and functional replacement checks; originals remain recoverable.",
+  "verification_data": "All retained native fixture, saved-reproduction and S3a verification artifacts moved into data/S3b/refactor-validation/2026-12-06; move hashes verified.",
+  "local_configuration": "Existing .codex/config.toml and MCP probe stderr log remain untracked and unchanged; originals are included in the private preservation archive."
+}

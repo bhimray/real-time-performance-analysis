@@ -1,8 +1,10 @@
 # Reproducibility comparison
 
 Run compare_w2_reproducibility with the MATLAB project open. It compares F1
-instance 1 in w2 and w2_2run. Outputs go to this folder's results subdirectory.
-The original archives are never edited. Rerunning replaces comparison outputs.
+instance 1 in w2 and w2_2run. New outputs go to a unique S3a/reproducibility-comparison run under
+ecu.io.dataRoot(). Historical comparison outputs are preserved under
+data/legacy/experiments/week02/comparison/results. The local results junction
+is a compatibility aid; rerunning never replaces historical comparison outputs.
 
 compare_runs loads archives, verifies normalized checksums, checks settings and
 archived model/controller provenance, and compares canonical signal arrays.

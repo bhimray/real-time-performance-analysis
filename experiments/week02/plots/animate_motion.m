@@ -2,7 +2,7 @@
 project=currentProject(); projectRoot=string(project.RootFolder);
 experimentStage="w2";
 runName="F2_I0001_mu0p9_cap200_T8";
-runDirectory=fullfile(projectRoot,"results","simulink",experimentStage,runName);
+runDirectory=fullfile(ecu.io.legacyResults(string(projectRoot)),"simulink",experimentStage,runName);
 groupsDirectory=fullfile(runDirectory,"data","groups");
 
 %% Load only vehicle motion, commands and saved scenario/configuration

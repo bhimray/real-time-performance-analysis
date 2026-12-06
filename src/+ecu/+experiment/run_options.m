@@ -5,7 +5,7 @@ function options = run_options()
 %   studies may explicitly allow status 2 (iteration limit), while retaining
 %   raw statuses and rejecting nonfinite commands or violated hard bounds.
 
-projectRoot = char(currentProject().RootFolder);
+projectRoot = char(ecu.project.root());
 
 %% Replaceable components with stable controller/plant data contracts
 
@@ -36,11 +36,7 @@ options.warmup_solves = 200; % 200
 options.maximum_controller_steps = Inf;
 
 options.save_results = true;
-options.output_root = fullfile(projectRoot, 'results', 'week02');
+options.output_root = fullfile(ecu.io.dataRoot(string(projectRoot)), "S3a", "week02");
 
-local = ecu.read_local_config(projectRoot, false);
-if isfield(local, 'external_results_root') && ~isempty(local.external_results_root)
-    options.output_root = fullfile(local.external_results_root, 'week02');
-end
 
 end
