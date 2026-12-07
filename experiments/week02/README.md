@@ -124,4 +124,4 @@ The repeated F1 instance 1 runs in `w2` and `w2_2run` agree exactly across all 2
 
 Solver timing varied by up to 9.923 ms and is excluded from numerical acceptance. Overall acceptance remains incomplete because 12 numerical definitions were unavailable and the generated build was unidentified.
 
-See the [report and comparison figures](w2_report.md#f1-reproducibility), [signal comparison table](comparison/results/reproducibility_table.csv), and [comparison summary](comparison/results/reproducibility_summary.md).
+See the [report and comparison figures](w2_report.md#f1-reproducibility), [signal comparison table](../../data/legacy/experiments/week02/comparison/results/reproducibility_table.csv), and [comparison summary](../../data/legacy/experiments/week02/comparison/results/reproducibility_summary.md).

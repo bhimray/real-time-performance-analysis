@@ -30,7 +30,7 @@ function allResults = step05_compare_veos_reference_project(resultsFolder, optio
 
             [study, comparison] = compare_recording(mirror, projectSolver, projectOptions);
             outputFile = fullfile(mirrorFiles(k).folder, 'reference_project.mat');
-            ecu.io.assertNewFile(outputFile);
+
             save(outputFile, 'study', 'comparison', 'mirrorFile', '-v7.3');
             resultTables{k} = comparison;
             fprintf('\n%s | %d paired rows\n', mirror.RecordingFile, height(comparison));

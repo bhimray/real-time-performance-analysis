@@ -6,13 +6,33 @@ See [S3_WORKFLOW.md](S3_WORKFLOW.md) for `online_run`, `refine`, `reference_for`
 
 All implementation functions are in `src/+ecu/+offline_analysis/`. Public entry functions are beside this README. The core analysis takes imported structures or MAT filenames as arguments. The ready-to-run script additionally prepares its own dedicated solver.
 
-## Ready-to-run SCALEXIO script
+## SCALEXIO selections and one analysis call
 
-Open `scripts/offline_analysis/run_scalexio_offline_analysis.m` in MATLAB and press **Run**. No variables need to be defined first, and it resolves paths from its own location.
+Run `startup_project` once, then open `run_scalexio_offline_analysis.m`.
+Edit the assigned variables at the top and run the script. It makes one call to
+`ecu.offline_analysis.analyze_scalexio`, which accepts a recording path or imported
+data and either a matching configuration struct or archived manifest JSON path.
+The defaults retain rec1_013, all samples, cap 200 and warm starts. Configuration
+and recording must correspond; dimensions alone do not establish equivalence.
+The strict recorded-initialization gate is retained, not relaxed by this refactor.
 
-The script selects `results/SCALEXIO/rec1_012_readable/record_readable.mat`, loads the archived numerical configuration from `buildSCALEXIO/build_manifest.json`, and prepares a separate desktop solver with the project's current OCP/model source. This does not establish that the archived configuration belongs to every future recording: change the recording and configuration together for a new experiment.
+Saving is explicit: OutputFolder="" returns results without writing exports.
+The example script supplies the existing data/S3b/scalexio-replay parent; recording
+names and overwrite behavior are unchanged. Optional Solver=offlineSolver reuses
+a dedicated matching solver instead of preparing one. Replay resets/mutates it.
+ProjectRoot locates build dependencies, not another scientific-data root.
+No plotting or summary printing occurs inside the analysis function.
 
-It runs samples `[42 43 291]`, caps `[10 50 200]`, and both warm/cold primal starts. These selections are editable near the top. It saves MAT/CSV results under `results/offline_analysis/` and opens five plot figures for sample 42/cap 200/warm. `pi` remains omitted.
+Plot separately after analysis, with selections assigned first:
+
+```matlab
+sampleIndex = 1;
+iterationCap = iterationCaps(end);
+startMode = starts(1);
+
+figures = plot_offline_analysis(results, ...
+    SampleIndex=sampleIndex, Cap=iterationCap, Start=startMode);
+```
 
 `create_solver` puts generated compiler files under `%LOCALAPPDATA%/ECUControl/offline/replay/` or the named reference profile folder to avoid Windows compiler path-length failures under the long OneDrive project path. All authored code and saved analysis results remain in the project. A matching build is reused. A change in configuration, source or toolchain rebuilds in the same named folder. The fingerprint is recorded inside `offline_build.mat`. `setup_environment` verifies the installed acados/library commit and compiler version, using valid local paths or the installed SDV dependency fallback. It does not rewrite `config/local.json`. The ready script saves `ConfigSourceFile` with its results. Neither the core nor this script modifies Simulink or the online solver build.
 

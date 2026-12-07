@@ -2,7 +2,7 @@
 
 Open ECU_RealTime_Control_Performance.prj in the installed MATLAB release.
 Read [AGENTS.md](../../AGENTS.md), [architecture](../../ARCHITECTURE.md), and
-[folder guide](../FOLDER_GUIDE.md). Follow [new computer setup](../NEW_COMPUTER_SETUP.md)
+[folder guide](../FOLDER_GUIDE.md). Follow [new computer setup](../setup/NEW_COMPUTER_SETUP.md)
 for machine-specific dependencies; do not assume saved local paths are portable.
 
 For an existing MCP session, verify toolkit visibility and share the intended

@@ -16,3 +16,11 @@ Create substantial plans in active/. Move them to completed/ only after their
 acceptance checks pass, and update this index. Execution plans preserve history.
 
 - [Completed code consolidation](completed/code-consolidation-2026-12-06.md) — usage audit, grouping and shared checksums.
+
+- [Documentation organization](completed/docs-reorganization-2026-12-06.md) — topic folders and navigation.
+
+- [Project consistency and overwrite contract](completed/project-consistency-2026-12-06.md) — verified code-only maintenance.
+
+- [SCALEXIO single-call entry refactor](../../refactor/refactor_scalexio_entry_2026-12-06.md) — completed interface extraction; static checks only, no results reproduced.
+
+- [Fresh SCALEXIO S3b preparation](active/s3b-recorded-data-preparation-2026-12-07.md) — active; preparation only, no solver/result production.

@@ -1,26 +1,38 @@
 # Project documentation
 
-- [Working implementation baseline](references/implementation-baseline-and-deviations.md): preserve the current model; plan and document requested corrections.
+## Start here
 
-- [Governing assignment requirements](references/requirements.md): full Version 5 transcription; the original PDF controls discrepancies.
+- [Reproduce existing results](data-and-analysis/REPRODUCING_RESULTS.md) — run saved analyses and locate their outputs.
+- [Requirements](references/requirements.md) and [accepted baseline/deviations](references/implementation-baseline-and-deviations.md) — read both before changes.
+- [Current status](STATUS.md) — project handoff; check dated evidence before relying on status claims.
+- [Source folder guide](FOLDER_GUIDE.md) — find code and data.
+- [Execution planning rules](PLANS.md) — plan, verify and record changes.
 
-Start with [agent instructions](../AGENTS.md) and [architecture](../ARCHITECTURE.md).
+## Browse by topic
 
-- [Design documents](design-docs/index.md): engineering decisions and principles.
-- [Execution plans](exec-plans/index.md): active work, completed work, technical debt.
-- [Generated evidence](generated/index.md): observed model schema and MCP reports.
-- [Product specifications](product-specs/index.md): research requirements and workflows.
-- [References](references/index.md): original requirements, coding standards, external sources.
-- [Design policy](DESIGN.md), [planning](PLANS.md), [quality](QUALITY_SCORE.md).
-- [Visualization](FRONTEND.md), [research usefulness](PRODUCT_SENSE.md),
-  [reliability](RELIABILITY.md), [security](SECURITY.md).
-- [Folder guide](FOLDER_GUIDE.md): existing source and platform organization.
+| Topic | Contents |
+| --- | --- |
+| [agent-engineering](agent-engineering/README.md) | Agent engineering |
+| [build-and-platforms](build-and-platforms/README.md) | Solver builds, VEOS and SCALEXIO |
+| [controller](controller/README.md) | Controller preparation and interfaces |
+| [data-and-analysis](data-and-analysis/README.md) | Recordings, offline analysis, results and plots |
+| [design-docs](design-docs/README.md) | Design docs |
+| [exec-plans](exec-plans/README.md) | Exec plans |
+| [generated](generated/README.md) | Generated |
+| [policies](policies/README.md) | Quality, reliability and engineering policies |
+| [product-specs](product-specs/README.md) | Product specs |
+| [references](references/README.md) | References |
+| [scenarios](scenarios/README.md) | Scenario generation and lane geometry |
+| [setup](setup/README.md) | Getting started and environment setup |
+| [simulation](simulation/README.md) | MATLAB and Simulink execution |
+| [validation](validation/README.md) | Validation |
+| [wsload](wsload/README.md) | Wsload |
 
-Category indexes link existing technical guides without duplicating their contents.
-Historical evidence is dated and does not establish current runtime behavior.
+## Updating documentation
 
-## Reproduce and refactor
+Edit the guide in its topic folder. Add a link to that folder’s README when creating a new guide. Keep README.md, PLANS.md, FOLDER_GUIDE.md and STATUS.md at the docs root as stable entry points. Historical/generated evidence remains in its existing groups.
 
-- [Reproduce existing results](REPRODUCING_RESULTS.md)
-- [Current folder ownership](FOLDER_GUIDE.md)
-- [Dated refactor plan and evidence](../refactor/refactor_2026-12-06.md)
+## Other source material
+
+- [acados_windows_veos_build_guide.pdf](acados_windows_veos_build_guide.pdf)
+- [Bimlendra_assignment_v5.pdf](Bimlendra_assignment_v5.pdf)

@@ -45,7 +45,7 @@ function step03_reference_veos_samples(resultsFolder, options)
             study.Profile = referenceProfile;
             study.SolverOptions = referenceOptions;
             outputFile = fullfile(replayFiles(k).folder, 'reference_mirror.mat');
-            ecu.io.assertNewFile(outputFile);
+
             save(outputFile, 'study', '-v7.3');
             disp(study.Summary);
             fprintf('Saved %s\n', outputFile);

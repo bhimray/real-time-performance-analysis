@@ -1,5 +1,5 @@
 function assertNewFile(file)
-    %ASSERTNEWFILE Refuse replacement of an existing scientific output.
+    %ASSERTNEWFILE Refuse replacement of an existing output.
     arguments
         file (1,1) string
     end

@@ -55,3 +55,12 @@ model baseline; data stays under the central resolver in S3a-S8b run bundles.
 VEOS multi-record/sample stages are the maintained S3b path. Never overwrite old
 raw/reference/label output. Describe missing capabilities honestly and keep the
 next runnable step, checks, limitations and source/build identity in the plan.
+
+## Superseding user direction: recording names (2026-12-06)
+Derived output uses recording names/numbers, not UUIDs, timestamps or numbered
+versions. Repeating the same analysis replaces its previous derived output.
+Raw input recordings remain untouched. This supersedes earlier instructions
+requiring unique/immutable derived run folders. Multi-record batches list their
+input files in the manifest and use first/last recording names plus count.
+
+Current output contract: recording-based names; repeated derived analyses overwrite their own outputs. Raw inputs and other recording/analysis folders are preserved. Historical evidence may describe the superseded versioned policy.

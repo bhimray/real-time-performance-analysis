@@ -114,16 +114,16 @@ F1 instance 1 was repeated with the same experiment settings. The runs in `w2` a
 
 The available numerical records are exactly reproducible. Solver execution time varied and was excluded from numerical acceptance. Full acceptance remains incomplete because 12 numerical definitions were unavailable and the generated build was unidentified in both archives. Repeating the same numerical result does not resolve the nonconverged solve already reported for F1.
 
-![Figure 17 F1 lateral-error reproducibility](comparison/results/vehicle_lateral_error.png)
+![Figure 17 F1 lateral-error reproducibility](../../data/legacy/experiments/week02/comparison/results/vehicle_lateral_error.png)
 
 *Figure 17. Lateral-error overlay and Run 2 minus Run 1. The numerical difference is zero.*
 
-![Figure 18 F1 solver-cost reproducibility](comparison/results/controller_solver_cost.png)
+![Figure 18 F1 solver-cost reproducibility](../../data/legacy/experiments/week02/comparison/results/controller_solver_cost.png)
 
 *Figure 18. Solver-cost overlay and difference. The cost records agree exactly.*
 
-![Figure 19 F1 solver-time comparison](comparison/results/controller_solver_total_time.png)
+![Figure 19 F1 solver-time comparison](../../data/legacy/experiments/week02/comparison/results/controller_solver_total_time.png)
 
 *Figure 19. Solver execution-time overlay and difference in milliseconds. Timing is descriptive.*
 
-The detailed [comparison table](comparison/results/reproducibility_table.csv) records signal-level differences, missing data and the locations of maximum differences.
+The detailed [comparison table](../../data/legacy/experiments/week02/comparison/results/reproducibility_table.csv) records signal-level differences, missing data and the locations of maximum differences.

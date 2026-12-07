@@ -1,5 +1,5 @@
 > **Current reproducibility entry (2026-12-06):** Run `startup_project` from this
-> checkout, then follow [docs/REPRODUCING_RESULTS.md](docs/REPRODUCING_RESULTS.md).
+> checkout, then follow [docs/data-and-analysis/REPRODUCING_RESULTS.md](docs/data-and-analysis/REPRODUCING_RESULTS.md).
 > All scientific results now live under `data/`; old `results/` and `scenarios/`
 > paths are compatibility junctions. VEOS offline stages are in `workflows/`.
 > Historical examples below retain their original context; the linked guide
@@ -111,7 +111,7 @@ h_{i,k}=\left(\frac{e_k-e_{i,k}}{a_i}\right)^2+
 h_{i,k}+\sigma^L_{i,k}\ge0 .
 $$
 
-The boundary is $h=0$ and negative values require slack. The current scenario defaults are **[3.20, 6.71] m** for safety and **[3.00, 5.75] m** for the collision check, in lateral–longitudinal order. VEOS loads the active safety axes from the saved scenario instance. The inner collision envelope is a diagnostic and scenario termination check. The solver enforces the outer safety envelope with slack. The [Family 1 design note](docs/FAMILY1_OBSTACLE_ENVELOPES.md) describes the proposed fourth-power footprint fit and the position references it requires. Solver settings are in [controller_config.m](config/controller_config.m) and [ocp_nmpc_setup.m](src/+ecu/+control/ocp_nmpc_setup.m).
+The boundary is $h=0$ and negative values require slack. The current scenario defaults are **[3.20, 6.71] m** for safety and **[3.00, 5.75] m** for the collision check, in lateral–longitudinal order. VEOS loads the active safety axes from the saved scenario instance. The inner collision envelope is a diagnostic and scenario termination check. The solver enforces the outer safety envelope with slack. The [Family 1 design note](docs/scenarios/FAMILY1_OBSTACLE_ENVELOPES.md) describes the proposed fourth-power footprint fit and the position references it requires. Solver settings are in [controller_config.m](config/controller_config.m) and [ocp_nmpc_setup.m](src/+ecu/+control/ocp_nmpc_setup.m).
 
 ### Steering conversion
 
@@ -179,14 +179,14 @@ The envelope checks evaluate signals in road coordinates. Physical overlap requi
 ## Reproduce the workflow
 
 1. Open [ECU_RealTime_Control_Performance.prj](ECU_RealTime_Control_Performance.prj) in MATLAB. Set the required acados and CasADi paths in a local copy of [config/local.example.json](config/local.example.json).
-2. Run the [Windows VEOS controller build](docs/WINDOWS_VEOS_WORKFLOW.md) with MATLAB R2026a and the dSPACE HostPC64/GCC toolchain. `build_veos_windows` generates and compiles the S-function and prepares dependency registration.
+2. Run the [Windows VEOS controller build](docs/build-and-platforms/WINDOWS_VEOS_WORKFLOW.md) with MATLAB R2026a and the dSPACE HostPC64/GCC toolchain. `build_veos_windows` generates and compiles the S-function and prepares dependency registration.
 3. Initialize the ASM Traffic model, generate the VEOS application, and record the solver and vehicle signals in ControlDesk. This step requires a compatible dSPACE installation and the ASM, ModelDesk, and ControlDesk project files.
 4. Run [convert_veos_recording.m](scripts/convert_veos_recording.m) on the exported MAT file and replay it with [animate_prediction_horizon.m](src/+ecu/+veos_analysis/prediction_horizon/animate_prediction_horizon.m). The replay supports solve stepping, a configurable time window, and MP4 export.
 
 | Project area | Where to start |
 |---|---|
-| Solver formulation and generated S-function | [Controller setup](docs/CONTROLLER.md) |
-| ASM measurements and actuator commands | [Simulink integration](docs/SIMULINK_GUIDE.md) |
-| Scenario and road reference data | [Scenario setup](docs/SCENARIOS.md) |
-| Build and dependency registration | [Windows VEOS workflow](docs/WINDOWS_VEOS_WORKFLOW.md) |
+| Solver formulation and generated S-function | [Controller setup](docs/controller/CONTROLLER.md) |
+| ASM measurements and actuator commands | [Simulink integration](docs/simulation/SIMULINK_GUIDE.md) |
+| Scenario and road reference data | [Scenario setup](docs/scenarios/SCENARIOS.md) |
+| Build and dependency registration | [Windows VEOS workflow](docs/build-and-platforms/WINDOWS_VEOS_WORKFLOW.md) |
 | Recording, plots, and replay | [VEOS analysis package](src/+ecu/+veos_analysis) |

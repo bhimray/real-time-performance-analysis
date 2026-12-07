@@ -33,4 +33,4 @@ controller, model, scenario, reference-selection and label kernels keep the acce
 baseline. Infrastructure owns path discovery (`ecu.project`) and scientific storage
 (`ecu.io`). New runs are unique; historical data is immutable. Generated solvers
 remain separate from scientific data. No new target deployment is authorized.
-See docs/FOLDER_GUIDE.md, docs/REPRODUCING_RESULTS.md and the dated refactor plan.
+See docs/FOLDER_GUIDE.md, docs/data-and-analysis/REPRODUCING_RESULTS.md and the dated refactor plan.

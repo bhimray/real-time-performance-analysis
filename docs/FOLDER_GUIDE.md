@@ -27,7 +27,7 @@ build*/ integrations/ dependencies/ Generated code and external tooling; not sci
 ```
 
 Each new run has raw/processed/tables/figures/reports/logs and provenance metadata.
-Simulation runners retain their established data/metadata contract inside unique
+Simulation runners retain their established data/metadata contract inside recording-specific
 directories; they are not rewritten into a second numerical pipeline. Generated
 solver MAT build records are build artifacts, distinct from scientific recordings.
 
@@ -37,7 +37,7 @@ files are immutable; derived analyses get a new run directory. New subfolders in
 maintained code roots are discovered on the next startup; adding a new top-level
 code root requires updating setupPaths explicitly.
 
-Start with [REPRODUCING_RESULTS.md](REPRODUCING_RESULTS.md). Requirements and the
+Start with [REPRODUCING_RESULTS.md](data-and-analysis/REPRODUCING_RESULTS.md). Requirements and the
 dated baseline/deviations register jointly govern changes. Planning follows
 [PLANS.md](PLANS.md); the active refactor record is
 [refactor_2026-12-06.md](../refactor/refactor_2026-12-06.md).
@@ -58,3 +58,18 @@ File checksums share ecu.io.fileSha256; old logging/simulation APIs delegate to 
 See refactor/code-usage-audit-2026-12-06.json for retained zero-caller candidates
 and the confirmed scratch removals. Do not delete a file merely for lacking a
 text caller: models, tools and external users may invoke public APIs dynamically.
+
+## Results alias removed — 2026-12-06
+The root results/ compatibility junction was removed at the user's request. Historical results exist only at data/legacy/results. Use ecu.io.legacyResults() for historical reads; do not recreate the alias. No data files were deleted.
+
+
+Current output contract: recording-based names; repeated derived analyses overwrite their own outputs. Raw inputs and other recording/analysis folders are preserved. Historical evidence may describe the superseded versioned policy.
+
+## Individual S3b objectives
+
+See [scripts/s3b](../scripts/s3b/README.md) for variables-plus-one-call entry
+scripts, grouped by preparation, offline tools, nine failure tests, checks 01-13,
+reporting and separate plotting. Reusable functions are in src/+ecu/+s3b; existing
+ecu.offline_analysis remains the numerical calculation layer. Derived outputs use
+only dataRoot/S3b/analysis/<recording-or-campaign>/..., with per-objective overwrite.
+No new raw recording copies, generated result campaigns or path aliases are needed.

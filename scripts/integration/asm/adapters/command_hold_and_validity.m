@@ -1,5 +1,9 @@
 function [request, nextState, diagnostics] = command_hold_and_validity( ...
     candidate, now_s, measurementValid, enabled, reset, previousState, options)
+%COMMAND_HOLD_AND_VALIDITY Select a valid command or hold the explicit prior state.
+% now_s and command timestamps are seconds; options supplies age/status/bounds.
+% Seven positional inputs are retained for the existing model/codegen contract.
+
 
 request = struct( ...
     'u',NaN(3,1), ...

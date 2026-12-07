@@ -323,8 +323,7 @@ run.output_directory = '';
 run.files = struct();
 
 if options.save_results
-    suffix = char(java.util.UUID.randomUUID());
-    run.output_directory = fullfile(options.output_root, [run.id '__' suffix]);
+    run.output_directory = ecu.io.namedDirectory(string(options.output_root),string(run.id));
     run.files = ecu.logging.run_file_paths(run.output_directory, run.id);
     ecu.logging.save_run(run);
 end

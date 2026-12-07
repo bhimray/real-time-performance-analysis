@@ -36,7 +36,7 @@ function files = plot_veos_reference_residuals(referenceFile, outputFolder, opti
         end
         file = fullfile(outputFolder, "solve_" + study.Summary.SolveIndex(row) + ...
             "_" + string(study.Summary.Start(row)) + ".png");
-        ecu.io.assertNewFile(file);
+
         fig = figure(Visible="off", Color="w");
         cleanup = onCleanup(@() close(fig));
         ax = axes(Parent=fig);

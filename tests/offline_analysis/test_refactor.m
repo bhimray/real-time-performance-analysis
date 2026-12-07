@@ -19,7 +19,7 @@ function test_refactor(projectRoot, referenceFile)
     assert(any(discovered == fullfile(root,"scripts","future","nested")));
     first = ecu.io.runDirectory("S3b","test", Root=root);
     second = ecu.io.runDirectory("S3b","test", Root=root);
-    assert(first ~= second && isfile(fullfile(first,"manifest.json")));
+    assert(first == second && isfile(fullfile(first,"manifest.json")));
     identity = struct('id','refactor_lock','sha256','temporary-fixture');
     simulationRoot = fullfile(root,"simulation");
     % Keep the cleanup handle alive until clear releases the exclusive lock.
@@ -37,7 +37,7 @@ function test_refactor(projectRoot, referenceFile)
     assert(busy, 'An active settings lock must reject a concurrent run.');
     clear release
     [simulationSecond, release] = ecu.simulation.prepare_run_directory(simulationRoot,identity); %#ok<ASGLU>
-    assert(~strcmp(simulationFirst,simulationSecond) && isfile(marker));
+    assert(strcmp(simulationFirst,simulationSecond) && ~isfile(marker));
     clear release
     rejected = false;
     try
@@ -52,14 +52,20 @@ function test_refactor(projectRoot, referenceFile)
     assert(isequaln(actual.labels,original.labels), 'Saved numerical labels changed.');
     assert(isequaln(actual.histories,original.histories), 'Saved label histories changed.');
     assert(isequaln(actual.labelSummary,original.labelSummary), 'Label/error counts changed.');
-    rejected = false;
+    outputAgain = ecu.offline_analysis.labelVeosRecording(referenceFile,fullfile(first,"processed"));
+    repeated = load(outputAgain);
+    assert(isequaln(repeated.labels,original.labels));
+    other = ecu.io.namedDirectory(fullfile(root,"separate"),"rec1_042_cold");
+    fid = fopen(fullfile(other,"keep.txt"),'w'); fclose(fid);
+    rawInput = fullfile(other,"keep.txt");
+    refused = false;
     try
-        ecu.offline_analysis.labelVeosRecording(referenceFile, fullfile(first,"processed"));
+        ecu.io.namedDirectory(fullfile(root,"separate"),"rec1_042_cold",Inputs=rawInput);
     catch exception
-        rejected = strcmp(exception.identifier,"ecu:ImmutableOutput");
+        refused = strcmp(exception.identifier,"ecu:InputInsideOutput");
     end
-    assert(rejected, 'Existing output must not be overwritten.');
-    fprintf('PASS: bootstrap paths, unique bundles, traversal rejection, exact labels/histories, immutability.\n');
+    assert(refused && isfile(rawInput));
+    fprintf('PASS: bootstrap paths, recording replacement, traversal rejection, exact labels/histories, raw-input protection.\n');
 end
 
 function cleanupFixture(folder, oldPath)

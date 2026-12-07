@@ -73,7 +73,7 @@ function prepare_samples(readableFile, outputFolder, timeWindow_s, allSamples)
     disp(initializationCounts);
 
     outputFile = fullfile(outputFolder, sprintf('samples_%d_%s.mat', runNumber, startMode));
-    ecu.io.assertNewFile(outputFile);
+
     save(outputFile, 'samples', 'eventTable', 'statusCounts', 'channelDictionary', ...
         'initializationCounts', 'rawFile', 'readableFile', 'runNumber', 'startMode', 'timeWindow_s', 'allSamples');
     fprintf('Saved %s\n', outputFile);

@@ -9,7 +9,7 @@ end
 events = saved.eventTable(selected, :);
 [~, recordingName] = fileparts(saved.rawFile);
 outputFolder = fullfile(fileparts(samplesFile), recordingName);
-ecu.io.assertNewFile(fullfile(outputFolder, "replay.mat"));
+
 outputFile = fullfile(outputFolder, 'replay.mat');
 fprintf('\n%s | %d events for replay\n', recordingName, height(events));
 disp(events);

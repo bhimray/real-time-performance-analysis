@@ -6,12 +6,12 @@
 
 - [Research workflow](research-workflow.md)
 - [New user onboarding](new-user-onboarding.md)
-- [Controller](../CONTROLLER.md)
-- [Scenarios](../SCENARIOS.md)
-- [Experiment stages](../EXPERIMENT_STAGES.md)
-- [Recorded constraints](../A4_RECORDED_CONSTRAINTS.md)
-- [Run records](../RUN_RECORDS.md)
-- [Simulation pipeline](../SIMULINK_RUN_PIPELINE.md)
+- [Controller](../controller/CONTROLLER.md)
+- [Scenarios](../scenarios/SCENARIOS.md)
+- [Experiment stages](../data-and-analysis/EXPERIMENT_STAGES.md)
+- [Recorded constraints](../data-and-analysis/A4_RECORDED_CONSTRAINTS.md)
+- [Run records](../data-and-analysis/RUN_RECORDS.md)
+- [Simulation pipeline](../simulation/SIMULINK_RUN_PIPELINE.md)
 
 Original requirement sources remain under [references](../references/index.md).
 New specifications need observable outcomes and traceable acceptance criteria.

@@ -10,7 +10,7 @@ relevant specifications; record ambiguities rather than silently changing them.
 
 - [MATLAB coding standards](matlab-coding-standards.md)
 - [Agent engineering sources](agent-engineering-sources.md)
-- [Open requirements questions](../OPEN_QUESTIONS.md)
+- [Open requirements questions](../policies/OPEN_QUESTIONS.md)
 
 External libraries such as Nixpacks and uv are not project dependencies merely
 because they appeared in the example documentation tree.

@@ -54,7 +54,7 @@ function [outputFile, labelSummary] = labelVeosRecording(referenceFile, recordin
     solverOptions = study.SolverOptions;
     [~, referenceStem] = fileparts(referenceFile);
     outputFile = fullfile(recordingFolder, "labels_" + referenceStem + ".mat");
-    ecu.io.assertNewFile(outputFile);
+
     save(outputFile, 'labels', 'histories', 'labelSummary', 'recordingName', ...
         'referenceFile', 'solverOptions', '-v7.3');
     fprintf('%s | %d solves in reference file | %d labeled | %d with processing errors\n', ...

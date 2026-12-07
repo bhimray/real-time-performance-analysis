@@ -17,13 +17,14 @@ if nargin < 3
 end
 profile = string(profile);
 assert(isscalar(profile) && ismember(profile, ...
-    ["online", "reference_mirror", "reference_project"]), ...
+    ["online", "reference_mirror", "reference_project", ...
+     "test_timeout", "test_cost", "test_no_regularize"]), ...
     'Unknown solver profile.');
 if nargin < 4
     robustQpLimit = [];
 end
 if ~isempty(robustQpLimit)
-    assert(profile ~= "online" && isscalar(robustQpLimit) && ...
+    assert(startsWith(profile, "reference_") && isscalar(robustQpLimit) && ...
         ismember(robustQpLimit, [100 200]), ...
         'A ROBUST QP limit of 100 or 200 requires a reference profile.');
 end
@@ -43,6 +44,14 @@ environment = ecu.offline_analysis.setup_environment(projectRoot, config);
 buildConfig = config;
 buildConfig.offline_profile = profile;
 buildConfig.model_name = 'ecu_offline_nmpc';
+if startsWith(profile, "test_")
+    buildConfig.offline_test_variant = ecu.s3b.offline_tools.testVariant(erase(profile, "test_"));
+    if profile == "test_cost"
+        buildConfig.N = 1;
+        buildConfig.cond_N = 1;
+        buildConfig.We = zeros(size(config.We));
+    end
+end
 if ~isempty(robustQpLimit)
     buildConfig.offline_robust_qp_limit = robustQpLimit;
 end
@@ -96,8 +105,10 @@ ocp.simulink_opts.generate_simulink_block = 0;
 ocp.solver_options.store_iterates = true;
 ocp.solver_options.eval_residual_at_max_iter = true;
 
-if profile ~= "online"
+if startsWith(profile, "reference_")
     set_reference_options(ocp.solver_options, profile);
+elseif startsWith(profile, "test_")
+    ocp = ecu.s3b.offline_tools.applyTestVariant(ocp, buildConfig.offline_test_variant);
 end
 if ~isempty(robustQpLimit)
     ocp.solver_options.hpipm_mode = 'ROBUST';

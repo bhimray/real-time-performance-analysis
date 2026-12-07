@@ -4,7 +4,7 @@
 - [Native MCP verification](agent-engineering/native-mcp-verification.json).
 - [Earlier connection report](agent-engineering/2026-12-06-connection.md).
 - [Earlier raw probe](agent-engineering/mcp-probe.json).
-- [Existing validation reports](../validation/).
+- [Existing validation reports](../validation).
 
 Do not manually improve raw tool output or treat old reports as fresh verification.
 The [MCP probe](../../scripts/validation/mcp_probe.py) is an optional existing-session

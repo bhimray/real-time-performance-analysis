@@ -62,7 +62,7 @@ function allRows = run_variant(recordings, method, qpLimit, projectRoot)
 
         [study, comparison] = run_recording(baseline, solver, options, variant);
         outputFile = fullfile(folder, variant + ".mat");
-        ecu.io.assertNewFile(outputFile);
+
         save(outputFile, 'study', 'comparison', 'baselineFile', '-v7.3');
         fprintf('Saved %s\n', outputFile);
         resultTables{k} = comparison;

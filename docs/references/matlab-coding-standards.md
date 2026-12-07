@@ -123,6 +123,9 @@ This work is licensed under a [Creative Commons Attribution 4.0 International Li
 - Do not use spaces after the unary operators +, -, or ~
 
 ### Blank Lines
+- Separate the main computation, loading, or setup code from a following validation or diagnostic block (`assert`, `fprintf`, `warning`, or similar) with one blank line.
+- Keep consecutive related assertions and diagnostic messages together; do not insert a blank line between every call. Add one blank line before returning to the main code after that block.
+- Keep assertions at the point where their checks are needed; spacing must not change execution order or move checks away from the values they validate.
 - Use a single blank line to separate sections of code that perform distinct tasks or are logically related
 - Use one blank line to separate local function declarations
 - Use one blank line to separate method declarations in a classdef file
@@ -248,3 +251,39 @@ This work is licensed under a [Creative Commons Attribution 4.0 International Li
 
 ### Property Access
 - Use obj.PropertyName instead of get/set methods to access properties, unless it's too awkward when working with arrays of objects
+
+## Project spacing example — user direction 2026-12-06
+
+```matlab
+%% Load the archived SCALEXIO configuration and prepare an offline solver
+configFile = fullfile(projectRoot, 'buildSCALEXIO', 'build_manifest.json');
+manifest = jsondecode(fileread(configFile));
+config = manifest.config;
+
+assert(config.nx == 5, 'This entry script supports the five-state controller.');
+fprintf('Recording: %s\nConfiguration: %s\n', file, configFile);
+fprintf('Slack penalties: linear %.9g, quadratic %.9g\n', ...
+    config.slack_linear, config.slack_quadratic);
+```
+
+## Single responsibility and reusable feature entry points
+
+- Give each production file one clear role/task and one primary function. Put
+  reusable operations in separate named function files; avoid unrelated tasks or
+  large collections of local helpers in one file. Existing multi-function test
+  fixtures and established class contracts are not targets for incidental rewrites.
+- Keep runnable feature scripts as configuration followed by one orchestration
+  call: assign descriptive variables and values at the top, then pass those
+  variables explicitly. Avoid mixing loading, solver logic, plotting and reporting
+  into the editable selections section.
+- Functions accept explicit data/paths and named options and return useful results.
+  Avoid base-workspace dependencies, hidden path changes and hard-coded recordings
+  in reusable functions. Reuse existing domain functions rather than duplicating
+  calculations. Do not split a cohesive operation into trivial forwarding files.
+- Keep plotting separate from analysis. Make exports explicit through an output
+  option, preserve the project data-root/naming contract, and document solver
+  mutation or other material side effects. Use one blank line to separate main
+  code from assertions and diagnostic output, as specified above.
+- Preserve scientific calculations and interface contracts during structural
+  refactors. Check changed code and affected dependencies only; do not reproduce
+  results or broaden validation without authorization.

@@ -11,4 +11,4 @@ Updated 2026-12-06. These items describe open work, not completed checks.
 | Model interface schema incomplete | Generated model schema records overview only | Ports, units, dimensions, rates, and parameter ownership verified |
 | Baseline simulation pending in adoption workflow | Active adoption plan | Immutable run, validated logging, and applicable checks |
 
-Unresolved research requirements remain in [OPEN_QUESTIONS](../OPEN_QUESTIONS.md).
+Unresolved research requirements remain in [OPEN_QUESTIONS](../policies/OPEN_QUESTIONS.md).

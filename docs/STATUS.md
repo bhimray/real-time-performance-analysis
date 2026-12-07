@@ -20,7 +20,7 @@ See docs/validation/controller_validation.json. Nominal and perturbed solves con
 These are isolated controller tests. No closed-loop simulation or ECU timing experiment has been validated.
 
 ## Resume
-Run setup_controller_environment after opening the project. Read docs/CONTROLLER.md.
+Run setup_controller_environment after opening the project. Read docs/controller/CONTROLLER.md.
 The latest successful build location is recorded in build/latest_controller.json; raw controller test data are in that build's controller_tests.mat.
 Run validate_controller to reproduce the build and tests on this machine.
 
@@ -35,7 +35,7 @@ Stock v0.5.4 S-function needs a later interface extension for runtime cap/full h
 No SLX model was created, edited, opened or simulated during controller implementation.
 
 ## A6 scenario preparation completed
-Four nominal fixtures generated under scenarios/a6/instances. All 1200 possible instances passed scenario/helper checks. See docs/SCENARIOS.md and docs/validation/scenario_validation.json. Closed-loop plant integration and simulations remain pending.
+Four nominal fixtures generated under scenarios/a6/instances. All 1200 possible instances passed scenario/helper checks. See docs/scenarios/SCENARIOS.md and docs/validation/scenario_validation.json. Closed-loop plant integration and simulations remain pending.
 
 
 ## A6 physical lane geometry completed

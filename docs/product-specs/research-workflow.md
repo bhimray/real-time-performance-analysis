@@ -11,5 +11,5 @@ validate required logging, and analyze saved records offline. Record failed runs
 
 Report tracking, constraints, solver outcomes, and timing with their applicable
 requirements and clocks. Numerical solver success alone does not prove collision
-avoidance or target deadline compliance. See [experiment stages](../EXPERIMENT_STAGES.md)
-and [open questions](../OPEN_QUESTIONS.md) for unresolved protocol decisions.
+avoidance or target deadline compliance. See [experiment stages](../data-and-analysis/EXPERIMENT_STAGES.md)
+and [open questions](../policies/OPEN_QUESTIONS.md) for unresolved protocol decisions.
