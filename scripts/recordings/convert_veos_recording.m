@@ -12,7 +12,7 @@ arguments
     outputFile (1,1) string = ""
 end
 
-projectRoot = fileparts(fileparts(mfilename('fullpath')));
+projectRoot = fileparts(fileparts(fileparts(mfilename('fullpath'))));
 addpath(fullfile(projectRoot, 'src'));
 
 assert(isfile(inputFile), 'Recording file not found: %s', inputFile);

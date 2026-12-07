@@ -39,7 +39,7 @@ assert(~isfolder(outputFile) && (options.Overwrite || ~isfile(outputFile)), ...
 [outputFolder,~,extension] = fileparts(outputFile);
 assert(strcmpi(extension,'.mat') && isfolder(outputFolder), ...
     'ecu:RecordingOutput','Choose a .mat filename in an existing folder.');
-projectRoot = fileparts(fileparts(mfilename('fullpath')));
+projectRoot = fileparts(fileparts(fileparts(mfilename('fullpath'))));
 addpath(fullfile(projectRoot,'src'),'-begin');
 
 %% 1. Locate the recording and validate every native time base

@@ -151,3 +151,12 @@ on clone; the remaining large datasets stay excluded from Git. Historical Week 2
 comparison figures/tables are preserved under `data/legacy/experiments` with an
 old-path compatibility junction. Validation artifacts are under
 `data/S3b/refactor-validation/2026-12-06`; see the migration/validation manifests.
+
+## Follow-up code consolidation
+Recording converters and their run adapters live in scripts/recordings; profiler,
+prediction and recording-analysis runners live in scripts/analysis. Existing
+function names are unchanged. Run startup_project after updating the checkout.
+File checksums share ecu.io.fileSha256; old logging/simulation APIs delegate to it.
+See refactor/code-usage-audit-2026-12-06.json for retained zero-caller candidates
+and the confirmed scratch removals. Do not delete a file merely for lacking a
+text caller: models, tools and external users may invoke public APIs dynamically.

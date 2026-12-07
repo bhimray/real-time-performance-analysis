@@ -1,5 +1,5 @@
 % Plot the A6 applied input and solver timing for the recording below.
-projectRoot = fileparts(fileparts(mfilename('fullpath')));
+projectRoot = fileparts(fileparts(fileparts(mfilename('fullpath'))));
 addpath(fullfile(projectRoot, 'src'));
 
 readableFile = fullfile(ecu.io.legacyResults(string(projectRoot)), 'VEOS', 'A6', ...

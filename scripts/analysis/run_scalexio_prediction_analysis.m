@@ -1,5 +1,5 @@
 % Existing static prediction analysis plus a per-snapshot diagnostic CSV.
-projectRoot=fileparts(fileparts(mfilename('fullpath')));
+projectRoot=fileparts(fileparts(fileparts(mfilename('fullpath'))));
 addpath(fullfile(projectRoot,'src'),'-begin');
 recordingFile=fullfile(ecu.io.legacyResults(string(projectRoot)),'SCALEXIO','rec1_012_readable','record_readable.mat');
 loaded=load(recordingFile,'record'); record=loaded.record;

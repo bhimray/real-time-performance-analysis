@@ -1,7 +1,7 @@
 % Convert a SCALEXIO recording; change only the input filename for another run.
 % Saves readable MAT, per-clock CSVs, RTOS CSVs and a channel dictionary
 % beside the original recording, in the <recording>_readable folder.
-projectRoot=fileparts(fileparts(mfilename('fullpath')));
+projectRoot=fileparts(fileparts(fileparts(mfilename('fullpath'))));
 addpath(fullfile(projectRoot,'scripts'),'-begin');
 inputFile=fullfile(ecu.io.legacyResults(string(projectRoot)),'SCALEXIO','rec1_013.mat');
 [inputFolder,recordingName]=fileparts(inputFile);

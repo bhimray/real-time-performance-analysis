@@ -1,0 +1,567 @@
+{
+  "starting_commit": "496be07a520ffa8e38cfd620322168d0029e6287",
+  "archive": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance_preservation\\2026-12-06\\code-consolidation.zip",
+  "moves": {
+    "scripts/convert_scalexio_recording.m": "scripts/recordings/convert_scalexio_recording.m",
+    "scripts/convert_veos_recording.m": "scripts/recordings/convert_veos_recording.m",
+    "scripts/export_scalexio_readable.m": "scripts/recordings/export_scalexio_readable.m",
+    "scripts/run_convert_scalexio_readable.m": "scripts/recordings/run_convert_scalexio_readable.m",
+    "scripts/run_convert_veo_readable.m": "scripts/recordings/run_convert_veo_readable.m",
+    "scripts/run_decode_scalexio_profiler.m": "scripts/analysis/run_decode_scalexio_profiler.m",
+    "scripts/run_plot_scalexio_profiler.m": "scripts/analysis/run_plot_scalexio_profiler.m",
+    "scripts/run_plot_veos_a6.m": "scripts/analysis/run_plot_veos_a6.m",
+    "scripts/run_prediction_horizon.m": "scripts/analysis/run_prediction_horizon.m",
+    "scripts/run_scalexio_prediction_analysis.m": "scripts/analysis/run_scalexio_prediction_analysis.m",
+    "scripts/run_scalexio_prediction_animation.m": "scripts/analysis/run_scalexio_prediction_animation.m",
+    "scripts/run_scalexio_realtime.m": "scripts/analysis/run_scalexio_realtime.m",
+    "src/+ecu/+analysis/SCALEXIO/run_plot_scalexio_data.m": "scripts/analysis/run_plot_scalexio_data.m"
+  },
+  "removed": [
+    "scripts/allocate_build_dir.m",
+    "scripts/plotting/untitled.m"
+  ],
+  "shared_implementation": "ecu.io.fileSha256",
+  "no_matlab_callers": [
+    {
+      "file": "src/+ecu/+analysis/list_signals.m",
+      "model_xml_reference": false,
+      "documented": true,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "src/+ecu/+analysis/load_run.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "src/+ecu/+control/predict_asm_launch_state.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "src/+ecu/+simulation/run_batch.m",
+      "model_xml_reference": false,
+      "documented": true,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "src/+ecu/+analysis/SCALEXIO/run_plot_scalexio_data.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "scripts/allocate_build_dir.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "scripts/initialize_asm_parameters.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "scripts/run_convert_scalexio_readable.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "scripts/run_convert_veo_readable.m",
+      "model_xml_reference": false,
+      "documented": true,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "scripts/run_decode_scalexio_profiler.m",
+      "model_xml_reference": false,
+      "documented": true,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "scripts/run_plot_scalexio_profiler.m",
+      "model_xml_reference": false,
+      "documented": true,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "scripts/run_plot_veos_a6.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "scripts/run_prediction_horizon.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "scripts/run_scalexio_prediction_analysis.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "scripts/run_scalexio_prediction_animation.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "scripts/run_scalexio_realtime.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "scripts/build/activate_controller_veos.m",
+      "model_xml_reference": false,
+      "documented": true,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "scripts/build/bundle_controller.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "scripts/build/bundle_n_build_s_fun.m",
+      "model_xml_reference": false,
+      "documented": true,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "scripts/offline_analysis/audit_scalexio_timing.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "scripts/offline_analysis/run_scalexio_multiplier_dashboard.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "scripts/offline_analysis/run_scalexio_offline_analysis.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "scripts/offline_analysis/run_scalexio_reference_analysis.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "scripts/plotting/generate_traj_animation.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "scripts/plotting/plot_veos_results.m",
+      "model_xml_reference": false,
+      "documented": true,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "scripts/plotting/untitled.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "scripts/scenarios/CUSTOM_scenario_generation.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "scripts/scenarios/gen_instance_each_family.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "scripts/scenarios/preview_a6_lanes.m",
+      "model_xml_reference": false,
+      "documented": true,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "scripts/setup/create_ecu_project.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "scripts/setup/preview_a6_scenarios.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "scripts/validation/validate_controller.m",
+      "model_xml_reference": false,
+      "documented": true,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "scripts/validation/validate_project_organization.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "scripts/integration/asm/initialize_a11_actuation.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "scripts/integration/asm/prepare_asm_reference.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "scripts/integration/asm/setup_a11.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "scripts/integration/asm/test_a11_actuation.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "scripts/integration/asm/test_asm_measurement_adapter.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "scripts/integration/asm/adapters/allocate_4wd_torque.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "scripts/integration/asm/adapters/asm_command_hold.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "scripts/integration/asm/adapters/asm_coordinated_actuator_adapter.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "scripts/integration/asm/adapters/estimate_achieved_commands.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "scripts/integration/asm/adapters/project_to_reference.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "workflows/runS3a.m",
+      "model_xml_reference": false,
+      "documented": true,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "workflows/runS4.m",
+      "model_xml_reference": false,
+      "documented": true,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "workflows/runS5.m",
+      "model_xml_reference": false,
+      "documented": true,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "workflows/runS6.m",
+      "model_xml_reference": false,
+      "documented": true,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "workflows/runS7.m",
+      "model_xml_reference": false,
+      "documented": true,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "workflows/runS8a.m",
+      "model_xml_reference": false,
+      "documented": true,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "workflows/runS8b.m",
+      "model_xml_reference": false,
+      "documented": true,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "experiments/week02/run_simulation.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "experiments/week02/run_simulink_closed_loop.m",
+      "model_xml_reference": false,
+      "documented": true,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "experiments/week02/comparison/compare_w2_reproducibility.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "experiments/week02/plots/animate_motion.m",
+      "model_xml_reference": false,
+      "documented": true,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "tests/test_lane_files.m",
+      "model_xml_reference": false,
+      "documented": true,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "tests/test_lane_geometry.m",
+      "model_xml_reference": false,
+      "documented": true,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "tests/test_lane_resolution.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "tests/test_plant.m",
+      "model_xml_reference": false,
+      "documented": true,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "tests/test_prepare_asm_horizon.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "tests/test_scenarios.m",
+      "model_xml_reference": false,
+      "documented": true,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "tests/test_simulation_pipeline.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "tests/verify_veos_registration.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "tests/offline_analysis/test_initialization_channel_names.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "tests/offline_analysis/test_initialization_decoder.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "tests/offline_analysis/test_initialization_telemetry.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "tests/offline_analysis/test_multiplier_dashboard.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "tests/offline_analysis/test_offline_analysis.m",
+      "model_xml_reference": false,
+      "documented": true,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "tests/offline_analysis/test_offline_native_solver.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "tests/offline_analysis/test_refactor.m",
+      "model_xml_reference": false,
+      "documented": true,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "tests/offline_analysis/test_s3_workflow.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "tests/offline_analysis/test_saved_reproduction.m",
+      "model_xml_reference": false,
+      "documented": false,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    },
+    {
+      "file": "tests/offline_analysis/test_veos_batch.m",
+      "model_xml_reference": false,
+      "documented": true,
+      "decision": "retain: externally callable or dynamic usage not disproved"
+    }
+  ],
+  "changed_matlab": [
+    "scripts/recordings/convert_scalexio_recording.m",
+    "scripts/recordings/convert_veos_recording.m",
+    "scripts/recordings/export_scalexio_readable.m",
+    "scripts/recordings/run_convert_scalexio_readable.m",
+    "scripts/recordings/run_convert_veo_readable.m",
+    "scripts/analysis/run_decode_scalexio_profiler.m",
+    "scripts/analysis/run_plot_scalexio_profiler.m",
+    "scripts/analysis/run_plot_veos_a6.m",
+    "scripts/analysis/run_prediction_horizon.m",
+    "scripts/analysis/run_scalexio_prediction_analysis.m",
+    "scripts/analysis/run_scalexio_prediction_animation.m",
+    "scripts/analysis/run_scalexio_realtime.m",
+    "scripts/analysis/run_plot_scalexio_data.m",
+    "src/+ecu/+io/fileSha256.m",
+    "src/+ecu/+logging/file_sha256.m",
+    "src/+ecu/+simulation/file_hash.m"
+  ],
+  "scope": "Maintained MATLAB source, docs and XML inside models/*.slx; not a proof of all external/dynamic usage.",
+  "verification": {
+    "code_analyzer": [
+      {
+        "file": "scripts/recordings/convert_scalexio_recording.m",
+        "code_issues": [
+          {
+            "description": "To improve performance, use 'isscalar' instead of length comparison.",
+            "end_column": 21,
+            "fixable": true,
+            "line": 175,
+            "severity": "info",
+            "start_column": 8
+          }
+        ]
+      },
+      {
+        "file": "scripts/recordings/convert_veos_recording.m",
+        "code_issues": []
+      },
+      {
+        "file": "scripts/recordings/export_scalexio_readable.m",
+        "code_issues": []
+      },
+      {
+        "file": "scripts/recordings/run_convert_scalexio_readable.m",
+        "code_issues": []
+      },
+      {
+        "file": "scripts/recordings/run_convert_veo_readable.m",
+        "code_issues": []
+      },
+      {
+        "file": "scripts/analysis/run_decode_scalexio_profiler.m",
+        "code_issues": []
+      },
+      {
+        "file": "scripts/analysis/run_plot_scalexio_profiler.m",
+        "code_issues": []
+      },
+      {
+        "file": "scripts/analysis/run_plot_veos_a6.m",
+        "code_issues": []
+      },
+      {
+        "file": "scripts/analysis/run_prediction_horizon.m",
+        "code_issues": []
+      },
+      {
+        "file": "scripts/analysis/run_scalexio_prediction_analysis.m",
+        "code_issues": []
+      },
+      {
+        "file": "scripts/analysis/run_scalexio_prediction_animation.m",
+        "code_issues": []
+      },
+      {
+        "file": "scripts/analysis/run_scalexio_realtime.m",
+        "code_issues": []
+      },
+      {
+        "file": "scripts/analysis/run_plot_scalexio_data.m",
+        "code_issues": []
+      },
+      {
+        "file": "src/+ecu/+io/fileSha256.m",
+        "code_issues": [
+          {
+            "description": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+            "end_column": 50,
+            "fixable": true,
+            "line": 5,
+            "severity": "info",
+            "start_column": 40
+          }
+        ]
+      },
+      {
+        "file": "src/+ecu/+logging/file_sha256.m",
+        "code_issues": []
+      },
+      {
+        "file": "src/+ecu/+simulation/file_hash.m",
+        "code_issues": []
+      }
+    ],
+    "hash_equivalence": "All three APIs matched independent SHA256 for a binary fixture larger than two 1-MiB chunks.",
+    "regression": "PASS: existing 395 SCALEXIO + 160 MATLAB records; mock reset/cap/start, plots, save/load.",
+    "path_resolution": "PASS: relocated converter and analysis runner resolve after startup_project.",
+    "limitations": "Zero static callers does not prove external/dynamic dead code. No model simulation, deployment or native solver campaign was run."
+  }
+}

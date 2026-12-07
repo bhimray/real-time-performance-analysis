@@ -14,3 +14,5 @@
 
 Create substantial plans in active/. Move them to completed/ only after their
 acceptance checks pass, and update this index. Execution plans preserve history.
+
+- [Completed code consolidation](completed/code-consolidation-2026-12-06.md) — usage audit, grouping and shared checksums.
