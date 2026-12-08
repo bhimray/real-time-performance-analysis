@@ -469,12 +469,14 @@ i_in = i_in + 1;
 
 sfun_input_names = [
     sfun_input_names
+    {'lam_init'}
     {'iteration_cap [1]'}
 ];
 
 input_note = sprintf( ...
-    '%s%d) iteration_cap - runtime SQP iteration limit\n', ...
-    input_note, numel(sfun_input_names));
+    ['%s%d) lam_init - full stage-major inequality multiplier initialization\n' ...
+     '%d) iteration_cap - runtime SQP iteration limit\n'], ...
+    input_note, numel(sfun_input_names) - 1, numel(sfun_input_names));
 
 fprintf(input_note)
 
@@ -617,12 +619,18 @@ sfun_output_names = [
     {'residual_history'}
     {'history_length'}
     {'lam_stage0'}
+    {'pi_before_solve'}
+    {'lam_before_solve'}
+    {'sl_before_solve'}
+    {'su_before_solve'}
+    {'pi_after_solve'}
+    {'lam_after_solve'}
 ];
 
 output_note = sprintf( ...
     ['%sProject diagnostics appended: QP iteration history, ' ...
      'NLP residual history, valid history length, ' ...
-     'and stage-zero multipliers.\n'], ...
+     'stage-zero multipliers, incoming pi/lam/sl/su, and returned pi/lam.\n'], ...
     output_note);
     
 fprintf(output_note)

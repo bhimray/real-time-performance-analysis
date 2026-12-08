@@ -2,6 +2,11 @@ function prepared = prepare_controller(options)
 %PREPARE_CONTROLLER Resolve controller parameters without loading any model.
 % No compilation, simulation, base-workspace assignment or plant setup.
 % ReferenceFile may select an externally prepared, compatible lane MAT file.
+%x = [lateral_error;
+% heading_error;
+% speed_error;
+% lateral_velocity;
+% yaw_rate];
 arguments
     options.Root (1,1) string = string(currentProject().RootFolder)
     options.FamilyId (1,1) double {mustBeMember(options.FamilyId,1:4)} = 1
@@ -28,7 +33,8 @@ initialState = [instance.ego.initial_state; ...
     instance.ego.initial_longitudinal_speed_mps; instance.ego.initial_station_m];
 parameters = ecu.scenario.prepare_horizon(instance,0,initialState(7), ...
     initialState(6),[],config,laneData);
-warmStart = ecu.control.initial_guess(initialState(1:5),parameters,config);
+xGuess0 = [0; 0; -8; 0; 0];
+warmStart = ecu.control.initial_guess(xGuess0,parameters,config);
 prepared.schema_version = 1;
 prepared.config = config;
 prepared.instance = instance;

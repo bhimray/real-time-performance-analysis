@@ -5,9 +5,9 @@ addpath(fullfile(projectRoot, 'scripts'), ...
         fullfile(projectRoot, 'config'));
 
 recordingFolder = fullfile(projectRoot, 'results', 'VEOS');
-sourceFile = fullfile(recordingFolder, 'rec1_022.mat');
-convertedFile = fullfile(recordingFolder, 'rec1_024_readable.mat');
-croppedFile = fullfile(recordingFolder, 'rec1_024_cropped.mat');
+sourceFile = fullfile(recordingFolder, 'rec1_025.mat');
+convertedFile = fullfile(recordingFolder, 'rec1_025_readable.mat');
+croppedFile = fullfile(recordingFolder, 'rec1_025_cropped.mat');
 
 if ~isfile(convertedFile)
     convert_veos_recording(sourceFile, convertedFile);

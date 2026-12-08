@@ -323,7 +323,7 @@
                     <PropertyReferenceList />
                     <Name></Name>
                     <Description></Description>
-                    <ID>d209dd85-8178-4ffb-a011-a162195c4338</ID>
+                    <ID>c62c683b-541d-4fe6-a551-5d482daa47ed</ID>
                     <Type>Immediate</Type>
                   </Condition>
                 </ConditionList>
@@ -1192,11 +1192,19 @@
                 <Description></Description>
                 <ID>6857e933-9d57-4865-b43d-633cc00d0e08</ID>
                 <ConditionList>
-                  <Condition z:Id="i186" i:type="ImmediateCondition">
+                  <Condition z:Id="i186" i:type="TimeBasedCondition">
                     <PropertyReferenceList />
                     <Name></Name>
                     <Description></Description>
-                    <ID>fac8c193-6009-48a9-b67c-138a9c54f214</ID>
+                    <ID>77be7d49-6323-43d1-b281-92e2d0f72eb6</ID>
+                    <Type>Time</Type>
+                    <Time>1</Time>
+                  </Condition>
+                  <Condition z:Id="i187" i:type="ImmediateCondition">
+                    <PropertyReferenceList />
+                    <Name></Name>
+                    <Description></Description>
+                    <ID>c95f986a-87e1-44ce-8d1b-c9fa2c20928a</ID>
                     <Type>Immediate</Type>
                   </Condition>
                 </ConditionList>
@@ -1206,7 +1214,7 @@
                 <Timeout>10</Timeout>
               </ConditionManager>
               <ReverseDirection>false</ReverseDirection>
-              <RouteManager z:Id="i187">
+              <RouteManager z:Id="i188">
                 <PropertyReferenceList />
                 <Name></Name>
                 <CurrentObject z:Ref="i50" />
@@ -1220,7 +1228,7 @@
           <TrafficObjectGuid>b71da7f9-6b82-48de-b487-98f0044cd068</TrafficObjectGuid>
           <TrafficObjectPath>Vehicles\GER_Coupe_A.tro</TrafficObjectPath>
         </Player>
-        <Player z:Id="i188">
+        <Player z:Id="i189">
           <PropertyReferenceList />
           <Name>Fellow2</Name>
           <Description></Description>
@@ -1228,49 +1236,49 @@
           <IsUsed>true</IsUsed>
           <ListManager z:Ref="i2" />
           <StartList>
-            <StartSegmentTrafficActivity z:Id="i189" i:type="RouteBasedStartSegmentTrafficActivity">
+            <StartSegmentTrafficActivity z:Id="i190" i:type="RouteBasedStartSegmentTrafficActivity">
               <PropertyReferenceList />
               <Name>Sequence1</Name>
               <Description></Description>
               <ID>5f70ee38-5805-4660-b27c-40747f8a9d73</ID>
-              <Branch z:Id="i190">
+              <Branch z:Id="i191">
                 <PropertyReferenceList />
                 <Name>Wait for 1s</Name>
                 <Description></Description>
                 <ID>0fb56912-1a73-4748-90d4-a54726743cce</ID>
-                <BranchList z:Id="i191">
-                  <SegmentTrafficActivity z:Id="i192">
+                <BranchList z:Id="i192">
+                  <SegmentTrafficActivity z:Id="i193">
                     <PropertyReferenceList />
                     <Name>Segment1</Name>
                     <Description></Description>
                     <ID>0b2dd561-3215-47e1-b94e-04bdb5f30de8</ID>
-                    <Branch z:Id="i193">
+                    <Branch z:Id="i194">
                       <PropertyReferenceList />
                       <Name>Immediate</Name>
                       <Description></Description>
                       <ID>a4c941f8-82d5-4ed1-bc67-30f92c61cdd2</ID>
-                      <BranchList z:Id="i194">
-                        <SegmentTrafficActivity z:Id="i195">
+                      <BranchList z:Id="i195">
+                        <SegmentTrafficActivity z:Id="i196">
                           <PropertyReferenceList />
                           <Name>Segment2</Name>
                           <Description></Description>
                           <ID>8ca55e5d-febc-4825-b096-ef7adc64a4c6</ID>
-                          <Branch z:Id="i196">
+                          <Branch z:Id="i197">
                             <PropertyReferenceList />
                             <Name>Endless</Name>
                             <Description></Description>
                             <ID>0e37fc70-4631-4897-865e-4b85be276beb</ID>
-                            <BranchList z:Id="i197">
+                            <BranchList z:Id="i198">
                               <SegmentTrafficActivity i:nil="true" />
                             </BranchList>
                           </Branch>
-                          <ConditionManager z:Id="i198">
+                          <ConditionManager z:Id="i199">
                             <PropertyReferenceList />
                             <Name></Name>
                             <Description></Description>
                             <ID>5a7a5c42-4137-40ab-be66-1e5cb503a448</ID>
                             <ConditionList>
-                              <Condition z:Id="i199" i:type="EndlessCondition">
+                              <Condition z:Id="i200" i:type="EndlessCondition">
                                 <PropertyReferenceList />
                                 <Name>Endless</Name>
                                 <Description></Description>
@@ -1283,26 +1291,26 @@
                             <IsTimeoutEnabled>false</IsTimeoutEnabled>
                             <Timeout>10</Timeout>
                           </ConditionManager>
-                          <Activity xmlns:d14p1="http://www.dspace.com/XMLSchema/ScenarioAccess/Scenario/Traffic/TrafficActivity" z:Id="i200">
+                          <Activity xmlns:d14p1="http://www.dspace.com/XMLSchema/ScenarioAccess/Scenario/Traffic/TrafficActivity" z:Id="i201">
                             <PropertyReferenceList />
                             <Name>Drive</Name>
                             <Description></Description>
                             <ID>440e28eb-ed84-4b64-8540-42c4512e16a5</ID>
                             <ListManager z:Ref="i2" />
                             <UserSignalList />
-                            <ActiveLateral z:Id="i201" i:type="d14p1:LateralLaneSelection">
+                            <ActiveLateral z:Id="i202" i:type="d14p1:LateralLaneSelection">
                               <PropertyReferenceList />
                               <Name></Name>
                               <Description></Description>
                               <ID>fb408955-d5bd-4378-b5bd-162117540a72</ID>
-                              <SourceManager z:Id="i202" i:type="LaneSelectionSourceManager">
+                              <SourceManager z:Id="i203" i:type="LaneSelectionSourceManager">
                                 <PropertyReferenceList />
                                 <Name></Name>
                                 <Description></Description>
                                 <ID>82b54501-2af5-42af-821b-7a030725ae6c</ID>
-                                <ActiveSource z:Id="i203" i:type="ConstantSource">
+                                <ActiveSource z:Id="i204" i:type="ConstantSource">
                                   <PropertyReferenceList />
-                                  <Constant z:Id="i204">
+                                  <Constant z:Id="i205">
                                     <PropertyReferenceList />
                                     <Name>Lane index</Name>
                                     <IsInteger>true</IsInteger>
@@ -1314,10 +1322,10 @@
                                   <HoldCurrentValue>false</HoldCurrentValue>
                                 </ActiveSource>
                               </SourceManager>
-                              <ReferencedVehicle z:Id="i205">
+                              <ReferencedVehicle z:Id="i206">
                                 <PropertyReferenceList />
                                 <ReferenceType>Absolute</ReferenceType>
-                                <ReferencedVehicle z:Id="i206">
+                                <ReferencedVehicle z:Id="i207">
                                   <PropertyReferenceList />
                                   <Name></Name>
                                   <CurrentObject z:Ref="i4" />
@@ -1326,19 +1334,19 @@
                               </ReferencedVehicle>
                               <d14p1:ForceToRoad>true</d14p1:ForceToRoad>
                             </ActiveLateral>
-                            <ActiveLongitudinal z:Id="i207" i:type="d14p1:LongitudinalVelocity">
+                            <ActiveLongitudinal z:Id="i208" i:type="d14p1:LongitudinalVelocity">
                               <PropertyReferenceList />
                               <Name></Name>
                               <Description></Description>
                               <ID>f976f83f-0d03-46a6-bdd0-ec50e6fe71c5</ID>
-                              <SourceManager z:Id="i208" i:type="VelocityFellowSourceManager">
+                              <SourceManager z:Id="i209" i:type="VelocityFellowSourceManager">
                                 <PropertyReferenceList />
                                 <Name></Name>
                                 <Description></Description>
                                 <ID>3ee34a8e-82e6-441f-98f8-3d0f8b668591</ID>
-                                <ActiveSource z:Id="i209" i:type="ConstantSource">
+                                <ActiveSource z:Id="i210" i:type="ConstantSource">
                                   <PropertyReferenceList />
-                                  <Constant z:Id="i210">
+                                  <Constant z:Id="i211">
                                     <PropertyReferenceList />
                                     <Name>Velocity</Name>
                                     <IsInteger>false</IsInteger>
@@ -1350,10 +1358,10 @@
                                   <HoldCurrentValue>false</HoldCurrentValue>
                                 </ActiveSource>
                               </SourceManager>
-                              <ReferencedVehicle z:Id="i211">
+                              <ReferencedVehicle z:Id="i212">
                                 <PropertyReferenceList />
                                 <ReferenceType>Absolute</ReferenceType>
-                                <ReferencedVehicle z:Id="i212">
+                                <ReferencedVehicle z:Id="i213">
                                   <PropertyReferenceList />
                                   <Name></Name>
                                   <CurrentObject z:Ref="i4" />
@@ -1366,13 +1374,13 @@
                         </SegmentTrafficActivity>
                       </BranchList>
                     </Branch>
-                    <ConditionManager z:Id="i213">
+                    <ConditionManager z:Id="i214">
                       <PropertyReferenceList />
                       <Name></Name>
                       <Description></Description>
                       <ID>77139207-6e0e-44fb-bb00-fc9a3d8afc44</ID>
                       <ConditionList>
-                        <Condition z:Id="i214" i:type="ImmediateCondition">
+                        <Condition z:Id="i215" i:type="ImmediateCondition">
                           <PropertyReferenceList />
                           <Name></Name>
                           <Description></Description>
@@ -1385,26 +1393,26 @@
                       <IsTimeoutEnabled>false</IsTimeoutEnabled>
                       <Timeout>10</Timeout>
                     </ConditionManager>
-                    <Activity xmlns:d11p1="http://www.dspace.com/XMLSchema/ScenarioAccess/Scenario/Traffic/TrafficActivity" z:Id="i215">
+                    <Activity xmlns:d11p1="http://www.dspace.com/XMLSchema/ScenarioAccess/Scenario/Traffic/TrafficActivity" z:Id="i216">
                       <PropertyReferenceList />
                       <Name>Init</Name>
                       <Description></Description>
                       <ID>880c0bcc-0cfd-42ce-a183-df25f732dbac</ID>
                       <ListManager z:Ref="i2" />
                       <UserSignalList />
-                      <ActiveLateral z:Id="i216" i:type="d11p1:LateralLaneSelection">
+                      <ActiveLateral z:Id="i217" i:type="d11p1:LateralLaneSelection">
                         <PropertyReferenceList />
                         <Name></Name>
                         <Description></Description>
                         <ID>a652719f-11b4-486c-8db1-795fb82a0dbe</ID>
-                        <SourceManager z:Id="i217" i:type="LaneSelectionSourceManager">
+                        <SourceManager z:Id="i218" i:type="LaneSelectionSourceManager">
                           <PropertyReferenceList />
                           <Name></Name>
                           <Description></Description>
                           <ID>8aa9b56e-8fe9-44a9-9551-9317aaccf21c</ID>
-                          <ActiveSource z:Id="i218" i:type="ConstantSource">
+                          <ActiveSource z:Id="i219" i:type="ConstantSource">
                             <PropertyReferenceList />
-                            <Constant z:Id="i219">
+                            <Constant z:Id="i220">
                               <PropertyReferenceList />
                               <Name>Lane index</Name>
                               <IsInteger>true</IsInteger>
@@ -1416,10 +1424,10 @@
                             <HoldCurrentValue>false</HoldCurrentValue>
                           </ActiveSource>
                         </SourceManager>
-                        <ReferencedVehicle z:Id="i220">
+                        <ReferencedVehicle z:Id="i221">
                           <PropertyReferenceList />
                           <ReferenceType>Absolute</ReferenceType>
-                          <ReferencedVehicle z:Id="i221">
+                          <ReferencedVehicle z:Id="i222">
                             <PropertyReferenceList />
                             <Name></Name>
                             <CurrentObject z:Ref="i4" />
@@ -1428,19 +1436,19 @@
                         </ReferencedVehicle>
                         <d11p1:ForceToRoad>true</d11p1:ForceToRoad>
                       </ActiveLateral>
-                      <ActiveLongitudinal z:Id="i222" i:type="d11p1:LongitudinalPosition">
+                      <ActiveLongitudinal z:Id="i223" i:type="d11p1:LongitudinalPosition">
                         <PropertyReferenceList />
                         <Name></Name>
                         <Description></Description>
                         <ID>48c911da-096f-4f36-a929-c8c1d9b38576</ID>
-                        <SourceManager z:Id="i223" i:type="PositionSourceManager">
+                        <SourceManager z:Id="i224" i:type="PositionSourceManager">
                           <PropertyReferenceList />
                           <Name></Name>
                           <Description></Description>
                           <ID>b677f123-40fe-4194-8f22-863a83a025a0</ID>
-                          <ActiveSource z:Id="i224" i:type="YawAngleConstantSource">
+                          <ActiveSource z:Id="i225" i:type="YawAngleConstantSource">
                             <PropertyReferenceList />
-                            <Constant z:Id="i225">
+                            <Constant z:Id="i226">
                               <PropertyReferenceList />
                               <Name>Position</Name>
                               <IsInteger>false</IsInteger>
@@ -1450,7 +1458,7 @@
                               <Value>25</Value>
                             </Constant>
                             <HoldCurrentValue>false</HoldCurrentValue>
-                            <YawAngle z:Id="i226">
+                            <YawAngle z:Id="i227">
                               <PropertyReferenceList />
                               <Name>Yaw angle</Name>
                               <IsInteger>false</IsInteger>
@@ -1466,17 +1474,17 @@
                   </SegmentTrafficActivity>
                 </BranchList>
               </Branch>
-              <ConditionManager z:Id="i227">
+              <ConditionManager z:Id="i228">
                 <PropertyReferenceList />
                 <Name></Name>
                 <Description></Description>
                 <ID>db587424-fab0-4032-ad33-5d1921d09359</ID>
                 <ConditionList>
-                  <Condition z:Id="i228" i:type="ImmediateCondition">
+                  <Condition z:Id="i229" i:type="ImmediateCondition">
                     <PropertyReferenceList />
                     <Name></Name>
                     <Description></Description>
-                    <ID>415246d0-7828-4bac-8606-c9594b34d1e9</ID>
+                    <ID>7641baa8-1b35-499e-a555-0cbb7d517293</ID>
                     <Type>Immediate</Type>
                   </Condition>
                 </ConditionList>
@@ -1486,7 +1494,7 @@
                 <Timeout>10</Timeout>
               </ConditionManager>
               <ReverseDirection>false</ReverseDirection>
-              <RouteManager z:Id="i229">
+              <RouteManager z:Id="i230">
                 <PropertyReferenceList />
                 <Name></Name>
                 <CurrentObject z:Ref="i50" />
@@ -1505,20 +1513,20 @@
     <RoutenManager z:Ref="i51" />
     <TableListFellow />
     <TableListManeuver />
-    <TriggerManager z:Id="i230">
-      <TriggerTemplate z:Id="i231">
+    <TriggerManager z:Id="i231">
+      <TriggerTemplate z:Id="i232">
         <PropertyReferenceList />
         <Name>SegmentEnd_External1 [0|1]</Name>
         <Description></Description>
         <IsUsed>true</IsUsed>
       </TriggerTemplate>
-      <TriggerTemplate z:Id="i232">
+      <TriggerTemplate z:Id="i233">
         <PropertyReferenceList />
         <Name>SegmentEnd_External2 [0|1]</Name>
         <Description></Description>
         <IsUsed>true</IsUsed>
       </TriggerTemplate>
-      <TriggerTemplate z:Id="i233">
+      <TriggerTemplate z:Id="i234">
         <PropertyReferenceList />
         <Name>SegmentEnd_External3 [0|1]</Name>
         <Description></Description>
@@ -1527,15 +1535,15 @@
     </TriggerManager>
   </ListManager>
   <Road>Family1.rd</Road>
-  <Version>13080</Version>
+  <Version>31574</Version>
   <Comment></Comment>
-  <AliasListTraffic z:Id="i234">
+  <AliasListTraffic z:Id="i235">
     <AliasType xmlns="http://www.dspace.com/XMLSchema/ScenarioAccess/Scenario/Common">Traffic</AliasType>
     <AliasVariableList xmlns="http://www.dspace.com/XMLSchema/ScenarioAccess/Scenario/Common" />
     <IsPlain xmlns="http://www.dspace.com/XMLSchema/ScenarioAccess/Scenario/Common">false</IsPlain>
     <Source xmlns="http://www.dspace.com/XMLSchema/ScenarioAccess/Scenario/Common">Family1.xml</Source>
   </AliasListTraffic>
-  <AliasListManeuver z:Id="i235">
+  <AliasListManeuver z:Id="i236">
     <AliasType xmlns="http://www.dspace.com/XMLSchema/ScenarioAccess/Scenario/Common">Maneuver</AliasType>
     <AliasVariableList xmlns="http://www.dspace.com/XMLSchema/ScenarioAccess/Scenario/Common" />
     <IsPlain xmlns="http://www.dspace.com/XMLSchema/ScenarioAccess/Scenario/Common">false</IsPlain>

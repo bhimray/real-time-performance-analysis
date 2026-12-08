@@ -267,9 +267,9 @@
 							<Path type="key">.\Variable Descriptions\ASM_Traffic.sdf</Path>
 							<Flags type="key">18692</Flags>
 							<Type type="key">4</Type>
-							<UniqueID type="key">1050026007</UniqueID>
-							<EntityID type="key">{2AF6529B-F3BF-4414-84B3-2C2058C2E3ED}</EntityID>
-							<ItemInfoDate type="key">2026-11-13 15:42:34</ItemInfoDate>
+							<UniqueID type="key">228528745</UniqueID>
+							<EntityID type="key">{7DEF9FB2-1685-4536-B6C1-803D54F0C9BA}</EntityID>
+							<ItemInfoDate type="key">2026-12-04 11:21:47</ItemInfoDate>
 							<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
 							<ItemInfoDescr type="key"/>
 							<ItemInfoAddInfoDb type="key"/>
@@ -282,9 +282,9 @@
 							<Path type="key">.\Variable Descriptions\ASM_Traffic.sdf</Path>
 							<Flags type="key">18692</Flags>
 							<Type type="key">4</Type>
-							<UniqueID type="key">343031992</UniqueID>
-							<EntityID type="key">{9803B5B4-4AB7-4AB1-8EFF-8D224C9C0691}</EntityID>
-							<ItemInfoDate type="key">2026-11-13 15:42:32</ItemInfoDate>
+							<UniqueID type="key">988653255</UniqueID>
+							<EntityID type="key">{717034A3-9046-4928-B2B1-1322BD6B9974}</EntityID>
+							<ItemInfoDate type="key">2026-12-04 11:21:45</ItemInfoDate>
 							<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
 							<ItemInfoDescr type="key"/>
 							<ItemInfoAddInfoDb type="key"/>
@@ -297,9 +297,9 @@
 							<Path type="key">.\Variable Descriptions\ASM_Traffic.sdf</Path>
 							<Flags type="key">18692</Flags>
 							<Type type="key">4</Type>
-							<UniqueID type="key">244925357</UniqueID>
-							<EntityID type="key">{454D26F4-4C1A-41BB-95DE-BF5BEC7753AA}</EntityID>
-							<ItemInfoDate type="key">2026-11-13 15:42:32</ItemInfoDate>
+							<UniqueID type="key">1002093194</UniqueID>
+							<EntityID type="key">{DA240F7D-8065-4F1E-BD2E-C76B51EF183B}</EntityID>
+							<ItemInfoDate type="key">2026-12-04 11:21:45</ItemInfoDate>
 							<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
 							<ItemInfoDescr type="key"/>
 							<ItemInfoAddInfoDb type="key"/>
@@ -312,9 +312,9 @@
 							<Path type="key">.\Variable Descriptions\ASM_Traffic.sdf</Path>
 							<Flags type="key">18692</Flags>
 							<Type type="key">4</Type>
-							<UniqueID type="key">971963232</UniqueID>
-							<EntityID type="key">{612DEAAC-C7F1-4CDA-896F-FAE51FF77F6D}</EntityID>
-							<ItemInfoDate type="key">2026-11-13 15:42:32</ItemInfoDate>
+							<UniqueID type="key">510832397</UniqueID>
+							<EntityID type="key">{FF9439E8-6989-437E-A289-32BADD90CA6E}</EntityID>
+							<ItemInfoDate type="key">2026-12-04 11:21:45</ItemInfoDate>
 							<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
 							<ItemInfoDescr type="key"/>
 							<ItemInfoAddInfoDb type="key"/>
@@ -327,9 +327,9 @@
 							<Path type="key">.\Variable Descriptions\ASM_Traffic.sdf</Path>
 							<Flags type="key">18692</Flags>
 							<Type type="key">4</Type>
-							<UniqueID type="key">649862293</UniqueID>
-							<EntityID type="key">{5D4BC134-A828-4E60-A3ED-F982E73FCBC8}</EntityID>
-							<ItemInfoDate type="key">2026-11-13 15:42:32</ItemInfoDate>
+							<UniqueID type="key">53426233</UniqueID>
+							<EntityID type="key">{307F5461-5287-492E-A577-9793499ED186}</EntityID>
+							<ItemInfoDate type="key">2026-12-04 11:21:45</ItemInfoDate>
 							<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
 							<ItemInfoDescr type="key"/>
 							<ItemInfoAddInfoDb type="key"/>
@@ -342,9 +342,9 @@
 							<Path type="key">.\Variable Descriptions\ASM_Traffic.sdf</Path>
 							<Flags type="key">18692</Flags>
 							<Type type="key">4</Type>
-							<UniqueID type="key">151913781</UniqueID>
-							<EntityID type="key">{EB2BC977-8510-4032-9E0C-4648FC43B69D}</EntityID>
-							<ItemInfoDate type="key">2026-11-13 15:42:32</ItemInfoDate>
+							<UniqueID type="key">451795016</UniqueID>
+							<EntityID type="key">{EE3FC27C-607F-450A-92C4-AA742D94C025}</EntityID>
+							<ItemInfoDate type="key">2026-12-04 11:21:45</ItemInfoDate>
 							<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
 							<ItemInfoDescr type="key"/>
 							<ItemInfoAddInfoDb type="key"/>
@@ -780,6 +780,276 @@
 					<ItemInfoAddInfoDb type="key"/>
 					<ItemInfoAuthor type="key">bxr240009</ItemInfoAuthor>
 				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_025.mf4</Name>
+					<DisplayName type="key">rec1_025.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">1031797349</UniqueID>
+					<EntityID type="key">{3CF614CF-89AE-4D7E-B35C-0725666A1E12}</EntityID>
+					<ItemInfoDate type="key">2026-11-30 16:36:43</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">bxr240009</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_026.mf4</Name>
+					<DisplayName type="key">rec1_026.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">763024806</UniqueID>
+					<EntityID type="key">{5F4359F3-060E-42F2-9376-71C07C99F25A}</EntityID>
+					<ItemInfoDate type="key">2026-11-30 18:45:20</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">bxr240009</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_027.mf4</Name>
+					<DisplayName type="key">rec1_027.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">869082098</UniqueID>
+					<EntityID type="key">{01422395-22FC-4ADF-9F0F-C4E228BA02C4}</EntityID>
+					<ItemInfoDate type="key">2026-12-02 10:45:09</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">bxr240009</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_028.mf4</Name>
+					<DisplayName type="key">rec1_028.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">562331182</UniqueID>
+					<EntityID type="key">{4359B2BB-D1C8-4C2E-B022-8EAD3E2975D0}</EntityID>
+					<ItemInfoDate type="key">2026-12-02 10:50:35</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">bxr240009</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_029.mf4</Name>
+					<DisplayName type="key">rec1_029.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">11393694</UniqueID>
+					<EntityID type="key">{C5CCE9F4-F717-4781-8103-67824BCA824B}</EntityID>
+					<ItemInfoDate type="key">2026-12-02 14:18:09</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">bxr240009</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_030.mf4</Name>
+					<DisplayName type="key">rec1_030.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">284102472</UniqueID>
+					<EntityID type="key">{1CF2BC27-1BFE-42A1-81BC-B97833C0437D}</EntityID>
+					<ItemInfoDate type="key">2026-12-02 14:20:58</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">bxr240009</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_031.mf4</Name>
+					<DisplayName type="key">rec1_031.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">506174458</UniqueID>
+					<EntityID type="key">{945EB4A8-EC6F-4637-841D-CD96CF4180B1}</EntityID>
+					<ItemInfoDate type="key">2026-12-02 14:38:50</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">bxr240009</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_032.mf4</Name>
+					<DisplayName type="key">rec1_032.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">457688514</UniqueID>
+					<EntityID type="key">{B226873F-DC84-4AF9-9657-D862422C0FBE}</EntityID>
+					<ItemInfoDate type="key">2026-12-02 15:07:37</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">bxr240009</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_033.mf4</Name>
+					<DisplayName type="key">rec1_033.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">1072286977</UniqueID>
+					<EntityID type="key">{7A418DCA-79F7-4C6E-A01C-262910B6D209}</EntityID>
+					<ItemInfoDate type="key">2026-12-02 15:08:57</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">bxr240009</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_034.mf4</Name>
+					<DisplayName type="key">rec1_034.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">995711318</UniqueID>
+					<EntityID type="key">{7511796F-45F4-4D92-A295-CBE76E961EB8}</EntityID>
+					<ItemInfoDate type="key">2026-12-02 15:09:50</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">bxr240009</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_035.mf4</Name>
+					<DisplayName type="key">rec1_035.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">232386825</UniqueID>
+					<EntityID type="key">{5B1B2925-0DB8-4967-8ED3-CCFF75E18CDC}</EntityID>
+					<ItemInfoDate type="key">2026-12-02 15:10:30</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">bxr240009</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_036.mf4</Name>
+					<DisplayName type="key">rec1_036.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">715735395</UniqueID>
+					<EntityID type="key">{B63596D5-0ADB-45E0-A5C3-9FD2FCC464D6}</EntityID>
+					<ItemInfoDate type="key">2026-12-02 15:11:07</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">bxr240009</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_037.mf4</Name>
+					<DisplayName type="key">rec1_037.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">1051323741</UniqueID>
+					<EntityID type="key">{DF59526E-B4B3-46A7-8B80-B181DC411DED}</EntityID>
+					<ItemInfoDate type="key">2026-12-02 15:17:59</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">bxr240009</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_038.mf4</Name>
+					<DisplayName type="key">rec1_038.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">989894449</UniqueID>
+					<EntityID type="key">{18538608-3567-415B-929F-2D1632750296}</EntityID>
+					<ItemInfoDate type="key">2026-12-02 15:18:36</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">bxr240009</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_039.mf4</Name>
+					<DisplayName type="key">rec1_039.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">234545801</UniqueID>
+					<EntityID type="key">{472EF323-A936-4C1B-ACC5-7356A58FDB17}</EntityID>
+					<ItemInfoDate type="key">2026-12-02 15:20:02</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">bxr240009</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_040.mf4</Name>
+					<DisplayName type="key">rec1_040.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">117007856</UniqueID>
+					<EntityID type="key">{898AA451-CEED-4458-91AA-DB118FA271DA}</EntityID>
+					<ItemInfoDate type="key">2026-12-02 15:20:34</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">bxr240009</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_041.mf4</Name>
+					<DisplayName type="key">rec1_041.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">822181929</UniqueID>
+					<EntityID type="key">{8ACFF11C-2764-432B-A6A1-26CB093F89C7}</EntityID>
+					<ItemInfoDate type="key">2026-12-04 11:23:20</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">bxr240009</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_042.mf4</Name>
+					<DisplayName type="key">rec1_042.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">319062260</UniqueID>
+					<EntityID type="key">{483D03A3-E31C-4D40-B0B4-122B853633A9}</EntityID>
+					<ItemInfoDate type="key">2026-12-04 11:24:13</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">bxr240009</ItemInfoAuthor>
+				</item>
 			</item>
 			<item>
 				<Targets type="key">variablefilters,.vfex</Targets>
@@ -1022,8 +1292,8 @@
 		</BookmarkTypes>
 	</MeasureDataManagement>
 	<MeasurementConfiguration>
-		<NextUniqueKey type="key">80</NextUniqueKey>
-		<SortedColumn type="key">4</SortedColumn>
+		<NextUniqueKey type="key">111</NextUniqueKey>
+		<SortedColumn type="key">1</SortedColumn>
 		<SortAscending type="key">-1</SortAscending>
 		<SignalList>
 			<Variable>
@@ -1067,7 +1337,7 @@
 				</Signal>
 			</Variable>
 			<Variable>
-				<Name type="key">Model Root/cmd_hold_n_validity/brake_torque_Nm[0]</Name>
+				<Name type="key">Model Root/command_u0/In1</Name>
 				<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
 				<Active type="key">-1</Active>
 				<Signal>
@@ -1075,7 +1345,7 @@
 				</Signal>
 			</Variable>
 			<Variable>
-				<Name type="key">Model Root/cmd_hold_n_validity/brake_torque_Nm[1]</Name>
+				<Name type="key">Model Root/controller_subsys/acados_solver/S-Function/Out17</Name>
 				<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
 				<Active type="key">-1</Active>
 				<Signal>
@@ -1083,7 +1353,7 @@
 				</Signal>
 			</Variable>
 			<Variable>
-				<Name type="key">Model Root/cmd_hold_n_validity/brake_torque_Nm[2]</Name>
+				<Name type="key">Model Root/controller_subsys/acados_solver/S-Function/Out18</Name>
 				<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
 				<Active type="key">-1</Active>
 				<Signal>
@@ -1091,7 +1361,7 @@
 				</Signal>
 			</Variable>
 			<Variable>
-				<Name type="key">Model Root/cmd_hold_n_validity/brake_torque_Nm[3]</Name>
+				<Name type="key">Model Root/controller_subsys/acados_solver/S-Function/Out19</Name>
 				<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
 				<Active type="key">-1</Active>
 				<Signal>
@@ -1099,7 +1369,7 @@
 				</Signal>
 			</Variable>
 			<Variable>
-				<Name type="key">Model Root/cmd_hold_n_validity/drive_torque_Nm[0]</Name>
+				<Name type="key">Model Root/controller_subsys/acados_solver/S-Function/Out20</Name>
 				<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
 				<Active type="key">-1</Active>
 				<Signal>
@@ -1107,7 +1377,7 @@
 				</Signal>
 			</Variable>
 			<Variable>
-				<Name type="key">Model Root/cmd_hold_n_validity/drive_torque_Nm[1]</Name>
+				<Name type="key">Model Root/controller_subsys/acados_solver/S-Function/Out21</Name>
 				<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
 				<Active type="key">-1</Active>
 				<Signal>
@@ -1115,7 +1385,7 @@
 				</Signal>
 			</Variable>
 			<Variable>
-				<Name type="key">Model Root/cmd_hold_n_validity/drive_torque_Nm[2]</Name>
+				<Name type="key">Model Root/controller_subsys/acados_solver/S-Function/Out22</Name>
 				<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
 				<Active type="key">-1</Active>
 				<Signal>
@@ -1123,7 +1393,7 @@
 				</Signal>
 			</Variable>
 			<Variable>
-				<Name type="key">Model Root/cmd_hold_n_validity/drive_torque_Nm[3]</Name>
+				<Name type="key">Model Root/controller_subsys/assemble_problem/solverInputs.iter_cap</Name>
 				<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
 				<Active type="key">-1</Active>
 				<Signal>
@@ -1131,7 +1401,7 @@
 				</Signal>
 			</Variable>
 			<Variable>
-				<Name type="key">Model Root/cmd_hold_n_validity/steering_wheel_deg</Name>
+				<Name type="key">Model Root/controller_subsys/assemble_problem/solverInputs.lam_init</Name>
 				<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
 				<Active type="key">-1</Active>
 				<Signal>
@@ -1204,6 +1474,22 @@
 			</Variable>
 			<Variable>
 				<Name type="key">Model Root/controller_subsys/assemble_problem/solverInputs.parameter_traj</Name>
+				<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 1</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/controller_subsys/assemble_problem/solverInputs.pi_init</Name>
+				<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 1</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/controller_subsys/assemble_problem/solverInputs.slacks_init</Name>
 				<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
 				<Active type="key">-1</Active>
 				<Signal>
@@ -1323,6 +1609,22 @@
 				</Signal>
 			</Variable>
 			<Variable>
+				<Name type="key">Model Root/controller_subsys/predict_one_step_state/sLaunch</Name>
+				<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 1</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/controller_subsys/predict_one_step_state/xLaunch</Name>
+				<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 1</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
 				<Name type="key">Model Root/controller_subsys/warm_start/u_pred</Name>
 				<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
 				<Active type="key">-1</Active>
@@ -1372,6 +1674,22 @@
 			</Variable>
 			<Variable>
 				<Name type="key">Model Root/controller_subsys/warm_start/x_pred[1][40]</Name>
+				<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 1</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/planUsable/In1</Name>
+				<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 1</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/shiftSteps/In1</Name>
 				<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
 				<Active type="key">-1</Active>
 				<Signal>
@@ -1611,6 +1929,46 @@
 				</Signal>
 			</Variable>
 			<Variable>
+				<Name type="key">Model Root/VehicleDynamics/Plant/UserInterface/DISP_Plant/Velocities/v_x_Vehicle_CoG[km|h]/Out1</Name>
+				<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 1</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Simulation and RTOS/Task Information Variables/Virtual Task 0/Overrun Count</Name>
+				<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 1</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Simulation and RTOS/Task Information Variables/Virtual Task 0/Task Call Counter</Name>
+				<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 1</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Simulation and RTOS/Task Information Variables/Virtual Task 0/Task Turnaround Time</Name>
+				<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 1</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Tunable Parameters/mu</Name>
+				<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">OnChange</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
 				<Name type="key">Tunable Parameters/roadFamilyData</Name>
 				<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
 				<Active type="key">-1</Active>
@@ -1640,8 +1998,8 @@
 						<AutoRepeatBehavior type="key">1</AutoRepeatBehavior>
 						<MultiCaptureHistoryEnabled type="key">0</MultiCaptureHistoryEnabled>
 						<DownsamplingFactor type="key">1</DownsamplingFactor>
-						<StartTrigger type="key">78</StartTrigger>
-						<StopTrigger type="key">79</StopTrigger>
+						<StartTrigger type="key">109</StartTrigger>
+						<StopTrigger type="key">110</StopTrigger>
 					</PlatformTriggered>
 				</Rasters>
 				<EnabledHardwarePollingRasters/>
@@ -1746,7 +2104,7 @@
 					<AutomaticExportFolder type="key"/>
 					<AutomaticNamingEnabled type="key">-1</AutomaticNamingEnabled>
 					<AutomaticNamingMinimunDigits type="key">3</AutomaticNamingMinimunDigits>
-					<AutomaticNamingStartIndex type="key">25</AutomaticNamingStartIndex>
+					<AutomaticNamingStartIndex type="key">43</AutomaticNamingStartIndex>
 					<Description type="key"/>
 					<FileNamePrefix type="key">rec1_</FileNamePrefix>
 					<OpenInMeasurementDataPoolEnabled type="key">0</OpenInMeasurementDataPoolEnabled>
@@ -1799,7 +2157,7 @@
 						</Signal>
 					</Variable>
 					<Variable>
-						<Name type="key">Model Root/cmd_hold_n_validity/brake_torque_Nm[0]</Name>
+						<Name type="key">Model Root/command_u0/In1</Name>
 						<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
 						<PlatformDisplayName type="key">Platform</PlatformDisplayName>
 						<Recorded type="key">-1</Recorded>
@@ -1808,7 +2166,7 @@
 						</Signal>
 					</Variable>
 					<Variable>
-						<Name type="key">Model Root/cmd_hold_n_validity/brake_torque_Nm[1]</Name>
+						<Name type="key">Model Root/controller_subsys/acados_solver/S-Function/Out17</Name>
 						<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
 						<PlatformDisplayName type="key">Platform</PlatformDisplayName>
 						<Recorded type="key">-1</Recorded>
@@ -1817,7 +2175,7 @@
 						</Signal>
 					</Variable>
 					<Variable>
-						<Name type="key">Model Root/cmd_hold_n_validity/brake_torque_Nm[2]</Name>
+						<Name type="key">Model Root/controller_subsys/acados_solver/S-Function/Out18</Name>
 						<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
 						<PlatformDisplayName type="key">Platform</PlatformDisplayName>
 						<Recorded type="key">-1</Recorded>
@@ -1826,7 +2184,7 @@
 						</Signal>
 					</Variable>
 					<Variable>
-						<Name type="key">Model Root/cmd_hold_n_validity/brake_torque_Nm[3]</Name>
+						<Name type="key">Model Root/controller_subsys/acados_solver/S-Function/Out19</Name>
 						<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
 						<PlatformDisplayName type="key">Platform</PlatformDisplayName>
 						<Recorded type="key">-1</Recorded>
@@ -1835,7 +2193,7 @@
 						</Signal>
 					</Variable>
 					<Variable>
-						<Name type="key">Model Root/cmd_hold_n_validity/drive_torque_Nm[0]</Name>
+						<Name type="key">Model Root/controller_subsys/acados_solver/S-Function/Out20</Name>
 						<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
 						<PlatformDisplayName type="key">Platform</PlatformDisplayName>
 						<Recorded type="key">-1</Recorded>
@@ -1844,7 +2202,7 @@
 						</Signal>
 					</Variable>
 					<Variable>
-						<Name type="key">Model Root/cmd_hold_n_validity/drive_torque_Nm[1]</Name>
+						<Name type="key">Model Root/controller_subsys/acados_solver/S-Function/Out21</Name>
 						<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
 						<PlatformDisplayName type="key">Platform</PlatformDisplayName>
 						<Recorded type="key">-1</Recorded>
@@ -1853,7 +2211,7 @@
 						</Signal>
 					</Variable>
 					<Variable>
-						<Name type="key">Model Root/cmd_hold_n_validity/drive_torque_Nm[2]</Name>
+						<Name type="key">Model Root/controller_subsys/acados_solver/S-Function/Out22</Name>
 						<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
 						<PlatformDisplayName type="key">Platform</PlatformDisplayName>
 						<Recorded type="key">-1</Recorded>
@@ -1862,7 +2220,7 @@
 						</Signal>
 					</Variable>
 					<Variable>
-						<Name type="key">Model Root/cmd_hold_n_validity/drive_torque_Nm[3]</Name>
+						<Name type="key">Model Root/controller_subsys/assemble_problem/solverInputs.iter_cap</Name>
 						<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
 						<PlatformDisplayName type="key">Platform</PlatformDisplayName>
 						<Recorded type="key">-1</Recorded>
@@ -1871,7 +2229,7 @@
 						</Signal>
 					</Variable>
 					<Variable>
-						<Name type="key">Model Root/cmd_hold_n_validity/steering_wheel_deg</Name>
+						<Name type="key">Model Root/controller_subsys/assemble_problem/solverInputs.lam_init</Name>
 						<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
 						<PlatformDisplayName type="key">Platform</PlatformDisplayName>
 						<Recorded type="key">-1</Recorded>
@@ -1953,6 +2311,24 @@
 					</Variable>
 					<Variable>
 						<Name type="key">Model Root/controller_subsys/assemble_problem/solverInputs.parameter_traj</Name>
+						<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
+						<PlatformDisplayName type="key">Platform</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 1</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/controller_subsys/assemble_problem/solverInputs.pi_init</Name>
+						<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
+						<PlatformDisplayName type="key">Platform</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 1</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/controller_subsys/assemble_problem/solverInputs.slacks_init</Name>
 						<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
 						<PlatformDisplayName type="key">Platform</PlatformDisplayName>
 						<Recorded type="key">-1</Recorded>
@@ -2087,6 +2463,24 @@
 						</Signal>
 					</Variable>
 					<Variable>
+						<Name type="key">Model Root/controller_subsys/predict_one_step_state/sLaunch</Name>
+						<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
+						<PlatformDisplayName type="key">Platform</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 1</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/controller_subsys/predict_one_step_state/xLaunch</Name>
+						<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
+						<PlatformDisplayName type="key">Platform</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 1</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
 						<Name type="key">Model Root/controller_subsys/warm_start/u_pred</Name>
 						<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
 						<PlatformDisplayName type="key">Platform</PlatformDisplayName>
@@ -2142,6 +2536,24 @@
 					</Variable>
 					<Variable>
 						<Name type="key">Model Root/controller_subsys/warm_start/x_pred[1][40]</Name>
+						<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
+						<PlatformDisplayName type="key">Platform</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 1</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/planUsable/In1</Name>
+						<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
+						<PlatformDisplayName type="key">Platform</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 1</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/shiftSteps/In1</Name>
 						<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
 						<PlatformDisplayName type="key">Platform</PlatformDisplayName>
 						<Recorded type="key">-1</Recorded>
@@ -2408,6 +2820,51 @@
 						<Recorded type="key">-1</Recorded>
 						<Signal>
 							<Raster type="key">Periodic Task 1</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/VehicleDynamics/Plant/UserInterface/DISP_Plant/Velocities/v_x_Vehicle_CoG[km|h]/Out1</Name>
+						<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
+						<PlatformDisplayName type="key">Platform</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 1</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Simulation and RTOS/Task Information Variables/Virtual Task 0/Overrun Count</Name>
+						<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
+						<PlatformDisplayName type="key">Platform</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 1</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Simulation and RTOS/Task Information Variables/Virtual Task 0/Task Call Counter</Name>
+						<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
+						<PlatformDisplayName type="key">Platform</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 1</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Simulation and RTOS/Task Information Variables/Virtual Task 0/Task Turnaround Time</Name>
+						<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
+						<PlatformDisplayName type="key">Platform</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 1</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Tunable Parameters/mu</Name>
+						<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
+						<PlatformDisplayName type="key">Platform</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">OnChange</Raster>
 						</Signal>
 					</Variable>
 					<Variable>

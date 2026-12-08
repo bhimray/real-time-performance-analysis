@@ -54,8 +54,8 @@
         &lt;property name="DocumentGroup.Pinned" OwnerType="DevExpress.Xpf.Docking.DocumentGroup" DependencyPropertyType="System.Boolean"&gt;false&lt;/property&gt;
         &lt;property name="Name"&gt;Instrumentatioǹ7c̀1af9d6cd̀2d̀a4f1̀2d̀4238̀2d̀82d4̀2d̀9c781af03635̀2f̀0&lt;/property&gt;
         &lt;property name="SerializableMDIBounds"&gt;0,0,NaN,NaN&lt;/property&gt;
-        &lt;property name="TabCaption" type="System.String"&gt;Telemetry*&lt;/property&gt;
-        &lt;property name="Caption" type="System.String"&gt;Telemetry*&lt;/property&gt;
+        &lt;property name="TabCaption" type="System.String"&gt;Telemetry&lt;/property&gt;
+        &lt;property name="Caption" type="System.String"&gt;Telemetry&lt;/property&gt;
       &lt;/property&gt;
       &lt;property name="Item4" isnull="true" iskey="true"&gt;
         &lt;property name="MDILocation"&gt;0,0&lt;/property&gt;
@@ -74,8 +74,8 @@
         &lt;property name="DocumentGroup.Pinned" OwnerType="DevExpress.Xpf.Docking.DocumentGroup" DependencyPropertyType="System.Boolean"&gt;false&lt;/property&gt;
         &lt;property name="Name"&gt;Instrumentatioǹ7c̀763176f6̀2d̀a8c6̀2d̀45a3̀2d̀83b8̀2d̀6dcfe83175e2̀2f̀7&lt;/property&gt;
         &lt;property name="SerializableMDIBounds"&gt;0,0,NaN,NaN&lt;/property&gt;
-        &lt;property name="TabCaption" type="System.String"&gt;slack_value*&lt;/property&gt;
-        &lt;property name="Caption" type="System.String"&gt;slack_value*&lt;/property&gt;
+        &lt;property name="TabCaption" type="System.String"&gt;slack_value&lt;/property&gt;
+        &lt;property name="Caption" type="System.String"&gt;slack_value&lt;/property&gt;
       &lt;/property&gt;
       &lt;property name="Item5" isnull="true" iskey="true"&gt;
         &lt;property name="MDILocation"&gt;0,0&lt;/property&gt;
@@ -94,8 +94,8 @@
         &lt;property name="DocumentGroup.Pinned" OwnerType="DevExpress.Xpf.Docking.DocumentGroup" DependencyPropertyType="System.Boolean"&gt;false&lt;/property&gt;
         &lt;property name="Name"&gt;Instrumentatioǹ7c̀ccf0e232̀2d̀c41f̀2d̀4ce6̀2d̀b2bc̀2d̀39b02dccdb57̀2f̀1&lt;/property&gt;
         &lt;property name="SerializableMDIBounds"&gt;0,0,NaN,NaN&lt;/property&gt;
-        &lt;property name="TabCaption" type="System.String"&gt;Input_Optimal*&lt;/property&gt;
-        &lt;property name="Caption" type="System.String"&gt;Input_Optimal*&lt;/property&gt;
+        &lt;property name="TabCaption" type="System.String"&gt;Input_Optimal&lt;/property&gt;
+        &lt;property name="Caption" type="System.String"&gt;Input_Optimal&lt;/property&gt;
       &lt;/property&gt;
       &lt;property name="Item6" isnull="true" iskey="true"&gt;
         &lt;property name="MDILocation"&gt;0,0&lt;/property&gt;
@@ -134,8 +134,8 @@
         &lt;property name="DocumentGroup.Pinned" OwnerType="DevExpress.Xpf.Docking.DocumentGroup" DependencyPropertyType="System.Boolean"&gt;false&lt;/property&gt;
         &lt;property name="Name"&gt;Instrumentatioǹ7c̀8620b16à2d̀60cè2d̀4abà2d̀9ec3̀2d̀f428761bfa56̀2f̀4&lt;/property&gt;
         &lt;property name="SerializableMDIBounds"&gt;0,0,NaN,NaN&lt;/property&gt;
-        &lt;property name="TabCaption" type="System.String"&gt;drive_torque*&lt;/property&gt;
-        &lt;property name="Caption" type="System.String"&gt;drive_torque*&lt;/property&gt;
+        &lt;property name="TabCaption" type="System.String"&gt;drive_torque&lt;/property&gt;
+        &lt;property name="Caption" type="System.String"&gt;drive_torque&lt;/property&gt;
       &lt;/property&gt;
       &lt;property name="Item8" isnull="true" iskey="true"&gt;
         &lt;property name="MDILocation"&gt;0,0&lt;/property&gt;
@@ -154,8 +154,8 @@
         &lt;property name="DocumentGroup.Pinned" OwnerType="DevExpress.Xpf.Docking.DocumentGroup" DependencyPropertyType="System.Boolean"&gt;false&lt;/property&gt;
         &lt;property name="Name"&gt;Instrumentatioǹ7c̀550486c9̀2d̀a897̀2d̀4e04̀2d̀acbà2d̀0ff1c31efcd7̀2f̀5&lt;/property&gt;
         &lt;property name="SerializableMDIBounds"&gt;0,0,NaN,NaN&lt;/property&gt;
-        &lt;property name="TabCaption" type="System.String"&gt;trajectory*&lt;/property&gt;
-        &lt;property name="Caption" type="System.String"&gt;trajectory*&lt;/property&gt;
+        &lt;property name="TabCaption" type="System.String"&gt;trajectory&lt;/property&gt;
+        &lt;property name="Caption" type="System.String"&gt;trajectory&lt;/property&gt;
       &lt;/property&gt;
       &lt;property name="Item9" isnull="true" iskey="true"&gt;
         &lt;property name="MDILocation"&gt;0,0&lt;/property&gt;
@@ -174,8 +174,8 @@
         &lt;property name="DocumentGroup.Pinned" OwnerType="DevExpress.Xpf.Docking.DocumentGroup" DependencyPropertyType="System.Boolean"&gt;false&lt;/property&gt;
         &lt;property name="Name"&gt;Instrumentatioǹ7c̀fae33529̀2d̀786d̀2d̀4d86̀2d̀a399̀2d̀c8fa24136fdd̀2f̀6&lt;/property&gt;
         &lt;property name="SerializableMDIBounds"&gt;0,0,NaN,NaN&lt;/property&gt;
-        &lt;property name="TabCaption" type="System.String"&gt;Fellow*&lt;/property&gt;
-        &lt;property name="Caption" type="System.String"&gt;Fellow*&lt;/property&gt;
+        &lt;property name="TabCaption" type="System.String"&gt;Fellow&lt;/property&gt;
+        &lt;property name="Caption" type="System.String"&gt;Fellow&lt;/property&gt;
       &lt;/property&gt;
       &lt;property name="Item10" isnull="true" iskey="true"&gt;
         &lt;property name="MDILocation"&gt;0,0&lt;/property&gt;
@@ -214,19 +214,19 @@
         &lt;property name="DocumentGroup.Pinned" OwnerType="DevExpress.Xpf.Docking.DocumentGroup" DependencyPropertyType="System.Boolean"&gt;false&lt;/property&gt;
         &lt;property name="Name"&gt;Instrumentatioǹ7c̀0cfc62e9̀2d̀744à2d̀4665̀2d̀b8c7̀2d̀44babbadccaf̀2f̀2&lt;/property&gt;
         &lt;property name="SerializableMDIBounds"&gt;0,0,NaN,NaN&lt;/property&gt;
-        &lt;property name="TabCaption" type="System.String"&gt;dashboard*&lt;/property&gt;
-        &lt;property name="Caption" type="System.String"&gt;dashboard*&lt;/property&gt;
+        &lt;property name="TabCaption" type="System.String"&gt;dashboard&lt;/property&gt;
+        &lt;property name="Caption" type="System.String"&gt;dashboard&lt;/property&gt;
       &lt;/property&gt;
     &lt;/property&gt;
     &lt;property name="ManualClosedPanelsBarVisibility"&gt;false&lt;/property&gt;
     &lt;property name="ShowFloatWindowsInTaskbar"&gt;true&lt;/property&gt;
-    &lt;property name="RestoreLayoutOptions.FloatPanelsRestoreOffset" OwnerType="DevExpress.Xpf.Docking.RestoreLayoutOptions" DependencyPropertyType="System.Windows.Point"&gt;353,164&lt;/property&gt;
+    &lt;property name="RestoreLayoutOptions.FloatPanelsRestoreOffset" OwnerType="DevExpress.Xpf.Docking.RestoreLayoutOptions" DependencyPropertyType="System.Windows.Point"&gt;623,198&lt;/property&gt;
   &lt;/property&gt;
 &lt;/XtraSerializer&gt;</RelativeDocumentPlacement>
 		</window>
 		<viewflags>
 			<Name type="key">Experiment_001.CDE</Name>
-			<ViewFlags type="key">1</ViewFlags>
+			<ViewFlags type="key">5</ViewFlags>
 			<item>
 				<Name type="key">CalculatedVariables.vdp</Name>
 				<ViewFlags type="key">1</ViewFlags>
@@ -236,7 +236,7 @@
 				<ViewFlags type="key">1</ViewFlags>
 				<item>
 					<Name type="key">Experiment Layouts</Name>
-					<ViewFlags type="key">1</ViewFlags>
+					<ViewFlags type="key">0</ViewFlags>
 					<item>
 						<Name type="key">Experiment_001.cdc</Name>
 						<ViewFlags type="key">1</ViewFlags>
@@ -427,7 +427,79 @@
 					</item>
 					<item>
 						<Name type="key">rec1_024.mf4</Name>
-						<ViewFlags type="key">5</ViewFlags>
+						<ViewFlags type="key">1</ViewFlags>
+					</item>
+					<item>
+						<Name type="key">rec1_025.mf4</Name>
+						<ViewFlags type="key">1</ViewFlags>
+					</item>
+					<item>
+						<Name type="key">rec1_026.mf4</Name>
+						<ViewFlags type="key">1</ViewFlags>
+					</item>
+					<item>
+						<Name type="key">rec1_027.mf4</Name>
+						<ViewFlags type="key">1</ViewFlags>
+					</item>
+					<item>
+						<Name type="key">rec1_028.mf4</Name>
+						<ViewFlags type="key">1</ViewFlags>
+					</item>
+					<item>
+						<Name type="key">rec1_029.mf4</Name>
+						<ViewFlags type="key">1</ViewFlags>
+					</item>
+					<item>
+						<Name type="key">rec1_030.mf4</Name>
+						<ViewFlags type="key">1</ViewFlags>
+					</item>
+					<item>
+						<Name type="key">rec1_031.mf4</Name>
+						<ViewFlags type="key">1</ViewFlags>
+					</item>
+					<item>
+						<Name type="key">rec1_032.mf4</Name>
+						<ViewFlags type="key">1</ViewFlags>
+					</item>
+					<item>
+						<Name type="key">rec1_033.mf4</Name>
+						<ViewFlags type="key">1</ViewFlags>
+					</item>
+					<item>
+						<Name type="key">rec1_034.mf4</Name>
+						<ViewFlags type="key">1</ViewFlags>
+					</item>
+					<item>
+						<Name type="key">rec1_035.mf4</Name>
+						<ViewFlags type="key">1</ViewFlags>
+					</item>
+					<item>
+						<Name type="key">rec1_036.mf4</Name>
+						<ViewFlags type="key">1</ViewFlags>
+					</item>
+					<item>
+						<Name type="key">rec1_037.mf4</Name>
+						<ViewFlags type="key">1</ViewFlags>
+					</item>
+					<item>
+						<Name type="key">rec1_038.mf4</Name>
+						<ViewFlags type="key">1</ViewFlags>
+					</item>
+					<item>
+						<Name type="key">rec1_039.mf4</Name>
+						<ViewFlags type="key">1</ViewFlags>
+					</item>
+					<item>
+						<Name type="key">rec1_040.mf4</Name>
+						<ViewFlags type="key">1</ViewFlags>
+					</item>
+					<item>
+						<Name type="key">rec1_041.mf4</Name>
+						<ViewFlags type="key">1</ViewFlags>
+					</item>
+					<item>
+						<Name type="key">rec1_042.mf4</Name>
+						<ViewFlags type="key">1</ViewFlags>
 					</item>
 				</item>
 				<item>
@@ -481,6 +553,7 @@
 		<OpenSignalGenerators Version="1"/>
 		<Documents Version="1"/>
 	</SignalEditor>
+	<PythonScriptComponent/>
 	<Instrumentation>
 		<Layouts Version="3">
 			<Layout1>
@@ -512,8 +585,4 @@
 			</Layout9>
 		</Layouts>
 	</Instrumentation>
-	<XILAPIEESPort>
-		<ErrorConfigurationDocuments Version="1"/>
-	</XILAPIEESPort>
-	<PythonScriptComponent/>
 </Root>

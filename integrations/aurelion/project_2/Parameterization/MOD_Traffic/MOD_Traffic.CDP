@@ -594,6 +594,54 @@
 							<ItemInfoAddInfoDb type="key"/>
 							<ItemInfoAuthor type="key">bxr240009</ItemInfoAuthor>
 						</item>
+						<item>
+							<Component type="key">RoadGenerator</Component>
+							<Name type="key">Family2.rd</Name>
+							<DisplayName type="key">Family2.rd</DisplayName>
+							<Path type="key">.\Pool\Environment\Road</Path>
+							<Flags type="key">16777344</Flags>
+							<ExtendedFlags type="key">4</ExtendedFlags>
+							<Type type="key">23</Type>
+							<UniqueID type="key">724637304</UniqueID>
+							<EntityID type="key">{E36A8595-D4A9-49A1-B857-6605FCCACFED}</EntityID>
+							<ItemInfoDate type="key">2026-11-24 20:43:25</ItemInfoDate>
+							<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+							<ItemInfoDescr type="key"/>
+							<ItemInfoAddInfoDb type="key"/>
+							<ItemInfoAuthor type="key">bxr240009</ItemInfoAuthor>
+						</item>
+						<item>
+							<Component type="key">RoadGenerator</Component>
+							<Name type="key">Family3.rd</Name>
+							<DisplayName type="key">Family3.rd</DisplayName>
+							<Path type="key">.\Pool\Environment\Road</Path>
+							<Flags type="key">16777344</Flags>
+							<ExtendedFlags type="key">4</ExtendedFlags>
+							<Type type="key">23</Type>
+							<UniqueID type="key">402604949</UniqueID>
+							<EntityID type="key">{924DF118-D0B6-40EF-BE1F-6BB7C9997569}</EntityID>
+							<ItemInfoDate type="key">2026-11-24 20:43:34</ItemInfoDate>
+							<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+							<ItemInfoDescr type="key"/>
+							<ItemInfoAddInfoDb type="key"/>
+							<ItemInfoAuthor type="key">bxr240009</ItemInfoAuthor>
+						</item>
+						<item>
+							<Component type="key">RoadGenerator</Component>
+							<Name type="key">Family4.rd</Name>
+							<DisplayName type="key">Family4.rd</DisplayName>
+							<Path type="key">.\Pool\Environment\Road</Path>
+							<Flags type="key">16777344</Flags>
+							<ExtendedFlags type="key">4</ExtendedFlags>
+							<Type type="key">23</Type>
+							<UniqueID type="key">244884205</UniqueID>
+							<EntityID type="key">{C2892450-A9D1-4AD7-8A08-E7D2F703C202}</EntityID>
+							<ItemInfoDate type="key">2026-11-24 20:43:43</ItemInfoDate>
+							<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+							<ItemInfoDescr type="key"/>
+							<ItemInfoAddInfoDb type="key"/>
+							<ItemInfoAuthor type="key">bxr240009</ItemInfoAuthor>
+						</item>
 					</item>
 					<item>
 						<Targets type="key">trafficeditor</Targets>
@@ -1410,6 +1458,54 @@
 							<UniqueID type="key">96994838</UniqueID>
 							<EntityID type="key">{8A8FE7E2-7578-442B-9C9D-D158AA6346D9}</EntityID>
 							<ItemInfoDate type="key">2026-11-04 18:28:55</ItemInfoDate>
+							<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+							<ItemInfoDescr type="key"/>
+							<ItemInfoAddInfoDb type="key"/>
+							<ItemInfoAuthor type="key">bxr240009</ItemInfoAuthor>
+						</item>
+						<item>
+							<Component type="key">TrafficEditor</Component>
+							<Name type="key">Family2.xml</Name>
+							<DisplayName type="key">Family2.xml</DisplayName>
+							<Path type="key">.\Pool\Environment\Scenario</Path>
+							<Flags type="key">16777344</Flags>
+							<ExtendedFlags type="key">4</ExtendedFlags>
+							<Type type="key">48</Type>
+							<UniqueID type="key">809219192</UniqueID>
+							<EntityID type="key">{FECB2738-EA8C-4295-B465-9445E562CFF1}</EntityID>
+							<ItemInfoDate type="key">2026-11-24 20:57:37</ItemInfoDate>
+							<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+							<ItemInfoDescr type="key"/>
+							<ItemInfoAddInfoDb type="key"/>
+							<ItemInfoAuthor type="key">bxr240009</ItemInfoAuthor>
+						</item>
+						<item>
+							<Component type="key">TrafficEditor</Component>
+							<Name type="key">Family3.xml</Name>
+							<DisplayName type="key">Family3.xml</DisplayName>
+							<Path type="key">.\Pool\Environment\Scenario</Path>
+							<Flags type="key">16777344</Flags>
+							<ExtendedFlags type="key">4</ExtendedFlags>
+							<Type type="key">48</Type>
+							<UniqueID type="key">48612292</UniqueID>
+							<EntityID type="key">{7BB4A5D7-ADE5-4476-8445-BD4CB4CD1302}</EntityID>
+							<ItemInfoDate type="key">2026-11-24 21:01:31</ItemInfoDate>
+							<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+							<ItemInfoDescr type="key"/>
+							<ItemInfoAddInfoDb type="key"/>
+							<ItemInfoAuthor type="key">bxr240009</ItemInfoAuthor>
+						</item>
+						<item>
+							<Component type="key">TrafficEditor</Component>
+							<Name type="key">Family4.xml</Name>
+							<DisplayName type="key">Family4.xml</DisplayName>
+							<Path type="key">.\Pool\Environment\Scenario</Path>
+							<Flags type="key">16777344</Flags>
+							<ExtendedFlags type="key">4</ExtendedFlags>
+							<Type type="key">48</Type>
+							<UniqueID type="key">392851990</UniqueID>
+							<EntityID type="key">{BB54B461-7E80-4509-A5C2-58B7670ECB54}</EntityID>
+							<ItemInfoDate type="key">2026-11-24 21:14:39</ItemInfoDate>
 							<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
 							<ItemInfoDescr type="key"/>
 							<ItemInfoAddInfoDb type="key"/>

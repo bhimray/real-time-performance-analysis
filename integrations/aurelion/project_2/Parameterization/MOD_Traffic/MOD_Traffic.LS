@@ -152,6 +152,18 @@
 								<Name type="key">Family1.rd</Name>
 								<ViewFlags type="key">0</ViewFlags>
 							</item>
+							<item>
+								<Name type="key">Family2.rd</Name>
+								<ViewFlags type="key">0</ViewFlags>
+							</item>
+							<item>
+								<Name type="key">Family3.rd</Name>
+								<ViewFlags type="key">0</ViewFlags>
+							</item>
+							<item>
+								<Name type="key">Family4.rd</Name>
+								<ViewFlags type="key">0</ViewFlags>
+							</item>
 						</item>
 						<item>
 							<Name type="key">Scenario</Name>
@@ -366,6 +378,18 @@
 							</item>
 							<item>
 								<Name type="key">Family1.xml</Name>
+								<ViewFlags type="key">0</ViewFlags>
+							</item>
+							<item>
+								<Name type="key">Family2.xml</Name>
+								<ViewFlags type="key">0</ViewFlags>
+							</item>
+							<item>
+								<Name type="key">Family3.xml</Name>
+								<ViewFlags type="key">0</ViewFlags>
+							</item>
+							<item>
+								<Name type="key">Family4.xml</Name>
 								<ViewFlags type="key">0</ViewFlags>
 							</item>
 						</item>

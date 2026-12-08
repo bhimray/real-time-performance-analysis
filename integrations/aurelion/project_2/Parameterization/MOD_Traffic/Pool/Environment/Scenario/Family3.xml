@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <TrafficScenario xmlns:i="http://www.w3.org/2001/XMLSchema-instance" z:Id="i1" xmlns:z="http://schemas.microsoft.com/2003/10/Serialization/" xmlns="http://www.dspace.com/XMLSchema/ScenarioAccess/Scenario/Traffic">
   <PropertyReferenceList />
-  <Name>Family1</Name>
+  <Name>Family3</Name>
   <Description></Description>
   <Author></Author>
   <CreatedIn>26.1</CreatedIn>
@@ -62,7 +62,7 @@
                           <Description></Description>
                           <ID>a49297b1-9187-4ea4-894c-eb52f1de95c9</ID>
                           <Type>Time</Type>
-                          <Time>10</Time>
+                          <Time>12</Time>
                         </Condition>
                       </ConditionList>
                       <Delay>0</Delay>
@@ -319,12 +319,13 @@
                 <Description></Description>
                 <ID>ac2b726c-c362-443c-8f8e-e48019be104d</ID>
                 <ConditionList>
-                  <Condition z:Id="i48" i:type="ImmediateCondition">
+                  <Condition z:Id="i48" i:type="TimeBasedCondition">
                     <PropertyReferenceList />
                     <Name></Name>
                     <Description></Description>
-                    <ID>d209dd85-8178-4ffb-a011-a162195c4338</ID>
-                    <Type>Immediate</Type>
+                    <ID>675dba72-beb6-4c7a-8a26-73e74480df64</ID>
+                    <Type>Time</Type>
+                    <Time>1</Time>
                   </Condition>
                 </ConditionList>
                 <Delay>0</Delay>
@@ -957,7 +958,7 @@
                                           <MaxValue>10000000</MaxValue>
                                           <MinValue>0</MinValue>
                                           <Unit>m/s²</Unit>
-                                          <Value>5</Value>
+                                          <Value>3</Value>
                                         </Deceleration>
                                         <IgnoreDriverParameters>true</IgnoreDriverParameters>
                                         <StopDistance z:Id="i154">
@@ -1065,7 +1066,7 @@
                                     <MaxValue>10000000</MaxValue>
                                     <MinValue>-10000000</MinValue>
                                     <Unit>km/h</Unit>
-                                    <Value>20</Value>
+                                    <Value>30</Value>
                                   </Constant>
                                   <HoldCurrentValue>false</HoldCurrentValue>
                                 </ActiveSource>
@@ -1192,12 +1193,13 @@
                 <Description></Description>
                 <ID>6857e933-9d57-4865-b43d-633cc00d0e08</ID>
                 <ConditionList>
-                  <Condition z:Id="i186" i:type="ImmediateCondition">
+                  <Condition z:Id="i186" i:type="TimeBasedCondition">
                     <PropertyReferenceList />
                     <Name></Name>
                     <Description></Description>
-                    <ID>fac8c193-6009-48a9-b67c-138a9c54f214</ID>
-                    <Type>Immediate</Type>
+                    <ID>d1c343f9-c29c-4f7b-b7d1-6886d029e279</ID>
+                    <Type>Time</Type>
+                    <Time>1</Time>
                   </Condition>
                 </ConditionList>
                 <Delay>0</Delay>
@@ -1472,12 +1474,13 @@
                 <Description></Description>
                 <ID>db587424-fab0-4032-ad33-5d1921d09359</ID>
                 <ConditionList>
-                  <Condition z:Id="i228" i:type="ImmediateCondition">
+                  <Condition z:Id="i228" i:type="TimeBasedCondition">
                     <PropertyReferenceList />
                     <Name></Name>
                     <Description></Description>
-                    <ID>415246d0-7828-4bac-8606-c9594b34d1e9</ID>
-                    <Type>Immediate</Type>
+                    <ID>98efd22b-6812-48b5-83e1-b7eeec604693</ID>
+                    <Type>Time</Type>
+                    <Time>1</Time>
                   </Condition>
                 </ConditionList>
                 <Delay>0</Delay>
@@ -1526,19 +1529,19 @@
       </TriggerTemplate>
     </TriggerManager>
   </ListManager>
-  <Road>Family1.rd</Road>
-  <Version>11359</Version>
+  <Road>Family3.rd</Road>
+  <Version>19721</Version>
   <Comment></Comment>
   <AliasListTraffic z:Id="i234">
     <AliasType xmlns="http://www.dspace.com/XMLSchema/ScenarioAccess/Scenario/Common">Traffic</AliasType>
     <AliasVariableList xmlns="http://www.dspace.com/XMLSchema/ScenarioAccess/Scenario/Common" />
     <IsPlain xmlns="http://www.dspace.com/XMLSchema/ScenarioAccess/Scenario/Common">false</IsPlain>
-    <Source xmlns="http://www.dspace.com/XMLSchema/ScenarioAccess/Scenario/Common">Family1.xml</Source>
+    <Source xmlns="http://www.dspace.com/XMLSchema/ScenarioAccess/Scenario/Common">Family3.xml</Source>
   </AliasListTraffic>
   <AliasListManeuver z:Id="i235">
     <AliasType xmlns="http://www.dspace.com/XMLSchema/ScenarioAccess/Scenario/Common">Maneuver</AliasType>
     <AliasVariableList xmlns="http://www.dspace.com/XMLSchema/ScenarioAccess/Scenario/Common" />
     <IsPlain xmlns="http://www.dspace.com/XMLSchema/ScenarioAccess/Scenario/Common">false</IsPlain>
-    <Source xmlns="http://www.dspace.com/XMLSchema/ScenarioAccess/Scenario/Common">Family1.xml</Source>
+    <Source xmlns="http://www.dspace.com/XMLSchema/ScenarioAccess/Scenario/Common">Family3.xml</Source>
   </AliasListManeuver>
 </TrafficScenario>

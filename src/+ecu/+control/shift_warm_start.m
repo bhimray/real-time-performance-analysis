@@ -1,6 +1,6 @@
 function warmStart = shift_warm_start(predictedStates, predictedInputs)
 %SHIFT_WARM_START Accept matrix or column-major flattened trajectories.
-%#codegen
+
 assert(mod(numel(predictedStates), 5) == 0);
 assert(mod(numel(predictedInputs), 3) == 0);
 % Separate variables preserve the fixed input types during code generation.
