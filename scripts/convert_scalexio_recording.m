@@ -1,6 +1,6 @@
 function record = convert_scalexio_recording(inputFile, outputFile, options)
 %CONVERT_SCALEXIO_RECORDING Read a ControlDesk X/Y export without resampling.
-% Saves one structure, record, in a NEW <input>_readable.mat file.
+% Saves the record structure in a readable MAT file.
 %
 % Main outputs:
 %   record.signals.plant       Native plant-clock timetable (all channels).
@@ -22,6 +22,7 @@ function record = convert_scalexio_recording(inputFile, outputFile, options)
 arguments
     inputFile (1,1) string
     outputFile (1,1) string = ""
+    options.Overwrite (1,1) logical = false
     options.PredictionStep_s (1,1) double {mustBePositive,mustBeFinite} = 0.05
 end
 assert(isfile(inputFile),'ecu:RecordingMissing','Missing recording: %s.',inputFile);
@@ -31,8 +32,9 @@ if outputFile == ""
     outputFile = fullfile(folder,name + "_readable.mat");
 end
 outputFile = string(java.io.File(char(outputFile)).getCanonicalPath());
-assert(~isfile(outputFile) && ~isfolder(outputFile),'ecu:RecordingOutputExists', ...
-    'Output already exists. Choose a new filename; no recording will be overwritten: %s.',outputFile);
+assert(~strcmpi(inputFile, outputFile), 'Output must differ from the raw recording.');
+assert(~isfolder(outputFile) && (options.Overwrite || ~isfile(outputFile)), ...
+    'ecu:RecordingOutputExists', 'Choose a new output file or enable Overwrite: %s.', outputFile);
 [outputFolder,~,extension] = fileparts(outputFile);
 assert(strcmpi(extension,'.mat') && isfolder(outputFolder), ...
     'ecu:RecordingOutput','Choose a .mat filename in an existing folder.');

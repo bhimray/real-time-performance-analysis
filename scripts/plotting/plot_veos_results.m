@@ -17,7 +17,7 @@ data = load(convertedFile, 'signals', 'channelDictionary');
 channelDictionary = data.channelDictionary;
 
 % Times are on the original ControlDesk recording clock.
-start_s = 1.45;
+start_s = 0;
 maneuver_dur = 12.0;
 assert(maneuver_dur > 0, 'Maneuver duration must be positive.');
 stop_s = start_s + maneuver_dur;
@@ -38,5 +38,6 @@ horizon = ecu.veos_analysis.align_recorded_horizon(signals, channelDictionary);
 
 save(croppedFile, 'signals', 'channelDictionary', 'horizon', '-v7.3');
 
-ecu.veos_analysis.plot_veos_run(croppedFile);
-ecu.veos_analysis.plot_collision_avoidance_paper(croppedFile);
+ecu.veos_analysis.plot_veos_run(croppedFile, OutputDirectory=plotFolder);
+ecu.veos_analysis.plot_collision_avoidance_paper(croppedFile, ...
+    OutputStem=fullfile(plotFolder, 'veos_collision_avoidance_paper'));

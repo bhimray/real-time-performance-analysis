@@ -25,8 +25,8 @@ end
 
 addpath(fullfile(root,'src'),fullfile(root,'config'), ...
     fullfile(root,'scripts','build'),'-begin');
+localConfig = ecu.read_local_config(root);
 select_controller_target('NONE',Root=root);
-localConfig = jsondecode(fileread(fullfile(root,'config','local.json')));
 acadosRoot = char(localConfig.acados_root);
 % Hold until this function returns, including on errors.
 sourceLock = acquire_acados_build_lock(root); %#ok<NASGU>

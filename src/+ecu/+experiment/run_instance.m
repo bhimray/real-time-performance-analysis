@@ -88,10 +88,8 @@ plantState = [
     instance.ego.initial_station_m
 ];
 
-identifier = char(java.util.UUID.randomUUID());
 run.schema_version = 1;
-run.id = ['F', num2str(instance.family_id), '_', ...
-    sprintf('%04d', instance.instance_id), '_', identifier(1:8)];
+run.id = sprintf('F%d_%04d', instance.family_id, instance.instance_id);
 
 run.instance = instance;
 run.channels = ecu.logging.channel_dictionary();

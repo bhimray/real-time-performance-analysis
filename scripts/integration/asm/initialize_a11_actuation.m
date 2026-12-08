@@ -12,7 +12,6 @@ a11AllocationInitial = a11Initial.allocation;
 A11HoldStateBus = numeric_bus(a11Initial.hold);
 A11AllocationStateBus = numeric_bus(a11Initial.allocation);
 A11CandidateBus = numeric_bus(a11Initial.candidate);
-A11FallbackBus = numeric_bus(a11Initial.fallback);
 A11ActualActuatorBus = numeric_bus(a11Initial.actual);
 A11RequestBus = numeric_bus(a11Initial.request);
 A11ActuationBus = numeric_bus(a11Initial.actuation);

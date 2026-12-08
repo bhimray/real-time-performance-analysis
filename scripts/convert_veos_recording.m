@@ -1,22 +1,26 @@
-function [signals, channelDictionary, recordMetadata, horizon] = ...
+function [signals, channelDictionary, recordMetadata, horizon, initialization] = ...
     convert_veos_recording(inputFile, outputFile)
 %CONVERT_VEOS_RECORDING Convert a ControlDesk X/Y MAT export for plotting.
 % Known ASM channels get group prefixes. Other numeric channels are kept
 % under an other_ prefix and can be identified in channelDictionary.
 % Output defaults to <recording>_readable.mat in the current folder.
+% Data starts at the first solver update with both fellows active (time zero).
 
 arguments
     inputFile (1,1) string
     outputFile (1,1) string = ""
 end
 
+projectRoot = fileparts(fileparts(mfilename('fullpath')));
+addpath(fullfile(projectRoot, 'src'));
+
 assert(isfile(inputFile), 'Recording file not found: %s', inputFile);
 if outputFile == ""
     [~, inputName] = fileparts(inputFile);
     outputFile = fullfile(pwd, inputName + "_readable.mat");
 end
-assert(~isfile(outputFile) && ~isfolder(outputFile), ...
-    'Choose a new output file. This converter will not overwrite %s.', outputFile);
+% assert(~isfile(outputFile) && ~isfolder(outputFile), ...
+%     'Choose a new output file. This converter will not overwrite %s.', outputFile);
 [~, ~, extension] = fileparts(outputFile);
 assert(strcmpi(extension, '.mat'), 'Output filename must end in .mat.');
 
@@ -151,17 +155,106 @@ for k = 1:channelCount
         'Sample verification failed for Y(%d), %s.', k, readableNames(k));
 end
 
-% Decode solver snapshots when the full prediction signals were recorded.
-horizon = struct([]);
-if any(originalNames == "P[18][40]") && any(originalNames == "x_pred[4][40]")
-    horizon = ecu.veos_analysis.align_recorded_horizon(signals, channelDictionary);
-end
-save(outputFile, 'signals', 'channelDictionary', 'recordMetadata', 'horizon', '-v7.3');
+% Detect solver updates before cropping so the first retained solve is preserved.
+assert(any(originalNames == "P[18][40]") && any(originalNames == "x_pred[4][40]"), ...
+    'The recording needs the prediction and traffic channels to find the maneuver start.');
+horizon = ecu.veos_analysis.align_recorded_horizon(signals, channelDictionary);
+initialization = decode_initialization(signals, channelDictionary, timeBases, clockRows);
+[signals, horizon, initialization, recordMetadata] = ...
+    crop_to_maneuver(signals, horizon, initialization, recordMetadata);
+save(outputFile, 'signals', 'channelDictionary', 'recordMetadata', 'horizon', ...
+    'initialization', '-v7.3');
 fprintf('Verified and saved %d channels across %d timestamps to:\n%s\n', ...
     width(signals), height(signals), outputFile);
 end
 
+function [signals, horizon, initialization, metadata] = ...
+    crop_to_maneuver(signals, horizon, initialization, metadata)
+firstSolve = find(horizon.ActiveAtSolve, 1, 'first');
+assert(~isempty(firstSolve), 'No recorded solver update has both fellows active.');
+start_s = horizon.Time_s(firstSolve);
+startTime = seconds(start_s);
+
+% Save the original anchor and use the maneuver clock for all exported samples.
+metadata.Maneuver.SourceStartTime_s = start_s;
+metadata.Maneuver.SourceFirstSolveIndex = firstSolve;
+firstActiveTraffic = find(horizon.TrafficActive, 1, 'first');
+metadata.Maneuver.SourceTrafficActiveTime_s = horizon.TrafficTime_s(firstActiveTraffic);
+
+signals = signals(signals.Properties.RowTimes >= startTime, :);
+signals.Properties.RowTimes = signals.Properties.RowTimes - startTime;
+
+solveRows = firstSolve:numel(horizon.Time_s);
+for field = ["X", "U", "P", "ObstacleSlack", "ObstacleMargin"]
+    horizon.(field) = horizon.(field)(:,:,solveRows);
+end
+for field = ["SolverStatus", "SolverCost", "ActiveAtSolve"]
+    horizon.(field) = horizon.(field)(solveRows);
+end
+horizon.Time_s = seconds(seconds(horizon.Time_s(solveRows)) - startTime);
+horizon.ManeuverStart_s = 0;
+horizon.FirstActiveSolveIndex = 1;
+horizon.SolverTimeFromManeuver_s = horizon.Time_s;
+
+trafficRows = seconds(horizon.TrafficTime_s) >= startTime;
+horizon.TrafficTime_s = seconds(seconds(horizon.TrafficTime_s(trafficRows)) - startTime);
+horizon.TrafficActive = horizon.TrafficActive(trafficRows);
+horizon.TrafficActiveStart_s = horizon.TrafficTime_s(find(horizon.TrafficActive, 1, 'first'));
+
+if initialization.Available
+    keep = seconds(initialization.Time_s) >= startTime;
+    for field = ["pi_before_solve", "lam_before_solve", "sl_before_solve", ...
+            "su_before_solve", "pi_after_solve"]
+        initialization.(field) = initialization.(field)(:,keep);
+    end
+    for field = ["PiBefore", "PiAfter", "SlBefore", "SuBefore"]
+        initialization.(field) = initialization.(field)(:,:,keep);
+    end
+    initialization.Time_s = seconds(seconds(initialization.Time_s(keep)) - startTime);
+end
+
+% Rebase each native clock and retain its first original row for traceability.
+metadata.Maneuver.TimeBaseFirstSourceRow = NaN(size(metadata.TimeBaseSampleCounts));
+for clock = 1:numel(metadata.X)
+    times = seconds(double(metadata.X(clock).Data));
+    keep = times >= startTime;
+    firstRow = find(keep, 1, 'first');
+    if ~isempty(firstRow)
+        metadata.Maneuver.TimeBaseFirstSourceRow(clock) = firstRow;
+    end
+    metadata.X(clock).Data = seconds(times(keep) - startTime);
+    metadata.TimeBaseSampleCounts(clock) = nnz(keep);
+    metadata.TimeBaseMedianStep_s(clock) = median(diff(metadata.X(clock).Data));
+end
+
+fprintf('Maneuver time zero is source solve %d at %.6f s.\n', firstSolve, start_s);
+end
+
+function initialization = decode_initialization(signals, dictionary, timeBases, clockRows)
+% Give the shared decoder only the snapshot columns on their original clocks.
+snapshotChannels = dictionary(dictionary.Group == "NLP initialization snapshots", :);
+snapshotChannels.Timetable = strings(height(snapshotChannels), 1);
+snapshotRecord.signals = struct();
+snapshotRecord.metadata.TimeBases = timeBases;
+for clock = unique(snapshotChannels.XIndex).'
+    rows = snapshotChannels.XIndex == clock;
+    tag = "clock_" + string(clock);
+    snapshotChannels.Timetable(rows) = tag;
+    snapshotRecord.signals.(tag) = signals(clockRows{clock}, ...
+        cellstr(snapshotChannels.SignalName(rows)));
+end
+snapshotRecord.channelDictionary = snapshotChannels;
+initialization = ecu.scalexio_analysis.read_initialization_snapshots(snapshotRecord);
+end
+
 function [name, group, unit] = describe_channel(rawName, path)
+[field, index] = ecu.scalexio_analysis.initialization_channel(rawName, path);
+if field ~= ""
+    name = "solver_" + field + "_i" + compose('%04d', index);
+    group = "NLP initialization snapshots";
+    unit = "";
+    return
+end
 % Match vector elements by ControlDesk's zero-based indices.
 name = "other_" + rawName;
 group = "Other";

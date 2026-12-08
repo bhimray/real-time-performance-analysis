@@ -1,5 +1,5 @@
 function files = save_run(run)
-%SAVE_RUN Save immutable raw data and metadata for later offline plotting.
+%SAVE_RUN Save the current run data and metadata for later offline plotting.
 %
 %   Layout:
 %     data/<run-id>__run.mat
@@ -10,13 +10,10 @@ function files = save_run(run)
 
 directory = run.output_directory;
 
-assert(~isfolder(directory), ...
-    'ecu:RunAlreadyExists', ...
-    'Run output directory already exists; refusing to overwrite.');
-
-mkdir(directory);
-mkdir(fullfile(directory, 'data'));
-mkdir(fullfile(directory, 'metadata'));
+dataFolder = fullfile(directory, 'data');
+metadataFolder = fullfile(directory, 'metadata');
+if ~isfolder(dataFolder), mkdir(dataFolder); end
+if ~isfolder(metadataFolder), mkdir(metadataFolder); end
 
 files = run.files;
 

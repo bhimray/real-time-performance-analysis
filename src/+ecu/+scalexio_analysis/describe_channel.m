@@ -2,6 +2,12 @@ function [name,group,unit]=describe_channel(raw,path)
 %DESCRIBE_CHANNEL Human-readable names for the project's ControlDesk export.
 % Source indices are zero-based. Prediction names use colNN deliberately:
 % warm_start columns are shifted, so col00 must not be called raw MPC node 0.
+[snapshotField,snapshotIndex]=ecu.scalexio_analysis.initialization_channel(raw,path);
+if snapshotField~=""
+    name="solver_"+snapshotField+"_i"+compose('%04d',snapshotIndex);
+    group="NLP initialization snapshots"; unit="";
+    return
+end
 states=["lateral_error_m","heading_error_rad","speed_error_mps","lateral_velocity_mps","yaw_rate_radps"];
 stateUnits=["m","rad","m/s","m/s","rad/s"];
 inputs=["Fx_N","Fy_N","Mz_Nm"]; inputUnits=["N","N","N*m"];
@@ -54,7 +60,10 @@ elseif (endsWith(path,"/warm_start") || endsWith(path,"/warm_start/MATLAB Functi
     name=prefix+stem+labels(idx(1)+1)+"_col"+compose('%02d',idx(2)); unit=units(idx(1)+1);
 elseif contains(path,"/telemetry_unwrapped/")
     leaf=extractAfter(path,"/telemetry_unwrapped/");
-    if leaf=="slack_values" && numel(idx)==1
+    if ismember(leaf,["pi_before_solve","lam_before_solve","sl_before_solve","su_before_solve","pi_after_solve"]) && numel(idx)==1
+        name="solver_"+leaf+"_i"+compose('%04d',idx(1));
+        group="NLP initialization snapshots";
+    elseif leaf=="slack_values" && numel(idx)==1
         i=idx(1); row=mod(i,5)+1; side="lower"; if mod(i,10)>=5, side="upper"; end
         name="slack_"+side+"_"+constraints(row)+"_n"+compose('%02d',floor(i/10));
         group="Constraint slack"; unit=constraintUnits(row);

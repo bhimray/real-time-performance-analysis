@@ -1,5 +1,7 @@
 # Machine-specific configuration
 /config/local.json
+/config/local.*.json
+!/config/local.example.json
 # Generated artifacts and run outputs
 /build/*
 !/build/README.md

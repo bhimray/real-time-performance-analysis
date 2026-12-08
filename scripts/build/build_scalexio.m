@@ -30,13 +30,17 @@ assert(~any(contains(loadedMex, [name '.'])), 'ecu:SCALEXIOLoadedMex', ...
 
 addpath(fullfile(root, 'src'), fullfile(root, 'config'), ...
     fullfile(root, 'scripts', 'build'), '-begin');
+local = ecu.read_local_config(root);
 select_controller_target('NONE',Root=root);
-local = jsondecode(fileread(fullfile(root, 'config', 'local.json')));
 source = char(local.acados_root);
 % Hold until this function returns, including on errors.
 sourceLock = acquire_acados_build_lock(root); %#ok<NASGU>
-cmake = fullfile(root, 'dependencies', 'cmake', ...
-    'cmake-3.31.8-windows-x86_64', 'bin', 'cmake.exe');
+if isfield(local, 'cmake_executable') && ~isempty(local.cmake_executable)
+    cmake = local.cmake_executable;
+else
+    cmake = fullfile(root, 'dependencies', 'cmake', ...
+        'cmake-3.31.8-windows-x86_64', 'bin', 'cmake.exe');
+end
 compatibility = fullfile(root, 'dependencies', 'acados_v054_compat');
 toolchain = fullfile(compatibility, 'Toolchain-dSpaceSCALEXIO-Linux64.cmake');
 renderer = fullfile(source, 'bin', 't_renderer.exe');
