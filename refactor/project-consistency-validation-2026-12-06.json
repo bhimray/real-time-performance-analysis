@@ -1,0 +1,3417 @@
+{
+  "registration": {
+    "removed": [],
+    "added": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\tests\\offline_analysis\\testOutputContract.m",
+    "missing": []
+  },
+  "contracts": [
+    {
+      "name": "testOutputContract/testRecordingReplacement",
+      "passed": true
+    },
+    {
+      "name": "testOutputContract/testReadableRecordingNames",
+      "passed": true
+    },
+    {
+      "name": "testOutputContract/testBatchOrdering",
+      "passed": true
+    },
+    {
+      "name": "testOutputContract/testDifferentBatchCannotReplace",
+      "passed": true
+    },
+    {
+      "name": "testOutputContract/testRawInputProtection",
+      "passed": true
+    },
+    {
+      "name": "testOutputContract/testSimulationLock",
+      "passed": true
+    },
+    {
+      "name": "testOutputContract/testResultInterface",
+      "passed": true
+    }
+  ],
+  "analysis": [
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\read_local_config.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+analysis\\Contents.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+analysis\\evaluate_a4_constraints.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+analysis\\get_history.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+analysis\\get_signal.m",
+      "issues": {
+        "id": "ISCL",
+        "message": "To improve performance, use 'isscalar' instead of length comparison.",
+        "fix": 1,
+        "line": 7,
+        "column": [
+          8,
+          24
+        ]
+      }
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+analysis\\list_signals.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+analysis\\load_run.m",
+      "issues": {
+        "id": "ISCL",
+        "message": "To improve performance, use 'isscalar' instead of length comparison.",
+        "fix": 1,
+        "line": 9,
+        "column": [
+          8,
+          24
+        ]
+      }
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+analysis\\plot_signals.m",
+      "issues": {
+        "id": "MSNU",
+        "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+        "fix": 1,
+        "line": 35,
+        "column": [
+          47,
+          57
+        ]
+      }
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+analysis\\plot_w2_constraints.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+analysis\\plot_w2_slack.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+analysis\\plot_w2_solver.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+analysis\\plot_w2_states_inputs.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+analysis\\plot_w2_trajectory.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+analysis\\prepare_w2_plot_data.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+analysis\\summarize_run.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+animation\\animate_trajectory.m",
+      "issues": [
+        {
+          "id": "FXUP",
+          "message": "Outer loop variable 'j' is set inside a nested function.",
+          "fix": 0,
+          "line": 87,
+          "column": [
+            5,
+            5
+          ]
+        },
+        {
+          "id": "FXUP",
+          "message": "Outer loop variable 'j' is set inside a nested function.",
+          "fix": 0,
+          "line": 115,
+          "column": [
+            5,
+            5
+          ]
+        },
+        {
+          "id": "FXUP",
+          "message": "Outer loop variable 'j' is set inside a nested function.",
+          "fix": 0,
+          "line": 172,
+          "column": [
+            17,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+animation\\road_to_global.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+comparison\\compare_runs.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+comparison\\plot_signal.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+control\\Contents.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+control\\build_fingerprint.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+control\\check_acados_toolchain.m",
+      "issues": [
+        {
+          "id": "INUSD",
+          "message": "Input argument might be unused. Consider replacing the argument with ~ instead.",
+          "fix": 1,
+          "line": 1,
+          "column": [
+            54,
+            61
+          ]
+        },
+        {
+          "id": "ISCL",
+          "message": "To improve performance, use 'isscalar' instead of length comparison.",
+          "fix": 1,
+          "line": 35,
+          "column": [
+            8,
+            27
+          ]
+        }
+      ]
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+control\\collect_diagnostics.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+control\\constraint_bounds.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+control\\constraint_expressions.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+control\\controller_initialization.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+control\\controller_step.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+control\\feedforward.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+control\\format_simulink_inputs.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+control\\initial_guess.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+control\\ocp_nmpc_setup.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+control\\pack_parameters.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+control\\parameter_layout.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+control\\predict_asm_launch_state.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+control\\prepare_controller.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+control\\select_mingw_compiler.m",
+      "issues": [
+        {
+          "id": "ISCL",
+          "message": "To improve performance, use 'isscalar' instead of length comparison.",
+          "fix": 1,
+          "line": 105,
+          "column": [
+            11,
+            30
+          ]
+        },
+        {
+          "id": "ISCL",
+          "message": "To improve performance, use 'isscalar' instead of length comparison.",
+          "fix": 1,
+          "line": 119,
+          "column": [
+            8,
+            27
+          ]
+        }
+      ]
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+control\\shift_warm_start.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+control\\simulink_options.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+control\\validate_config.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+experiment\\Contents.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+experiment\\run_instance.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+experiment\\run_options.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+io\\assertNewFile.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+io\\dataRoot.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+io\\fileSha256.m",
+      "issues": {
+        "id": "MSNU",
+        "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+        "fix": 1,
+        "line": 5,
+        "column": [
+          40,
+          50
+        ]
+      }
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+io\\legacyResults.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+io\\namedDirectory.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+io\\resolveInput.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+io\\runDirectory.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+logging\\Contents.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+logging\\capture_instance.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+logging\\capture_sources.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+logging\\channel_dictionary.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+logging\\create_run_log.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+logging\\file_sha256.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+logging\\record_control_sample.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+logging\\run_file_paths.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+logging\\run_fingerprint.m",
+      "issues": {
+        "id": "FEATGPID",
+        "message": "'feature('getpid')' is unsupported and not recommended. With appropriate code changes, use the function 'matlabProcessID' instead.",
+        "fix": 0,
+        "line": 46,
+        "column": [
+          12,
+          19
+        ]
+      }
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+logging\\save_run.m",
+      "issues": {
+        "id": "MSNU",
+        "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+        "fix": 1,
+        "line": 140,
+        "column": [
+          46,
+          56
+        ]
+      }
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+model\\Contents.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+model\\create_plant_context.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+model\\plant_rhs.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+model\\plant_rk4.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+model\\vehicle_model.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+model\\vehicle_rhs.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+offline_analysis\\animate_multipliers.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+offline_analysis\\capture_iterate.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+offline_analysis\\compare_iterates.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+offline_analysis\\compare_recorded.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+offline_analysis\\create_solver.m",
+      "issues": [
+        {
+          "id": "FILEATTRIB",
+          "message": "'fileattrib' is not recommended. With appropriate code changes, use 'filePermissions' instead.",
+          "fix": 0,
+          "line": 32,
+          "column": [
+            26,
+            35
+          ]
+        },
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 70,
+          "column": [
+            52,
+            62
+          ]
+        }
+      ]
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+offline_analysis\\empty_record.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+offline_analysis\\import_data.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+offline_analysis\\import_matlab_run.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+offline_analysis\\import_scalexio.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+offline_analysis\\labelVeosRecording.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+offline_analysis\\load_compiled_solver.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+offline_analysis\\make_labels.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+offline_analysis\\online_run.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+offline_analysis\\plot.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+offline_analysis\\plot_multipliers.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+offline_analysis\\plot_overview.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+offline_analysis\\plot_prediction.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+offline_analysis\\plot_residuals.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+offline_analysis\\plot_slacks.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+offline_analysis\\read_recorded_grid.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+offline_analysis\\read_veos_replay_records.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+offline_analysis\\reference_for.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+offline_analysis\\reference_metadata.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+offline_analysis\\reference_solve.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+offline_analysis\\refine.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+offline_analysis\\replay_setup.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+offline_analysis\\replay_veos_samples.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+offline_analysis\\require_recorded_initialization.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+offline_analysis\\restore_iterate.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+offline_analysis\\run.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+offline_analysis\\save_results.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+offline_analysis\\setup_environment.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+offline_analysis\\solve_record.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+offline_analysis\\solver_options.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+offline_analysis\\summarize_trials.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+offline_analysis\\validate_record.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+offline_analysis\\+multiplier_dashboard\\Dashboard.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+offline_analysis\\+multiplier_dashboard\\component_map.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+offline_analysis\\+multiplier_dashboard\\history_panels.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+offline_analysis\\+multiplier_dashboard\\load_data.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+offline_analysis\\+multiplier_dashboard\\update_frame.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+profiler_analysis\\compare_recording.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+profiler_analysis\\decode.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+profiler_analysis\\plot_results.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+profiler_analysis\\reconstruct_executions.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+project\\blockReport.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+project\\reconcileFiles.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+project\\root.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+project\\setupPaths.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+replay\\Contents.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+scalexio_analysis\\align_next_turnaround.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+scalexio_analysis\\analyze_scalexio_realtime.m",
+      "issues": [
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 185,
+          "column": [
+            46,
+            56
+          ]
+        },
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 186,
+          "column": [
+            46,
+            56
+          ]
+        }
+      ]
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+scalexio_analysis\\decode_recorded_arrays.m",
+      "issues": {
+        "id": "FNDSB",
+        "message": "For array or cell array, performance can be improved using logical indexing instead of 'find'.",
+        "fix": 1,
+        "line": 55,
+        "column": [
+          41,
+          46
+        ]
+      }
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+scalexio_analysis\\describe_channel.m",
+      "issues": [
+        {
+          "id": "ISCL",
+          "message": "To improve performance, use 'isscalar' instead of length comparison.",
+          "fix": 1,
+          "line": 31,
+          "column": [
+            82,
+            94
+          ]
+        },
+        {
+          "id": "ALIGN",
+          "message": "This keyword might not be aligned with its matching END on line 57.",
+          "fix": 0,
+          "line": 55,
+          "column": [
+            5,
+            6
+          ]
+        },
+        {
+          "id": "ISCL",
+          "message": "To improve performance, use 'isscalar' instead of length comparison.",
+          "fix": 1,
+          "line": 63,
+          "column": [
+            118,
+            130
+          ]
+        },
+        {
+          "id": "ISCL",
+          "message": "To improve performance, use 'isscalar' instead of length comparison.",
+          "fix": 1,
+          "line": 66,
+          "column": [
+            36,
+            48
+          ]
+        },
+        {
+          "id": "ISCL",
+          "message": "To improve performance, use 'isscalar' instead of length comparison.",
+          "fix": 1,
+          "line": 74,
+          "column": [
+            44,
+            56
+          ]
+        },
+        {
+          "id": "ISCL",
+          "message": "To improve performance, use 'isscalar' instead of length comparison.",
+          "fix": 1,
+          "line": 76,
+          "column": [
+            34,
+            46
+          ]
+        },
+        {
+          "id": "ISCL",
+          "message": "To improve performance, use 'isscalar' instead of length comparison.",
+          "fix": 1,
+          "line": 78,
+          "column": [
+            37,
+            49
+          ]
+        },
+        {
+          "id": "ISCL",
+          "message": "To improve performance, use 'isscalar' instead of length comparison.",
+          "fix": 1,
+          "line": 87,
+          "column": [
+            55,
+            67
+          ]
+        },
+        {
+          "id": "ISCL",
+          "message": "To improve performance, use 'isscalar' instead of length comparison.",
+          "fix": 1,
+          "line": 102,
+          "column": [
+            76,
+            88
+          ]
+        },
+        {
+          "id": "ISCL",
+          "message": "To improve performance, use 'isscalar' instead of length comparison.",
+          "fix": 1,
+          "line": 122,
+          "column": [
+            34,
+            46
+          ]
+        },
+        {
+          "id": "ALIGN",
+          "message": "This keyword might not be aligned with its matching END on line 131.",
+          "fix": 0,
+          "line": 128,
+          "column": [
+            5,
+            6
+          ]
+        },
+        {
+          "id": "ALIGN",
+          "message": "This keyword might not be aligned with its matching END on line 140.",
+          "fix": 0,
+          "line": 134,
+          "column": [
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+scalexio_analysis\\initialization_channel.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+scalexio_analysis\\plot_aligned_task_timing.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+scalexio_analysis\\plot_constraints.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+scalexio_analysis\\plot_overruns.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+scalexio_analysis\\plot_prediction_horizons.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+scalexio_analysis\\plot_scalexio_run.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+scalexio_analysis\\plot_solver.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+scalexio_analysis\\plot_steering.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+scalexio_analysis\\plot_trajectory.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+scalexio_analysis\\plot_turnaround_difference.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+scalexio_analysis\\read_initialization_snapshots.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+scalexio_analysis\\+prediction_horizon\\animate_prediction_horizon.m",
+      "issues": [
+        {
+          "id": "ISCL",
+          "message": "To improve performance, use 'isscalar' instead of length comparison.",
+          "fix": 1,
+          "line": 67,
+          "column": [
+            4,
+            17
+          ]
+        },
+        {
+          "id": "FXUP",
+          "message": "Outer loop variable 'body' is set inside a nested function.",
+          "fix": 0,
+          "line": 86,
+          "column": [
+            5,
+            8
+          ]
+        },
+        {
+          "id": "FXUP",
+          "message": "Outer loop variable 'body' is set inside a nested function.",
+          "fix": 0,
+          "line": 281,
+          "column": [
+            13,
+            16
+          ]
+        },
+        {
+          "id": "FXUP",
+          "message": "Outer loop variable 'body' is set inside a nested function.",
+          "fix": 0,
+          "line": 290,
+          "column": [
+            13,
+            16
+          ]
+        },
+        {
+          "id": "FXUP",
+          "message": "Outer loop variable 's' is set inside a nested function.",
+          "fix": 0,
+          "line": 333,
+          "column": [
+            17,
+            17
+          ]
+        },
+        {
+          "id": "FXUP",
+          "message": "Outer loop variable 's' is set inside a nested function.",
+          "fix": 0,
+          "line": 364,
+          "column": [
+            21,
+            21
+          ]
+        },
+        {
+          "id": "FXUP",
+          "message": "Outer loop variable 'c' is set inside a nested function.",
+          "fix": 0,
+          "line": 403,
+          "column": [
+            13,
+            13
+          ]
+        },
+        {
+          "id": "FXUP",
+          "message": "Outer loop variable 'c' is set inside a nested function.",
+          "fix": 0,
+          "line": 434,
+          "column": [
+            17,
+            17
+          ]
+        },
+        {
+          "id": "ALIGN",
+          "message": "This keyword might not be aligned with its matching END on line 441.",
+          "fix": 0,
+          "line": 438,
+          "column": [
+            17,
+            18
+          ]
+        },
+        {
+          "id": "NASGU",
+          "message": "Value assigned to variable might be unused.",
+          "fix": 0,
+          "line": 492,
+          "column": [
+            28,
+            33
+          ]
+        }
+      ]
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+scalexio_analysis\\+prediction_horizon\\load_data.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+scalexio_analysis\\+prediction_horizon\\load_profiler.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+scalexio_analysis\\+prediction_horizon\\panel_data.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+scalexio_analysis\\+prediction_horizon\\pop_out_plot.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+scalexio_analysis\\+prediction_horizon\\vehicle_footprint.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+scalexio_analysis\\private\\controller_gaps.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+scalexio_analysis\\private\\ellipse_margin.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+scalexio_analysis\\private\\native_trace.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+scalexio_analysis\\private\\plot_layout.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+scenario\\Contents.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+scenario\\check_termination.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+scenario\\gen_instance.m",
+      "issues": {
+        "id": "MSNU",
+        "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+        "fix": 1,
+        "line": 26,
+        "column": [
+          58,
+          68
+        ]
+      }
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+scenario\\generate_lanes.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+scenario\\load_lane_data.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+scenario\\normalize_obstacle_names.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+scenario\\obstacle_states.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+scenario\\path_signals.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+scenario\\prepare_asm_horizon.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+scenario\\prepare_horizon.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+scenario\\sample_lane_reference.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+scenario\\save_lane_data.m",
+      "issues": [
+        {
+          "id": "DEFNU",
+          "message": "Function might be unused.",
+          "fix": 0,
+          "line": 173,
+          "column": [
+            10,
+            26
+          ]
+        },
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 179,
+          "column": [
+            46,
+            56
+          ]
+        }
+      ]
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+simulation\\catalog.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+simulation\\export_csv.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+simulation\\export_groups.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+simulation\\extract_logs.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+simulation\\file_hash.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+simulation\\make_input.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+simulation\\numeric_parameters.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+simulation\\prepare_run_directory.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+simulation\\prepare_vehicle.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+simulation\\provenance.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+simulation\\run.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+simulation\\run_batch.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+simulation\\run_identity.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+simulation\\signal_contract.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+simulation\\validate_run.m",
+      "issues": {
+        "id": "AGROW",
+        "message": "Variable appears to change size on every loop iteration. Consider preallocating for speed.",
+        "fix": 0,
+        "line": 89,
+        "column": [
+          13,
+          18
+        ]
+      }
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+simulation\\write_json.m",
+      "issues": {
+        "id": "MSNU",
+        "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+        "fix": 1,
+        "line": 6,
+        "column": [
+          40,
+          50
+        ]
+      }
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+veos_analysis\\align_recorded_horizon.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+veos_analysis\\animate_veos_run.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+veos_analysis\\plot_a6_applied_input.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+veos_analysis\\plot_actuation.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+veos_analysis\\plot_collision_avoidance.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+veos_analysis\\plot_collision_avoidance_paper.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+veos_analysis\\plot_constraints.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+veos_analysis\\plot_horizon_snapshot.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+veos_analysis\\plot_horizon_trajectory.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+veos_analysis\\plot_solver.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+veos_analysis\\plot_states_inputs.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+veos_analysis\\plot_steering.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+veos_analysis\\plot_trajectory.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+veos_analysis\\plot_veos_run.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+veos_analysis\\prediction_horizon\\animate_prediction_horizon.m",
+      "issues": [
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 81,
+          "column": [
+            49,
+            59
+          ]
+        },
+        {
+          "id": "FNDSB",
+          "message": "For array or cell array, performance can be improved using logical indexing instead of 'find'.",
+          "fix": 1,
+          "line": 174,
+          "column": [
+            21,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+veos_analysis\\prediction_horizon\\load_prediction_data.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+veos_analysis\\prediction_horizon\\panel_data.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+veos_analysis\\prediction_horizon\\panel_fx.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+veos_analysis\\prediction_horizon\\panel_fy.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+veos_analysis\\prediction_horizon\\panel_heading.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+veos_analysis\\prediction_horizon\\panel_lateral.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+veos_analysis\\prediction_horizon\\panel_margin.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+veos_analysis\\prediction_horizon\\panel_mz.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+veos_analysis\\prediction_horizon\\panel_slack.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+veos_analysis\\prediction_horizon\\panel_station.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+veos_analysis\\prediction_horizon\\panel_velocity.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+veos_analysis\\prediction_horizon\\panel_yaw_rate.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+veos_analysis\\prediction_horizon\\road_view.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+veos_analysis\\prediction_horizon\\time_panel.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+veos_analysis\\private\\render_panels.m",
+      "issues": {
+        "id": "AGROW",
+        "message": "Variable appears to change size on every loop iteration. Consider preallocating for speed.",
+        "fix": 0,
+        "line": 51,
+        "column": [
+          9,
+          16
+        ]
+      }
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\initialize_asm_parameters.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\project_startup.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\show_project_status.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\analysis\\run_decode_scalexio_profiler.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\analysis\\run_plot_scalexio_data.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\analysis\\run_plot_scalexio_profiler.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\analysis\\run_plot_veos_a6.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\analysis\\run_prediction_horizon.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\analysis\\run_scalexio_prediction_analysis.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\analysis\\run_scalexio_prediction_animation.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\analysis\\run_scalexio_realtime.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\build\\acquire_acados_build_lock.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\build\\activate_controller_veos.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\build\\assert_controller_mex_unlocked.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\build\\build_asm_scalexio.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\build\\build_controller.m",
+      "issues": [
+        {
+          "id": "INUSD",
+          "message": "Input argument might be unused. Consider replacing the argument with ~ instead.",
+          "fix": 1,
+          "line": 1,
+          "column": [
+            53,
+            70
+          ]
+        },
+        {
+          "id": "NASGU",
+          "message": "Value assigned to variable might be unused.",
+          "fix": 0,
+          "line": 19,
+          "column": [
+            16,
+            33
+          ]
+        },
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 65,
+          "column": [
+            58,
+            68
+          ]
+        },
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 149,
+          "column": [
+            46,
+            56
+          ]
+        }
+      ]
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\build\\build_controller_sfunction.m",
+      "issues": {
+        "id": "MSNU",
+        "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+        "fix": 1,
+        "line": 26,
+        "column": [
+          58,
+          68
+        ]
+      }
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\build\\build_controller_veos.m",
+      "issues": {
+        "id": "MSNU",
+        "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+        "fix": 1,
+        "line": 22,
+        "column": [
+          64,
+          74
+        ]
+      }
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\build\\build_scalexio.m",
+      "issues": [
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 84,
+          "column": [
+            87,
+            97
+          ]
+        },
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 160,
+          "column": [
+            52,
+            62
+          ]
+        },
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 187,
+          "column": [
+            73,
+            83
+          ]
+        },
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 248,
+          "column": [
+            39,
+            49
+          ]
+        }
+      ]
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\build\\build_veos_windows.m",
+      "issues": [
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 43,
+          "column": [
+            86,
+            96
+          ]
+        },
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 77,
+          "column": [
+            55,
+            65
+          ]
+        },
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 202,
+          "column": [
+            39,
+            49
+          ]
+        }
+      ]
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\build\\bundle_controller.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\build\\bundle_n_build_s_fun.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\build\\rtwmakecfg_scalexio.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\build\\rtwmakecfg_veos.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\build\\select_controller_target.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\build\\validate_scalexio_sic.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\integration\\asm\\a11_actuation_config.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\integration\\asm\\a11_actuation_initial_conditions.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\integration\\asm\\a11_integration_config.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\integration\\asm\\horizon_prep_asm.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\integration\\asm\\initialize_a11_actuation.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\integration\\asm\\prepare_asm_reference.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\integration\\asm\\setup_a11.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\integration\\asm\\test_a11_actuation.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\integration\\asm\\test_asm_measurement_adapter.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\integration\\asm\\adapters\\allocate_4wd_torque.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\integration\\asm\\adapters\\allocate_vehicle_commands.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\integration\\asm\\adapters\\asm_actuator_adapter.m",
+      "issues": {
+        "id": "NASGU",
+        "message": "Value assigned to variable might be unused.",
+        "fix": 0,
+        "line": 31,
+        "column": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\integration\\asm\\adapters\\asm_adapter.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\integration\\asm\\adapters\\asm_command_hold.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\integration\\asm\\adapters\\asm_coordinated_actuator_adapter.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\integration\\asm\\adapters\\asm_measurement_adapter.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\integration\\asm\\adapters\\command_hold_and_validity.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\integration\\asm\\adapters\\estimate_achieved_commands.m",
+      "issues": [
+        {
+          "id": "STOUT",
+          "message": "Function return value might be unset.",
+          "fix": 0,
+          "line": 1,
+          "column": [
+            11,
+            18
+          ]
+        },
+        {
+          "id": "STOUT",
+          "message": "Function return value might be unset.",
+          "fix": 0,
+          "line": 1,
+          "column": [
+            21,
+            31
+          ]
+        },
+        {
+          "id": "INUSD",
+          "message": "Input argument might be unused. Consider replacing the argument with ~ instead.",
+          "fix": 1,
+          "line": 1,
+          "column": [
+            63,
+            71
+          ]
+        },
+        {
+          "id": "INUSD",
+          "message": "Input argument might be unused. Consider replacing the argument with ~ instead.",
+          "fix": 1,
+          "line": 1,
+          "column": [
+            74,
+            84
+          ]
+        },
+        {
+          "id": "INUSD",
+          "message": "Input argument might be unused. Consider replacing the argument with ~ instead.",
+          "fix": 1,
+          "line": 1,
+          "column": [
+            87,
+            93
+          ]
+        }
+      ]
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\integration\\asm\\adapters\\project_to_reference.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\integration\\asm\\adapters\\steering_inverse_map.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\offline_analysis\\audit_scalexio_timing.m",
+      "issues": {
+        "id": "ISCL",
+        "message": "To improve performance, use 'isscalar' instead of length comparison.",
+        "fix": 1,
+        "line": 49,
+        "column": [
+          8,
+          22
+        ]
+      }
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\offline_analysis\\plot_offline_analysis.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\offline_analysis\\run_offline_analysis.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\offline_analysis\\run_scalexio_multiplier_dashboard.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\offline_analysis\\run_scalexio_offline_analysis.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\offline_analysis\\run_scalexio_reference_analysis.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\plotting\\generate_traj_animation.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\plotting\\plot_matlab_run.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\plotting\\plot_veos_results.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\recordings\\convert_scalexio_recording.m",
+      "issues": {
+        "id": "ISCL",
+        "message": "To improve performance, use 'isscalar' instead of length comparison.",
+        "fix": 1,
+        "line": 175,
+        "column": [
+          8,
+          21
+        ]
+      }
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\recordings\\convert_veos_recording.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\recordings\\export_scalexio_readable.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\recordings\\run_convert_scalexio_readable.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\recordings\\run_convert_veo_readable.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\scenarios\\CUSTOM_scenario_generation.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\scenarios\\export_a6_lanes.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\scenarios\\gen_instance_each_family.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\scenarios\\generate_a6_scenarios.m",
+      "issues": {
+        "id": "MSNU",
+        "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+        "fix": 1,
+        "line": 101,
+        "column": [
+          46,
+          56
+        ]
+      }
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\scenarios\\load_scenario_2_model.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\scenarios\\preview_a6_lanes.m",
+      "issues": {
+        "id": "MSNU",
+        "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+        "fix": 1,
+        "line": 27,
+        "column": [
+          53,
+          63
+        ]
+      }
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\setup\\check_environment.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\setup\\create_ecu_project.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\setup\\initialize_controller.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\setup\\preview_a6_scenarios.m",
+      "issues": {
+        "id": "MSNU",
+        "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+        "fix": 1,
+        "line": 18,
+        "column": [
+          53,
+          63
+        ]
+      }
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\setup\\setup_controller_environment.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\simulation\\plan_simulink_run.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\validation\\check_foundation.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\validation\\validate_controller.m",
+      "issues": [
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 17,
+          "column": [
+            53,
+            63
+          ]
+        },
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 31,
+          "column": [
+            46,
+            56
+          ]
+        }
+      ]
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\validation\\validate_project_organization.m",
+      "issues": [
+        {
+          "id": "STCMP",
+          "message": "Use STRCMP instead of == or ~= to compare character vectors, or convert character vectors to string scalars for direct comparison.",
+          "fix": 0,
+          "line": 55,
+          "column": [
+            17,
+            18
+          ]
+        },
+        {
+          "id": "STCMP",
+          "message": "Use STRCMP instead of == or ~= to compare character vectors, or convert character vectors to string scalars for direct comparison.",
+          "fix": 0,
+          "line": 55,
+          "column": [
+            40,
+            41
+          ]
+        }
+      ]
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\workflows\\inventoryResults.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\workflows\\runS3a.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\workflows\\runS3b.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\workflows\\runS4.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\workflows\\runS5.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\workflows\\runS6.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\workflows\\runS7.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\workflows\\runS8a.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\workflows\\runS8b.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\workflows\\offline_analysis\\reference_study\\plot_veos_reference_residuals.m",
+      "issues": {
+        "id": "LAXES",
+        "message": "Calling AXES(h) in a loop can be slow. Consider moving the call to AXES outside the loop.",
+        "fix": 0,
+        "line": 42,
+        "column": [
+          14,
+          17
+        ]
+      }
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\workflows\\offline_analysis\\reference_study\\plot_veos_replay_samples.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\workflows\\offline_analysis\\reference_study\\run_veos_sample_labels.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\workflows\\offline_analysis\\reference_study\\step01_prepare_veos_samples.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\workflows\\offline_analysis\\reference_study\\step02_replay_veos_samples.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\workflows\\offline_analysis\\reference_study\\step03_reference_veos_samples.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\workflows\\offline_analysis\\reference_study\\step05_compare_veos_reference_project.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\workflows\\offline_analysis\\reference_study\\step06_test_veos_robust_qp.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\tests\\test_controller.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\tests\\test_lane_files.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\tests\\test_lane_geometry.m",
+      "issues": {
+        "id": "NASGU",
+        "message": "Value assigned to variable might be unused.",
+        "fix": 0,
+        "line": 12,
+        "column": [
+          1,
+          21
+        ]
+      }
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\tests\\test_lane_resolution.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\tests\\test_plant.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\tests\\test_prepare_asm_horizon.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\tests\\test_scenarios.m",
+      "issues": {
+        "id": "MSNU",
+        "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+        "fix": 1,
+        "line": 11,
+        "column": [
+          58,
+          68
+        ]
+      }
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\tests\\test_simulation_pipeline.m",
+      "issues": [
+        {
+          "id": "ISCL",
+          "message": "To improve performance, use 'isscalar' instead of length comparison.",
+          "fix": 1,
+          "line": 20,
+          "column": [
+            8,
+            23
+          ]
+        },
+        {
+          "id": "ISCL",
+          "message": "To improve performance, use 'isscalar' instead of length comparison.",
+          "fix": 1,
+          "line": 35,
+          "column": [
+            8,
+            23
+          ]
+        }
+      ]
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\tests\\verify_veos_registration.m",
+      "issues": {
+        "id": "MSNU",
+        "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+        "fix": 1,
+        "line": 13,
+        "column": [
+          65,
+          75
+        ]
+      }
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\tests\\offline_analysis\\MockOfflineSolver.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\tests\\offline_analysis\\testOutputContract.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\tests\\offline_analysis\\test_initialization_channel_names.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\tests\\offline_analysis\\test_initialization_decoder.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\tests\\offline_analysis\\test_initialization_telemetry.m",
+      "issues": {
+        "id": "MSNU",
+        "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+        "fix": 1,
+        "line": 13,
+        "column": [
+          62,
+          72
+        ]
+      }
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\tests\\offline_analysis\\test_multiplier_dashboard.m",
+      "issues": [
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 7,
+          "column": [
+            36,
+            46
+          ]
+        },
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 28,
+          "column": [
+            47,
+            57
+          ]
+        }
+      ]
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\tests\\offline_analysis\\test_offline_analysis.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\tests\\offline_analysis\\test_offline_native_solver.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\tests\\offline_analysis\\test_refactor.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\tests\\offline_analysis\\test_s3_workflow.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\tests\\offline_analysis\\test_saved_reproduction.m",
+      "issues": []
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\tests\\offline_analysis\\test_veos_batch.m",
+      "issues": []
+    }
+  ],
+  "recordingReproduction": false,
+  "matFilesProduced": false,
+  "legacy_findings": [
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+analysis\\get_signal.m",
+      "issues": [
+        {
+          "id": "ISCL",
+          "message": "To improve performance, use 'isscalar' instead of length comparison.",
+          "fix": 1,
+          "line": 7,
+          "column": [
+            8,
+            24
+          ]
+        }
+      ],
+      "disposition": "Legacy finding retained for focused review; no blanket changes to working code."
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+analysis\\load_run.m",
+      "issues": [
+        {
+          "id": "ISCL",
+          "message": "To improve performance, use 'isscalar' instead of length comparison.",
+          "fix": 1,
+          "line": 9,
+          "column": [
+            8,
+            24
+          ]
+        }
+      ],
+      "disposition": "Legacy finding retained for focused review; no blanket changes to working code."
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+analysis\\plot_signals.m",
+      "issues": [
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 35,
+          "column": [
+            47,
+            57
+          ]
+        }
+      ],
+      "disposition": "Legacy finding retained for focused review; no blanket changes to working code."
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+animation\\animate_trajectory.m",
+      "issues": [
+        {
+          "id": "FXUP",
+          "message": "Outer loop variable 'j' is set inside a nested function.",
+          "fix": 0,
+          "line": 87,
+          "column": [
+            5,
+            5
+          ]
+        },
+        {
+          "id": "FXUP",
+          "message": "Outer loop variable 'j' is set inside a nested function.",
+          "fix": 0,
+          "line": 115,
+          "column": [
+            5,
+            5
+          ]
+        },
+        {
+          "id": "FXUP",
+          "message": "Outer loop variable 'j' is set inside a nested function.",
+          "fix": 0,
+          "line": 172,
+          "column": [
+            17,
+            17
+          ]
+        }
+      ],
+      "disposition": "Legacy finding retained for focused review; no blanket changes to working code."
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+control\\check_acados_toolchain.m",
+      "issues": [
+        {
+          "id": "INUSD",
+          "message": "Input argument might be unused. Consider replacing the argument with ~ instead.",
+          "fix": 1,
+          "line": 1,
+          "column": [
+            54,
+            61
+          ]
+        },
+        {
+          "id": "ISCL",
+          "message": "To improve performance, use 'isscalar' instead of length comparison.",
+          "fix": 1,
+          "line": 35,
+          "column": [
+            8,
+            27
+          ]
+        }
+      ],
+      "disposition": "Legacy finding retained for focused review; no blanket changes to working code."
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+control\\select_mingw_compiler.m",
+      "issues": [
+        {
+          "id": "ISCL",
+          "message": "To improve performance, use 'isscalar' instead of length comparison.",
+          "fix": 1,
+          "line": 105,
+          "column": [
+            11,
+            30
+          ]
+        },
+        {
+          "id": "ISCL",
+          "message": "To improve performance, use 'isscalar' instead of length comparison.",
+          "fix": 1,
+          "line": 119,
+          "column": [
+            8,
+            27
+          ]
+        }
+      ],
+      "disposition": "Legacy finding retained for focused review; no blanket changes to working code."
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+io\\fileSha256.m",
+      "issues": [
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 5,
+          "column": [
+            40,
+            50
+          ]
+        }
+      ],
+      "disposition": "Legacy finding retained for focused review; no blanket changes to working code."
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+logging\\run_fingerprint.m",
+      "issues": [
+        {
+          "id": "FEATGPID",
+          "message": "'feature('getpid')' is unsupported and not recommended. With appropriate code changes, use the function 'matlabProcessID' instead.",
+          "fix": 0,
+          "line": 46,
+          "column": [
+            12,
+            19
+          ]
+        }
+      ],
+      "disposition": "Legacy finding retained for focused review; no blanket changes to working code."
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+logging\\save_run.m",
+      "issues": [
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 140,
+          "column": [
+            46,
+            56
+          ]
+        }
+      ],
+      "disposition": "Legacy finding retained for focused review; no blanket changes to working code."
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+offline_analysis\\create_solver.m",
+      "issues": [
+        {
+          "id": "FILEATTRIB",
+          "message": "'fileattrib' is not recommended. With appropriate code changes, use 'filePermissions' instead.",
+          "fix": 0,
+          "line": 32,
+          "column": [
+            26,
+            35
+          ]
+        },
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 70,
+          "column": [
+            52,
+            62
+          ]
+        }
+      ],
+      "disposition": "Legacy finding retained for focused review; no blanket changes to working code."
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+scalexio_analysis\\analyze_scalexio_realtime.m",
+      "issues": [
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 185,
+          "column": [
+            46,
+            56
+          ]
+        },
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 186,
+          "column": [
+            46,
+            56
+          ]
+        }
+      ],
+      "disposition": "Legacy finding retained for focused review; no blanket changes to working code."
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+scalexio_analysis\\decode_recorded_arrays.m",
+      "issues": [
+        {
+          "id": "FNDSB",
+          "message": "For array or cell array, performance can be improved using logical indexing instead of 'find'.",
+          "fix": 1,
+          "line": 55,
+          "column": [
+            41,
+            46
+          ]
+        }
+      ],
+      "disposition": "Legacy finding retained for focused review; no blanket changes to working code."
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+scalexio_analysis\\describe_channel.m",
+      "issues": [
+        {
+          "id": "ISCL",
+          "message": "To improve performance, use 'isscalar' instead of length comparison.",
+          "fix": 1,
+          "line": 31,
+          "column": [
+            82,
+            94
+          ]
+        },
+        {
+          "id": "ALIGN",
+          "message": "This keyword might not be aligned with its matching END on line 57.",
+          "fix": 0,
+          "line": 55,
+          "column": [
+            5,
+            6
+          ]
+        },
+        {
+          "id": "ISCL",
+          "message": "To improve performance, use 'isscalar' instead of length comparison.",
+          "fix": 1,
+          "line": 63,
+          "column": [
+            118,
+            130
+          ]
+        },
+        {
+          "id": "ISCL",
+          "message": "To improve performance, use 'isscalar' instead of length comparison.",
+          "fix": 1,
+          "line": 66,
+          "column": [
+            36,
+            48
+          ]
+        },
+        {
+          "id": "ISCL",
+          "message": "To improve performance, use 'isscalar' instead of length comparison.",
+          "fix": 1,
+          "line": 74,
+          "column": [
+            44,
+            56
+          ]
+        },
+        {
+          "id": "ISCL",
+          "message": "To improve performance, use 'isscalar' instead of length comparison.",
+          "fix": 1,
+          "line": 76,
+          "column": [
+            34,
+            46
+          ]
+        },
+        {
+          "id": "ISCL",
+          "message": "To improve performance, use 'isscalar' instead of length comparison.",
+          "fix": 1,
+          "line": 78,
+          "column": [
+            37,
+            49
+          ]
+        },
+        {
+          "id": "ISCL",
+          "message": "To improve performance, use 'isscalar' instead of length comparison.",
+          "fix": 1,
+          "line": 87,
+          "column": [
+            55,
+            67
+          ]
+        },
+        {
+          "id": "ISCL",
+          "message": "To improve performance, use 'isscalar' instead of length comparison.",
+          "fix": 1,
+          "line": 102,
+          "column": [
+            76,
+            88
+          ]
+        },
+        {
+          "id": "ISCL",
+          "message": "To improve performance, use 'isscalar' instead of length comparison.",
+          "fix": 1,
+          "line": 122,
+          "column": [
+            34,
+            46
+          ]
+        },
+        {
+          "id": "ALIGN",
+          "message": "This keyword might not be aligned with its matching END on line 131.",
+          "fix": 0,
+          "line": 128,
+          "column": [
+            5,
+            6
+          ]
+        },
+        {
+          "id": "ALIGN",
+          "message": "This keyword might not be aligned with its matching END on line 140.",
+          "fix": 0,
+          "line": 134,
+          "column": [
+            5,
+            6
+          ]
+        }
+      ],
+      "disposition": "Legacy finding retained for focused review; no blanket changes to working code."
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+scalexio_analysis\\+prediction_horizon\\animate_prediction_horizon.m",
+      "issues": [
+        {
+          "id": "ISCL",
+          "message": "To improve performance, use 'isscalar' instead of length comparison.",
+          "fix": 1,
+          "line": 67,
+          "column": [
+            4,
+            17
+          ]
+        },
+        {
+          "id": "FXUP",
+          "message": "Outer loop variable 'body' is set inside a nested function.",
+          "fix": 0,
+          "line": 86,
+          "column": [
+            5,
+            8
+          ]
+        },
+        {
+          "id": "FXUP",
+          "message": "Outer loop variable 'body' is set inside a nested function.",
+          "fix": 0,
+          "line": 281,
+          "column": [
+            13,
+            16
+          ]
+        },
+        {
+          "id": "FXUP",
+          "message": "Outer loop variable 'body' is set inside a nested function.",
+          "fix": 0,
+          "line": 290,
+          "column": [
+            13,
+            16
+          ]
+        },
+        {
+          "id": "FXUP",
+          "message": "Outer loop variable 's' is set inside a nested function.",
+          "fix": 0,
+          "line": 333,
+          "column": [
+            17,
+            17
+          ]
+        },
+        {
+          "id": "FXUP",
+          "message": "Outer loop variable 's' is set inside a nested function.",
+          "fix": 0,
+          "line": 364,
+          "column": [
+            21,
+            21
+          ]
+        },
+        {
+          "id": "FXUP",
+          "message": "Outer loop variable 'c' is set inside a nested function.",
+          "fix": 0,
+          "line": 403,
+          "column": [
+            13,
+            13
+          ]
+        },
+        {
+          "id": "FXUP",
+          "message": "Outer loop variable 'c' is set inside a nested function.",
+          "fix": 0,
+          "line": 434,
+          "column": [
+            17,
+            17
+          ]
+        },
+        {
+          "id": "ALIGN",
+          "message": "This keyword might not be aligned with its matching END on line 441.",
+          "fix": 0,
+          "line": 438,
+          "column": [
+            17,
+            18
+          ]
+        },
+        {
+          "id": "NASGU",
+          "message": "Value assigned to variable might be unused.",
+          "fix": 0,
+          "line": 492,
+          "column": [
+            28,
+            33
+          ]
+        }
+      ],
+      "disposition": "Legacy finding retained for focused review; no blanket changes to working code."
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+scenario\\gen_instance.m",
+      "issues": [
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 26,
+          "column": [
+            58,
+            68
+          ]
+        }
+      ],
+      "disposition": "Legacy finding retained for focused review; no blanket changes to working code."
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+scenario\\save_lane_data.m",
+      "issues": [
+        {
+          "id": "DEFNU",
+          "message": "Function might be unused.",
+          "fix": 0,
+          "line": 173,
+          "column": [
+            10,
+            26
+          ]
+        },
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 179,
+          "column": [
+            46,
+            56
+          ]
+        }
+      ],
+      "disposition": "Legacy finding retained for focused review; no blanket changes to working code."
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+simulation\\validate_run.m",
+      "issues": [
+        {
+          "id": "AGROW",
+          "message": "Variable appears to change size on every loop iteration. Consider preallocating for speed.",
+          "fix": 0,
+          "line": 89,
+          "column": [
+            13,
+            18
+          ]
+        }
+      ],
+      "disposition": "Legacy finding retained for focused review; no blanket changes to working code."
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+simulation\\write_json.m",
+      "issues": [
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 6,
+          "column": [
+            40,
+            50
+          ]
+        }
+      ],
+      "disposition": "Legacy finding retained for focused review; no blanket changes to working code."
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+veos_analysis\\prediction_horizon\\animate_prediction_horizon.m",
+      "issues": [
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 81,
+          "column": [
+            49,
+            59
+          ]
+        },
+        {
+          "id": "FNDSB",
+          "message": "For array or cell array, performance can be improved using logical indexing instead of 'find'.",
+          "fix": 1,
+          "line": 174,
+          "column": [
+            21,
+            24
+          ]
+        }
+      ],
+      "disposition": "Legacy finding retained for focused review; no blanket changes to working code."
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\src\\+ecu\\+veos_analysis\\private\\render_panels.m",
+      "issues": [
+        {
+          "id": "AGROW",
+          "message": "Variable appears to change size on every loop iteration. Consider preallocating for speed.",
+          "fix": 0,
+          "line": 51,
+          "column": [
+            9,
+            16
+          ]
+        }
+      ],
+      "disposition": "Legacy finding retained for focused review; no blanket changes to working code."
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\build\\build_controller.m",
+      "issues": [
+        {
+          "id": "INUSD",
+          "message": "Input argument might be unused. Consider replacing the argument with ~ instead.",
+          "fix": 1,
+          "line": 1,
+          "column": [
+            53,
+            70
+          ]
+        },
+        {
+          "id": "NASGU",
+          "message": "Value assigned to variable might be unused.",
+          "fix": 0,
+          "line": 19,
+          "column": [
+            16,
+            33
+          ]
+        },
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 65,
+          "column": [
+            58,
+            68
+          ]
+        },
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 149,
+          "column": [
+            46,
+            56
+          ]
+        }
+      ],
+      "disposition": "Legacy finding retained for focused review; no blanket changes to working code."
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\build\\build_controller_sfunction.m",
+      "issues": [
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 26,
+          "column": [
+            58,
+            68
+          ]
+        }
+      ],
+      "disposition": "Legacy finding retained for focused review; no blanket changes to working code."
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\build\\build_controller_veos.m",
+      "issues": [
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 22,
+          "column": [
+            64,
+            74
+          ]
+        }
+      ],
+      "disposition": "Legacy finding retained for focused review; no blanket changes to working code."
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\build\\build_scalexio.m",
+      "issues": [
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 84,
+          "column": [
+            87,
+            97
+          ]
+        },
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 160,
+          "column": [
+            52,
+            62
+          ]
+        },
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 187,
+          "column": [
+            73,
+            83
+          ]
+        },
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 248,
+          "column": [
+            39,
+            49
+          ]
+        }
+      ],
+      "disposition": "Legacy finding retained for focused review; no blanket changes to working code."
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\build\\build_veos_windows.m",
+      "issues": [
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 43,
+          "column": [
+            86,
+            96
+          ]
+        },
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 77,
+          "column": [
+            55,
+            65
+          ]
+        },
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 202,
+          "column": [
+            39,
+            49
+          ]
+        }
+      ],
+      "disposition": "Legacy finding retained for focused review; no blanket changes to working code."
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\integration\\asm\\adapters\\asm_actuator_adapter.m",
+      "issues": [
+        {
+          "id": "NASGU",
+          "message": "Value assigned to variable might be unused.",
+          "fix": 0,
+          "line": 31,
+          "column": [
+            1,
+            2
+          ]
+        }
+      ],
+      "disposition": "Legacy finding retained for focused review; no blanket changes to working code."
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\integration\\asm\\adapters\\estimate_achieved_commands.m",
+      "issues": [
+        {
+          "id": "STOUT",
+          "message": "Function return value might be unset.",
+          "fix": 0,
+          "line": 1,
+          "column": [
+            11,
+            18
+          ]
+        },
+        {
+          "id": "STOUT",
+          "message": "Function return value might be unset.",
+          "fix": 0,
+          "line": 1,
+          "column": [
+            21,
+            31
+          ]
+        },
+        {
+          "id": "INUSD",
+          "message": "Input argument might be unused. Consider replacing the argument with ~ instead.",
+          "fix": 1,
+          "line": 1,
+          "column": [
+            63,
+            71
+          ]
+        },
+        {
+          "id": "INUSD",
+          "message": "Input argument might be unused. Consider replacing the argument with ~ instead.",
+          "fix": 1,
+          "line": 1,
+          "column": [
+            74,
+            84
+          ]
+        },
+        {
+          "id": "INUSD",
+          "message": "Input argument might be unused. Consider replacing the argument with ~ instead.",
+          "fix": 1,
+          "line": 1,
+          "column": [
+            87,
+            93
+          ]
+        }
+      ],
+      "disposition": "Legacy finding retained for focused review; no blanket changes to working code."
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\offline_analysis\\audit_scalexio_timing.m",
+      "issues": [
+        {
+          "id": "ISCL",
+          "message": "To improve performance, use 'isscalar' instead of length comparison.",
+          "fix": 1,
+          "line": 49,
+          "column": [
+            8,
+            22
+          ]
+        }
+      ],
+      "disposition": "Legacy finding retained for focused review; no blanket changes to working code."
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\recordings\\convert_scalexio_recording.m",
+      "issues": [
+        {
+          "id": "ISCL",
+          "message": "To improve performance, use 'isscalar' instead of length comparison.",
+          "fix": 1,
+          "line": 175,
+          "column": [
+            8,
+            21
+          ]
+        }
+      ],
+      "disposition": "Legacy finding retained for focused review; no blanket changes to working code."
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\scenarios\\generate_a6_scenarios.m",
+      "issues": [
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 101,
+          "column": [
+            46,
+            56
+          ]
+        }
+      ],
+      "disposition": "Legacy finding retained for focused review; no blanket changes to working code."
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\scenarios\\preview_a6_lanes.m",
+      "issues": [
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 27,
+          "column": [
+            53,
+            63
+          ]
+        }
+      ],
+      "disposition": "Legacy finding retained for focused review; no blanket changes to working code."
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\setup\\preview_a6_scenarios.m",
+      "issues": [
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 18,
+          "column": [
+            53,
+            63
+          ]
+        }
+      ],
+      "disposition": "Legacy finding retained for focused review; no blanket changes to working code."
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\validation\\validate_controller.m",
+      "issues": [
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 17,
+          "column": [
+            53,
+            63
+          ]
+        },
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 31,
+          "column": [
+            46,
+            56
+          ]
+        }
+      ],
+      "disposition": "Legacy finding retained for focused review; no blanket changes to working code."
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\scripts\\validation\\validate_project_organization.m",
+      "issues": [
+        {
+          "id": "STCMP",
+          "message": "Use STRCMP instead of == or ~= to compare character vectors, or convert character vectors to string scalars for direct comparison.",
+          "fix": 0,
+          "line": 55,
+          "column": [
+            17,
+            18
+          ]
+        },
+        {
+          "id": "STCMP",
+          "message": "Use STRCMP instead of == or ~= to compare character vectors, or convert character vectors to string scalars for direct comparison.",
+          "fix": 0,
+          "line": 55,
+          "column": [
+            40,
+            41
+          ]
+        }
+      ],
+      "disposition": "Legacy finding retained for focused review; no blanket changes to working code."
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\workflows\\offline_analysis\\reference_study\\plot_veos_reference_residuals.m",
+      "issues": [
+        {
+          "id": "LAXES",
+          "message": "Calling AXES(h) in a loop can be slow. Consider moving the call to AXES outside the loop.",
+          "fix": 0,
+          "line": 42,
+          "column": [
+            14,
+            17
+          ]
+        }
+      ],
+      "disposition": "Legacy finding retained for focused review; no blanket changes to working code."
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\tests\\test_lane_geometry.m",
+      "issues": [
+        {
+          "id": "NASGU",
+          "message": "Value assigned to variable might be unused.",
+          "fix": 0,
+          "line": 12,
+          "column": [
+            1,
+            21
+          ]
+        }
+      ],
+      "disposition": "Legacy finding retained for focused review; no blanket changes to working code."
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\tests\\test_scenarios.m",
+      "issues": [
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 11,
+          "column": [
+            58,
+            68
+          ]
+        }
+      ],
+      "disposition": "Legacy finding retained for focused review; no blanket changes to working code."
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\tests\\test_simulation_pipeline.m",
+      "issues": [
+        {
+          "id": "ISCL",
+          "message": "To improve performance, use 'isscalar' instead of length comparison.",
+          "fix": 1,
+          "line": 20,
+          "column": [
+            8,
+            23
+          ]
+        },
+        {
+          "id": "ISCL",
+          "message": "To improve performance, use 'isscalar' instead of length comparison.",
+          "fix": 1,
+          "line": 35,
+          "column": [
+            8,
+            23
+          ]
+        }
+      ],
+      "disposition": "Legacy finding retained for focused review; no blanket changes to working code."
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\tests\\verify_veos_registration.m",
+      "issues": [
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 13,
+          "column": [
+            65,
+            75
+          ]
+        }
+      ],
+      "disposition": "Legacy finding retained for focused review; no blanket changes to working code."
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\tests\\offline_analysis\\test_initialization_telemetry.m",
+      "issues": [
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 13,
+          "column": [
+            62,
+            72
+          ]
+        }
+      ],
+      "disposition": "Legacy finding retained for focused review; no blanket changes to working code."
+    },
+    {
+      "file": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\tests\\offline_analysis\\test_multiplier_dashboard.m",
+      "issues": [
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 7,
+          "column": [
+            36,
+            46
+          ]
+        },
+        {
+          "id": "MSNU",
+          "message": "A Code Analyzer message was once suppressed here, but the message is no longer generated.",
+          "fix": 1,
+          "line": 28,
+          "column": [
+            47,
+            57
+          ]
+        }
+      ],
+      "disposition": "Legacy finding retained for focused review; no blanket changes to working code."
+    }
+  ],
+  "scope": "No recording reproduction, MAT generation or numerical changes. Edited I/O boundaries and missing help only.",
+  "protection": {
+    "byte_identical": [
+      "src/+ecu/+offline_analysis/animate_multipliers.m",
+      "src/+ecu/+offline_analysis/capture_iterate.m",
+      "src/+ecu/+offline_analysis/compare_iterates.m",
+      "src/+ecu/+offline_analysis/compare_recorded.m",
+      "src/+ecu/+offline_analysis/create_solver.m",
+      "src/+ecu/+offline_analysis/empty_record.m",
+      "src/+ecu/+offline_analysis/import_data.m",
+      "src/+ecu/+offline_analysis/import_matlab_run.m",
+      "src/+ecu/+offline_analysis/import_scalexio.m",
+      "src/+ecu/+offline_analysis/load_compiled_solver.m",
+      "src/+ecu/+offline_analysis/make_labels.m",
+      "src/+ecu/+offline_analysis/online_run.m",
+      "src/+ecu/+offline_analysis/plot.m",
+      "src/+ecu/+offline_analysis/plot_multipliers.m",
+      "src/+ecu/+offline_analysis/plot_overview.m",
+      "src/+ecu/+offline_analysis/plot_prediction.m",
+      "src/+ecu/+offline_analysis/plot_residuals.m",
+      "src/+ecu/+offline_analysis/plot_slacks.m",
+      "src/+ecu/+offline_analysis/read_recorded_grid.m",
+      "src/+ecu/+offline_analysis/read_veos_replay_records.m",
+      "src/+ecu/+offline_analysis/reference_for.m",
+      "src/+ecu/+offline_analysis/reference_metadata.m",
+      "src/+ecu/+offline_analysis/reference_solve.m",
+      "src/+ecu/+offline_analysis/refine.m",
+      "src/+ecu/+offline_analysis/replay_setup.m",
+      "src/+ecu/+offline_analysis/require_recorded_initialization.m",
+      "src/+ecu/+offline_analysis/restore_iterate.m",
+      "src/+ecu/+offline_analysis/run.m",
+      "src/+ecu/+offline_analysis/setup_environment.m",
+      "src/+ecu/+offline_analysis/solver_options.m",
+      "src/+ecu/+offline_analysis/solve_record.m",
+      "src/+ecu/+offline_analysis/summarize_trials.m",
+      "src/+ecu/+offline_analysis/validate_record.m",
+      "src/+ecu/+offline_analysis/+multiplier_dashboard/component_map.m",
+      "src/+ecu/+offline_analysis/+multiplier_dashboard/Dashboard.m",
+      "src/+ecu/+offline_analysis/+multiplier_dashboard/history_panels.m",
+      "src/+ecu/+offline_analysis/+multiplier_dashboard/load_data.m",
+      "src/+ecu/+offline_analysis/+multiplier_dashboard/update_frame.m",
+      "models/harnesses/kinodynamic_plant.slx",
+      "models/harnesses/nmpc_controller.slx",
+      "models/harnesses/vehicle_cl.slx"
+    ],
+    "io_only": [
+      {
+        "file": "src/+ecu/+offline_analysis/save_results.m",
+        "reason": "Output interface and replacement behavior only"
+      },
+      {
+        "file": "src/+ecu/+offline_analysis/labelVeosRecording.m",
+        "reason": "Removed output-exists guard only; calculation statements identical"
+      },
+      {
+        "file": "src/+ecu/+offline_analysis/replay_veos_samples.m",
+        "reason": "Removed output-exists guard only; calculation statements identical"
+      }
+    ],
+    "unexpected": []
+  },
+  "project_repair": {
+    "registration": {
+      "removed": [],
+      "added": [],
+      "missing": []
+    },
+    "removedMissingPaths": [],
+    "restoredValidPaths": [
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\ASM_Traffic_dsrt",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\ASM_Traffic_dsrt\\tlc",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\ASM_Traffic_dsrt\\tmwinternal",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_BUILD_CLEAN",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\BinaryArtifacts",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\BinaryArtifacts\\ASM_Traffic",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\BinaryArtifacts\\ASM_Traffic\\HostPC64_GCC",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\BinaryArtifacts\\ASM_Traffic\\HostPC64_GCC\\VeosBuild",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\BinaryArtifacts\\TEMP",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\BinaryArtifacts\\TEMP\\HostPC64_GCC",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExportedVariables",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\ASM_Traffic_dsrt",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\PI",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\PI\\asm",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\PI\\include",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\VEOS_WIN64_GCC",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\VEOS_WIN64_GCC\\bin",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\VEOS_WIN64_MSVC_DEBUG",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\VEOS_WIN64_MSVC_DEBUG\\bin",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\VEOS_WIN64_MSVC_RELEASE",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\VEOS_WIN64_MSVC_RELEASE\\bin",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\acados",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\acados\\dense_qp",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\acados\\ocp_nlp",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\acados\\ocp_qp",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\acados\\sim",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\acados\\utils",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\acados_c",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\blasfeo",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\blasfeo\\include",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\buildVEOS",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\buildVEOS\\c_generated_code",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\buildVEOS\\c_generated_code\\ecu_vehicle_nmpc_constraints",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\buildVEOS\\c_generated_code\\ecu_vehicle_nmpc_cost",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\buildVEOS\\c_generated_code\\ecu_vehicle_nmpc_model",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\buildVEOS\\install",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\buildVEOS\\install\\include",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\buildVEOS\\install\\include\\blasfeo",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\buildVEOS\\install\\include\\blasfeo\\include",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\buildVEOS\\install\\include\\hpipm",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\buildVEOS\\install\\include\\hpipm\\include",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\buildVEOS\\install\\lib",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\buildVEOS\\registration_headers",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\ecu_vehicle_nmpc_constraints",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\ecu_vehicle_nmpc_cost",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\ecu_vehicle_nmpc_model",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\hpipm",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\hpipm\\include",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\ml",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\ml\\extern",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\ml\\extern\\include",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\ml\\rtw",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\ml\\rtw\\c",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\ml\\rtw\\c\\src",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\ml\\rtw\\c\\src\\common",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\ml\\rtw\\c\\src\\ext_mode",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\ml\\rtw\\c\\src\\ext_mode\\common",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\ml\\simulink",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\ml\\simulink\\include",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\ExtractedData\\otherFiles",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\GeneratedCode",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\GeneratedCode\\GeneratedFiles",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\GeneratedCode\\GenericCode",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\GeneratedCode\\GenericCode\\SicApplicationFrame",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\GeneratedCode\\GenericCode\\SmartServices",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\GeneratedCode\\GenericCode\\VeosFrame",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\GeneratedCode\\LibraryFiles",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\GeneratedCode\\LibraryFiles\\AutosarHeaders",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\GeneratedCode\\LibraryFiles\\DsFxp",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\GeneratedCode\\LibraryFiles\\DsMsgApi",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\GeneratedCode\\LibraryFiles\\ModelInit",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\GeneratedCode\\LibraryFiles\\VendorTypes",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\VEOS_Build\\ASM_Traffic\\GeneratedModel",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\build",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\buildVEOS",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\buildVEOS\\acados",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\buildVEOS\\acados\\CMakeFiles",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\buildVEOS\\acados\\CMakeFiles\\3.31.8",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\buildVEOS\\acados\\CMakeFiles\\3.31.8\\CompilerIdASM",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\buildVEOS\\acados\\CMakeFiles\\3.31.8\\CompilerIdC",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\buildVEOS\\acados\\CMakeFiles\\3.31.8\\CompilerIdCXX",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\buildVEOS\\acados\\CMakeFiles\\3.31.8\\CompilerIdCXX\\tmp",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\buildVEOS\\acados\\CMakeFiles\\3.31.8\\CompilerIdC\\tmp",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\buildVEOS\\acados\\CMakeFiles\\lint.dir",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\buildVEOS\\acados\\CMakeFiles\\pkgRedirects",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\buildVEOS\\acados\\CMakeFiles\\uninstall.dir",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\buildVEOS\\acados\\acados",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\buildVEOS\\acados\\acados\\CMakeFiles",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\buildVEOS\\acados\\acados\\CMakeFiles\\Export",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\buildVEOS\\acados\\acados\\CMakeFiles\\Export\\272ceadb8458515b2ae4b5630a6029cc",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\buildVEOS\\acados\\acados\\CMakeFiles\\acados.dir",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\buildVEOS\\acados\\acados\\CMakeFiles\\acados.dir\\__",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\buildVEOS\\acados\\acados\\CMakeFiles\\acados.dir\\__\\interfaces",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\buildVEOS\\acados\\acados\\CMakeFiles\\acados.dir\\__\\interfaces\\acados_c",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\buildVEOS\\acados\\acados\\CMakeFiles\\acados.dir\\dense_qp",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\buildVEOS\\acados\\acados\\CMakeFiles\\acados.dir\\ocp_nlp",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\buildVEOS\\acados\\acados\\CMakeFiles\\acados.dir\\ocp_qp",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\buildVEOS\\acados\\acados\\CMakeFiles\\acados.dir\\sim",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\buildVEOS\\acados\\acados\\CMakeFiles\\acados.dir\\utils",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\buildVEOS\\acados\\acados\\cmake",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\buildVEOS\\acados\\cmake",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\buildVEOS\\acados\\compilerTest",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\buildVEOS\\acados\\compilerTest\\GENERIC",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\buildVEOS\\acados\\compilerTest\\GENERIC\\CMakeFiles",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\buildVEOS\\acados\\compilerTest\\GENERIC\\CMakeFiles\\CMakeTmp",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\buildVEOS\\acados\\external",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\buildVEOS\\acados\\external\\CMakeFiles",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\buildVEOS\\acados\\external\\blasfeo",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\buildVEOS\\acados\\external\\blasfeo\\CMakeFiles",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\buildVEOS\\acados\\external\\blasfeo\\CMakeFiles\\Export",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\buildVEOS\\acados\\external\\blasfeo\\CMakeFiles\\Export\\72054556e4da1e16364482af4943b427",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\buildVEOS\\acados\\external\\blasfeo\\CMakeFiles\\blasfeo.dir",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\buildVEOS\\acados\\external\\blasfeo\\CMakeFiles\\blasfeo.dir\\auxiliary",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\buildVEOS\\acados\\external\\blasfeo\\CMakeFiles\\blasfeo.dir\\blasfeo_hp_pm",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\buildVEOS\\acados\\external\\blasfeo\\CMakeFiles\\blasfeo.dir\\blasfeo_ref",
+      "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\buildVEOS\\acados\\external\\blasfeo\\CMakeFiles\\blasfeo.dir\\kernel"
+    ],
+    "validPathPolicy": "Existing valid platform paths retained"
+  }
+}

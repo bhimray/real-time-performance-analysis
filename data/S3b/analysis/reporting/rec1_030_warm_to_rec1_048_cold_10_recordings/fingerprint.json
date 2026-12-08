@@ -1,0 +1,72 @@
+{
+  "CheckId": "fingerprint",
+  "Status": "unverified",
+  "Reason": "Current report environment/source snapshot; original timing/build fingerprints remain unverified.",
+  "Measurements": {
+    "ReportingEnvironment": {
+      "Scope": "Report-generation environment only",
+      "Machine": "BIM",
+      "MATLAB": "26.1.0.3346908 (R2026a) Update 5",
+      "Architecture": "PCWIN64",
+      "HistoricalRunFingerprint": {
+        "State": "unverified",
+        "Reason": "Not established by the supplied saved evidence."
+      },
+      "HistoricalPowerAffinityThreads": {
+        "State": "unverified",
+        "Reason": "Not established by the supplied saved evidence."
+      },
+      "ActualAcadosCasadiCompilerBlasfeoHpipm": {
+        "State": "unverified",
+        "Reason": "Not established by the supplied saved evidence."
+      },
+      "RequiredAcadosTagFromRecordedConfig": "v0.5.4",
+      "RequiredAcadosCommitFromRecordedConfig": "d9d0ba2e8f127855119d38874af8a9570df1d8e5"
+    },
+    "CurrentSourceHashes": [
+      {
+        "CurrentRepositoryFile": "config/controller_config.m",
+        "Sha256": "502e2e72b85d40763c59d6c2f36038a9e7480e3b208a8f236c83cab74805c94f"
+      },
+      {
+        "CurrentRepositoryFile": "config/scenario_config.m",
+        "Sha256": "cfff1e39c17596a2958854d61e4b9dabfb10942a3cbe77cbf4f8a99d7f70cc43"
+      },
+      {
+        "CurrentRepositoryFile": "src/+ecu/+model/vehicle_model.m",
+        "Sha256": "273cc3637d3a92f0b6db19dc839e635b81e4a042dc8a943696c0856d2986403a"
+      },
+      {
+        "CurrentRepositoryFile": "src/+ecu/+model/vehicle_rhs.m",
+        "Sha256": "a54b7974082fc98a87d2702efd1493dc997dfefd2fa46ded7039ca82f0d472e8"
+      },
+      {
+        "CurrentRepositoryFile": "src/+ecu/+model/plant_rhs.m",
+        "Sha256": "fa26cca2bf1b0a75528fd084b8cc38af28eab649306dfbc2c57ddaeab0a7d66b"
+      },
+      {
+        "CurrentRepositoryFile": "src/+ecu/+control/ocp_nmpc_setup.m",
+        "Sha256": "c43548b1839bf6bd5455957544dcc87b6836df8a50c3347c19c3d53f7665cc4b"
+      },
+      {
+        "CurrentRepositoryFile": "src/+ecu/+scenario/prepare_asm_horizon.m",
+        "Sha256": "3a5efd7256cba1525aec108b0d542ce58122c8e832012ab12ab2a8799b8a70bb"
+      },
+      {
+        "CurrentRepositoryFile": "scripts/integration/asm/adapters/asm_measurement_adapter.m",
+        "Sha256": "cb5030b22843ec48ab7384f95c10205500be9561137a89ff23c3487a9fb659ec"
+      },
+      {
+        "CurrentRepositoryFile": "src/+ecu/+model/asm_speed_error.m",
+        "Sha256": "04187d2a6e9e04cf750b05dbcc38d9426134be4811906843904d35df5c15b4f2"
+      },
+      {
+        "CurrentRepositoryFile": "docs/references/implementation-baseline-and-deviations.md",
+        "Sha256": "0aaf31575ff367111aaf0fe9a8ed7ab8a4c85bbecf54830bbe75720bd0b7e3b0"
+      }
+    ],
+    "HashScope": "Current on-disk sources at reporting time; not proof of the original recording/solver binary or unsaved models."
+  },
+  "Provenance": {},
+  "OutputFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\reporting\\rec1_030_warm_to_rec1_048_cold_10_recordings\\fingerprint.json"
+}

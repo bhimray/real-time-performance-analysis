@@ -1,0 +1,16 @@
+{
+  "local_helper_renames": {},
+  "changed_files": [
+    "src/+ecu/+veos_analysis/prediction_horizon/panel_fx.m",
+    "src/+ecu/+veos_analysis/prediction_horizon/panel_fy.m",
+    "src/+ecu/+veos_analysis/prediction_horizon/panel_heading.m",
+    "src/+ecu/+veos_analysis/prediction_horizon/panel_lateral.m",
+    "src/+ecu/+veos_analysis/prediction_horizon/panel_mz.m",
+    "src/+ecu/+veos_analysis/prediction_horizon/panel_station.m",
+    "src/+ecu/+veos_analysis/prediction_horizon/panel_velocity.m",
+    "src/+ecu/+veos_analysis/prediction_horizon/panel_yaw_rate.m",
+    "scripts/integration/asm/adapters/command_hold_and_validity.m",
+    "src/+ecu/+offline_analysis/save_results.m"
+  ],
+  "protected": "S3b numerical modules and model binaries excluded from renaming; only IO guards/signatures changed at storage boundaries."
+}

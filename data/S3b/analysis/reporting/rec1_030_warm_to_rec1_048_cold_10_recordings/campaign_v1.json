@@ -1,0 +1,4414 @@
+{
+  "Version": "1-observational",
+  "ReportDate": "2026-12-08",
+  "ReportingMode": "observational_one_family",
+  "FreezeState": "not_frozen",
+  "FullAssignmentPilot": false,
+  "SourceHashes": [
+    {
+      "CurrentRepositoryFile": "config/controller_config.m",
+      "Sha256": "502e2e72b85d40763c59d6c2f36038a9e7480e3b208a8f236c83cab74805c94f"
+    },
+    {
+      "CurrentRepositoryFile": "config/scenario_config.m",
+      "Sha256": "cfff1e39c17596a2958854d61e4b9dabfb10942a3cbe77cbf4f8a99d7f70cc43"
+    },
+    {
+      "CurrentRepositoryFile": "src/+ecu/+model/vehicle_model.m",
+      "Sha256": "273cc3637d3a92f0b6db19dc839e635b81e4a042dc8a943696c0856d2986403a"
+    },
+    {
+      "CurrentRepositoryFile": "src/+ecu/+model/vehicle_rhs.m",
+      "Sha256": "a54b7974082fc98a87d2702efd1493dc997dfefd2fa46ded7039ca82f0d472e8"
+    },
+    {
+      "CurrentRepositoryFile": "src/+ecu/+model/plant_rhs.m",
+      "Sha256": "fa26cca2bf1b0a75528fd084b8cc38af28eab649306dfbc2c57ddaeab0a7d66b"
+    },
+    {
+      "CurrentRepositoryFile": "src/+ecu/+control/ocp_nmpc_setup.m",
+      "Sha256": "c43548b1839bf6bd5455957544dcc87b6836df8a50c3347c19c3d53f7665cc4b"
+    },
+    {
+      "CurrentRepositoryFile": "src/+ecu/+scenario/prepare_asm_horizon.m",
+      "Sha256": "3a5efd7256cba1525aec108b0d542ce58122c8e832012ab12ab2a8799b8a70bb"
+    },
+    {
+      "CurrentRepositoryFile": "scripts/integration/asm/adapters/asm_measurement_adapter.m",
+      "Sha256": "cb5030b22843ec48ab7384f95c10205500be9561137a89ff23c3487a9fb659ec"
+    },
+    {
+      "CurrentRepositoryFile": "src/+ecu/+model/asm_speed_error.m",
+      "Sha256": "04187d2a6e9e04cf750b05dbcc38d9426134be4811906843904d35df5c15b4f2"
+    },
+    {
+      "CurrentRepositoryFile": "docs/references/implementation-baseline-and-deviations.md",
+      "Sha256": "0aaf31575ff367111aaf0fe9a8ed7ab8a4c85bbecf54830bbe75720bd0b7e3b0"
+    }
+  ],
+  "SourceHashScope": "Current on-disk sources at reporting time; not proof of the original recording/solver binary or unsaved models.",
+  "Ts": 0.05,
+  "N": 40,
+  "StateDimension": 5,
+  "RecordedConfig": {
+    "schema_version": 1,
+    "vehicle": {
+      "m": 1723,
+      "Iz": 1960,
+      "lf": 1.232,
+      "lr": 1.468,
+      "Cy": 62700,
+      "track": 1.539,
+      "Rw": 0.31,
+      "g": 9.81
+    },
+    "Ts": 0.05,
+    "N": 40,
+    "nx": 5,
+    "nu": 3,
+    "np": 19,
+    "W": [
+      [
+        20,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        50,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0.1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0.1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1E-6,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1E-6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1E-7
+      ]
+    ],
+    "We": [
+      [
+        200,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        500,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        20,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "lbu": [
+      -9000,
+      -9000,
+      -6000
+    ],
+    "ubu": [
+      4500,
+      9000,
+      6000
+    ],
+    "slack_linear": 1.0E+6,
+    "slack_quadratic": 1.0E+6,
+    "max_iter": 200,
+    "tolerance": 1E-6,
+    "qp_max_iter": 100,
+    "cond_N": 10,
+    "model_name": "ecu_vehicle_nmpc",
+    "required_acados_tag": "v0.5.4",
+    "required_acados_commit": "d9d0ba2e8f127855119d38874af8a9570df1d8e5"
+  },
+  "ConfigMatchesAllSelections": true,
+  "CostScaling": {
+    "State": "declared",
+    "Value": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "Source": "Current ocp_nmpc_setup source; historical generated options not independently established."
+  },
+  "Geometry": {
+    "State": "recorded frozen parameters",
+    "Columns": [
+      "Obstacle1LateralAxis_m",
+      "Obstacle1LongitudinalAxis_m",
+      "Obstacle2LateralAxis_m",
+      "Obstacle2LongitudinalAxis_m",
+      "RoadLower_m",
+      "RoadUpper_m"
+    ],
+    "UniqueValues": [
+      3.2,
+      6.71,
+      3.2,
+      6.71,
+      -1.75,
+      5.25
+    ],
+    "ASMBodyGeometry": {
+      "State": "unverified",
+      "Reason": "Not established by the supplied saved evidence."
+    }
+  },
+  "ForceDefinitions": {
+    "Names": [
+      "Fx",
+      "Fy",
+      "Mz"
+    ],
+    "Units": [
+      "N",
+      "N",
+      "N*m"
+    ],
+    "InputConvention": "physical solver inputs; comparison scales [9000 9000 6000]",
+    "ConfigLowerBounds": [
+      -9000,
+      -9000,
+      -6000
+    ],
+    "ConfigUpperBounds": [
+      4500,
+      9000,
+      6000
+    ],
+    "Note": "Per-record bounds remain in persisted selections; body/actuator force equivalence is not inferred."
+  },
+  "SolverVariants": {
+    "SelectedReference": "not_established",
+    "ReferenceCoverage": {
+      "Coverage": [
+        {
+          "Variant": "MIRROR",
+          "Start": "warm",
+          "ObstacleActive": 0,
+          "Count": 80,
+          "Resolved": 41,
+          "Loose": 39,
+          "Unresolved": 0
+        },
+        {
+          "Variant": "MIRROR",
+          "Start": "warm",
+          "ObstacleActive": 1,
+          "Count": 35,
+          "Resolved": 0,
+          "Loose": 34,
+          "Unresolved": 1
+        },
+        {
+          "Variant": "MIRROR",
+          "Start": "warm",
+          "ObstacleActive": [],
+          "Count": 0,
+          "Resolved": 0,
+          "Loose": 0,
+          "Unresolved": 0
+        },
+        {
+          "Variant": "MIRROR",
+          "Start": "cold",
+          "ObstacleActive": 0,
+          "Count": 80,
+          "Resolved": 41,
+          "Loose": 39,
+          "Unresolved": 0
+        },
+        {
+          "Variant": "MIRROR",
+          "Start": "cold",
+          "ObstacleActive": 1,
+          "Count": 35,
+          "Resolved": 0,
+          "Loose": 34,
+          "Unresolved": 1
+        },
+        {
+          "Variant": "MIRROR",
+          "Start": "cold",
+          "ObstacleActive": [],
+          "Count": 0,
+          "Resolved": 0,
+          "Loose": 0,
+          "Unresolved": 0
+        },
+        {
+          "Variant": "PROJECT",
+          "Start": "warm",
+          "ObstacleActive": 0,
+          "Count": 0,
+          "Resolved": 0,
+          "Loose": 0,
+          "Unresolved": 0
+        },
+        {
+          "Variant": "PROJECT",
+          "Start": "warm",
+          "ObstacleActive": 1,
+          "Count": 0,
+          "Resolved": 0,
+          "Loose": 0,
+          "Unresolved": 0
+        },
+        {
+          "Variant": "PROJECT",
+          "Start": "warm",
+          "ObstacleActive": [],
+          "Count": 0,
+          "Resolved": 0,
+          "Loose": 0,
+          "Unresolved": 0
+        },
+        {
+          "Variant": "PROJECT",
+          "Start": "cold",
+          "ObstacleActive": 0,
+          "Count": 0,
+          "Resolved": 0,
+          "Loose": 0,
+          "Unresolved": 0
+        },
+        {
+          "Variant": "PROJECT",
+          "Start": "cold",
+          "ObstacleActive": 1,
+          "Count": 0,
+          "Resolved": 0,
+          "Loose": 0,
+          "Unresolved": 0
+        },
+        {
+          "Variant": "PROJECT",
+          "Start": "cold",
+          "ObstacleActive": [],
+          "Count": 0,
+          "Resolved": 0,
+          "Loose": 0,
+          "Unresolved": 0
+        }
+      ],
+      "VariantScores": [
+        {
+          "Variant": "MIRROR",
+          "Resolved": 82,
+          "MeanIterations": 323.41304347826087,
+          "WarmResolvedFraction": 0.35652173913043478
+        },
+        {
+          "Variant": "PROJECT",
+          "Resolved": 0,
+          "MeanIterations": [],
+          "WarmResolvedFraction": 0
+        }
+      ],
+      "CampaignChoice": "",
+      "FallbackRequired": false,
+      "PairedCoverageComplete": false,
+      "SelectionRule": "Most resolved across paired warm/cold trials; tie: fewer mean iterations; exact tie: MIRROR.",
+      "Scope": "selected one-family cohort; not the assignment four-family pilot",
+      "InputErrors": [
+        {
+          "RecordId": "rec1_030_warm:27",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_030_warm:27",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_030_warm:36",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_030_warm:36",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_030_warm:37",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_030_warm:37",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_030_warm:45",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_030_warm:45",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_030_warm:62",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_030_warm:62",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_030_warm:67",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_030_warm:67",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_030_warm:78",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_030_warm:78",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_030_warm:98",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_030_warm:98",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_030_warm:107",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_030_warm:107",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_030_warm:113",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_030_warm:113",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_030_warm:132",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_030_warm:132",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_030_warm:144",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_030_warm:144",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_032_warm:32",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_032_warm:32",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_032_warm:33",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_032_warm:33",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_032_warm:37",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_032_warm:37",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_032_warm:42",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_032_warm:42",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_032_warm:48",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_032_warm:48",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_032_warm:62",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_032_warm:62",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_032_warm:67",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_032_warm:67",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_032_warm:77",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_032_warm:77",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_032_warm:93",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_032_warm:93",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_032_warm:100",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_032_warm:100",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_032_warm:106",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_032_warm:106",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_032_warm:113",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_032_warm:113",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_032_warm:123",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_032_warm:123",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_032_warm:133",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_032_warm:133",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_035_warm:31",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_035_warm:31",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_035_warm:41",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_035_warm:41",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_035_warm:50",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_035_warm:50",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_035_warm:68",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_035_warm:68",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_035_warm:75",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_035_warm:75",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_035_warm:86",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_035_warm:86",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_035_warm:108",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_035_warm:108",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_035_warm:117",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_035_warm:117",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_035_warm:124",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_035_warm:124",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_035_warm:146",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_035_warm:146",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_035_warm:159",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_035_warm:159",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_037_warm:32",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_037_warm:32",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_037_warm:42",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_037_warm:42",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_037_warm:51",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_037_warm:51",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_037_warm:69",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_037_warm:69",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_037_warm:75",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_037_warm:75",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_037_warm:86",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_037_warm:86",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_037_warm:108",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_037_warm:108",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_037_warm:117",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_037_warm:117",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_037_warm:124",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_037_warm:124",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_037_warm:145",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_037_warm:145",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_037_warm:158",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_037_warm:158",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_038_warm:32",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_038_warm:32",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_038_warm:33",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_038_warm:33",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_038_warm:41",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_038_warm:41",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_038_warm:49",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_038_warm:49",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_038_warm:65",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_038_warm:65",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_038_warm:70",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_038_warm:70",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_038_warm:81",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_038_warm:81",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_038_warm:99",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_038_warm:99",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_038_warm:108",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_038_warm:108",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_038_warm:114",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_038_warm:114",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_038_warm:132",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_038_warm:132",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_038_warm:143",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_038_warm:143",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_039_cold:34",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_039_cold:34",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_039_cold:43",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_039_cold:43",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_039_cold:51",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_039_cold:51",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_039_cold:69",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_039_cold:69",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_039_cold:74",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_039_cold:74",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_039_cold:85",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_039_cold:85",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_039_cold:105",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_039_cold:105",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_039_cold:114",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_039_cold:114",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_039_cold:120",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_039_cold:120",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_039_cold:140",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_039_cold:140",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_039_cold:152",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_039_cold:152",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_040_cold:33",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_040_cold:33",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_040_cold:42",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_040_cold:42",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_040_cold:51",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_040_cold:51",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_040_cold:69",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_040_cold:69",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_040_cold:75",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_040_cold:75",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_040_cold:86",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_040_cold:86",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_040_cold:106",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_040_cold:106",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_040_cold:115",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_040_cold:115",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_040_cold:122",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_040_cold:122",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_040_cold:143",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_040_cold:143",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_040_cold:155",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_040_cold:155",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_042_cold:33",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_042_cold:33",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_042_cold:42",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_042_cold:42",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_042_cold:50",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_042_cold:50",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_042_cold:67",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_042_cold:67",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_042_cold:72",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_042_cold:72",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_042_cold:83",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_042_cold:83",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_042_cold:102",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_042_cold:102",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_042_cold:111",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_042_cold:111",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_042_cold:117",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_042_cold:117",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_042_cold:136",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_042_cold:136",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_042_cold:148",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_042_cold:148",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_047_cold:35",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_047_cold:35",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_047_cold:44",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_047_cold:44",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_047_cold:53",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_047_cold:53",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_047_cold:71",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_047_cold:71",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_047_cold:77",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_047_cold:77",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_047_cold:88",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_047_cold:88",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_047_cold:108",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_047_cold:108",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_047_cold:117",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_047_cold:117",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_047_cold:124",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_047_cold:124",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_047_cold:145",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_047_cold:145",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_047_cold:157",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_047_cold:157",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_048_cold:41",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_048_cold:41",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_048_cold:50",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_048_cold:50",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_048_cold:58",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_048_cold:58",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_048_cold:75",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_048_cold:75",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_048_cold:80",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_048_cold:80",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_048_cold:91",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_048_cold:91",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_048_cold:111",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_048_cold:111",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_048_cold:120",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_048_cold:120",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_048_cold:126",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_048_cold:126",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_048_cold:145",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_048_cold:145",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_048_cold:157",
+          "Start": "warm",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        },
+        {
+          "RecordId": "rec1_048_cold:157",
+          "Start": "cold",
+          "Variant": "PROJECT",
+          "Error": "ecu:s3b:ReferenceOptions: Reference settings do not match the requested variant and A5 settings."
+        }
+      ],
+      "SelectedRecordCount": 115
+    },
+    "OnlineDeclaration": "SQP/Gauss-Newton/CONVEXIFY; saved config retained",
+    "FallbackRoute": {
+      "State": "unverified",
+      "Reason": "Not established by the supplied saved evidence."
+    },
+    "RegularizationNeutrality": {
+      "State": "unverified",
+      "Reason": "Not established by the supplied saved evidence."
+    }
+  },
+  "InitialInputRule": {
+    "State": "unverified",
+    "Reason": "Not established by the supplied saved evidence."
+  },
+  "InitialGuessRule": {
+    "State": "declared source contract",
+    "Warm": "Recorded incoming initialization; replay test/refinement policies are retained in source reports.",
+    "Cold": "Repeat five-state launch vector; feedforward input guesses; reset other fields.",
+    "OriginalRunPolicyVerified": false
+  },
+  "ResidualScales": {
+    "State": "saved check-09 report",
+    "Value": [
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "Tolerances": {
+    "RecordedConfigNlp": 1E-6,
+    "ReferenceDeclaration": 1E-10,
+    "CostateRelativeError": 0.001,
+    "RegularizationAbsRel": [
+      1E-6,
+      1E-6
+    ],
+    "ASMConversionEngineeringTolerance_mps": 1E-9,
+    "HistoricalTimingPolicyVerified": false
+  },
+  "DerivativeSteps": {
+    "State": "declared check-08 contract",
+    "LaunchStateScale": [
+      1,
+      0.1,
+      5,
+      1,
+      0.5
+    ],
+    "CentralStep": [
+      0.001,
+      0.0001,
+      0.005,
+      0.001,
+      0.0005
+    ]
+  },
+  "WarmupBoundaries": {
+    "State": "unverified",
+    "Reason": "Not established by the supplied saved evidence."
+  },
+  "ResetBoundaries": {
+    "State": "declared replay contract",
+    "Rule": "Reset each frozen solve and restore its declared initialization; actual run logs remain unverified here."
+  },
+  "Splits": {
+    "State": "unspecified",
+    "Reason": "No training/calibration/evaluation assignment is invented for these recordings."
+  },
+  "Cohorts": {
+    "Families": "F1",
+    "Recordings": [
+      "rec1_030_warm",
+      "rec1_032_warm",
+      "rec1_035_warm",
+      "rec1_037_warm",
+      "rec1_038_warm",
+      "rec1_039_cold",
+      "rec1_040_cold",
+      "rec1_042_cold",
+      "rec1_047_cold",
+      "rec1_048_cold"
+    ],
+    "RecordingCount": 10,
+    "SelectedRecordCount": 115,
+    "Seed": 2.0261207E+7,
+    "Metadata": [
+      {
+        "RecordId": "rec1_030_warm:27",
+        "Family": "F1",
+        "Recording": "rec1_030_warm",
+        "RecordIndex": 27
+      },
+      {
+        "RecordId": "rec1_030_warm:36",
+        "Family": "F1",
+        "Recording": "rec1_030_warm",
+        "RecordIndex": 36
+      },
+      {
+        "RecordId": "rec1_030_warm:37",
+        "Family": "F1",
+        "Recording": "rec1_030_warm",
+        "RecordIndex": 37
+      },
+      {
+        "RecordId": "rec1_030_warm:45",
+        "Family": "F1",
+        "Recording": "rec1_030_warm",
+        "RecordIndex": 45
+      },
+      {
+        "RecordId": "rec1_030_warm:62",
+        "Family": "F1",
+        "Recording": "rec1_030_warm",
+        "RecordIndex": 62
+      },
+      {
+        "RecordId": "rec1_030_warm:67",
+        "Family": "F1",
+        "Recording": "rec1_030_warm",
+        "RecordIndex": 67
+      },
+      {
+        "RecordId": "rec1_030_warm:78",
+        "Family": "F1",
+        "Recording": "rec1_030_warm",
+        "RecordIndex": 78
+      },
+      {
+        "RecordId": "rec1_030_warm:98",
+        "Family": "F1",
+        "Recording": "rec1_030_warm",
+        "RecordIndex": 98
+      },
+      {
+        "RecordId": "rec1_030_warm:107",
+        "Family": "F1",
+        "Recording": "rec1_030_warm",
+        "RecordIndex": 107
+      },
+      {
+        "RecordId": "rec1_030_warm:113",
+        "Family": "F1",
+        "Recording": "rec1_030_warm",
+        "RecordIndex": 113
+      },
+      {
+        "RecordId": "rec1_030_warm:132",
+        "Family": "F1",
+        "Recording": "rec1_030_warm",
+        "RecordIndex": 132
+      },
+      {
+        "RecordId": "rec1_030_warm:144",
+        "Family": "F1",
+        "Recording": "rec1_030_warm",
+        "RecordIndex": 144
+      },
+      {
+        "RecordId": "rec1_032_warm:32",
+        "Family": "F1",
+        "Recording": "rec1_032_warm",
+        "RecordIndex": 32
+      },
+      {
+        "RecordId": "rec1_032_warm:33",
+        "Family": "F1",
+        "Recording": "rec1_032_warm",
+        "RecordIndex": 33
+      },
+      {
+        "RecordId": "rec1_032_warm:37",
+        "Family": "F1",
+        "Recording": "rec1_032_warm",
+        "RecordIndex": 37
+      },
+      {
+        "RecordId": "rec1_032_warm:42",
+        "Family": "F1",
+        "Recording": "rec1_032_warm",
+        "RecordIndex": 42
+      },
+      {
+        "RecordId": "rec1_032_warm:48",
+        "Family": "F1",
+        "Recording": "rec1_032_warm",
+        "RecordIndex": 48
+      },
+      {
+        "RecordId": "rec1_032_warm:62",
+        "Family": "F1",
+        "Recording": "rec1_032_warm",
+        "RecordIndex": 62
+      },
+      {
+        "RecordId": "rec1_032_warm:67",
+        "Family": "F1",
+        "Recording": "rec1_032_warm",
+        "RecordIndex": 67
+      },
+      {
+        "RecordId": "rec1_032_warm:77",
+        "Family": "F1",
+        "Recording": "rec1_032_warm",
+        "RecordIndex": 77
+      },
+      {
+        "RecordId": "rec1_032_warm:93",
+        "Family": "F1",
+        "Recording": "rec1_032_warm",
+        "RecordIndex": 93
+      },
+      {
+        "RecordId": "rec1_032_warm:100",
+        "Family": "F1",
+        "Recording": "rec1_032_warm",
+        "RecordIndex": 100
+      },
+      {
+        "RecordId": "rec1_032_warm:106",
+        "Family": "F1",
+        "Recording": "rec1_032_warm",
+        "RecordIndex": 106
+      },
+      {
+        "RecordId": "rec1_032_warm:113",
+        "Family": "F1",
+        "Recording": "rec1_032_warm",
+        "RecordIndex": 113
+      },
+      {
+        "RecordId": "rec1_032_warm:123",
+        "Family": "F1",
+        "Recording": "rec1_032_warm",
+        "RecordIndex": 123
+      },
+      {
+        "RecordId": "rec1_032_warm:133",
+        "Family": "F1",
+        "Recording": "rec1_032_warm",
+        "RecordIndex": 133
+      },
+      {
+        "RecordId": "rec1_035_warm:31",
+        "Family": "F1",
+        "Recording": "rec1_035_warm",
+        "RecordIndex": 31
+      },
+      {
+        "RecordId": "rec1_035_warm:41",
+        "Family": "F1",
+        "Recording": "rec1_035_warm",
+        "RecordIndex": 41
+      },
+      {
+        "RecordId": "rec1_035_warm:50",
+        "Family": "F1",
+        "Recording": "rec1_035_warm",
+        "RecordIndex": 50
+      },
+      {
+        "RecordId": "rec1_035_warm:68",
+        "Family": "F1",
+        "Recording": "rec1_035_warm",
+        "RecordIndex": 68
+      },
+      {
+        "RecordId": "rec1_035_warm:75",
+        "Family": "F1",
+        "Recording": "rec1_035_warm",
+        "RecordIndex": 75
+      },
+      {
+        "RecordId": "rec1_035_warm:86",
+        "Family": "F1",
+        "Recording": "rec1_035_warm",
+        "RecordIndex": 86
+      },
+      {
+        "RecordId": "rec1_035_warm:108",
+        "Family": "F1",
+        "Recording": "rec1_035_warm",
+        "RecordIndex": 108
+      },
+      {
+        "RecordId": "rec1_035_warm:117",
+        "Family": "F1",
+        "Recording": "rec1_035_warm",
+        "RecordIndex": 117
+      },
+      {
+        "RecordId": "rec1_035_warm:124",
+        "Family": "F1",
+        "Recording": "rec1_035_warm",
+        "RecordIndex": 124
+      },
+      {
+        "RecordId": "rec1_035_warm:146",
+        "Family": "F1",
+        "Recording": "rec1_035_warm",
+        "RecordIndex": 146
+      },
+      {
+        "RecordId": "rec1_035_warm:159",
+        "Family": "F1",
+        "Recording": "rec1_035_warm",
+        "RecordIndex": 159
+      },
+      {
+        "RecordId": "rec1_037_warm:32",
+        "Family": "F1",
+        "Recording": "rec1_037_warm",
+        "RecordIndex": 32
+      },
+      {
+        "RecordId": "rec1_037_warm:42",
+        "Family": "F1",
+        "Recording": "rec1_037_warm",
+        "RecordIndex": 42
+      },
+      {
+        "RecordId": "rec1_037_warm:51",
+        "Family": "F1",
+        "Recording": "rec1_037_warm",
+        "RecordIndex": 51
+      },
+      {
+        "RecordId": "rec1_037_warm:69",
+        "Family": "F1",
+        "Recording": "rec1_037_warm",
+        "RecordIndex": 69
+      },
+      {
+        "RecordId": "rec1_037_warm:75",
+        "Family": "F1",
+        "Recording": "rec1_037_warm",
+        "RecordIndex": 75
+      },
+      {
+        "RecordId": "rec1_037_warm:86",
+        "Family": "F1",
+        "Recording": "rec1_037_warm",
+        "RecordIndex": 86
+      },
+      {
+        "RecordId": "rec1_037_warm:108",
+        "Family": "F1",
+        "Recording": "rec1_037_warm",
+        "RecordIndex": 108
+      },
+      {
+        "RecordId": "rec1_037_warm:117",
+        "Family": "F1",
+        "Recording": "rec1_037_warm",
+        "RecordIndex": 117
+      },
+      {
+        "RecordId": "rec1_037_warm:124",
+        "Family": "F1",
+        "Recording": "rec1_037_warm",
+        "RecordIndex": 124
+      },
+      {
+        "RecordId": "rec1_037_warm:145",
+        "Family": "F1",
+        "Recording": "rec1_037_warm",
+        "RecordIndex": 145
+      },
+      {
+        "RecordId": "rec1_037_warm:158",
+        "Family": "F1",
+        "Recording": "rec1_037_warm",
+        "RecordIndex": 158
+      },
+      {
+        "RecordId": "rec1_038_warm:32",
+        "Family": "F1",
+        "Recording": "rec1_038_warm",
+        "RecordIndex": 32
+      },
+      {
+        "RecordId": "rec1_038_warm:33",
+        "Family": "F1",
+        "Recording": "rec1_038_warm",
+        "RecordIndex": 33
+      },
+      {
+        "RecordId": "rec1_038_warm:41",
+        "Family": "F1",
+        "Recording": "rec1_038_warm",
+        "RecordIndex": 41
+      },
+      {
+        "RecordId": "rec1_038_warm:49",
+        "Family": "F1",
+        "Recording": "rec1_038_warm",
+        "RecordIndex": 49
+      },
+      {
+        "RecordId": "rec1_038_warm:65",
+        "Family": "F1",
+        "Recording": "rec1_038_warm",
+        "RecordIndex": 65
+      },
+      {
+        "RecordId": "rec1_038_warm:70",
+        "Family": "F1",
+        "Recording": "rec1_038_warm",
+        "RecordIndex": 70
+      },
+      {
+        "RecordId": "rec1_038_warm:81",
+        "Family": "F1",
+        "Recording": "rec1_038_warm",
+        "RecordIndex": 81
+      },
+      {
+        "RecordId": "rec1_038_warm:99",
+        "Family": "F1",
+        "Recording": "rec1_038_warm",
+        "RecordIndex": 99
+      },
+      {
+        "RecordId": "rec1_038_warm:108",
+        "Family": "F1",
+        "Recording": "rec1_038_warm",
+        "RecordIndex": 108
+      },
+      {
+        "RecordId": "rec1_038_warm:114",
+        "Family": "F1",
+        "Recording": "rec1_038_warm",
+        "RecordIndex": 114
+      },
+      {
+        "RecordId": "rec1_038_warm:132",
+        "Family": "F1",
+        "Recording": "rec1_038_warm",
+        "RecordIndex": 132
+      },
+      {
+        "RecordId": "rec1_038_warm:143",
+        "Family": "F1",
+        "Recording": "rec1_038_warm",
+        "RecordIndex": 143
+      },
+      {
+        "RecordId": "rec1_039_cold:34",
+        "Family": "F1",
+        "Recording": "rec1_039_cold",
+        "RecordIndex": 34
+      },
+      {
+        "RecordId": "rec1_039_cold:43",
+        "Family": "F1",
+        "Recording": "rec1_039_cold",
+        "RecordIndex": 43
+      },
+      {
+        "RecordId": "rec1_039_cold:51",
+        "Family": "F1",
+        "Recording": "rec1_039_cold",
+        "RecordIndex": 51
+      },
+      {
+        "RecordId": "rec1_039_cold:69",
+        "Family": "F1",
+        "Recording": "rec1_039_cold",
+        "RecordIndex": 69
+      },
+      {
+        "RecordId": "rec1_039_cold:74",
+        "Family": "F1",
+        "Recording": "rec1_039_cold",
+        "RecordIndex": 74
+      },
+      {
+        "RecordId": "rec1_039_cold:85",
+        "Family": "F1",
+        "Recording": "rec1_039_cold",
+        "RecordIndex": 85
+      },
+      {
+        "RecordId": "rec1_039_cold:105",
+        "Family": "F1",
+        "Recording": "rec1_039_cold",
+        "RecordIndex": 105
+      },
+      {
+        "RecordId": "rec1_039_cold:114",
+        "Family": "F1",
+        "Recording": "rec1_039_cold",
+        "RecordIndex": 114
+      },
+      {
+        "RecordId": "rec1_039_cold:120",
+        "Family": "F1",
+        "Recording": "rec1_039_cold",
+        "RecordIndex": 120
+      },
+      {
+        "RecordId": "rec1_039_cold:140",
+        "Family": "F1",
+        "Recording": "rec1_039_cold",
+        "RecordIndex": 140
+      },
+      {
+        "RecordId": "rec1_039_cold:152",
+        "Family": "F1",
+        "Recording": "rec1_039_cold",
+        "RecordIndex": 152
+      },
+      {
+        "RecordId": "rec1_040_cold:33",
+        "Family": "F1",
+        "Recording": "rec1_040_cold",
+        "RecordIndex": 33
+      },
+      {
+        "RecordId": "rec1_040_cold:42",
+        "Family": "F1",
+        "Recording": "rec1_040_cold",
+        "RecordIndex": 42
+      },
+      {
+        "RecordId": "rec1_040_cold:51",
+        "Family": "F1",
+        "Recording": "rec1_040_cold",
+        "RecordIndex": 51
+      },
+      {
+        "RecordId": "rec1_040_cold:69",
+        "Family": "F1",
+        "Recording": "rec1_040_cold",
+        "RecordIndex": 69
+      },
+      {
+        "RecordId": "rec1_040_cold:75",
+        "Family": "F1",
+        "Recording": "rec1_040_cold",
+        "RecordIndex": 75
+      },
+      {
+        "RecordId": "rec1_040_cold:86",
+        "Family": "F1",
+        "Recording": "rec1_040_cold",
+        "RecordIndex": 86
+      },
+      {
+        "RecordId": "rec1_040_cold:106",
+        "Family": "F1",
+        "Recording": "rec1_040_cold",
+        "RecordIndex": 106
+      },
+      {
+        "RecordId": "rec1_040_cold:115",
+        "Family": "F1",
+        "Recording": "rec1_040_cold",
+        "RecordIndex": 115
+      },
+      {
+        "RecordId": "rec1_040_cold:122",
+        "Family": "F1",
+        "Recording": "rec1_040_cold",
+        "RecordIndex": 122
+      },
+      {
+        "RecordId": "rec1_040_cold:143",
+        "Family": "F1",
+        "Recording": "rec1_040_cold",
+        "RecordIndex": 143
+      },
+      {
+        "RecordId": "rec1_040_cold:155",
+        "Family": "F1",
+        "Recording": "rec1_040_cold",
+        "RecordIndex": 155
+      },
+      {
+        "RecordId": "rec1_042_cold:33",
+        "Family": "F1",
+        "Recording": "rec1_042_cold",
+        "RecordIndex": 33
+      },
+      {
+        "RecordId": "rec1_042_cold:42",
+        "Family": "F1",
+        "Recording": "rec1_042_cold",
+        "RecordIndex": 42
+      },
+      {
+        "RecordId": "rec1_042_cold:50",
+        "Family": "F1",
+        "Recording": "rec1_042_cold",
+        "RecordIndex": 50
+      },
+      {
+        "RecordId": "rec1_042_cold:67",
+        "Family": "F1",
+        "Recording": "rec1_042_cold",
+        "RecordIndex": 67
+      },
+      {
+        "RecordId": "rec1_042_cold:72",
+        "Family": "F1",
+        "Recording": "rec1_042_cold",
+        "RecordIndex": 72
+      },
+      {
+        "RecordId": "rec1_042_cold:83",
+        "Family": "F1",
+        "Recording": "rec1_042_cold",
+        "RecordIndex": 83
+      },
+      {
+        "RecordId": "rec1_042_cold:102",
+        "Family": "F1",
+        "Recording": "rec1_042_cold",
+        "RecordIndex": 102
+      },
+      {
+        "RecordId": "rec1_042_cold:111",
+        "Family": "F1",
+        "Recording": "rec1_042_cold",
+        "RecordIndex": 111
+      },
+      {
+        "RecordId": "rec1_042_cold:117",
+        "Family": "F1",
+        "Recording": "rec1_042_cold",
+        "RecordIndex": 117
+      },
+      {
+        "RecordId": "rec1_042_cold:136",
+        "Family": "F1",
+        "Recording": "rec1_042_cold",
+        "RecordIndex": 136
+      },
+      {
+        "RecordId": "rec1_042_cold:148",
+        "Family": "F1",
+        "Recording": "rec1_042_cold",
+        "RecordIndex": 148
+      },
+      {
+        "RecordId": "rec1_047_cold:35",
+        "Family": "F1",
+        "Recording": "rec1_047_cold",
+        "RecordIndex": 35
+      },
+      {
+        "RecordId": "rec1_047_cold:44",
+        "Family": "F1",
+        "Recording": "rec1_047_cold",
+        "RecordIndex": 44
+      },
+      {
+        "RecordId": "rec1_047_cold:53",
+        "Family": "F1",
+        "Recording": "rec1_047_cold",
+        "RecordIndex": 53
+      },
+      {
+        "RecordId": "rec1_047_cold:71",
+        "Family": "F1",
+        "Recording": "rec1_047_cold",
+        "RecordIndex": 71
+      },
+      {
+        "RecordId": "rec1_047_cold:77",
+        "Family": "F1",
+        "Recording": "rec1_047_cold",
+        "RecordIndex": 77
+      },
+      {
+        "RecordId": "rec1_047_cold:88",
+        "Family": "F1",
+        "Recording": "rec1_047_cold",
+        "RecordIndex": 88
+      },
+      {
+        "RecordId": "rec1_047_cold:108",
+        "Family": "F1",
+        "Recording": "rec1_047_cold",
+        "RecordIndex": 108
+      },
+      {
+        "RecordId": "rec1_047_cold:117",
+        "Family": "F1",
+        "Recording": "rec1_047_cold",
+        "RecordIndex": 117
+      },
+      {
+        "RecordId": "rec1_047_cold:124",
+        "Family": "F1",
+        "Recording": "rec1_047_cold",
+        "RecordIndex": 124
+      },
+      {
+        "RecordId": "rec1_047_cold:145",
+        "Family": "F1",
+        "Recording": "rec1_047_cold",
+        "RecordIndex": 145
+      },
+      {
+        "RecordId": "rec1_047_cold:157",
+        "Family": "F1",
+        "Recording": "rec1_047_cold",
+        "RecordIndex": 157
+      },
+      {
+        "RecordId": "rec1_048_cold:41",
+        "Family": "F1",
+        "Recording": "rec1_048_cold",
+        "RecordIndex": 41
+      },
+      {
+        "RecordId": "rec1_048_cold:50",
+        "Family": "F1",
+        "Recording": "rec1_048_cold",
+        "RecordIndex": 50
+      },
+      {
+        "RecordId": "rec1_048_cold:58",
+        "Family": "F1",
+        "Recording": "rec1_048_cold",
+        "RecordIndex": 58
+      },
+      {
+        "RecordId": "rec1_048_cold:75",
+        "Family": "F1",
+        "Recording": "rec1_048_cold",
+        "RecordIndex": 75
+      },
+      {
+        "RecordId": "rec1_048_cold:80",
+        "Family": "F1",
+        "Recording": "rec1_048_cold",
+        "RecordIndex": 80
+      },
+      {
+        "RecordId": "rec1_048_cold:91",
+        "Family": "F1",
+        "Recording": "rec1_048_cold",
+        "RecordIndex": 91
+      },
+      {
+        "RecordId": "rec1_048_cold:111",
+        "Family": "F1",
+        "Recording": "rec1_048_cold",
+        "RecordIndex": 111
+      },
+      {
+        "RecordId": "rec1_048_cold:120",
+        "Family": "F1",
+        "Recording": "rec1_048_cold",
+        "RecordIndex": 120
+      },
+      {
+        "RecordId": "rec1_048_cold:126",
+        "Family": "F1",
+        "Recording": "rec1_048_cold",
+        "RecordIndex": 126
+      },
+      {
+        "RecordId": "rec1_048_cold:145",
+        "Family": "F1",
+        "Recording": "rec1_048_cold",
+        "RecordIndex": 145
+      },
+      {
+        "RecordId": "rec1_048_cold:157",
+        "Family": "F1",
+        "Recording": "rec1_048_cold",
+        "RecordIndex": 157
+      }
+    ],
+    "Policy": {
+      "Mode": "selected_records",
+      "Families": "F1",
+      "RecordIds": [
+        "rec1_030_warm:27",
+        "rec1_030_warm:36",
+        "rec1_030_warm:37",
+        "rec1_030_warm:45",
+        "rec1_030_warm:62",
+        "rec1_030_warm:67",
+        "rec1_030_warm:78",
+        "rec1_030_warm:98",
+        "rec1_030_warm:107",
+        "rec1_030_warm:113",
+        "rec1_030_warm:132",
+        "rec1_030_warm:144",
+        "rec1_032_warm:32",
+        "rec1_032_warm:33",
+        "rec1_032_warm:37",
+        "rec1_032_warm:42",
+        "rec1_032_warm:48",
+        "rec1_032_warm:62",
+        "rec1_032_warm:67",
+        "rec1_032_warm:77",
+        "rec1_032_warm:93",
+        "rec1_032_warm:100",
+        "rec1_032_warm:106",
+        "rec1_032_warm:113",
+        "rec1_032_warm:123",
+        "rec1_032_warm:133",
+        "rec1_035_warm:31",
+        "rec1_035_warm:41",
+        "rec1_035_warm:50",
+        "rec1_035_warm:68",
+        "rec1_035_warm:75",
+        "rec1_035_warm:86",
+        "rec1_035_warm:108",
+        "rec1_035_warm:117",
+        "rec1_035_warm:124",
+        "rec1_035_warm:146",
+        "rec1_035_warm:159",
+        "rec1_037_warm:32",
+        "rec1_037_warm:42",
+        "rec1_037_warm:51",
+        "rec1_037_warm:69",
+        "rec1_037_warm:75",
+        "rec1_037_warm:86",
+        "rec1_037_warm:108",
+        "rec1_037_warm:117",
+        "rec1_037_warm:124",
+        "rec1_037_warm:145",
+        "rec1_037_warm:158",
+        "rec1_038_warm:32",
+        "rec1_038_warm:33",
+        "rec1_038_warm:41",
+        "rec1_038_warm:49",
+        "rec1_038_warm:65",
+        "rec1_038_warm:70",
+        "rec1_038_warm:81",
+        "rec1_038_warm:99",
+        "rec1_038_warm:108",
+        "rec1_038_warm:114",
+        "rec1_038_warm:132",
+        "rec1_038_warm:143",
+        "rec1_039_cold:34",
+        "rec1_039_cold:43",
+        "rec1_039_cold:51",
+        "rec1_039_cold:69",
+        "rec1_039_cold:74",
+        "rec1_039_cold:85",
+        "rec1_039_cold:105",
+        "rec1_039_cold:114",
+        "rec1_039_cold:120",
+        "rec1_039_cold:140",
+        "rec1_039_cold:152",
+        "rec1_040_cold:33",
+        "rec1_040_cold:42",
+        "rec1_040_cold:51",
+        "rec1_040_cold:69",
+        "rec1_040_cold:75",
+        "rec1_040_cold:86",
+        "rec1_040_cold:106",
+        "rec1_040_cold:115",
+        "rec1_040_cold:122",
+        "rec1_040_cold:143",
+        "rec1_040_cold:155",
+        "rec1_042_cold:33",
+        "rec1_042_cold:42",
+        "rec1_042_cold:50",
+        "rec1_042_cold:67",
+        "rec1_042_cold:72",
+        "rec1_042_cold:83",
+        "rec1_042_cold:102",
+        "rec1_042_cold:111",
+        "rec1_042_cold:117",
+        "rec1_042_cold:136",
+        "rec1_042_cold:148",
+        "rec1_047_cold:35",
+        "rec1_047_cold:44",
+        "rec1_047_cold:53",
+        "rec1_047_cold:71",
+        "rec1_047_cold:77",
+        "rec1_047_cold:88",
+        "rec1_047_cold:108",
+        "rec1_047_cold:117",
+        "rec1_047_cold:124",
+        "rec1_047_cold:145",
+        "rec1_047_cold:157",
+        "rec1_048_cold:41",
+        "rec1_048_cold:50",
+        "rec1_048_cold:58",
+        "rec1_048_cold:75",
+        "rec1_048_cold:80",
+        "rec1_048_cold:91",
+        "rec1_048_cold:111",
+        "rec1_048_cold:120",
+        "rec1_048_cold:126",
+        "rec1_048_cold:145",
+        "rec1_048_cold:157"
+      ]
+    },
+    "Selections": [
+      {
+        "Recording": "rec1_030_warm",
+        "SourceFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_030_warm\\preparation\\rec1_030_warm_readable.mat",
+        "SourceBytes": 1.13196969E+8,
+        "SourceModified": 740323.59723379626,
+        "TimeMode": "maneuver",
+        "ManeuverIndex": 1,
+        "Seed": 2.0261207E+7,
+        "SelectionFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_030_warm\\selection\\rec1_030_warm_selected_records.mat",
+        "SelectionSha256": "fd55c0d953b5cf4be848aac8c89c198d098bce8d9e466750c62b1950a62e7cee",
+        "Samples": [
+          {
+            "RecordIndex": 27,
+            "NativeTime_s": 2.153582583203125,
+            "RecordedStatus": 2,
+            "Reason": "recorded_status_2",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 36,
+            "NativeTime_s": 3.73911047109375,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 37,
+            "NativeTime_s": 3.8036712171874996,
+            "RecordedStatus": 2,
+            "Reason": "recorded_status_2",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 45,
+            "NativeTime_s": 4.3386301343749993,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 62,
+            "NativeTime_s": 5.15689801015625,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 67,
+            "NativeTime_s": 5.4072999363281244,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 78,
+            "NativeTime_s": 5.9571720847656247,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 98,
+            "NativeTime_s": 6.9558865763671873,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 107,
+            "NativeTime_s": 7.4056928322265625,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 113,
+            "NativeTime_s": 7.7054634683593743,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 132,
+            "NativeTime_s": 8.655476017578124,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 144,
+            "NativeTime_s": 9.2541223884765618,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          }
+        ]
+      },
+      {
+        "Recording": "rec1_032_warm",
+        "SourceFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_032_warm\\preparation\\rec1_032_warm_readable.mat",
+        "SourceBytes": 1.11782899E+8,
+        "SourceModified": 740323.59819444444,
+        "TimeMode": "maneuver",
+        "ManeuverIndex": 1,
+        "Seed": 2.0261207E+7,
+        "SelectionFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_032_warm\\selection\\rec1_032_warm_selected_records.mat",
+        "SelectionSha256": "e78f29faab044d899d9ae35452daf61c12d324f0b0010a9f5b52fcbff565a353",
+        "Samples": [
+          {
+            "RecordIndex": 32,
+            "NativeTime_s": 3.24185030546875,
+            "RecordedStatus": 2,
+            "Reason": "recorded_status_2",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 33,
+            "NativeTime_s": 3.3430242625,
+            "RecordedStatus": 2,
+            "Reason": "recorded_status_2",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 37,
+            "NativeTime_s": 4.4037173019531251,
+            "RecordedStatus": 2,
+            "Reason": "recorded_status_2",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 42,
+            "NativeTime_s": 4.7444804322265623,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 48,
+            "NativeTime_s": 5.0394047003906248,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 62,
+            "NativeTime_s": 5.759753425,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 67,
+            "NativeTime_s": 6.0077948234375,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 77,
+            "NativeTime_s": 6.5072300923828124,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 93,
+            "NativeTime_s": 7.3055503158203123,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 100,
+            "NativeTime_s": 7.6558854082031242,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 106,
+            "NativeTime_s": 7.9558506757812495,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 113,
+            "NativeTime_s": 8.5057616951171884,
+            "RecordedStatus": 2,
+            "Reason": "recorded_status_2",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 123,
+            "NativeTime_s": 9.003828649023438,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 133,
+            "NativeTime_s": 9.5037593068359367,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          }
+        ]
+      },
+      {
+        "Recording": "rec1_035_warm",
+        "SourceFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_035_warm\\preparation\\rec1_035_warm_readable.mat",
+        "SourceBytes": 1.15410898E+8,
+        "SourceModified": 740323.59907407407,
+        "TimeMode": "maneuver",
+        "ManeuverIndex": 1,
+        "Seed": 2.0261207E+7,
+        "SelectionFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_035_warm\\selection\\rec1_035_warm_selected_records.mat",
+        "SelectionSha256": "176c3460a7f282952e21e236d0661f7a94b512b7107021208cf69b43fc4cd35d",
+        "Samples": [
+          {
+            "RecordIndex": 31,
+            "NativeTime_s": 2.3442163902343749,
+            "RecordedStatus": 2,
+            "Reason": "recorded_status_2",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 41,
+            "NativeTime_s": 3.25808483203125,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 50,
+            "NativeTime_s": 3.8424324746093745,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 68,
+            "NativeTime_s": 4.9139246558593745,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 75,
+            "NativeTime_s": 5.25565383515625,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 86,
+            "NativeTime_s": 5.8051781644531246,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 108,
+            "NativeTime_s": 6.9037417777343748,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 117,
+            "NativeTime_s": 7.35364948046875,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 124,
+            "NativeTime_s": 7.7035539572265623,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 146,
+            "NativeTime_s": 8.8048028822265625,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 159,
+            "NativeTime_s": 9.451974628320313,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          }
+        ]
+      },
+      {
+        "Recording": "rec1_037_warm",
+        "SourceFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_037_warm\\preparation\\rec1_037_warm_readable.mat",
+        "SourceBytes": 1.17314054E+8,
+        "SourceModified": 740323.60004629625,
+        "TimeMode": "maneuver",
+        "ManeuverIndex": 1,
+        "Seed": 2.0261207E+7,
+        "SelectionFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_037_warm\\selection\\rec1_037_warm_selected_records.mat",
+        "SelectionSha256": "e8b05ba383b4dcc23e852b1ab2013dce13d6763e5127d3cef51b9ae7460f9794",
+        "Samples": [
+          {
+            "RecordIndex": 32,
+            "NativeTime_s": 2.400216740625,
+            "RecordedStatus": 2,
+            "Reason": "recorded_status_2",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 42,
+            "NativeTime_s": 3.4434852486328129,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 51,
+            "NativeTime_s": 3.9438360533203118,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 69,
+            "NativeTime_s": 5.0577544716796874,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 75,
+            "NativeTime_s": 5.3550214421875,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 86,
+            "NativeTime_s": 5.9044048380859371,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 108,
+            "NativeTime_s": 7.0036391621093745,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 117,
+            "NativeTime_s": 7.453850386132812,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 124,
+            "NativeTime_s": 7.8034878335937492,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 145,
+            "NativeTime_s": 8.85475421328125,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 158,
+            "NativeTime_s": 9.501902112695312,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          }
+        ]
+      },
+      {
+        "Recording": "rec1_038_warm",
+        "SourceFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_038_warm\\preparation\\rec1_038_warm_readable.mat",
+        "SourceBytes": 1.12112224E+8,
+        "SourceModified": 740323.60092592589,
+        "TimeMode": "maneuver",
+        "ManeuverIndex": 1,
+        "Seed": 2.0261207E+7,
+        "SelectionFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_038_warm\\selection\\rec1_038_warm_selected_records.mat",
+        "SelectionSha256": "f7282cc28d0f49ea655b4f1c26fd54479ae12f351973e52e2bcc27f30701b39a",
+        "Samples": [
+          {
+            "RecordIndex": 32,
+            "NativeTime_s": 3.1479276574218749,
+            "RecordedStatus": 2,
+            "Reason": "recorded_status_2",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 33,
+            "NativeTime_s": 3.3164128466796874,
+            "RecordedStatus": 2,
+            "Reason": "recorded_status_2",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 41,
+            "NativeTime_s": 4.1402169828124995,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 49,
+            "NativeTime_s": 4.6412092451171878,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 65,
+            "NativeTime_s": 5.61639390859375,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 70,
+            "NativeTime_s": 5.8556067136718752,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 81,
+            "NativeTime_s": 6.405061447851562,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 99,
+            "NativeTime_s": 7.3042411863281247,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 108,
+            "NativeTime_s": 7.7536736521484375,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 114,
+            "NativeTime_s": 8.0537480404296868,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 132,
+            "NativeTime_s": 8.9526377105468757,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 143,
+            "NativeTime_s": 9.5016745576171875,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          }
+        ]
+      },
+      {
+        "Recording": "rec1_039_cold",
+        "SourceFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_039_cold\\preparation\\rec1_039_cold_readable.mat",
+        "SourceBytes": 1.13130417E+8,
+        "SourceModified": 740323.6018518518,
+        "TimeMode": "maneuver",
+        "ManeuverIndex": 1,
+        "Seed": 2.0261207E+7,
+        "SelectionFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_039_cold\\selection\\rec1_039_cold_selected_records.mat",
+        "SelectionSha256": "43346a6f086496844ef6540fc82565b377e8d096da7f2eb0e6d2d1a3fb01c1bb",
+        "Samples": [
+          {
+            "RecordIndex": 34,
+            "NativeTime_s": 2.505897166796875,
+            "RecordedStatus": 2,
+            "Reason": "recorded_status_2",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 43,
+            "NativeTime_s": 3.7509715623046875,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 51,
+            "NativeTime_s": 4.455350997460938,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 69,
+            "NativeTime_s": 5.4582264832031253,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 74,
+            "NativeTime_s": 5.7085775773437506,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 85,
+            "NativeTime_s": 6.2580006027343753,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 105,
+            "NativeTime_s": 7.2572970751953125,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 114,
+            "NativeTime_s": 7.7074807265625012,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 120,
+            "NativeTime_s": 8.0068990640625,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 140,
+            "NativeTime_s": 9.0098298316406247,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 152,
+            "NativeTime_s": 9.6050084166015637,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          }
+        ]
+      },
+      {
+        "Recording": "rec1_040_cold",
+        "SourceFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_040_cold\\preparation\\rec1_040_cold_readable.mat",
+        "SourceBytes": 1.12071475E+8,
+        "SourceModified": 740323.60275462968,
+        "TimeMode": "maneuver",
+        "ManeuverIndex": 1,
+        "Seed": 2.0261207E+7,
+        "SelectionFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_040_cold\\selection\\rec1_040_cold_selected_records.mat",
+        "SelectionSha256": "6cd80f328c69ab361532bce590d612b1d5a1d9e29927e57476d0ba69e6a8d520",
+        "Samples": [
+          {
+            "RecordIndex": 33,
+            "NativeTime_s": 2.4455017173828124,
+            "RecordedStatus": 2,
+            "Reason": "recorded_status_2",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 42,
+            "NativeTime_s": 3.4018920324218751,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 51,
+            "NativeTime_s": 4.1527547685546873,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 69,
+            "NativeTime_s": 5.2565809927734373,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 75,
+            "NativeTime_s": 5.5566282291015625,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 86,
+            "NativeTime_s": 6.1063990988281249,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 106,
+            "NativeTime_s": 7.1053187896484378,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 115,
+            "NativeTime_s": 7.5556881472656245,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 122,
+            "NativeTime_s": 7.9051434316406253,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 143,
+            "NativeTime_s": 8.9557401634765625,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 155,
+            "NativeTime_s": 9.5535739480468767,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          }
+        ]
+      },
+      {
+        "Recording": "rec1_042_cold",
+        "SourceFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_042_cold\\preparation\\rec1_042_cold_readable.mat",
+        "SourceBytes": 1.10253477E+8,
+        "SourceModified": 740323.60363425931,
+        "TimeMode": "maneuver",
+        "ManeuverIndex": 1,
+        "Seed": 2.0261207E+7,
+        "SelectionFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_042_cold\\selection\\rec1_042_cold_selected_records.mat",
+        "SelectionSha256": "3385456b31fcdff7af1c36dc72519f5f12702a81c423a1d88695f2790eaad59d",
+        "Samples": [
+          {
+            "RecordIndex": 33,
+            "NativeTime_s": 2.5043161302734376,
+            "RecordedStatus": 2,
+            "Reason": "recorded_status_2",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 42,
+            "NativeTime_s": 3.8920365314453127,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 50,
+            "NativeTime_s": 4.59623100078125,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 67,
+            "NativeTime_s": 5.508166378125,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 72,
+            "NativeTime_s": 5.7587245427734377,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 83,
+            "NativeTime_s": 6.30803404453125,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 102,
+            "NativeTime_s": 7.2572333718749995,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 111,
+            "NativeTime_s": 7.7076008447265627,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 117,
+            "NativeTime_s": 8.0070387839843757,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 136,
+            "NativeTime_s": 8.9565599371093754,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 148,
+            "NativeTime_s": 9.5531296576171876,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          }
+        ]
+      },
+      {
+        "Recording": "rec1_047_cold",
+        "SourceFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_047_cold\\preparation\\rec1_047_cold_readable.mat",
+        "SourceBytes": 1.1145181E+8,
+        "SourceModified": 740323.60458333336,
+        "TimeMode": "maneuver",
+        "ManeuverIndex": 1,
+        "Seed": 2.0261207E+7,
+        "SelectionFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_047_cold\\selection\\rec1_047_cold_selected_records.mat",
+        "SelectionSha256": "1a62f6a9ed555cc722ac9556b57436f79e9fc0fadfca3d8cab775e140ed648e4",
+        "Samples": [
+          {
+            "RecordIndex": 35,
+            "NativeTime_s": 2.5019472033203125,
+            "RecordedStatus": 2,
+            "Reason": "recorded_status_2",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 44,
+            "NativeTime_s": 3.5515131902343753,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 53,
+            "NativeTime_s": 4.257739821875,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 71,
+            "NativeTime_s": 5.3103699552734378,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 77,
+            "NativeTime_s": 5.6108008796875,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 88,
+            "NativeTime_s": 6.1606338900390627,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 108,
+            "NativeTime_s": 7.1594514060546883,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 117,
+            "NativeTime_s": 7.61312135234375,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 124,
+            "NativeTime_s": 7.959125350195313,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 145,
+            "NativeTime_s": 9.008647636328126,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 157,
+            "NativeTime_s": 9.607750196875001,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          }
+        ]
+      },
+      {
+        "Recording": "rec1_048_cold",
+        "SourceFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_048_cold\\preparation\\rec1_048_cold_readable.mat",
+        "SourceBytes": 1.1097375E+8,
+        "SourceModified": 740323.60560185183,
+        "TimeMode": "maneuver",
+        "ManeuverIndex": 1,
+        "Seed": 2.0261207E+7,
+        "SelectionFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_048_cold\\selection\\rec1_048_cold_selected_records.mat",
+        "SelectionSha256": "edc26c9af6e8daac1fc443ea5f076fbb5f32232d3ada8144179c86ad4496ffe3",
+        "Samples": [
+          {
+            "RecordIndex": 41,
+            "NativeTime_s": 2.8575425472656248,
+            "RecordedStatus": 2,
+            "Reason": "recorded_status_2",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 50,
+            "NativeTime_s": 4.21055111796875,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 58,
+            "NativeTime_s": 4.9008042654296879,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 75,
+            "NativeTime_s": 5.81341597265625,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 80,
+            "NativeTime_s": 6.06382992421875,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 91,
+            "NativeTime_s": 6.6133667916015622,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 111,
+            "NativeTime_s": 7.6191429667968738,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 120,
+            "NativeTime_s": 8.0626060167968738,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 126,
+            "NativeTime_s": 8.3620374117187488,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 145,
+            "NativeTime_s": 9.3121335697265621,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          },
+          {
+            "RecordIndex": 157,
+            "NativeTime_s": 9.9110485580078116,
+            "RecordedStatus": 0,
+            "Reason": "status_0_horizon_encounter",
+            "HorizonEncounter": true,
+            "ObstacleActive": false,
+            "ActivityAvailable": false,
+            "MinimumMargin": null
+          }
+        ]
+      }
+    ]
+  },
+  "CountGrid": {
+    "State": "saved check-01 trials",
+    "Caps": [
+      1,
+      3,
+      10,
+      200
+    ]
+  },
+  "AnalysisDefaults": {
+    "State": "unverified",
+    "Reason": "Not established by the supplied saved evidence."
+  },
+  "ProvisionalConventions": {
+    "State": "explicit current baseline",
+    "BaselineFile": "docs/references/implementation-baseline-and-deviations.md",
+    "ActivityPolicy": "docs/data-and-analysis/S3B_ACTIVITY_DATA_POLICY.md",
+    "Scope": "One recorded family; five states/N40/physical inputs; check 11 is ASM conversion, not nominal invariant certification.",
+    "AdapterHistory": "Historical recordings keep their original formula; source correction does not alter old data/binaries.",
+    "CostateSign": {
+      "State": "passed",
+      "Convention": "stage-0 lower-bound minus upper-bound state multipliers",
+      "EvidenceFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\selected_checks\\check_08\\warm\\08.json"
+    }
+  },
+  "CheckResults": [
+    {
+      "Check": "01",
+      "ObservedStatus": "passed",
+      "Status": "unverified",
+      "Reports": 2,
+      "Measurements": "selected=115; HardRecords=34; input issues=0 / selected=115; HardRecords=35; input issues=0",
+      "Reason": "Require ten hard records at caps 1/3/10 and a converged control record. Recorded source/build provenance is incomplete or scope is unverified."
+    },
+    {
+      "Check": "02",
+      "ObservedStatus": "passed",
+      "Status": "passed",
+      "Reports": 20,
+      "Measurements": "Status=7; Iterations=1; ElapsedTime_s=0.0066678; Overrun_s=0.0046678; SolverTime_s=0.0066219; SolverOverrun_s=0.0046219; usable=true / Status=7; Iterations=1; ElapsedTime_s=0.0067735; Overrun_s=0.0047735; SolverTime_s=0.0067311; SolverOverrun_s=0.0047311; usable=true; see all 20 individual observations below.",
+      "Reason": "Dedicated 2 ms ZERO variant; usability is measured, not required to be true."
+    },
+    {
+      "Check": "03",
+      "ObservedStatus": "unverified",
+      "Status": "unverified",
+      "Reports": 0,
+      "Measurements": "",
+      "Reason": "No saved report found; not run or evidence unavailable."
+    },
+    {
+      "Check": "04",
+      "ObservedStatus": "unverified",
+      "Status": "unverified",
+      "Reports": 0,
+      "Measurements": "",
+      "Reason": "No saved report found; not run or evidence unavailable."
+    },
+    {
+      "Check": "05",
+      "ObservedStatus": "passed",
+      "Status": "unverified",
+      "Reports": 1,
+      "Measurements": "selected=115; Identical=true; input issues=0",
+      "Reason": "Values, statuses and missing-value locations must be identical for the same explicitly selected records. Recorded source/build provenance is incomplete or scope is unverified."
+    },
+    {
+      "Check": "06",
+      "ObservedStatus": "unverified",
+      "Status": "unverified",
+      "Reports": 0,
+      "Measurements": "",
+      "Reason": "No saved report found; not run or evidence unavailable."
+    },
+    {
+      "Check": "07",
+      "ObservedStatus": "unverified",
+      "Status": "unverified",
+      "Reports": 0,
+      "Measurements": "",
+      "Reason": "No saved report found; not run or evidence unavailable."
+    },
+    {
+      "Check": "08",
+      "ObservedStatus": "passed",
+      "Status": "unverified",
+      "Reports": 2,
+      "Measurements": "eligible=27; max relative error=9.7586e-08; input issues=74",
+      "Reason": "Only active-set-preserving central differences apply; excluded/kink records remain visible. Recorded source/build provenance is incomplete or scope is unverified."
+    },
+    {
+      "Check": "09",
+      "ObservedStatus": "passed",
+      "Status": "unverified",
+      "Reports": 2,
+      "Measurements": "selected=115; MappingMatches true=115/115; Covered true=115/115; input issues=0",
+      "Reason": "Fixed diagnostic scales are independent of the stopping tolerances. Recorded source/build provenance is incomplete or scope is unverified."
+    },
+    {
+      "Check": "10",
+      "ObservedStatus": "unverified",
+      "Status": "unverified",
+      "Reports": 1,
+      "Measurements": "selected=115; reference choice=not established; paired coverage complete=false; input issues=230",
+      "Reason": "Report all outcomes, including unresolved/unknown activity; no target resolution rate. Recorded source/build provenance is incomplete or scope is unverified."
+    },
+    {
+      "Check": "11",
+      "ObservedStatus": "passed",
+      "Status": "unverified",
+      "Reports": 10,
+      "Measurements": "asm_speed_error_conversion; MaxConversionError_mps=1.7764e-15; ComparedSamples=233; NonfiniteSamples=0; ConversionTolerance_mps=1e-09; Covered=true / asm_speed_error_conversion; MaxConversionError_mps=1.7764e-15; ComparedSamples=235; NonfiniteSamples=0; ConversionTolerance_mps=1e-09; Covered=true; see all 10 individual observations below.",
+      "Reason": "ASM adapter-output comparison using the A3 definition; tolerance is an explicit conversion-check setting. Recorded source/build provenance is incomplete or scope is unverified."
+    },
+    {
+      "Check": "12",
+      "ObservedStatus": "failed",
+      "Status": "failed",
+      "Reports": 2,
+      "Measurements": "selected=115; eligible=80; >5 iterations=11; no saved tolerance hit=39; max iterations=32; input issues=1 / selected=115; eligible=80; >5 iterations=8; no saved tolerance hit=39; max iterations=32; input issues=1",
+      "Reason": "Refine from the converged online result; stop investigation on a >5 iteration result. Missing/invalid saved inputs: 1 selected records; see InputErrors. Required subcheck/start/recording coverage is missing. Recorded source/build provenance is incomplete or scope is unverified."
+    },
+    {
+      "Check": "13",
+      "ObservedStatus": "unverified",
+      "Status": "unverified",
+      "Reports": 0,
+      "Measurements": "",
+      "Reason": "No saved report found; not run or evidence unavailable."
+    }
+  ],
+  "CheckEvidence": [
+    {
+      "ReportFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_030_warm\\checks\\check_02\\sample_000036\\cold\\02.json",
+      "ReportSha256": "29f71147690bd13119f183b58ac8faa48bb888d6a50302e546ff40258ce47d24",
+      "CheckId": "02",
+      "SavedStatus": "passed"
+    },
+    {
+      "ReportFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_030_warm\\checks\\check_02\\sample_000036\\warm\\02.json",
+      "ReportSha256": "cd9ba5153fcba45bfa04e5e7c175149f6086e3cbe3d37881d13a45ecddef66e6",
+      "CheckId": "02",
+      "SavedStatus": "passed"
+    },
+    {
+      "ReportFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_030_warm\\checks\\check_11\\11.json",
+      "ReportSha256": "5dc03f916ebf0e42eef1e25eee56a0b4d05ee04a3ca702ea6273b5581b845200",
+      "CheckId": "11",
+      "SavedStatus": "passed"
+    },
+    {
+      "ReportFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_032_warm\\checks\\check_02\\sample_000032\\cold\\02.json",
+      "ReportSha256": "1353ba68e85b90947c7e615e3f5a3d53715d97aa793caa1fd97286670d3749f1",
+      "CheckId": "02",
+      "SavedStatus": "passed"
+    },
+    {
+      "ReportFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_032_warm\\checks\\check_02\\sample_000032\\warm\\02.json",
+      "ReportSha256": "a69bdeb52a1ca7711d4234ea2a5562c21fa9c181c114f81903de110c8ea64d9e",
+      "CheckId": "02",
+      "SavedStatus": "passed"
+    },
+    {
+      "ReportFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_032_warm\\checks\\check_11\\11.json",
+      "ReportSha256": "5cb127b54a1899930badd7e42a997bce1838711b448157756b4b26495e39ac68",
+      "CheckId": "11",
+      "SavedStatus": "passed"
+    },
+    {
+      "ReportFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_035_warm\\checks\\check_02\\sample_000031\\cold\\02.json",
+      "ReportSha256": "c20c6b1edce4f38e2b60063eec934a44d63d94bec9c362f70a35a0940057140e",
+      "CheckId": "02",
+      "SavedStatus": "passed"
+    },
+    {
+      "ReportFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_035_warm\\checks\\check_02\\sample_000031\\warm\\02.json",
+      "ReportSha256": "8217892980e56dc4fb586781d8fee4e7fbf83e93444b1ee3f225f5ff4d7c0f3d",
+      "CheckId": "02",
+      "SavedStatus": "passed"
+    },
+    {
+      "ReportFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_035_warm\\checks\\check_11\\11.json",
+      "ReportSha256": "ef230322509ff559da2c79315ede8d30c8d6cb1476e593072a81c481ba627593",
+      "CheckId": "11",
+      "SavedStatus": "passed"
+    },
+    {
+      "ReportFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_037_warm\\checks\\check_02\\sample_000032\\cold\\02.json",
+      "ReportSha256": "b83e651f37352a82e899874194fdd16dc66dd4969aa136f63eac203270e24719",
+      "CheckId": "02",
+      "SavedStatus": "passed"
+    },
+    {
+      "ReportFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_037_warm\\checks\\check_02\\sample_000032\\warm\\02.json",
+      "ReportSha256": "68f24a514dc9aa3a6d659e6b506e3656eb5610f7d173063ff552d3080268e0cf",
+      "CheckId": "02",
+      "SavedStatus": "passed"
+    },
+    {
+      "ReportFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_037_warm\\checks\\check_11\\11.json",
+      "ReportSha256": "e69b9c771a8c36ea6460f95e2118d6398457c72f66078a668bc49c23679d98a2",
+      "CheckId": "11",
+      "SavedStatus": "passed"
+    },
+    {
+      "ReportFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_038_warm\\checks\\check_02\\sample_000032\\cold\\02.json",
+      "ReportSha256": "d307e793fa37715b1e2e5080cb02feff6abeb841bccc75ad5dcaf3ec485d166c",
+      "CheckId": "02",
+      "SavedStatus": "passed"
+    },
+    {
+      "ReportFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_038_warm\\checks\\check_02\\sample_000032\\warm\\02.json",
+      "ReportSha256": "5f9434319b718b6e5bd9d7d9b99d9b150cff6444fe454b63c769f6054d67e8b2",
+      "CheckId": "02",
+      "SavedStatus": "passed"
+    },
+    {
+      "ReportFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_038_warm\\checks\\check_11\\11.json",
+      "ReportSha256": "4012564bb8b278616d524079a8ae2b615709bba8a04f173a0aec6fa809667c06",
+      "CheckId": "11",
+      "SavedStatus": "passed"
+    },
+    {
+      "ReportFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_039_cold\\checks\\check_02\\sample_000051\\cold\\02.json",
+      "ReportSha256": "8377abcc8879c50175b06d660ffc156d5aff85e02051bb59b3c153b5f4b4c051",
+      "CheckId": "02",
+      "SavedStatus": "passed"
+    },
+    {
+      "ReportFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_039_cold\\checks\\check_02\\sample_000051\\warm\\02.json",
+      "ReportSha256": "ff667eb1474fd3b872207499bed5da6949a0379ba5e280f12c28765d0363d9b3",
+      "CheckId": "02",
+      "SavedStatus": "passed"
+    },
+    {
+      "ReportFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_039_cold\\checks\\check_11\\11.json",
+      "ReportSha256": "6400752ed0993bde404d1a754ef5f9b1210ba7991b8a2b35e5d6fceb006aa267",
+      "CheckId": "11",
+      "SavedStatus": "passed"
+    },
+    {
+      "ReportFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_040_cold\\checks\\check_02\\sample_000033\\cold\\02.json",
+      "ReportSha256": "21d78a55ee220da00209bea7b1cf3162ab6fe71ac918cb853e35794ae031a765",
+      "CheckId": "02",
+      "SavedStatus": "passed"
+    },
+    {
+      "ReportFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_040_cold\\checks\\check_02\\sample_000033\\warm\\02.json",
+      "ReportSha256": "cc4070705e29bb32d64fd1210cff69d2348ee5e5f5a5aaec64e16d5ed28bed9f",
+      "CheckId": "02",
+      "SavedStatus": "passed"
+    },
+    {
+      "ReportFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_040_cold\\checks\\check_11\\11.json",
+      "ReportSha256": "1681cf556219cf7dffe268427f0c34b68a711e3aaf850f70484f11a2b998353e",
+      "CheckId": "11",
+      "SavedStatus": "passed"
+    },
+    {
+      "ReportFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_042_cold\\checks\\check_02\\sample_000042\\cold\\02.json",
+      "ReportSha256": "b1c84ffc78c6b148573bbe992eac5b72dd1dbc32b6cc65eecefdb3846a151b79",
+      "CheckId": "02",
+      "SavedStatus": "passed"
+    },
+    {
+      "ReportFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_042_cold\\checks\\check_02\\sample_000042\\warm\\02.json",
+      "ReportSha256": "64977eddaa3eef5d7c161f39675e12312a95ab9e17d73348aed0af0d9ebb8358",
+      "CheckId": "02",
+      "SavedStatus": "passed"
+    },
+    {
+      "ReportFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_042_cold\\checks\\check_11\\11.json",
+      "ReportSha256": "c0a3784a6f8f43500d1f04d19b73722ad850d85fd2628a4889391411d4b5aedc",
+      "CheckId": "11",
+      "SavedStatus": "passed"
+    },
+    {
+      "ReportFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_047_cold\\checks\\check_02\\sample_000035\\cold\\02.json",
+      "ReportSha256": "1fc666f6af84321e920c85f225f8a065f9647a3f50a62244053fa1f56161e574",
+      "CheckId": "02",
+      "SavedStatus": "passed"
+    },
+    {
+      "ReportFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_047_cold\\checks\\check_02\\sample_000035\\warm\\02.json",
+      "ReportSha256": "d0c17f32413c49aae9025d6a48ccedfdfbfa1833028aafb5307d1b69619e2bc9",
+      "CheckId": "02",
+      "SavedStatus": "passed"
+    },
+    {
+      "ReportFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_047_cold\\checks\\check_11\\11.json",
+      "ReportSha256": "3197472d59b59ca1aeaa7814c23edcf6129fa13e9d772c826cf6f9dbcfa6458d",
+      "CheckId": "11",
+      "SavedStatus": "passed"
+    },
+    {
+      "ReportFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_048_cold\\checks\\check_02\\sample_000041\\cold\\02.json",
+      "ReportSha256": "8e6215437607fad606e16c1e82b739f6282b2a42ab0b8015843cee199603e73b",
+      "CheckId": "02",
+      "SavedStatus": "passed"
+    },
+    {
+      "ReportFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_048_cold\\checks\\check_02\\sample_000041\\warm\\02.json",
+      "ReportSha256": "a09d082eb7f9324ff8f12ab984038f3295283fc1704f72f1eeb6a9b7217f69ae",
+      "CheckId": "02",
+      "SavedStatus": "passed"
+    },
+    {
+      "ReportFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\rec1_048_cold\\checks\\check_11\\11.json",
+      "ReportSha256": "30fab157ba85702e7cdbf598f33d6caf68d8dfd187c11bfaf46cbb45f3792571",
+      "CheckId": "11",
+      "SavedStatus": "passed"
+    },
+    {
+      "ReportFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\selected_checks\\check_01\\cold\\01.json",
+      "ReportSha256": "c4d4a1e8108baef0aff99eb19de01757bc8b062d44713d825033cf7a8d61c10c",
+      "CheckId": "01",
+      "SavedStatus": "passed"
+    },
+    {
+      "ReportFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\selected_checks\\check_01\\warm\\01.json",
+      "ReportSha256": "7e8683b93215a7ca319c1b044ea2f8a628b7b03d7bcbb496d685353aa2a80d72",
+      "CheckId": "01",
+      "SavedStatus": "passed"
+    },
+    {
+      "ReportFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\selected_checks\\check_05\\paired\\05.json",
+      "ReportSha256": "3db81b921f1ef6de86211bdcc3b3babaa9b4fe92806c88d904f496cd0e173a40",
+      "CheckId": "05",
+      "SavedStatus": "passed"
+    },
+    {
+      "ReportFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\selected_checks\\check_08\\cold\\08.json",
+      "ReportSha256": "ae84362613dbbda8210559418b367ad370a9f8eca966fdbe7bc5dd92a0b99c0d",
+      "CheckId": "08",
+      "SavedStatus": "passed"
+    },
+    {
+      "ReportFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\selected_checks\\check_08\\warm\\08.json",
+      "ReportSha256": "b754a4e3a1b60266020fd8dc7b33feb4cf3da8392005b182bf0b10041b76ac2c",
+      "CheckId": "08",
+      "SavedStatus": "passed"
+    },
+    {
+      "ReportFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\selected_checks\\check_09\\cold\\09.json",
+      "ReportSha256": "9ce83279ae82d06ac07e68b350dbac97115c3a2341b69467e76e72aa3a7d9df1",
+      "CheckId": "09",
+      "SavedStatus": "passed"
+    },
+    {
+      "ReportFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\selected_checks\\check_09\\warm\\09.json",
+      "ReportSha256": "52919e18006839714525af385d5bfa123a4e198df5beaf06fadfa7b4bc78518b",
+      "CheckId": "09",
+      "SavedStatus": "passed"
+    },
+    {
+      "ReportFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\selected_checks\\check_10\\paired\\10.json",
+      "ReportSha256": "2d4f69562e43f1b327f97cd9b341d243f5de8c4fabb473ff791f1075269fd5a2",
+      "CheckId": "10",
+      "SavedStatus": "unverified"
+    },
+    {
+      "ReportFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\selected_checks\\check_12a\\cold\\12a.json",
+      "ReportSha256": "ac7009f6b72cfeefba7ecc76aa099d9eadc8220d9befab17a875e2bf0cbd5c41",
+      "CheckId": "12a",
+      "SavedStatus": "failed"
+    },
+    {
+      "ReportFile": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\data\\S3b\\analysis\\selected_checks\\check_12a\\warm\\12a.json",
+      "ReportSha256": "856e8f01f06dac89e6f36c81ae9c9d2896aaa70f20e7ada9a54417840ca871cd",
+      "CheckId": "12a",
+      "SavedStatus": "failed"
+    }
+  ],
+  "Fingerprint": {
+    "Scope": "Report-generation environment only",
+    "Machine": "BIM",
+    "MATLAB": "26.1.0.3346908 (R2026a) Update 5",
+    "Architecture": "PCWIN64",
+    "HistoricalRunFingerprint": {
+      "State": "unverified",
+      "Reason": "Not established by the supplied saved evidence."
+    },
+    "HistoricalPowerAffinityThreads": {
+      "State": "unverified",
+      "Reason": "Not established by the supplied saved evidence."
+    },
+    "ActualAcadosCasadiCompilerBlasfeoHpipm": {
+      "State": "unverified",
+      "Reason": "Not established by the supplied saved evidence."
+    },
+    "RequiredAcadosTagFromRecordedConfig": "v0.5.4",
+    "RequiredAcadosCommitFromRecordedConfig": "d9d0ba2e8f127855119d38874af8a9570df1d8e5"
+  },
+  "ValidationIssues": [
+    "This is the observed one-family study, not the full four-family assignment pilot.",
+    "The original run fingerprints, warm-up boundaries, initial input rule, splits and analysis defaults are not established.",
+    "Current source/selection hashes do not establish historical binary identity.",
+    "No campaign freeze is declared; failed, missing and provenance-limited checks remain visible.",
+    "Reference coverage has not established a campaign variant choice.",
+    "Check 01: observed passed, verification unverified.",
+    "Check 03: observed unverified, verification unverified.",
+    "Check 04: observed unverified, verification unverified.",
+    "Check 05: observed passed, verification unverified.",
+    "Check 06: observed unverified, verification unverified.",
+    "Check 07: observed unverified, verification unverified.",
+    "Check 08: observed passed, verification unverified.",
+    "Check 09: observed passed, verification unverified.",
+    "Check 10: observed unverified, verification unverified.",
+    "Check 11: observed passed, verification unverified.",
+    "Check 12: observed failed, verification failed.",
+    "Check 13: observed unverified, verification unverified."
+  ]
+}
