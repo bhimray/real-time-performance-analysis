@@ -6,6 +6,9 @@ setup=ecu.offline_analysis.replay_setup(solver,record,config,200,start);
 initial=ecu.offline_analysis.capture_iterate(solver,config.N);
 output=ecu.offline_analysis.solve_record(solver,config);
 L=output.Iterations;
+if output.Status == 4
+    L=max(0,L-1); % A failed QP increments sqp_iter without producing an iterate.
+end
 output.Iterates=cell(L+1,1); output.Iterates{1}=initial;
 output.FirstInputs=NaN(config.nu,L+1);
 output.FirstInputs(:,1)=initial.u{1};

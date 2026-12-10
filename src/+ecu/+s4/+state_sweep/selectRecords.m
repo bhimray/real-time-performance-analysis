@@ -1,0 +1,10 @@
+function selected = selectRecords(candidates, seed)
+%SELECTRECORDS Up to five eligible seeded Family 1 training records, no replacements.
+eligible = candidates.Split == "training" & candidates.Instance <= 20 & ...
+    candidates.ColdReferenceActive & ...
+    ismember(candidates.ColdReferenceStatus,["resolved","ref_loose"]);
+pool = sortrows(candidates(eligible,:),{'Instance','Recording','k'});
+stream = RandStream('mt19937ar',Seed=seed);
+order = randperm(stream,height(pool),min(5,height(pool)));
+selected = pool(order,:);
+end

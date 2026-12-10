@@ -18,3 +18,9 @@ Choose a guide below. Edit the linked source document; avoid copying its content
 Current output contract: recording-based names; repeated derived analyses overwrite their own outputs. Raw inputs and other recording/analysis folders are preserved. Historical evidence may describe the superseded versioned policy.
 
 - [Individual S3b preparation, tools, checks and failure objectives](../../scripts/s3b/README.md).
+
+## S4 Family 1
+
+[S4 workflow and reproduction](../../scripts/s4/README.md) | [Recording contract](../../scripts/s4/RECORDING_CONTRACT.md) | [Implementation plan](../exec-plans/active/s4-family1-2026-12-09.md)
+
+Source implementation and synthetic validation are available. Dataset collection, real scientific analysis and target commissioning remain separate execution steps.

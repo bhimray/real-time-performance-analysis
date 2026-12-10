@@ -1,6 +1,19 @@
 function [labels, history] = make_labels(warm, cold)
 %MAKE_LABELS Calculate warm and cold labels for one saved reference event.
 % Read stored online SQP iterates. No solver calls or file writes occur here.
+% A cold-only call supports S4 sweeps using exactly the existing label rules.
+if isempty(warm)
+    settings = struct('InputScale', [9000;9000;6000], ...
+        'ErrorTarget', 0.01, 'LastIteration', 60);
+
+    assert(cold.Online.Initialization.Start == "cold", ...
+        'ecu:s4:ColdLabel', 'The single-start input must be a genuine cold result.');
+
+    [label, coldHistory] = label_start(cold, settings, NaN);
+    labels = struct2table(label);
+    history = struct('cold', coldHistory);
+    return
+end
 assert(warm.Online.Initialization.Start == "warm" && ...
     cold.Online.Initialization.Start == "cold", 'Pass the warm and cold results in that order.');
 assert(isequaln(warm.Online.Record, cold.Online.Record) && ...

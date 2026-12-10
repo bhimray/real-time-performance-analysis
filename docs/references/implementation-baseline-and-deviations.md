@@ -153,3 +153,9 @@ rather than create a competing list of model defaults.
 
 No model, solver, dataset, or research milestone was changed or certified by writing
 this reference. The register governs how future work is scoped, checked, and reported.
+
+## S4 Family 1 opt-in extension — 2026-12-09
+
+S4 explicitly extends DEV-12 scenario identity coverage through an optional configuration argument to gen_instance. Legacy two-argument callers retain scenario_config.instances_per_family=1 and existing draws/geometry. S4 prepareInstances opts into IDs 1–300, with development cohorts 1–150/151–200. Synthetic checks established that the explicit configuration reproduces the legacy instance 1 exactly and produces calibration ID 151 with seed 1151; no recording was generated. This does not correct the other DEV-12 differences or establish a measured campaign.
+
+The S4 orchestration retains DEV-01/02/03 and the documented timeline/initialization/geometry baseline. New collection/analysis interfaces are in scripts/s4/RECORDING_CONTRACT.md. S3b's activity proxy remains unchanged. A cold-only interface reuses existing label calculations; status-4 online history now excludes the non-produced final iterate (GAP-03 collection fix). Hardware replay ports and actual target deployment still require verification; GAP-04 is not closed by source options.

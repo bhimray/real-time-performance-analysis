@@ -24,3 +24,5 @@ acceptance checks pass, and update this index. Execution plans preserve history.
 - [SCALEXIO single-call entry refactor](../../refactor/refactor_scalexio_entry_2026-12-06.md) — completed interface extraction; static checks only, no results reproduced.
 
 - [Fresh SCALEXIO S3b preparation](active/s3b-recorded-data-preparation-2026-12-07.md) — active; preparation only, no solver/result production.
+
+- [Family 1 S4 implementation](active/s4-family1-2026-12-09.md): implemented code and synthetic validation; new recordings and target commissioning pending.
