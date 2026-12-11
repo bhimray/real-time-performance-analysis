@@ -1,0 +1,16 @@
+%% Inputs
+analysisRoot = fullfile(ecu.io.dataRoot(), "S3b", "analysis");
+recordingNames = ["rec1_038_warm", "rec1_048_cold"];
+timeFromRunning_s = [2 4];
+sampleCount = 20;
+maneuverIndex = 1;
+
+%% Replace the two selections using recorded data only
+selectionSummary = ecu.s3b.sample_analysis.collectTimeWindowSamples( ...
+    analysisRoot, ...
+    recordingNames, ...
+    TimeFromRunning_s=timeFromRunning_s, ...
+    SampleCount=sampleCount, ...
+    ManeuverIndex=maneuverIndex);
+
+disp(selectionSummary)
