@@ -1,0 +1,17 @@
+{
+  "id": "1499b658-3159-47b5-b59a-340d67aef5c7",
+  "version": 7,
+  "name": "RoadWorks_Highway",
+  "description": "",
+  "modifiedOn": 1795213832,
+  "type": "ModelDesk",
+  "imageFile": "./Scenarios/1499b658-3159-47b5-b59a-340d67aef5c7/Preview.png",
+  "scenery": {
+    "selection": "aur",
+    "scene": {
+      "name": "RoadWorks_Highway",
+      "path": "/AUR_MapsBasic/Scenes/RoadWorks_Highway/RoadWorks_Highway"
+    },
+    "isAvailable": true
+  }
+}

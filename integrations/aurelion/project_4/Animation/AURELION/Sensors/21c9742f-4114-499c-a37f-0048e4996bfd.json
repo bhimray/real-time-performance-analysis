@@ -1,0 +1,9 @@
+{
+  "id": "21c9742f-4114-499c-a37f-0048e4996bfd",
+  "description": "Camera sensor with default parameters",
+  "modifiedOn": 1795213832,
+  "name": "Default Camera",
+  "type": "CAMERA",
+  "configFile": "./Sensors/21c9742f-4114-499c-a37f-0048e4996bfd/SensorConfig.json",
+  "version": 2
+}

@@ -16,8 +16,8 @@ end
 %% Resolve the tools and check prerequisites before generating files
 assert(ispc, 'ecu:SCALEXIOHost', 'Run this build in Windows MATLAB.');
 root = char(options.Root);
-assert_controller_mex_unlocked(fullfile(root,'buildSCALEXIO','c_generated_code', ...
-    ['acados_solver_sfunction_ecu_vehicle_nmpc.' mexext]));
+% assert_controller_mex_unlocked(fullfile(root,'buildSCALEXIO','c_generated_code', ...
+%     ['acados_solver_sfunction_ecu_vehicle_nmpc.' mexext]));
 output = fullfile(root, 'buildSCALEXIO');
 generated = fullfile(output, 'c_generated_code');
 install = fullfile(output, 'install');

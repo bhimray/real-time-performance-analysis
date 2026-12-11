@@ -43,15 +43,39 @@ makeInfo.linkLibsObjs = {};
 assert(exist('dsrt_addfiles', 'file') ~= 0, 'ecu:SCALEXIODSRT', ...
     'The SCALEXIO hook requires the installed dSPACE DSRT interface.');
 
-%% Register original headers and preserve their qualified include paths
-% Qualified acados/utils/math.h must keep its package path so it cannot
-% replace the compiler's system math.h in the flat SIC include directory.
-isMath = strcmpi(headerNames, 'math');
-dsrt_addfiles(headers(~isMath), 'FileType', 'HeaderFile');
-for destination = reshape(unique(string(destinations), 'stable'), 1, [])
-    if destination ~= ""
-        dsrt_addfiles(headers(string(destinations) == destination), ...
+%% Register headers while preserving package destinations
+
+headerPaths = replace(string(headers(:)), "\", "/");
+headerDestinations = string(destinations(:));
+
+% Exclude acados/utils/math.h from direct registration
+isAcadosMath = endsWith( ...
+    lower(headerPaths), "/acados/utils/math.h");
+
+safeHeaders = headers(~isAcadosMath);
+safeDestinations = headerDestinations(~isAcadosMath);
+
+uniqueDestinations = unique(safeDestinations, 'stable');
+
+for k = 1:numel(uniqueDestinations)
+
+    destination = uniqueDestinations(k);
+    selectedHeaders = safeHeaders( ...
+        safeDestinations == destination);
+
+    if destination == ""
+
+        dsrt_addfiles( ...
+            selectedHeaders, ...
+            'FileType', 'HeaderFile');
+
+    else
+
+        % Destination must not be combined with FileType
+        dsrt_addfiles( ...
+            selectedHeaders, ...
             'Destination', char(destination));
+
     end
 end
 dsrt_addfiles(libraries, 'FileType', 'Binary', 'Platform', 'SCALEXIO_LNX64');

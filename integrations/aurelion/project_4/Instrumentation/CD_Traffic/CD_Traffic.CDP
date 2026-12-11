@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Root>
+	<creator type="key">ControlDesk 25.2</creator>
+	<majorversion type="key">25</majorversion>
+	<minorversion type="key">2</minorversion>
+	<maintenanceversion type="key">0</maintenanceversion>
+	<specialbuildversion type="key"/>
+	<releasename type="key">2025-B</releasename>
+	<project>
+		<Creator type="key">ControlDesk</Creator>
+		<MigrationHistory type="key"/>
+		<Name type="key">CD_Traffic.CDP</Name>
+		<DisplayName type="key">CD_Traffic</DisplayName>
+		<Flags type="key">4096</Flags>
+		<Type type="key">1</Type>
+		<UniqueID type="key">744777239</UniqueID>
+		<EntityID type="key">{A219C949-4332-4698-A5D6-468D0D490E2D}</EntityID>
+		<item>
+			<Targets type="key">project</Targets>
+			<Name type="key">CD_Traffic</Name>
+			<DisplayName type="key">CD_Traffic</DisplayName>
+			<Path type="key">..</Path>
+			<Flags type="key">4100</Flags>
+			<Type type="key">3</Type>
+			<UniqueID type="key">270977978</UniqueID>
+			<EntityID type="key">{8F802766-3E6A-46E2-A066-96682BCB8275}</EntityID>
+			<ItemInfoDate type="key">2025-10-10 09:01:08</ItemInfoDate>
+			<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+			<ItemInfoDescr type="key"/>
+			<ItemInfoAddInfoDb type="key"/>
+			<ItemInfoAuthor type="key">wincompile</ItemInfoAuthor>
+			<item>
+				<Docs type="key">.doc,.docx,.pdf</Docs>
+				<Name type="key">Specifications</Name>
+				<DisplayName type="key">Specifications</DisplayName>
+				<Path type="key">.</Path>
+				<Type type="key">3</Type>
+				<UniqueID type="key">1041861750</UniqueID>
+				<EntityID type="key">{93390502-3AE3-4A7C-85F1-5BA2D2C773FF}</EntityID>
+				<ItemInfoDate type="key">2025-10-10 09:01:08</ItemInfoDate>
+				<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+				<ItemInfoDocs type="key">.doc,.docx,.pdf</ItemInfoDocs>
+				<ItemInfoDescr type="key"/>
+				<ItemInfoAddInfoDb type="key"/>
+				<ItemInfoAuthor type="key">wincompile</ItemInfoAuthor>
+			</item>
+			<item>
+				<Docs type="key">.mpp</Docs>
+				<Name type="key">Project Plans</Name>
+				<DisplayName type="key">Project Plans</DisplayName>
+				<Path type="key">.</Path>
+				<Type type="key">3</Type>
+				<UniqueID type="key">832402479</UniqueID>
+				<EntityID type="key">{76E8FFEC-08AA-4DB8-9714-DE72849E159D}</EntityID>
+				<ItemInfoDate type="key">2025-10-10 09:01:08</ItemInfoDate>
+				<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+				<ItemInfoDocs type="key">.mpp</ItemInfoDocs>
+				<ItemInfoDescr type="key"/>
+				<ItemInfoAddInfoDb type="key"/>
+				<ItemInfoAuthor type="key">wincompile</ItemInfoAuthor>
+			</item>
+			<item>
+				<Targets type="key">pythonscriptcomponent</Targets>
+				<Name type="key">Python Scripts</Name>
+				<DisplayName type="key">Python Scripts</DisplayName>
+				<Path type="key">.</Path>
+				<Flags type="key">256</Flags>
+				<ExtendedFlags type="key">4224</ExtendedFlags>
+				<Type type="key">3</Type>
+				<UniqueID type="key">591990982</UniqueID>
+				<EntityID type="key">{F4B54EB1-2475-4368-8AFF-4A6CFC860800}</EntityID>
+				<ItemInfoDate type="key">2025-10-10 09:01:08</ItemInfoDate>
+				<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+				<ItemInfoDescr type="key"/>
+				<ItemInfoAddInfoDb type="key"/>
+				<ItemInfoAuthor type="key">wincompile</ItemInfoAuthor>
+			</item>
+			<item>
+				<Targets type="key">signaleditor</Targets>
+				<Name type="key">Signal Description Sets</Name>
+				<DisplayName type="key">Signal Description Sets</DisplayName>
+				<Path type="key">.</Path>
+				<Flags type="key">256</Flags>
+				<Type type="key">3</Type>
+				<UniqueID type="key">100645031</UniqueID>
+				<EntityID type="key">{F35A8FAA-48C3-45E9-9A34-2458150E7733}</EntityID>
+				<ItemInfoDate type="key">2025-10-10 09:01:08</ItemInfoDate>
+				<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+				<ItemInfoDescr type="key"/>
+				<ItemInfoAddInfoDb type="key"/>
+				<ItemInfoAuthor type="key">wincompile</ItemInfoAuthor>
+			</item>
+		</item>
+		<item>
+			<Name type="key">AutomationCustomData.json</Name>
+			<DisplayName type="key">AutomationCustomData.json</DisplayName>
+			<Path type="key">.</Path>
+			<Flags type="key">4</Flags>
+			<Type type="key">4</Type>
+			<UniqueID type="key">898637578</UniqueID>
+			<EntityID type="key">{5F6498F4-5EF9-4DFC-81B7-86D456912000}</EntityID>
+			<ItemInfoDate type="key">2025-10-10 09:01:08</ItemInfoDate>
+			<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+			<ItemInfoDescr type="key"/>
+			<ItemInfoAddInfoDb type="key"/>
+			<ItemInfoAuthor type="key">wincompile</ItemInfoAuthor>
+		</item>
+		<item>
+			<Name type="key">Events</Name>
+			<DisplayName type="key">Events</DisplayName>
+			<Path type="key">.</Path>
+			<Flags type="key">4</Flags>
+			<ExtendedFlags type="key">4</ExtendedFlags>
+			<Type type="key">3</Type>
+			<UniqueID type="key">556778785</UniqueID>
+			<EntityID type="key">{F960CB2B-03E4-4FEA-942A-AB5353E93054}</EntityID>
+			<ItemInfoDate type="key">2025-10-10 09:01:08</ItemInfoDate>
+			<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+			<ItemInfoDescr type="key"/>
+			<ItemInfoAddInfoDb type="key"/>
+			<ItemInfoAuthor type="key">wincompile</ItemInfoAuthor>
+			<item>
+				<Name type="key">Project.events</Name>
+				<DisplayName type="key">Project.events</DisplayName>
+				<Path type="key">.\Events</Path>
+				<Flags type="key">4</Flags>
+				<Type type="key">52</Type>
+				<UniqueID type="key">533990939</UniqueID>
+				<EntityID type="key">{F67F4345-47A7-4A5B-A5C9-D4DDD699C921}</EntityID>
+				<ItemInfoDate type="key">2025-10-10 09:01:08</ItemInfoDate>
+				<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+				<ItemInfoDescr type="key"/>
+				<ItemInfoAddInfoDb type="key"/>
+				<ItemInfoAuthor type="key">wincompile</ItemInfoAuthor>
+			</item>
+		</item>
+	</project>
+	<experiments>
+		<experiment>
+			<Creator type="key">ControlDesk</Creator>
+			<MigrationHistory type="key"/>
+			<Name type="key">Experiment_001.CDE</Name>
+			<DisplayName type="key">Experiment_001</DisplayName>
+			<Path type="key">.\Experiment_001</Path>
+			<Flags type="key">4096</Flags>
+			<Type type="key">2</Type>
+			<UniqueID type="key">98699486</UniqueID>
+			<EntityID type="key">{250A5373-3208-4CAB-B152-CDD153BFC2CE}</EntityID>
+			<ItemInfoDate type="key">2025-10-10 09:01:08</ItemInfoDate>
+			<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+			<ItemInfoDescr type="key"/>
+			<ItemInfoAddInfoDb type="key"/>
+			<ItemInfoAuthor type="key">wincompile</ItemInfoAuthor>
+		</experiment>
+	</experiments>
+	<ProjectExperiment>
+		<LastActiveExperiment type="key">Experiment_001</LastActiveExperiment>
+	</ProjectExperiment>
+	<DataSetManager>
+		<Version>
+			<Version type="key">2</Version>
+		</Version>
+		<Work/>
+		<ActiveWork/>
+		<Reference/>
+		<ActiveReference/>
+		<Master/>
+		<ActiveMaster/>
+		<InitialMaster/>
+		<Incomplete/>
+		<IncompleteReadonly/>
+		<DataSet/>
+		<Readonly/>
+		<AutomaticDownload/>
+	</DataSetManager>
+	<DiagnosticsManagement/>
+	<Instrumentation Version="1">
+		<UniqueIds Version="3">
+			<Count type="key">13</Count>
+			<File1 type="key">Experiment_001/dashboard</File1>
+			<Id1 type="key">1</Id1>
+			<File2 type="key">Experiment_001/acc</File2>
+			<Id2 type="key">2</Id2>
+			<File3 type="key">Experiment_001/map</File3>
+			<Id3 type="key">3</Id3>
+			<File4 type="key">Experiment_001/osi_visualization</File4>
+			<Id4 type="key">4</Id4>
+			<File5 type="key">Experiment_001/sensor_visualization</File5>
+			<Id5 type="key">5</Id5>
+			<File6 type="key">Experiment_001/sensor_visualization_object_points</File6>
+			<Id6 type="key">6</Id6>
+			<File7 type="key">Experiment_001/sensors</File7>
+			<Id7 type="key">7</Id7>
+			<File8 type="key">Experiment_001/vehicle</File8>
+			<Id8 type="key">8</Id8>
+			<File9 type="key">Experiment_001/states</File9>
+			<Id9 type="key">0</Id9>
+			<File10 type="key">Experiment_001/telemetery</File10>
+			<Id10 type="key">9</Id10>
+			<File11 type="key">Experiment_001/Tunable Params</File11>
+			<Id11 type="key">10</Id11>
+			<File12 type="key">Experiment_001/RTOS</File12>
+			<Id12 type="key">11</Id12>
+			<File13 type="key">Experiment_001/RTOS_ASM</File13>
+			<Id13 type="key">12</Id13>
+		</UniqueIds>
+	</Instrumentation>
+	<VariablesManagement/>
+	<MeasureDataManagement/>
+	<MeasurementConfiguration/>
+	<BusNavigator/>
+	<SignalEditor/>
+	<XILAPIEESPort/>
+	<PythonScriptComponent/>
+	<PlatformManagement/>
+</Root>

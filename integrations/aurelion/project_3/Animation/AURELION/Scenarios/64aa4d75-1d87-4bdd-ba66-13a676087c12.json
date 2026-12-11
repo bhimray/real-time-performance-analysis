@@ -1,0 +1,17 @@
+{
+  "id": "64aa4d75-1d87-4bdd-ba66-13a676087c12",
+  "version": 7,
+  "name": "KOR_CityStraight",
+  "description": "",
+  "modifiedOn": 1795114162,
+  "type": "ModelDesk",
+  "imageFile": "./Scenarios/64aa4d75-1d87-4bdd-ba66-13a676087c12/Preview.png",
+  "scenery": {
+    "selection": "aur",
+    "scene": {
+      "name": "KOR_CityStraight",
+      "path": "/AUR_MapsBasic/Scenes/KOR_CityStraight/KOR_CityStraight"
+    },
+    "isAvailable": true
+  }
+}

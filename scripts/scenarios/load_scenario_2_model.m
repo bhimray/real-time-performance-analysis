@@ -5,6 +5,8 @@ caseDir = fullfile(projectRoot, 'scenarios', 'a6', 'fixed_test');
 caseFiles = {
     fullfile(caseDir, 'F1_0001_lanes.mat')
     fullfile(caseDir, 'F2_0001_lanes.mat')
+    fullfile(caseDir, 'F3_0001_lanes.mat')
+    fullfile(caseDir, 'F4_0001_lanes.mat')
     };
 
 controllerConfig = controller_config();

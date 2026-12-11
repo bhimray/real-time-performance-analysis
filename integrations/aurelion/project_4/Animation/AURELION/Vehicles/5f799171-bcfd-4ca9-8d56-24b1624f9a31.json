@@ -1,0 +1,33 @@
+{
+  "id": "5f799171-bcfd-4ca9-8d56-24b1624f9a31",
+  "name": "Van",
+  "description": "Van with front camera",
+  "imageFile": "./Vehicles/5f799171-bcfd-4ca9-8d56-24b1624f9a31/Preview.png",
+  "modifiedOn": 1795213832,
+  "sensorInstances": [
+    {
+      "id": "14fd0e52-fa20-4c45-885d-b6f956a71bea",
+      "name": "Front camera",
+      "sensorId": "21c9742f-4114-499c-a37f-0048e4996bfd",
+      "enable": true,
+      "position": [
+        -0.766213505574996, -0.01626569899637076, 1.1202488096496417
+      ],
+      "rotation": [0, 0, 0],
+      "isValid": true,
+      "vehicleComponentId": "609b8bd8-8987-4219-8e05-ce8408dc5972",
+      "sensorNumber": 1
+    }
+  ],
+  "components": [
+    {
+      "id": "609b8bd8-8987-4219-8e05-ce8408dc5972",
+      "name": "Car",
+      "assetPath": "/Vehicles/Cars/BP_GER_Van_B",
+      "model3d": "./Vehicles/5f799171-bcfd-4ca9-8d56-24b1624f9a31/Model3D.glb",
+      "baseDataStream": "chassis",
+      "assetType": "aurelion-asset"
+    }
+  ],
+  "version": 5
+}

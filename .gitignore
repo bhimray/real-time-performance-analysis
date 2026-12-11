@@ -31,3 +31,8 @@ Thumbs.db
 # Keep local dependency checkouts and unrelated tools outside the project index.
 /dependencies/acados-v054/
 /dependencies/openjdk21/
+
+# Local SCALEXIO builds and build backups
+/buildSCALEXIO/
+/buildSCALEXIO_backup/
+/backup_build/

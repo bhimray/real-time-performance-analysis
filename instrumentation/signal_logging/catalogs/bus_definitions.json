@@ -1,0 +1,439 @@
+[
+  {
+    "Name": "CommandBus",
+    "Elements": [
+      {
+        "Name": "Fx",
+        "DataType": "double",
+        "Dimensions": 1,
+        "Unit": ""
+      },
+      {
+        "Name": "Fy",
+        "DataType": "double",
+        "Dimensions": 1,
+        "Unit": ""
+      },
+      {
+        "Name": "Mz",
+        "DataType": "double",
+        "Dimensions": 1,
+        "Unit": ""
+      }
+    ]
+  },
+  {
+    "Name": "ExecutionBus",
+    "Elements": [
+      {
+        "Name": "reset",
+        "DataType": "boolean",
+        "Dimensions": 1,
+        "Unit": ""
+      },
+      {
+        "Name": "enable",
+        "DataType": "boolean",
+        "Dimensions": 1,
+        "Unit": ""
+      },
+      {
+        "Name": "cap",
+        "DataType": "double",
+        "Dimensions": 1,
+        "Unit": ""
+      }
+    ]
+  },
+  {
+    "Name": "MeasurementBus",
+    "Elements": [
+      {
+        "Name": "x",
+        "DataType": "double",
+        "Dimensions": 5,
+        "Unit": ""
+      },
+      {
+        "Name": "vx",
+        "DataType": "double",
+        "Dimensions": 1,
+        "Unit": ""
+      },
+      {
+        "Name": "s",
+        "DataType": "double",
+        "Dimensions": 1,
+        "Unit": ""
+      }
+    ]
+  },
+  {
+    "Name": "TelemetryBus",
+    "Elements": [
+      {
+        "Name": "slack_values",
+        "DataType": "double",
+        "Dimensions": 400,
+        "Unit": ""
+      },
+      {
+        "Name": "solver_status",
+        "DataType": "double",
+        "Dimensions": 1,
+        "Unit": ""
+      },
+      {
+        "Name": "cost_value",
+        "DataType": "double",
+        "Dimensions": 1,
+        "Unit": ""
+      },
+      {
+        "Name": "kkt_residuals",
+        "DataType": "double",
+        "Dimensions": 4,
+        "Unit": ""
+      },
+      {
+        "Name": "cpu_time",
+        "DataType": "double",
+        "Dimensions": 1,
+        "Unit": ""
+      },
+      {
+        "Name": "cpu_time_qp",
+        "DataType": "double",
+        "Dimensions": 1,
+        "Unit": ""
+      },
+      {
+        "Name": "cpu_time_lin",
+        "DataType": "double",
+        "Dimensions": 1,
+        "Unit": ""
+      },
+      {
+        "Name": "sqp_iter",
+        "DataType": "double",
+        "Dimensions": 1,
+        "Unit": ""
+      },
+      {
+        "Name": "qp_iteration_history",
+        "DataType": "double",
+        "Dimensions": [
+          201,
+          1
+        ],
+        "Unit": ""
+      },
+      {
+        "Name": "residual_history",
+        "DataType": "double",
+        "Dimensions": [
+          4,
+          201
+        ],
+        "Unit": ""
+      },
+      {
+        "Name": "history_length",
+        "DataType": "double",
+        "Dimensions": 1,
+        "Unit": ""
+      },
+      {
+        "Name": "lam_stage0",
+        "DataType": "double",
+        "Dimensions": 36,
+        "Unit": ""
+      }
+    ]
+  },
+  {
+    "Name": "SolverOutputsBus",
+    "Elements": [
+      {
+        "Name": "u0",
+        "DataType": "double",
+        "Dimensions": 3,
+        "Unit": ""
+      },
+      {
+        "Name": "utraj",
+        "DataType": "double",
+        "Dimensions": 120,
+        "Unit": ""
+      },
+      {
+        "Name": "xtraj",
+        "DataType": "double",
+        "Dimensions": 205,
+        "Unit": ""
+      },
+      {
+        "Name": "slack_values",
+        "DataType": "double",
+        "Dimensions": 400,
+        "Unit": ""
+      },
+      {
+        "Name": "solver_status",
+        "DataType": "double",
+        "Dimensions": 1,
+        "Unit": ""
+      },
+      {
+        "Name": "cost_value",
+        "DataType": "double",
+        "Dimensions": 1,
+        "Unit": ""
+      },
+      {
+        "Name": "kkt_residuals",
+        "DataType": "double",
+        "Dimensions": 4,
+        "Unit": ""
+      },
+      {
+        "Name": "x1",
+        "DataType": "double",
+        "Dimensions": 5,
+        "Unit": ""
+      },
+      {
+        "Name": "cpu_time",
+        "DataType": "double",
+        "Dimensions": 1,
+        "Unit": ""
+      },
+      {
+        "Name": "cpu_time_qp",
+        "DataType": "double",
+        "Dimensions": 1,
+        "Unit": ""
+      },
+      {
+        "Name": "cpu_time_lin",
+        "DataType": "double",
+        "Dimensions": 1,
+        "Unit": ""
+      },
+      {
+        "Name": "sqp_iter",
+        "DataType": "double",
+        "Dimensions": 1,
+        "Unit": ""
+      },
+      {
+        "Name": "qp_iteration_history",
+        "DataType": "double",
+        "Dimensions": [
+          201,
+          1
+        ],
+        "Unit": ""
+      },
+      {
+        "Name": "residual_history",
+        "DataType": "double",
+        "Dimensions": [
+          4,
+          201
+        ],
+        "Unit": ""
+      },
+      {
+        "Name": "history_length",
+        "DataType": "double",
+        "Dimensions": 1,
+        "Unit": ""
+      },
+      {
+        "Name": "lam_stage0",
+        "DataType": "double",
+        "Dimensions": 36,
+        "Unit": ""
+      },
+      {
+        "Name": "pi_before_solve",
+        "DataType": "double",
+        "Dimensions": 200,
+        "Unit": ""
+      },
+      {
+        "Name": "lam_before_solve",
+        "DataType": "double",
+        "Dimensions": 1050,
+        "Unit": ""
+      },
+      {
+        "Name": "sl_before_solve",
+        "DataType": "double",
+        "Dimensions": 200,
+        "Unit": ""
+      },
+      {
+        "Name": "su_before_solve",
+        "DataType": "double",
+        "Dimensions": 200,
+        "Unit": ""
+      },
+      {
+        "Name": "pi_after_solve",
+        "DataType": "double",
+        "Dimensions": 200,
+        "Unit": ""
+      },
+      {
+        "Name": "lam_after_solve",
+        "DataType": "double",
+        "Dimensions": 1050,
+        "Unit": ""
+      }
+    ]
+  },
+  {
+    "Name": "SolverInputBus",
+    "Elements": [
+      {
+        "Name": "lbx_0",
+        "DataType": "double",
+        "Dimensions": 5,
+        "Unit": ""
+      },
+      {
+        "Name": "ubx_0",
+        "DataType": "double",
+        "Dimensions": 5,
+        "Unit": ""
+      },
+      {
+        "Name": "parameter_traj",
+        "DataType": "double",
+        "Dimensions": 779,
+        "Unit": ""
+      },
+      {
+        "Name": "lh",
+        "DataType": "double",
+        "Dimensions": 195,
+        "Unit": ""
+      },
+      {
+        "Name": "uh",
+        "DataType": "double",
+        "Dimensions": 195,
+        "Unit": ""
+      },
+      {
+        "Name": "lh_0",
+        "DataType": "double",
+        "Dimensions": 5,
+        "Unit": ""
+      },
+      {
+        "Name": "uh_0",
+        "DataType": "double",
+        "Dimensions": 5,
+        "Unit": ""
+      },
+      {
+        "Name": "x_init",
+        "DataType": "double",
+        "Dimensions": 205,
+        "Unit": ""
+      },
+      {
+        "Name": "u_init",
+        "DataType": "double",
+        "Dimensions": 120,
+        "Unit": ""
+      },
+      {
+        "Name": "pi_init",
+        "DataType": "double",
+        "Dimensions": 200,
+        "Unit": ""
+      },
+      {
+        "Name": "slacks_init",
+        "DataType": "double",
+        "Dimensions": 400,
+        "Unit": ""
+      },
+      {
+        "Name": "lam_init",
+        "DataType": "double",
+        "Dimensions": 1050,
+        "Unit": ""
+      },
+      {
+        "Name": "iter_cap",
+        "DataType": "double",
+        "Dimensions": 1,
+        "Unit": ""
+      }
+    ]
+  },
+  {
+    "Name": "PredictionsBus",
+    "Elements": [
+      {
+        "Name": "utraj",
+        "DataType": "double",
+        "Dimensions": 120,
+        "Unit": ""
+      },
+      {
+        "Name": "xtraj",
+        "DataType": "double",
+        "Dimensions": 205,
+        "Unit": ""
+      },
+      {
+        "Name": "x1",
+        "DataType": "double",
+        "Dimensions": 5,
+        "Unit": ""
+      },
+      {
+        "Name": "pi_before_solve",
+        "DataType": "double",
+        "Dimensions": 200,
+        "Unit": ""
+      },
+      {
+        "Name": "lam_before_solve",
+        "DataType": "double",
+        "Dimensions": 1050,
+        "Unit": ""
+      },
+      {
+        "Name": "sl_before_solve",
+        "DataType": "double",
+        "Dimensions": 200,
+        "Unit": ""
+      },
+      {
+        "Name": "su_before_solve",
+        "DataType": "double",
+        "Dimensions": 200,
+        "Unit": ""
+      },
+      {
+        "Name": "pi_after_solve",
+        "DataType": "double",
+        "Dimensions": 200,
+        "Unit": ""
+      },
+      {
+        "Name": "lam_after_solve",
+        "DataType": "double",
+        "Dimensions": 1050,
+        "Unit": ""
+      }
+    ]
+  }
+]

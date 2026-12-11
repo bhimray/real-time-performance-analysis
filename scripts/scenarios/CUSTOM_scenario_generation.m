@@ -1,14 +1,14 @@
-familyId = 2;
+familyId = 4;
 instanceId = 1;
 instance = ecu.scenario.gen_instance(familyId, instanceId);
 
 % Fixed test values. Units are m, m/s, m/s^2, degrees, and 1/m.
-curvature = 1/600;
+curvature = 0;
 egoSpeed = 30;
 egoLateralError = 0;
 egoHeadingError = deg2rad(0);
-leadGap = 45;
-leadDeceleration = -5;
+leadGap = 5; % 5 for 4 and 45 for rest
+leadDeceleration = -5; % -5 for rest and -3 for 3
 targetGap = 25;
 targetSpeed = 17;
 

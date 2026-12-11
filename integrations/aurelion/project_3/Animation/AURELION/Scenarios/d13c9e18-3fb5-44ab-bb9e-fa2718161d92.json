@@ -1,0 +1,17 @@
+{
+  "id": "d13c9e18-3fb5-44ab-bb9e-fa2718161d92",
+  "version": 7,
+  "name": "ParkingLot",
+  "description": "",
+  "modifiedOn": 1795114162,
+  "type": "ModelDesk",
+  "imageFile": "./Scenarios/d13c9e18-3fb5-44ab-bb9e-fa2718161d92/Preview.png",
+  "scenery": {
+    "selection": "aur",
+    "scene": {
+      "name": "US_ParkingLot",
+      "path": "/AUR_MapsBasic/Scenes/US_ParkingLot/US_ParkingLot"
+    },
+    "isAvailable": true
+  }
+}

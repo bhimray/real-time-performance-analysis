@@ -1,0 +1,17 @@
+{
+  "id": "6a52b56a-308a-4339-8209-444f2429b90d",
+  "version": 7,
+  "name": "JPN_CityStreets",
+  "description": "",
+  "modifiedOn": 1795114162,
+  "type": "ModelDesk",
+  "imageFile": "./Scenarios/6a52b56a-308a-4339-8209-444f2429b90d/Preview.png",
+  "scenery": {
+    "selection": "aur",
+    "scene": {
+      "name": "JPN_CityStreets",
+      "path": "/AUR_MapsBasic/Scenes/JPN_CityStreets/JPN_CityStreets"
+    },
+    "isAvailable": true
+  }
+}

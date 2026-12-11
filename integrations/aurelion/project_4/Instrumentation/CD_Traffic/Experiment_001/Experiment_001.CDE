@@ -1,0 +1,3834 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Root>
+	<creator type="key">ControlDesk 25.2</creator>
+	<majorversion type="key">25</majorversion>
+	<minorversion type="key">2</minorversion>
+	<maintenanceversion type="key">0</maintenanceversion>
+	<specialbuildversion type="key"/>
+	<releasename type="key">2025-B</releasename>
+	<experiment>
+		<Creator type="key">ControlDesk</Creator>
+		<MigrationHistory type="key"/>
+		<Name type="key">Experiment_001.CDE</Name>
+		<DisplayName type="key">Experiment_001</DisplayName>
+		<Path type="key">.\Experiment_001</Path>
+		<Flags type="key">4096</Flags>
+		<Type type="key">2</Type>
+		<UniqueID type="key">98699486</UniqueID>
+		<EntityID type="key">{250A5373-3208-4CAB-B152-CDD153BFC2CE}</EntityID>
+		<ItemInfoDate type="key">2025-10-10 09:01:08</ItemInfoDate>
+		<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+		<ItemInfoDescr type="key"/>
+		<ItemInfoAddInfoDb type="key"/>
+		<ItemInfoAuthor type="key">wincompile</ItemInfoAuthor>
+		<item>
+			<Component type="key">VariablesManagement</Component>
+			<Name type="key">CalculatedVariables.vdp</Name>
+			<DisplayName type="key">CalculatedVariables.vdp</DisplayName>
+			<Path type="key">.</Path>
+			<Flags type="key">18692</Flags>
+			<Type type="key">4</Type>
+			<UniqueID type="key">312032805</UniqueID>
+			<EntityID type="key">{946257D9-CD11-4A3C-8D68-00480F62C692}</EntityID>
+			<ItemInfoDate type="key">2025-10-10 09:01:08</ItemInfoDate>
+			<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+			<ItemInfoDescr type="key"/>
+			<ItemInfoAddInfoDb type="key"/>
+			<ItemInfoAuthor type="key">wincompile</ItemInfoAuthor>
+		</item>
+		<item>
+			<Targets type="key">experiment</Targets>
+			<Name type="key">Experiment_001</Name>
+			<DisplayName type="key">Experiment_001</DisplayName>
+			<Path type="key">..</Path>
+			<Flags type="key">4100</Flags>
+			<Type type="key">3</Type>
+			<UniqueID type="key">488141286</UniqueID>
+			<EntityID type="key">{8A78C51B-F45A-42D1-907D-75DA017036C8}</EntityID>
+			<ItemInfoDate type="key">2025-10-10 09:01:08</ItemInfoDate>
+			<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+			<ItemInfoDescr type="key"/>
+			<ItemInfoAddInfoDb type="key"/>
+			<ItemInfoAuthor type="key">wincompile</ItemInfoAuthor>
+			<item>
+				<Component type="key">Instrumentation</Component>
+				<Targets type="key">instrumentation</Targets>
+				<Name type="key">Experiment Layouts</Name>
+				<DisplayName type="key">Experiment Layouts</DisplayName>
+				<Path type="key">.</Path>
+				<Flags type="key">256</Flags>
+				<ExtendedFlags type="key">4224</ExtendedFlags>
+				<Type type="key">3</Type>
+				<UniqueID type="key">728581362</UniqueID>
+				<EntityID type="key">{2D84E14B-A50E-486B-AC34-DF51ED13757B}</EntityID>
+				<ItemInfoDate type="key">2025-10-10 09:01:08</ItemInfoDate>
+				<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+				<ItemInfoDescr type="key"/>
+				<ItemInfoAddInfoDb type="key"/>
+				<ItemInfoAuthor type="key">wincompile</ItemInfoAuthor>
+				<item>
+					<Name type="key">Experiment_001.cdc</Name>
+					<DisplayName type="key">Experiment_001.cdc</DisplayName>
+					<Path type="key">.\Experiment Layouts</Path>
+					<Flags type="key">4100</Flags>
+					<Type type="key">4</Type>
+					<UniqueID type="key">1023966384</UniqueID>
+					<EntityID type="key">{52B91CB5-C282-4C61-BF3E-518646904593}</EntityID>
+					<ItemInfoDate type="key">2025-10-10 09:01:08</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">wincompile</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">Instrumentation</Component>
+					<Name type="key">dashboard.lay</Name>
+					<DisplayName type="key">dashboard.lay</DisplayName>
+					<Path type="key">.\Experiment Layouts</Path>
+					<Flags type="key">16448</Flags>
+					<Type type="key">10</Type>
+					<UniqueID type="key">1015374944</UniqueID>
+					<EntityID type="key">{3FBC5F91-3ABE-479C-B01D-26858BA52701}</EntityID>
+					<ItemInfoDate type="key">2025-10-10 09:01:11</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">wincompile</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">Instrumentation</Component>
+					<Name type="key">acc.lay</Name>
+					<DisplayName type="key">acc.lay</DisplayName>
+					<Path type="key">.\Experiment Layouts</Path>
+					<Flags type="key">17472</Flags>
+					<Type type="key">10</Type>
+					<UniqueID type="key">80213944</UniqueID>
+					<EntityID type="key">{5D5B8C11-99A7-4886-B04E-A9B63DC93E43}</EntityID>
+					<ItemInfoDate type="key">2025-10-10 09:01:46</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">wincompile</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">Instrumentation</Component>
+					<Name type="key">map.lay</Name>
+					<DisplayName type="key">map.lay</DisplayName>
+					<Path type="key">.\Experiment Layouts</Path>
+					<Flags type="key">17472</Flags>
+					<Type type="key">10</Type>
+					<UniqueID type="key">880562355</UniqueID>
+					<EntityID type="key">{4A8855BC-07D9-4B39-AA80-0E53541BC5E7}</EntityID>
+					<ItemInfoDate type="key">2025-10-10 09:01:53</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">wincompile</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">Instrumentation</Component>
+					<Name type="key">osi_visualization.lay</Name>
+					<DisplayName type="key">osi_visualization.lay</DisplayName>
+					<Path type="key">.\Experiment Layouts</Path>
+					<Flags type="key">17472</Flags>
+					<Type type="key">10</Type>
+					<UniqueID type="key">256133102</UniqueID>
+					<EntityID type="key">{47EC8838-402F-4D37-AF1B-A46824CD1EE5}</EntityID>
+					<ItemInfoDate type="key">2025-10-10 09:01:57</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">wincompile</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">Instrumentation</Component>
+					<Name type="key">sensor_visualization.lay</Name>
+					<DisplayName type="key">sensor_visualization.lay</DisplayName>
+					<Path type="key">.\Experiment Layouts</Path>
+					<Flags type="key">17472</Flags>
+					<Type type="key">10</Type>
+					<UniqueID type="key">990037200</UniqueID>
+					<EntityID type="key">{4131CACD-CD37-4004-AD2B-C90FFF33B449}</EntityID>
+					<ItemInfoDate type="key">2025-10-10 09:07:36</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">wincompile</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">Instrumentation</Component>
+					<Name type="key">sensor_visualization_object_points.lay</Name>
+					<DisplayName type="key">sensor_visualization_object_points.lay</DisplayName>
+					<Path type="key">.\Experiment Layouts</Path>
+					<Flags type="key">17472</Flags>
+					<Type type="key">10</Type>
+					<UniqueID type="key">1050360803</UniqueID>
+					<EntityID type="key">{087BF9A4-7CCB-49A4-A3B6-967B689EEA21}</EntityID>
+					<ItemInfoDate type="key">2025-10-10 09:07:47</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">wincompile</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">Instrumentation</Component>
+					<Name type="key">sensors.lay</Name>
+					<DisplayName type="key">sensors.lay</DisplayName>
+					<Path type="key">.\Experiment Layouts</Path>
+					<Flags type="key">17472</Flags>
+					<Type type="key">10</Type>
+					<UniqueID type="key">597958092</UniqueID>
+					<EntityID type="key">{12ADDE3E-4A0B-440D-AA9C-5A669BB5A199}</EntityID>
+					<ItemInfoDate type="key">2025-10-10 09:07:53</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">wincompile</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">Instrumentation</Component>
+					<Name type="key">vehicle.lay</Name>
+					<DisplayName type="key">vehicle.lay</DisplayName>
+					<Path type="key">.\Experiment Layouts</Path>
+					<Flags type="key">17472</Flags>
+					<Type type="key">10</Type>
+					<UniqueID type="key">1021731293</UniqueID>
+					<EntityID type="key">{9B2A8254-AD26-4A65-8EF5-8CC2814A819B}</EntityID>
+					<ItemInfoDate type="key">2025-10-10 09:08:02</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">wincompile</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">Instrumentation</Component>
+					<Name type="key">states.lay</Name>
+					<DisplayName type="key">states.lay</DisplayName>
+					<Path type="key">.\Experiment Layouts</Path>
+					<Flags type="key">16448</Flags>
+					<Type type="key">10</Type>
+					<UniqueID type="key">489715384</UniqueID>
+					<EntityID type="key">{28F566B7-CCDF-4D9A-81E3-CCAEF8CC4ECA}</EntityID>
+					<ItemInfoDate type="key">2026-11-23 11:14:39</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">Instrumentation</Component>
+					<Name type="key">telemetery.lay</Name>
+					<DisplayName type="key">telemetery.lay</DisplayName>
+					<Path type="key">.\Experiment Layouts</Path>
+					<Flags type="key">16448</Flags>
+					<Type type="key">10</Type>
+					<UniqueID type="key">388309767</UniqueID>
+					<EntityID type="key">{60D14AC1-F204-4B2E-AD80-60824218A6E6}</EntityID>
+					<ItemInfoDate type="key">2026-11-23 16:48:33</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">Instrumentation</Component>
+					<Name type="key">Tunable Params.lay</Name>
+					<DisplayName type="key">Tunable Params.lay</DisplayName>
+					<Path type="key">.\Experiment Layouts</Path>
+					<Flags type="key">16448</Flags>
+					<Type type="key">10</Type>
+					<UniqueID type="key">30781308</UniqueID>
+					<EntityID type="key">{7DE5A00A-DCDC-4AC6-A714-A43C9364AAEB}</EntityID>
+					<ItemInfoDate type="key">2026-11-23 17:03:08</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">Instrumentation</Component>
+					<Name type="key">RTOS.lay</Name>
+					<DisplayName type="key">RTOS.lay</DisplayName>
+					<Path type="key">.\Experiment Layouts</Path>
+					<Flags type="key">16448</Flags>
+					<Type type="key">10</Type>
+					<UniqueID type="key">801639502</UniqueID>
+					<EntityID type="key">{1D17CFFC-DA11-44C9-B366-43F0B40B9D6B}</EntityID>
+					<ItemInfoDate type="key">2026-11-23 20:16:54</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">Instrumentation</Component>
+					<Name type="key">RTOS_ASM.lay</Name>
+					<DisplayName type="key">RTOS_ASM.lay</DisplayName>
+					<Path type="key">.\Experiment Layouts</Path>
+					<Flags type="key">16448</Flags>
+					<Type type="key">10</Type>
+					<UniqueID type="key">285939510</UniqueID>
+					<EntityID type="key">{43FAC59F-3ED4-4A76-AA30-537B6963C0F4}</EntityID>
+					<ItemInfoDate type="key">2026-11-23 21:00:16</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+				</item>
+			</item>
+			<item>
+				<Targets type="key">devicemanagement,platformmanagement,diagnosticsmanagement</Targets>
+				<Name type="key">Hardware Configurations</Name>
+				<DisplayName type="key">Hardware Configurations</DisplayName>
+				<Path type="key">.</Path>
+				<Flags type="key">256</Flags>
+				<Type type="key">3</Type>
+				<UniqueID type="key">521621165</UniqueID>
+				<EntityID type="key">{CE6D74E6-7B68-4B69-BEA2-2D1FB5149937}</EntityID>
+				<ItemInfoDate type="key">2025-10-10 09:01:08</ItemInfoDate>
+				<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+				<ItemInfoDescr type="key"/>
+				<ItemInfoAddInfoDb type="key"/>
+				<ItemInfoAuthor type="key">wincompile</ItemInfoAuthor>
+				<item>
+					<Component type="key">PlatformManagement</Component>
+					<Targets type="key">Device::2d6b583b-84fb-4faa-a77f-2008991a3174</Targets>
+					<RestoreInfopmdn type="key">Platform</RestoreInfopmdn>
+					<RestoreInfopmid type="key">2d6b583b-84fb-4faa-a77f-2008991a3174</RestoreInfopmid>
+					<Name type="key">2d6b583b-84fb-4faa-a77f-2008991a3174</Name>
+					<DisplayName type="key">Platform [SCALEXIO Platform, assigned to 'SCALEXIO']</DisplayName>
+					<Flags type="key">128</Flags>
+					<ExtendedFlags type="key">3072</ExtendedFlags>
+					<Type type="key">6</Type>
+					<UniqueID type="key">595288196</UniqueID>
+					<EntityID type="key">{2B2C5628-B8DE-4524-988F-745109CF9CC4}</EntityID>
+					<ItemInfoDate type="key">2026-11-20 17:12:23</ItemInfoDate>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+					<item>
+						<Component type="key">VariablesManagement</Component>
+						<Name type="key">Application_001.sdf</Name>
+						<DisplayName type="key">Application_001.sdf</DisplayName>
+						<Path type="key">.\Variable Descriptions\Application_001.sdf</Path>
+						<Flags type="key">18688</Flags>
+						<Type type="key">7</Type>
+						<UniqueID type="key">1018281395</UniqueID>
+						<EntityID type="key">{BF27BDBE-15AE-4148-A30A-071BA3AAAF00}</EntityID>
+						<ItemInfoDate type="key">2026-11-20 17:12:23</ItemInfoDate>
+						<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+						<ItemInfoDescr type="key"/>
+						<ItemInfoAddInfoDb type="key"/>
+						<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+						<item>
+							<Component type="key">VariablesManagement</Component>
+							<Name type="key">Application_001.vdp</Name>
+							<DisplayName type="key">Application_001.vdp</DisplayName>
+							<Path type="key">.\Variable Descriptions\Application_001.sdf</Path>
+							<Flags type="key">18692</Flags>
+							<Type type="key">4</Type>
+							<UniqueID type="key">788651657</UniqueID>
+							<EntityID type="key">{58398DBD-A621-4BDA-A783-C97611D6B8C9}</EntityID>
+							<ItemInfoDate type="key">2026-12-08 20:37:14</ItemInfoDate>
+							<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+							<ItemInfoDescr type="key"/>
+							<ItemInfoAddInfoDb type="key"/>
+							<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+						</item>
+						<item>
+							<Component type="key">VariablesManagement</Component>
+							<Name type="key">.metadata</Name>
+							<DisplayName type="key">.metadata</DisplayName>
+							<Path type="key">.\Variable Descriptions\Application_001.sdf</Path>
+							<Flags type="key">18692</Flags>
+							<Type type="key">4</Type>
+							<UniqueID type="key">1048164110</UniqueID>
+							<EntityID type="key">{AFB131D6-D9B2-4B42-99FF-A2D5A163BA15}</EntityID>
+							<ItemInfoDate type="key">2026-12-08 20:37:12</ItemInfoDate>
+							<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+							<ItemInfoDescr type="key"/>
+							<ItemInfoAddInfoDb type="key"/>
+							<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+						</item>
+						<item>
+							<Component type="key">VariablesManagement</Component>
+							<Name type="key">nmpc_controller_updated_R2024b.expswcfg</Name>
+							<DisplayName type="key">nmpc_controller_updated_R2024b.expswcfg</DisplayName>
+							<Path type="key">.\Variable Descriptions\Application_001.sdf</Path>
+							<Flags type="key">18692</Flags>
+							<Type type="key">4</Type>
+							<UniqueID type="key">791236588</UniqueID>
+							<EntityID type="key">{1C0DBE9A-D54D-4431-A448-77870733224F}</EntityID>
+							<ItemInfoDate type="key">2026-12-08 20:37:12</ItemInfoDate>
+							<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+							<ItemInfoDescr type="key"/>
+							<ItemInfoAddInfoDb type="key"/>
+							<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+						</item>
+						<item>
+							<Component type="key">VariablesManagement</Component>
+							<Name type="key">nmpc_controller_updated_R2024b.trc</Name>
+							<DisplayName type="key">nmpc_controller_updated_R2024b.trc</DisplayName>
+							<Path type="key">.\Variable Descriptions\Application_001.sdf</Path>
+							<Flags type="key">18692</Flags>
+							<Type type="key">4</Type>
+							<UniqueID type="key">642686745</UniqueID>
+							<EntityID type="key">{4FE347B5-A078-40E2-B946-8A25DEF3CABB}</EntityID>
+							<ItemInfoDate type="key">2026-12-08 20:37:12</ItemInfoDate>
+							<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+							<ItemInfoDescr type="key"/>
+							<ItemInfoAddInfoDb type="key"/>
+							<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+						</item>
+						<item>
+							<Component type="key">VariablesManagement</Component>
+							<Name type="key">ASM_Traffic.expswcfg</Name>
+							<DisplayName type="key">ASM_Traffic.expswcfg</DisplayName>
+							<Path type="key">.\Variable Descriptions\Application_001.sdf</Path>
+							<Flags type="key">18692</Flags>
+							<Type type="key">4</Type>
+							<UniqueID type="key">979442764</UniqueID>
+							<EntityID type="key">{0F174B18-5E48-47FC-9A13-D8C0CA2F6E90}</EntityID>
+							<ItemInfoDate type="key">2026-12-08 20:37:12</ItemInfoDate>
+							<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+							<ItemInfoDescr type="key"/>
+							<ItemInfoAddInfoDb type="key"/>
+							<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+						</item>
+						<item>
+							<Component type="key">VariablesManagement</Component>
+							<Name type="key">ASM_Traffic.trc</Name>
+							<DisplayName type="key">ASM_Traffic.trc</DisplayName>
+							<Path type="key">.\Variable Descriptions\Application_001.sdf</Path>
+							<Flags type="key">18692</Flags>
+							<Type type="key">4</Type>
+							<UniqueID type="key">765528193</UniqueID>
+							<EntityID type="key">{007E3B11-A114-4437-9057-0849C1B30723}</EntityID>
+							<ItemInfoDate type="key">2026-12-08 20:37:12</ItemInfoDate>
+							<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+							<ItemInfoDescr type="key"/>
+							<ItemInfoAddInfoDb type="key"/>
+							<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+						</item>
+						<item>
+							<Component type="key">VariablesManagement</Component>
+							<Name type="key">Application_001.xml</Name>
+							<DisplayName type="key">Application_001.xml</DisplayName>
+							<Path type="key">.\Variable Descriptions\Application_001.sdf</Path>
+							<Flags type="key">18692</Flags>
+							<Type type="key">4</Type>
+							<UniqueID type="key">358187639</UniqueID>
+							<EntityID type="key">{067F3FED-F1D6-4EC4-9840-1C3AFF8298E3}</EntityID>
+							<ItemInfoDate type="key">2026-12-08 20:37:12</ItemInfoDate>
+							<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+							<ItemInfoDescr type="key"/>
+							<ItemInfoAddInfoDb type="key"/>
+							<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+						</item>
+						<item>
+							<Component type="key">VariablesManagement</Component>
+							<Name type="key">Application_001.dsbuildinfo</Name>
+							<DisplayName type="key">Application_001.dsbuildinfo</DisplayName>
+							<Path type="key">.\Variable Descriptions\Application_001.sdf</Path>
+							<Flags type="key">18692</Flags>
+							<Type type="key">4</Type>
+							<UniqueID type="key">689941297</UniqueID>
+							<EntityID type="key">{7115319E-9071-4BE2-BDD2-8E56DD394686}</EntityID>
+							<ItemInfoDate type="key">2026-12-08 20:37:12</ItemInfoDate>
+							<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+							<ItemInfoDescr type="key"/>
+							<ItemInfoAddInfoDb type="key"/>
+							<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+						</item>
+						<item>
+							<Component type="key">VariablesManagement</Component>
+							<Name type="key">Application_001.rta</Name>
+							<DisplayName type="key">Application_001.rta</DisplayName>
+							<Path type="key">.\Variable Descriptions\Application_001.sdf</Path>
+							<Flags type="key">18692</Flags>
+							<Type type="key">4</Type>
+							<UniqueID type="key">215201098</UniqueID>
+							<EntityID type="key">{9CBB7A2D-168F-488A-98EF-C4DB460D6E13}</EntityID>
+							<ItemInfoDate type="key">2026-12-08 20:37:12</ItemInfoDate>
+							<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+							<ItemInfoDescr type="key"/>
+							<ItemInfoAddInfoDb type="key"/>
+							<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+						</item>
+					</item>
+					<item>
+						<Component type="key">PlatformManagement</Component>
+						<Targets type="key">Device::6526de05-00e5-4cc3-ad4c-7618efbe38ff</Targets>
+						<RestoreInfopmdn type="key">Platform</RestoreInfopmdn>
+						<RestoreInfopmid type="key">2d6b583b-84fb-4faa-a77f-2008991a3174</RestoreInfopmid>
+						<Name type="key">6526de05-00e5-4cc3-ad4c-7618efbe38ff</Name>
+						<DisplayName type="key">Platform_2</DisplayName>
+						<Flags type="key">256</Flags>
+						<ExtendedFlags type="key">2048</ExtendedFlags>
+						<Type type="key">46</Type>
+						<UniqueID type="key">1061026956</UniqueID>
+						<EntityID type="key">{20891A2A-36D5-4CC4-AF24-7EC17078E49F}</EntityID>
+						<ItemInfoDate type="key">2026-11-20 17:12:23</ItemInfoDate>
+						<ItemInfoDescr type="key"/>
+						<ItemInfoAddInfoDb type="key"/>
+						<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+						<item>
+							<Component type="key">VariablesManagement</Component>
+							<RestoreInfoVariableDescriptionName type="key">Application_001.sdf</RestoreInfoVariableDescriptionName>
+							<DisplayName type="key">ASM_Traffic.trc</DisplayName>
+							<Flags type="key">18688</Flags>
+							<Type type="key">34</Type>
+							<UniqueID type="key">1029869493</UniqueID>
+							<EntityID type="key">{E708575F-5ADC-468E-9925-49AD91CD5D18}</EntityID>
+							<ItemInfoDate type="key">2026-12-08 20:37:12</ItemInfoDate>
+							<ItemInfoDescr type="key"/>
+							<ItemInfoAddInfoDb type="key"/>
+							<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+							<item>
+								<Component type="key">DataSetManager</Component>
+								<Name type="key">Data Sets</Name>
+								<DisplayName type="key">Data Sets</DisplayName>
+								<Path type="key">.\Data Sets</Path>
+								<Flags type="key">65798</Flags>
+								<ExtendedFlags type="key">132</ExtendedFlags>
+								<Type type="key">3</Type>
+								<UniqueID type="key">531331390</UniqueID>
+								<EntityID type="key">{265561D6-4706-4923-892F-61CF752F928D}</EntityID>
+								<ItemInfoDate type="key">2026-11-20 17:12:23</ItemInfoDate>
+								<ItemInfoDescr type="key"/>
+								<ItemInfoAddInfoDb type="key"/>
+								<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+							</item>
+						</item>
+					</item>
+					<item>
+						<Component type="key">PlatformManagement</Component>
+						<Targets type="key">Device::57526677-9d24-426b-ba16-7de5d5d1bac8</Targets>
+						<RestoreInfopmdn type="key">Platform</RestoreInfopmdn>
+						<RestoreInfopmid type="key">2d6b583b-84fb-4faa-a77f-2008991a3174</RestoreInfopmid>
+						<Name type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Name>
+						<DisplayName type="key">Platform_3</DisplayName>
+						<Flags type="key">256</Flags>
+						<ExtendedFlags type="key">2048</ExtendedFlags>
+						<Type type="key">46</Type>
+						<UniqueID type="key">61287129</UniqueID>
+						<EntityID type="key">{75227764-9BDE-444B-9DC9-A876E4E222D1}</EntityID>
+						<ItemInfoDate type="key">2026-11-20 17:12:23</ItemInfoDate>
+						<ItemInfoDescr type="key"/>
+						<ItemInfoAddInfoDb type="key"/>
+						<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+						<item>
+							<Component type="key">VariablesManagement</Component>
+							<RestoreInfoVariableDescriptionName type="key">Application_001.sdf</RestoreInfoVariableDescriptionName>
+							<DisplayName type="key">nmpc_controller_updated_R2024b.trc</DisplayName>
+							<Flags type="key">18688</Flags>
+							<Type type="key">34</Type>
+							<UniqueID type="key">846902045</UniqueID>
+							<EntityID type="key">{FDC65966-DC99-478E-A542-B7060FBE80DF}</EntityID>
+							<ItemInfoDate type="key">2026-12-08 20:37:12</ItemInfoDate>
+							<ItemInfoDescr type="key"/>
+							<ItemInfoAddInfoDb type="key"/>
+							<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+							<item>
+								<Component type="key">DataSetManager</Component>
+								<Name type="key">Data Sets</Name>
+								<DisplayName type="key">Data Sets</DisplayName>
+								<Path type="key">.\Data Sets</Path>
+								<Flags type="key">65798</Flags>
+								<ExtendedFlags type="key">132</ExtendedFlags>
+								<Type type="key">3</Type>
+								<UniqueID type="key">35850893</UniqueID>
+								<EntityID type="key">{95D4104B-9D1E-459E-8DD2-4D757A6905E0}</EntityID>
+								<ItemInfoDate type="key">2026-11-20 17:12:23</ItemInfoDate>
+								<ItemInfoDescr type="key"/>
+								<ItemInfoAddInfoDb type="key"/>
+								<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+							</item>
+						</item>
+					</item>
+				</item>
+			</item>
+			<item>
+				<Targets type="key">variablesmanagement</Targets>
+				<Name type="key">Variable Descriptions</Name>
+				<DisplayName type="key">Variable Descriptions</DisplayName>
+				<Path type="key">.</Path>
+				<Flags type="key">260</Flags>
+				<Type type="key">3</Type>
+				<UniqueID type="key">782282871</UniqueID>
+				<EntityID type="key">{4BC54EAD-A678-4787-9F78-818BB61DF678}</EntityID>
+				<ItemInfoDate type="key">2025-10-10 09:01:08</ItemInfoDate>
+				<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+				<ItemInfoDescr type="key"/>
+				<ItemInfoAddInfoDb type="key"/>
+				<ItemInfoAuthor type="key">wincompile</ItemInfoAuthor>
+			</item>
+			<item>
+				<Targets type="key">measurementconfiguration</Targets>
+				<Name type="key">Measurement Configuration</Name>
+				<DisplayName type="key">Measurement Configuration</DisplayName>
+				<Path type="key">.</Path>
+				<Flags type="key">260</Flags>
+				<Type type="key">3</Type>
+				<UniqueID type="key">505719041</UniqueID>
+				<EntityID type="key">{0178D2AB-90BB-4E1E-B5B1-287B6DD17250}</EntityID>
+				<ItemInfoDate type="key">2025-10-10 09:01:08</ItemInfoDate>
+				<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+				<ItemInfoDescr type="key"/>
+				<ItemInfoAddInfoDb type="key"/>
+				<ItemInfoAuthor type="key">wincompile</ItemInfoAuthor>
+			</item>
+			<item>
+				<Targets type="key">datasetmanager</Targets>
+				<Name type="key">Data Sets</Name>
+				<DisplayName type="key">Data Sets</DisplayName>
+				<Path type="key">.</Path>
+				<Flags type="key">260</Flags>
+				<Type type="key">3</Type>
+				<UniqueID type="key">130459741</UniqueID>
+				<EntityID type="key">{4156D4C8-8592-4DA3-A211-261EB967754D}</EntityID>
+				<ItemInfoDate type="key">2025-10-10 09:01:08</ItemInfoDate>
+				<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+				<ItemInfoDescr type="key"/>
+				<ItemInfoAddInfoDb type="key"/>
+				<ItemInfoAuthor type="key">wincompile</ItemInfoAuthor>
+			</item>
+			<item>
+				<Targets type="key">mappings</Targets>
+				<Name type="key">Mappings</Name>
+				<DisplayName type="key">Mappings</DisplayName>
+				<Path type="key">.</Path>
+				<Flags type="key">256</Flags>
+				<Type type="key">3</Type>
+				<UniqueID type="key">828997304</UniqueID>
+				<EntityID type="key">{4BF8DB49-B558-4672-A94F-2C71A02CE0F5}</EntityID>
+				<ItemInfoDate type="key">2025-10-10 09:01:08</ItemInfoDate>
+				<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+				<ItemInfoDescr type="key"/>
+				<ItemInfoAddInfoDb type="key"/>
+				<ItemInfoAuthor type="key">wincompile</ItemInfoAuthor>
+				<item>
+					<Component type="key">VariablesManagement</Component>
+					<Name type="key">.metadata</Name>
+					<DisplayName type="key">.metadata</DisplayName>
+					<Path type="key">.\Mappings</Path>
+					<Flags type="key">18692</Flags>
+					<Type type="key">4</Type>
+					<UniqueID type="key">655281559</UniqueID>
+					<EntityID type="key">{681DE382-3636-43A1-9577-695017504D65}</EntityID>
+					<ItemInfoDate type="key">2025-10-10 09:01:09</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">wincompile</ItemInfoAuthor>
+				</item>
+			</item>
+			<item>
+				<Targets type="key">measuredatamanagement</Targets>
+				<Name type="key">Measurement Data</Name>
+				<DisplayName type="key">Measurement Data</DisplayName>
+				<Path type="key">.</Path>
+				<Flags type="key">256</Flags>
+				<ExtendedFlags type="key">4224</ExtendedFlags>
+				<Type type="key">3</Type>
+				<UniqueID type="key">634452775</UniqueID>
+				<EntityID type="key">{AE579FF4-A50E-45A5-A2FB-07C9D9418233}</EntityID>
+				<ItemInfoDate type="key">2025-10-10 09:01:08</ItemInfoDate>
+				<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+				<ItemInfoDescr type="key"/>
+				<ItemInfoAddInfoDb type="key"/>
+				<ItemInfoAuthor type="key">wincompile</ItemInfoAuthor>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_001.mf4</Name>
+					<DisplayName type="key">rec1_001.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">502402586</UniqueID>
+					<EntityID type="key">{348253E8-F48A-44C1-BA0D-63FDAB45FDBF}</EntityID>
+					<ItemInfoDate type="key">2026-11-23 19:36:13</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_002.mf4</Name>
+					<DisplayName type="key">rec1_002.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">63543141</UniqueID>
+					<EntityID type="key">{E2456A00-B616-452A-B44C-90577D23498F}</EntityID>
+					<ItemInfoDate type="key">2026-11-23 19:36:46</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_015.mf4</Name>
+					<DisplayName type="key">rec1_015.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">554114630</UniqueID>
+					<EntityID type="key">{0D572081-F6BE-40A0-B5E3-C562D6114EF1}</EntityID>
+					<ItemInfoDate type="key">2026-11-27 19:16:08</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_016.mf4</Name>
+					<DisplayName type="key">rec1_016.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">551855036</UniqueID>
+					<EntityID type="key">{C226B4F8-1A5E-497E-934F-395796EB10A0}</EntityID>
+					<ItemInfoDate type="key">2026-11-27 19:18:04</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_017.mf4</Name>
+					<DisplayName type="key">rec1_017.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">758603724</UniqueID>
+					<EntityID type="key">{0A3D1F3C-8798-43DC-9152-33426E5EF5BB}</EntityID>
+					<ItemInfoDate type="key">2026-11-27 19:27:53</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_018.mf4</Name>
+					<DisplayName type="key">rec1_018.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">772907355</UniqueID>
+					<EntityID type="key">{E1F37301-DF1A-4B19-9F80-A4A47E5A0B50}</EntityID>
+					<ItemInfoDate type="key">2026-11-27 19:29:24</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_019.mf4</Name>
+					<DisplayName type="key">rec1_019.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">15717876</UniqueID>
+					<EntityID type="key">{FDAEACE0-AC52-4686-8E59-1014147FDF38}</EntityID>
+					<ItemInfoDate type="key">2026-11-27 19:40:15</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_020.mf4</Name>
+					<DisplayName type="key">rec1_020.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">281084980</UniqueID>
+					<EntityID type="key">{7D2CD2F8-6876-466C-9D5C-B5704320D579}</EntityID>
+					<ItemInfoDate type="key">2026-11-27 19:40:50</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_021.mf4</Name>
+					<DisplayName type="key">rec1_021.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">643503140</UniqueID>
+					<EntityID type="key">{8B09C00A-B126-4296-879A-9D573D861F50}</EntityID>
+					<ItemInfoDate type="key">2026-11-27 19:42:25</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_022.mf4</Name>
+					<DisplayName type="key">rec1_022.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">57330296</UniqueID>
+					<EntityID type="key">{C4F9395A-E4AF-4A13-B235-E3DDC521E4A7}</EntityID>
+					<ItemInfoDate type="key">2026-11-27 19:44:47</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_023.mf4</Name>
+					<DisplayName type="key">rec1_023.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">80840642</UniqueID>
+					<EntityID type="key">{C154C57C-338B-4B96-A48C-516946BCA625}</EntityID>
+					<ItemInfoDate type="key">2026-11-27 19:45:22</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_024.mf4</Name>
+					<DisplayName type="key">rec1_024.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">982394769</UniqueID>
+					<EntityID type="key">{CFC2A5D8-7947-41DF-9572-540017B1A676}</EntityID>
+					<ItemInfoDate type="key">2026-11-27 19:46:07</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_025.mf4</Name>
+					<DisplayName type="key">rec1_025.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">378628699</UniqueID>
+					<EntityID type="key">{F8E401C8-1BE1-4CC3-B065-9386E5E543A9}</EntityID>
+					<ItemInfoDate type="key">2026-11-27 19:47:13</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_026.mf4</Name>
+					<DisplayName type="key">rec1_026.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">904521333</UniqueID>
+					<EntityID type="key">{4116B2A6-48AB-44D2-84AB-4B6BA4D82EBC}</EntityID>
+					<ItemInfoDate type="key">2026-12-04 23:22:37</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_027.mf4</Name>
+					<DisplayName type="key">rec1_027.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">417990371</UniqueID>
+					<EntityID type="key">{37C03684-BBD6-4CFC-B4B0-54ADF0582F1C}</EntityID>
+					<ItemInfoDate type="key">2026-12-04 23:37:06</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_028.mf4</Name>
+					<DisplayName type="key">rec1_028.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">337954001</UniqueID>
+					<EntityID type="key">{D9DBEA9E-5766-4E5A-B7B3-F45D7931D34D}</EntityID>
+					<ItemInfoDate type="key">2026-12-04 23:37:24</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_029.mf4</Name>
+					<DisplayName type="key">rec1_029.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">687053332</UniqueID>
+					<EntityID type="key">{387B4828-F80B-4B21-8B91-971266D23EFB}</EntityID>
+					<ItemInfoDate type="key">2026-12-04 23:42:57</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_030.mf4</Name>
+					<DisplayName type="key">rec1_030.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">765756909</UniqueID>
+					<EntityID type="key">{F3D50226-3B26-4655-9A27-9CC74CA801EC}</EntityID>
+					<ItemInfoDate type="key">2026-12-04 23:44:34</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_032.mf4</Name>
+					<DisplayName type="key">rec1_032.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">63909154</UniqueID>
+					<EntityID type="key">{0381D4EE-9323-4FE8-84F8-BFD989C47E1E}</EntityID>
+					<ItemInfoDate type="key">2026-12-04 23:46:53</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_035.mf4</Name>
+					<DisplayName type="key">rec1_035.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">704713053</UniqueID>
+					<EntityID type="key">{584E8049-35CC-4973-B0CB-32D9D90AD383}</EntityID>
+					<ItemInfoDate type="key">2026-12-04 23:51:05</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_037.mf4</Name>
+					<DisplayName type="key">rec1_037.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">860175746</UniqueID>
+					<EntityID type="key">{EB46FD4A-CD8B-44AB-987D-4B37549B3C0E}</EntityID>
+					<ItemInfoDate type="key">2026-12-04 23:55:50</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_038.mf4</Name>
+					<DisplayName type="key">rec1_038.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">925888323</UniqueID>
+					<EntityID type="key">{09EE6A8A-422F-4982-841B-40BD37B99C4C}</EntityID>
+					<ItemInfoDate type="key">2026-12-04 23:57:31</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_039.mf4</Name>
+					<DisplayName type="key">rec1_039.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">132653894</UniqueID>
+					<EntityID type="key">{D786084C-8631-419F-8C9B-8A17EF7ECDDA}</EntityID>
+					<ItemInfoDate type="key">2026-12-04 23:59:37</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_040.mf4</Name>
+					<DisplayName type="key">rec1_040.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">318355487</UniqueID>
+					<EntityID type="key">{B9B339AC-7C5E-4706-8F0D-A287B55E1830}</EntityID>
+					<ItemInfoDate type="key">2026-12-05 00:00:46</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_042.mf4</Name>
+					<DisplayName type="key">rec1_042.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">160273715</UniqueID>
+					<EntityID type="key">{C6FA3DB1-15AC-46B4-9A01-D9CEDEC7475E}</EntityID>
+					<ItemInfoDate type="key">2026-12-05 00:03:13</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_043.mf4</Name>
+					<DisplayName type="key">rec1_043.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">978566542</UniqueID>
+					<EntityID type="key">{0662A128-D973-4246-A11C-CD3F9F35EDAB}</EntityID>
+					<ItemInfoDate type="key">2026-12-05 00:03:55</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_044.mf4</Name>
+					<DisplayName type="key">rec1_044.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">1024131314</UniqueID>
+					<EntityID type="key">{639B12F8-023C-4643-A17A-A1A619848FE2}</EntityID>
+					<ItemInfoDate type="key">2026-12-05 00:05:32</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_045.mf4</Name>
+					<DisplayName type="key">rec1_045.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">42416290</UniqueID>
+					<EntityID type="key">{E261927F-DF22-4B59-8CBF-86A89B7478AF}</EntityID>
+					<ItemInfoDate type="key">2026-12-05 00:07:18</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_046.mf4</Name>
+					<DisplayName type="key">rec1_046.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">173161687</UniqueID>
+					<EntityID type="key">{59E2D967-AC4F-4FB9-9807-65F6EA0F2BD8}</EntityID>
+					<ItemInfoDate type="key">2026-12-05 00:08:12</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_047.mf4</Name>
+					<DisplayName type="key">rec1_047.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">804353627</UniqueID>
+					<EntityID type="key">{DA133258-2161-4A56-AD5F-389D8AB16954}</EntityID>
+					<ItemInfoDate type="key">2026-12-05 00:09:11</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_048.mf4</Name>
+					<DisplayName type="key">rec1_048.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">122915568</UniqueID>
+					<EntityID type="key">{AFE1E2B2-9706-4457-9FDC-650F70DE26EA}</EntityID>
+					<ItemInfoDate type="key">2026-12-05 00:10:00</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_049.mf4</Name>
+					<DisplayName type="key">rec1_049.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">127012290</UniqueID>
+					<EntityID type="key">{3B4ABD97-ADD7-4CCA-A51D-647BEC090C4D}</EntityID>
+					<ItemInfoDate type="key">2026-12-05 00:10:51</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_050.mf4</Name>
+					<DisplayName type="key">rec1_050.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">403540463</UniqueID>
+					<EntityID type="key">{A88DB74A-BCCA-4384-988F-8C4D3F2173B6}</EntityID>
+					<ItemInfoDate type="key">2026-12-08 19:04:25</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_051.mf4</Name>
+					<DisplayName type="key">rec1_051.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">250511770</UniqueID>
+					<EntityID type="key">{625E13DB-5C6A-4F61-A228-5E16801CA78E}</EntityID>
+					<ItemInfoDate type="key">2026-12-08 19:04:46</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_052.mf4</Name>
+					<DisplayName type="key">rec1_052.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">55260877</UniqueID>
+					<EntityID type="key">{5B25C425-854E-4100-86F3-B2D96B07539D}</EntityID>
+					<ItemInfoDate type="key">2026-12-08 19:05:25</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_053.mf4</Name>
+					<DisplayName type="key">rec1_053.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">271348540</UniqueID>
+					<EntityID type="key">{D2329FD7-A0D5-4A59-8A98-9013BA74AF5C}</EntityID>
+					<ItemInfoDate type="key">2026-12-08 19:06:50</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">batch_20261210_173516_634_attempt_001.mf4</Name>
+					<DisplayName type="key">batch_20261210_173516_634_attempt_001.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">550962725</UniqueID>
+					<EntityID type="key">{D26FEE1D-E172-4CD7-B3A9-6E4A4F4A5EFC}</EntityID>
+					<ItemInfoDate type="key">2026-12-10 17:35:34</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">batch_20261210_174053_593_attempt_001.mf4</Name>
+					<DisplayName type="key">batch_20261210_174053_593_attempt_001.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">991512990</UniqueID>
+					<EntityID type="key">{2B01858D-1FBC-4B2C-BF7B-B59D40698693}</EntityID>
+					<ItemInfoDate type="key">2026-12-10 17:41:38</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">batch_20261210_175708_181_attempt_001.mf4</Name>
+					<DisplayName type="key">batch_20261210_175708_181_attempt_001.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">883905508</UniqueID>
+					<EntityID type="key">{AF29542F-A946-47F0-A19D-0935D6502D87}</EntityID>
+					<ItemInfoDate type="key">2026-12-10 17:57:25</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">batch_20261210_180606_719_attempt_001.mf4</Name>
+					<DisplayName type="key">batch_20261210_180606_719_attempt_001.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">947812837</UniqueID>
+					<EntityID type="key">{6663AC9E-6619-4B9E-AF30-FB6834B8BEFC}</EntityID>
+					<ItemInfoDate type="key">2026-12-10 18:06:59</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+				</item>
+			</item>
+			<item>
+				<Targets type="key">variablefilters,.vfex</Targets>
+				<Docs type="key">.vfex</Docs>
+				<Name type="key">Variable Filters</Name>
+				<DisplayName type="key">Variable Filters</DisplayName>
+				<Path type="key">.</Path>
+				<Flags type="key">256</Flags>
+				<Type type="key">3</Type>
+				<UniqueID type="key">29904205</UniqueID>
+				<EntityID type="key">{8FEAA347-7BE8-4012-A54F-D1E2010B382A}</EntityID>
+				<ItemInfoDate type="key">2025-10-10 09:01:08</ItemInfoDate>
+				<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+				<ItemInfoDocs type="key">.vfex</ItemInfoDocs>
+				<ItemInfoDescr type="key"/>
+				<ItemInfoAddInfoDb type="key"/>
+				<ItemInfoAuthor type="key">wincompile</ItemInfoAuthor>
+			</item>
+			<item>
+				<Targets type="key">labellists,.lab</Targets>
+				<Docs type="key">.lab,.txt</Docs>
+				<Name type="key">Label Lists</Name>
+				<DisplayName type="key">Label Lists</DisplayName>
+				<Path type="key">.</Path>
+				<Flags type="key">256</Flags>
+				<Type type="key">3</Type>
+				<UniqueID type="key">175921069</UniqueID>
+				<EntityID type="key">{0CD28BA4-B463-4106-B913-1A23D36F6065}</EntityID>
+				<ItemInfoDate type="key">2025-10-10 09:01:08</ItemInfoDate>
+				<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+				<ItemInfoDocs type="key">.lab,.txt</ItemInfoDocs>
+				<ItemInfoDescr type="key"/>
+				<ItemInfoAddInfoDb type="key"/>
+				<ItemInfoAuthor type="key">wincompile</ItemInfoAuthor>
+			</item>
+			<item>
+				<Targets type="key">diagnosticsmanagement_reports,.rtf,.pdf,.html,.xml,.txt,.csv</Targets>
+				<Docs type="key">.rtf,.pdf,.html,.txt,.csv</Docs>
+				<Name type="key">Reports</Name>
+				<DisplayName type="key">Reports</DisplayName>
+				<Path type="key">.</Path>
+				<Flags type="key">256</Flags>
+				<Type type="key">3</Type>
+				<UniqueID type="key">256387154</UniqueID>
+				<EntityID type="key">{C05CA553-9D80-46DC-9A7E-A5357FFFAFA2}</EntityID>
+				<ItemInfoDate type="key">2025-10-10 09:01:08</ItemInfoDate>
+				<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+				<ItemInfoDocs type="key">.rtf,.pdf,.html,.txt,.csv</ItemInfoDocs>
+				<ItemInfoDescr type="key"/>
+				<ItemInfoAddInfoDb type="key"/>
+				<ItemInfoAuthor type="key">wincompile</ItemInfoAuthor>
+			</item>
+			<item>
+				<Targets type="key">pythonscriptcomponent</Targets>
+				<Name type="key">Python Scripts</Name>
+				<DisplayName type="key">Python Scripts</DisplayName>
+				<Path type="key">.</Path>
+				<Flags type="key">256</Flags>
+				<ExtendedFlags type="key">4224</ExtendedFlags>
+				<Type type="key">3</Type>
+				<UniqueID type="key">756772840</UniqueID>
+				<EntityID type="key">{22F8ED79-B83C-4AF8-B070-ADA74FAC7D89}</EntityID>
+				<ItemInfoDate type="key">2025-10-10 09:01:08</ItemInfoDate>
+				<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+				<ItemInfoDescr type="key"/>
+				<ItemInfoAddInfoDb type="key"/>
+				<ItemInfoAuthor type="key">wincompile</ItemInfoAuthor>
+			</item>
+			<item>
+				<Targets type="key">signaleditor</Targets>
+				<Name type="key">Signal Generators</Name>
+				<DisplayName type="key">Signal Generators</DisplayName>
+				<Path type="key">.</Path>
+				<Flags type="key">256</Flags>
+				<Type type="key">3</Type>
+				<UniqueID type="key">260731465</UniqueID>
+				<EntityID type="key">{6BA2D1F3-34B2-4799-B261-C72A1163B812}</EntityID>
+				<ItemInfoDate type="key">2025-10-10 09:01:08</ItemInfoDate>
+				<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+				<ItemInfoDescr type="key"/>
+				<ItemInfoAddInfoDb type="key"/>
+				<ItemInfoAuthor type="key">wincompile</ItemInfoAuthor>
+			</item>
+			<item>
+				<Targets type="key">busnavigator,.xml</Targets>
+				<Name type="key">BusNavigator</Name>
+				<DisplayName type="key">BusNavigator</DisplayName>
+				<Path type="key">.</Path>
+				<Flags type="key">260</Flags>
+				<ExtendedFlags type="key">256</ExtendedFlags>
+				<Type type="key">3</Type>
+				<UniqueID type="key">927624867</UniqueID>
+				<EntityID type="key">{50BD59E7-72A6-48F9-AA2E-7FB959D40D02}</EntityID>
+				<ItemInfoDate type="key">2025-10-10 09:01:08</ItemInfoDate>
+				<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+				<ItemInfoDescr type="key"/>
+				<ItemInfoAddInfoDb type="key"/>
+				<ItemInfoAuthor type="key">wincompile</ItemInfoAuthor>
+				<item>
+					<Component type="key">BusNavigator</Component>
+					<Name type="key">Application_001.sdf</Name>
+					<DisplayName type="key">Application_001.sdf</DisplayName>
+					<Path type="key">.\BusNavigator</Path>
+					<Flags type="key">16644</Flags>
+					<Type type="key">3</Type>
+					<UniqueID type="key">279646790</UniqueID>
+					<EntityID type="key">{10A4F247-8B64-4F07-9644-4AE50AAAAFBC}</EntityID>
+					<ItemInfoDate type="key">2026-11-20 17:17:10</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+					<item>
+						<Component type="key">BusNavigator</Component>
+						<Name type="key">BusConfiguration.xml</Name>
+						<DisplayName type="key">BusConfiguration.xml</DisplayName>
+						<Path type="key">.\BusNavigator\Application_001.sdf</Path>
+						<Flags type="key">18692</Flags>
+						<Type type="key">4</Type>
+						<UniqueID type="key">668086467</UniqueID>
+						<EntityID type="key">{7AAA11BF-5CF0-4E7A-B70E-225B1B756ACF}</EntityID>
+						<ItemInfoDate type="key">2026-11-20 17:17:10</ItemInfoDate>
+						<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+						<ItemInfoDescr type="key"/>
+						<ItemInfoAddInfoDb type="key"/>
+						<ItemInfoAuthor type="key">zxw240006</ItemInfoAuthor>
+					</item>
+				</item>
+			</item>
+			<item>
+				<Targets type="key">xilapieesport</Targets>
+				<Name type="key">XIL API EESPorts</Name>
+				<DisplayName type="key">XIL API EESPorts</DisplayName>
+				<Path type="key">.</Path>
+				<Flags type="key">256</Flags>
+				<Type type="key">3</Type>
+				<UniqueID type="key">726770988</UniqueID>
+				<EntityID type="key">{17731602-0055-436D-95AF-3A44AB5FC269}</EntityID>
+				<ItemInfoDate type="key">2025-10-10 09:01:08</ItemInfoDate>
+				<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+				<ItemInfoDescr type="key"/>
+				<ItemInfoAddInfoDb type="key"/>
+				<ItemInfoAuthor type="key">wincompile</ItemInfoAuthor>
+			</item>
+		</item>
+		<item>
+			<Name type="key">AutomationCustomData.json</Name>
+			<DisplayName type="key">AutomationCustomData.json</DisplayName>
+			<Path type="key">.</Path>
+			<Flags type="key">4</Flags>
+			<Type type="key">4</Type>
+			<UniqueID type="key">778355944</UniqueID>
+			<EntityID type="key">{871CBA92-2000-4060-9293-E8BCB94B8A3F}</EntityID>
+			<ItemInfoDate type="key">2025-10-10 09:01:09</ItemInfoDate>
+			<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+			<ItemInfoDescr type="key"/>
+			<ItemInfoAddInfoDb type="key"/>
+			<ItemInfoAuthor type="key">wincompile</ItemInfoAuthor>
+		</item>
+		<item>
+			<Name type="key">Events</Name>
+			<DisplayName type="key">Events</DisplayName>
+			<Path type="key">.</Path>
+			<Flags type="key">4</Flags>
+			<ExtendedFlags type="key">4</ExtendedFlags>
+			<Type type="key">3</Type>
+			<UniqueID type="key">45067170</UniqueID>
+			<EntityID type="key">{0B6176CC-2E8A-4777-AEFC-D5760CC52752}</EntityID>
+			<ItemInfoDate type="key">2025-10-10 09:01:09</ItemInfoDate>
+			<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+			<ItemInfoDescr type="key"/>
+			<ItemInfoAddInfoDb type="key"/>
+			<ItemInfoAuthor type="key">wincompile</ItemInfoAuthor>
+			<item>
+				<Name type="key">Experiment.events</Name>
+				<DisplayName type="key">Experiment.events</DisplayName>
+				<Path type="key">.\Events</Path>
+				<Flags type="key">4</Flags>
+				<Type type="key">52</Type>
+				<UniqueID type="key">900912122</UniqueID>
+				<EntityID type="key">{5FE1B053-0748-4A76-AC3C-9AB6A5655A71}</EntityID>
+				<ItemInfoDate type="key">2025-10-10 09:01:09</ItemInfoDate>
+				<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+				<ItemInfoDescr type="key"/>
+				<ItemInfoAddInfoDb type="key"/>
+				<ItemInfoAuthor type="key">wincompile</ItemInfoAuthor>
+			</item>
+		</item>
+	</experiment>
+	<ProjectExperiment/>
+	<DataSetManager>
+		<Version>
+			<Version type="key">2</Version>
+		</Version>
+		<Work/>
+		<ActiveWork/>
+		<Reference/>
+		<ActiveReference/>
+		<Master/>
+		<ActiveMaster/>
+		<InitialMaster/>
+		<Incomplete/>
+		<IncompleteReadonly/>
+		<DataSet/>
+		<Readonly/>
+		<AutomaticDownload/>
+	</DataSetManager>
+	<DiagnosticsManagement/>
+	<Instrumentation Version="1"/>
+	<VariablesManagement>
+		<Favorites>
+			<Labels/>
+			<Favorite>
+				<VariableName type="key">Out1</VariableName>
+				<VariableUniqueName type="key">ASM_Traffic/Model Root/VehicleDynamics/Plant/UserInterface/DISP_Plant/Velocities/v_x_Vehicle_CoG[km|h]/Out1</VariableUniqueName>
+				<VariableDescriptionName type="key">ASM_Traffic.trc</VariableDescriptionName>
+				<PlatformId type="key">6526de05-00e5-4cc3-ad4c-7618efbe38ff</PlatformId>
+				<PlatformDisplayName type="key">Platform_2</PlatformDisplayName>
+			</Favorite>
+			<Favorite>
+				<VariableName type="key">Overrun Count</VariableName>
+				<VariableUniqueName type="key">ASM_Traffic/Simulation and RTOS/Task Information Variables/Periodic Task 1/Overrun Count</VariableUniqueName>
+				<VariableDescriptionName type="key">ASM_Traffic.trc</VariableDescriptionName>
+				<PlatformId type="key">6526de05-00e5-4cc3-ad4c-7618efbe38ff</PlatformId>
+				<PlatformDisplayName type="key">Platform_2</PlatformDisplayName>
+			</Favorite>
+			<Favorite>
+				<VariableName type="key">Task Call Counter</VariableName>
+				<VariableUniqueName type="key">ASM_Traffic/Simulation and RTOS/Task Information Variables/Periodic Task 1/Task Call Counter</VariableUniqueName>
+				<VariableDescriptionName type="key">ASM_Traffic.trc</VariableDescriptionName>
+				<PlatformId type="key">6526de05-00e5-4cc3-ad4c-7618efbe38ff</PlatformId>
+				<PlatformDisplayName type="key">Platform_2</PlatformDisplayName>
+			</Favorite>
+			<Favorite>
+				<VariableName type="key">resetPlanCmd</VariableName>
+				<VariableUniqueName type="key">nmpc_controller_updated_R2024b/Tunable Parameters/resetPlanCmd</VariableUniqueName>
+				<VariableDescriptionName type="key">nmpc_controller_updated_R2024b.trc</VariableDescriptionName>
+				<PlatformId type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</PlatformId>
+				<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+			</Favorite>
+		</Favorites>
+	</VariablesManagement>
+	<MeasureDataManagement>
+		<TriggerRules>
+			<Version type="key">2</Version>
+			<TriggerRule>
+				<Name type="key">Trigger Rule 1</Name>
+				<AudioSignal type="key">0</AudioSignal>
+				<Frequency type="key">500</Frequency>
+				<Duration type="key">250</Duration>
+				<BookmarkTrigger type="key">0</BookmarkTrigger>
+				<RuleActive type="key">1</RuleActive>
+				<Conditions>
+					<Condition>
+						<Type type="key">0</Type>
+						<Logic type="key">0</Logic>
+						<Operator type="key">=</Operator>
+						<Signal1 type="key">6526de05-00e5-4cc3-ad4c-7618efbe38ff : Model Root/Environment/Maneuver/UserInterface/DISP_Plant/ManeuverState[]/Out1</Signal1>
+						<Signal2 type="key">3</Signal2>
+					</Condition>
+				</Conditions>
+			</TriggerRule>
+		</TriggerRules>
+		<BookmarkTypes>
+			<BookmarkType>
+				<TypeID type="key">1</TypeID>
+				<RecordingActive type="key">1</RecordingActive>
+				<VisualizationActive type="key">1</VisualizationActive>
+			</BookmarkType>
+			<BookmarkType>
+				<TypeID type="key">2</TypeID>
+				<RecordingActive type="key">1</RecordingActive>
+				<VisualizationActive type="key">1</VisualizationActive>
+			</BookmarkType>
+			<BookmarkType>
+				<TypeID type="key">3</TypeID>
+				<RecordingActive type="key">1</RecordingActive>
+				<VisualizationActive type="key">1</VisualizationActive>
+			</BookmarkType>
+			<BookmarkType>
+				<TypeID type="key">5</TypeID>
+				<RecordingActive type="key">0</RecordingActive>
+				<VisualizationActive type="key">0</VisualizationActive>
+			</BookmarkType>
+			<BookmarkType>
+				<TypeID type="key">6</TypeID>
+				<RecordingActive type="key">0</RecordingActive>
+				<VisualizationActive type="key">0</VisualizationActive>
+			</BookmarkType>
+			<BookmarkType>
+				<TypeID type="key">8</TypeID>
+				<RecordingActive type="key">1</RecordingActive>
+				<VisualizationActive type="key">1</VisualizationActive>
+			</BookmarkType>
+			<BookmarkType>
+				<TypeID type="key">9</TypeID>
+				<RecordingActive type="key">1</RecordingActive>
+				<VisualizationActive type="key">1</VisualizationActive>
+			</BookmarkType>
+			<BookmarkType>
+				<TypeID type="key">12</TypeID>
+				<RecordingActive type="key">1</RecordingActive>
+				<VisualizationActive type="key">1</VisualizationActive>
+			</BookmarkType>
+			<BookmarkType>
+				<TypeID type="key">13</TypeID>
+				<RecordingActive type="key">1</RecordingActive>
+				<VisualizationActive type="key">1</VisualizationActive>
+			</BookmarkType>
+			<BookmarkType>
+				<TypeID type="key">14</TypeID>
+				<RecordingActive type="key">1</RecordingActive>
+				<VisualizationActive type="key">1</VisualizationActive>
+			</BookmarkType>
+			<BookmarkType>
+				<TypeID type="key">15</TypeID>
+				<RecordingActive type="key">1</RecordingActive>
+				<VisualizationActive type="key">1</VisualizationActive>
+			</BookmarkType>
+		</BookmarkTypes>
+		<ProjectExperimentSettings>
+			<ShowMeasurementLinks type="key">-1</ShowMeasurementLinks>
+		</ProjectExperimentSettings>
+	</MeasureDataManagement>
+	<MeasurementConfiguration>
+		<NextUniqueKey type="key">14</NextUniqueKey>
+		<SortedColumn type="key">4</SortedColumn>
+		<SortAscending type="key">-1</SortAscending>
+		<SignalList>
+			<Variable>
+				<Name type="key">Model Root/ASM_adapter/measurement.s</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/ASM_adapter/measurement.vx</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/ASM_adapter/measurement.x</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Clock/Out1</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Fellow/signal1</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Horizon_prep/signal1</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/brake_trq[Nm]</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/command_u0</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/acados_solver/S-Function/Out1</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/acados_solver/S-Function/Out10</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/acados_solver/S-Function/Out11</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/acados_solver/S-Function/Out12</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/acados_solver/S-Function/Out13</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/acados_solver/S-Function/Out14</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/acados_solver/S-Function/Out15</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/acados_solver/S-Function/Out16</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/acados_solver/S-Function/Out17</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/acados_solver/S-Function/Out18</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/acados_solver/S-Function/Out19</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/acados_solver/S-Function/Out2</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/acados_solver/S-Function/Out20</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/acados_solver/S-Function/Out21</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/acados_solver/S-Function/Out22</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/acados_solver/S-Function/Out3</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/acados_solver/S-Function/Out4</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/acados_solver/S-Function/Out5</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/acados_solver/S-Function/Out6</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/acados_solver/S-Function/Out7</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/acados_solver/S-Function/Out8</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/acados_solver/S-Function/Out9</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/assemble_problem/solverInputs.iter_cap</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/assemble_problem/solverInputs.lam_init</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/assemble_problem/solverInputs.lbx_0</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/assemble_problem/solverInputs.lh</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/assemble_problem/solverInputs.lh_0</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/assemble_problem/solverInputs.parameter_traj</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/assemble_problem/solverInputs.pi_init</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/assemble_problem/solverInputs.slacks_init</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/assemble_problem/solverInputs.u_init</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/assemble_problem/solverInputs.ubx_0</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/assemble_problem/solverInputs.uh</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/assemble_problem/solverInputs.uh_0</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/assemble_problem/solverInputs.x_init</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/candidateExists/Value</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">OnChange</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/candidateExistsDelay/InitialCondition</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">OnChange</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/candidateExistsDelay/Out1</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/command_hold/MATLAB Function/planUsable</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/command_hold/MATLAB Function/uApplied</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/isWarmStart/Value</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">OnChange</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/launch_tick_function/firstLaunchTime_s</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/launch_tick_function/jobTick</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/predict_one_step_state/sLaunch</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/predict_one_step_state/xLaunch</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/warm_start/a6_warm_start Function/jobTick</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/warm_start/a6_warm_start Function/jobTickPrev</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/warm_start/a6_warm_start Function/lamInit</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/warm_start/a6_warm_start Function/piInit</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/warm_start/a6_warm_start Function/shiftSteps</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/warm_start/a6_warm_start Function/slacksInit</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/warm_start/a6_warm_start Function/uGuess</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/controller_subsys/warm_start/a6_warm_start Function/xGuess</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/deltaF_cmd_deg</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/drive_trq[Nm]</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/planUsable</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/shiftSteps</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/steering_angle[deg]</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/steering_ratio/Value</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">OnChange</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/telemetry_unwrapped/history_length/Out1</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/telemetry_unwrapped/kkt_residuals/Out1</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/telemetry_unwrapped/lam_stage0/Out1</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/telemetry_unwrapped/linearization_time_s/Out1</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/telemetry_unwrapped/qp_iteration_history/Out1</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/telemetry_unwrapped/qp_time_s/Out1</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/telemetry_unwrapped/residual_history/Out1</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/telemetry_unwrapped/slack_values/Out1</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/telemetry_unwrapped/solver_cost/Out1</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/telemetry_unwrapped/solver_status/Out1</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/telemetry_unwrapped/solver_time_s/Out1</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Subsystem/telemetry_unwrapped/sqp_iterations/Out1</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/V_XY/signal1</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Simulation and RTOS/Application Startup Variables/Ramp-up Time</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">OnChange</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Simulation and RTOS/Application Startup Variables/Scaled Time Interval</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">OnChange</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Simulation and RTOS/Application Startup Variables/Scaling Factor</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">OnChange</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Simulation and RTOS/Task Information Variables/Periodic Task 2/Max Task Turnaround Time</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Simulation and RTOS/Task Information Variables/Periodic Task 2/nmpc_controller_updated_R2024b/Max Turnaround Time - Runnable Function 1 [Periodic Task 1]</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Simulation and RTOS/Task Information Variables/Periodic Task 2/nmpc_controller_updated_R2024b/Turnaround Time - Runnable Function 1 [Periodic Task 1]</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Simulation and RTOS/Task Information Variables/Periodic Task 2/Overrun Count</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Simulation and RTOS/Task Information Variables/Periodic Task 2/Task Call Counter</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Simulation and RTOS/Task Information Variables/Periodic Task 2/Task Turnaround Time</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 2</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Tunable Parameters/resetPlanCmd</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">OnChange</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Tunable Parameters/roadFamilyData</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">OnChange</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Tunable Parameters/roadFamilyId</Name>
+				<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">OnChange</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/deltaF_cmd[deg]/signal1</Name>
+				<Platform type="key">6526de05-00e5-4cc3-ad4c-7618efbe38ff</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 1</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/drive_trq[Nm]/signal1</Name>
+				<Platform type="key">6526de05-00e5-4cc3-ad4c-7618efbe38ff</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 1</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/Environment/Maneuver/UserInterface/DISP_Plant/ManeuverState[]/Out1</Name>
+				<Platform type="key">6526de05-00e5-4cc3-ad4c-7618efbe38ff</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 1</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/ext_brake_trq[Nm]/signal1</Name>
+				<Platform type="key">6526de05-00e5-4cc3-ad4c-7618efbe38ff</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 1</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/steering_wheel[deg]/signal1</Name>
+				<Platform type="key">6526de05-00e5-4cc3-ad4c-7618efbe38ff</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 1</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/VehicleDynamics/Plant/UserInterface/DISP_Plant/Positions/Pos_x_Vehicle_CoorSys_E[m]/Out1</Name>
+				<Platform type="key">6526de05-00e5-4cc3-ad4c-7618efbe38ff</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 1</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/VehicleDynamics/Plant/UserInterface/DISP_Plant/Positions/Pos_y_Vehicle_CoorSys_E[m]/Out1</Name>
+				<Platform type="key">6526de05-00e5-4cc3-ad4c-7618efbe38ff</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 1</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/VehicleDynamics/Plant/UserInterface/DISP_Plant/Positions/Pos_z_Vehicle_CoorSys_E[m]/Out1</Name>
+				<Platform type="key">6526de05-00e5-4cc3-ad4c-7618efbe38ff</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 1</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/VehicleDynamics/Plant/UserInterface/DISP_Plant/Positions/s_Vehicle[m]/Out1</Name>
+				<Platform type="key">6526de05-00e5-4cc3-ad4c-7618efbe38ff</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 1</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Model Root/VehicleDynamics/Plant/UserInterface/DISP_Plant/Velocities/v_x_Vehicle_CoG[km|h]/Out1</Name>
+				<Platform type="key">6526de05-00e5-4cc3-ad4c-7618efbe38ff</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 1</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Simulation and RTOS/Application Startup Variables/Ramp-up Time</Name>
+				<Platform type="key">6526de05-00e5-4cc3-ad4c-7618efbe38ff</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">OnChange</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Simulation and RTOS/Application Startup Variables/Scaled Time Interval</Name>
+				<Platform type="key">6526de05-00e5-4cc3-ad4c-7618efbe38ff</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">OnChange</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Simulation and RTOS/Application Startup Variables/Scaling Factor</Name>
+				<Platform type="key">6526de05-00e5-4cc3-ad4c-7618efbe38ff</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">OnChange</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Simulation and RTOS/Task Information Variables/Periodic Task 1/Max Task Turnaround Time</Name>
+				<Platform type="key">6526de05-00e5-4cc3-ad4c-7618efbe38ff</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 1</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Simulation and RTOS/Task Information Variables/Periodic Task 1/Overrun Count</Name>
+				<Platform type="key">6526de05-00e5-4cc3-ad4c-7618efbe38ff</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 1</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Simulation and RTOS/Task Information Variables/Periodic Task 1/Task Call Counter</Name>
+				<Platform type="key">6526de05-00e5-4cc3-ad4c-7618efbe38ff</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 1</Raster>
+				</Signal>
+			</Variable>
+			<Variable>
+				<Name type="key">Simulation and RTOS/Task Information Variables/Periodic Task 1/Task Turnaround Time</Name>
+				<Platform type="key">6526de05-00e5-4cc3-ad4c-7618efbe38ff</Platform>
+				<Active type="key">-1</Active>
+				<Signal>
+					<Raster type="key">Periodic Task 1</Raster>
+				</Signal>
+			</Variable>
+		</SignalList>
+		<Platforms>
+			<Platform>
+				<Name type="key">2d6b583b-84fb-4faa-a77f-2008991a3174</Name>
+				<FilteredRastersView type="key">1</FilteredRastersView>
+				<UseDefaultRasterForParameters type="key">0</UseDefaultRasterForParameters>
+				<DefaultRaster type="key">Periodic Task 1</DefaultRaster>
+				<Rasters>
+					<PlatformTriggered>
+						<Name type="key">Periodic Task 1</Name>
+						<AutoRepeatEnabled type="key">1</AutoRepeatEnabled>
+						<AutoRepeatBehavior type="key">1</AutoRepeatBehavior>
+						<MultiCaptureHistoryEnabled type="key">0</MultiCaptureHistoryEnabled>
+						<DownsamplingFactor type="key">1</DownsamplingFactor>
+						<StartTrigger type="key">8</StartTrigger>
+						<StopTrigger type="key">9</StopTrigger>
+					</PlatformTriggered>
+					<PlatformTriggered>
+						<Name type="key">Common[50ms]</Name>
+						<AutoRepeatEnabled type="key">1</AutoRepeatEnabled>
+						<AutoRepeatBehavior type="key">1</AutoRepeatBehavior>
+						<MultiCaptureHistoryEnabled type="key">0</MultiCaptureHistoryEnabled>
+						<DownsamplingFactor type="key">1</DownsamplingFactor>
+						<StartTrigger type="key">10</StartTrigger>
+						<StopTrigger type="key">11</StopTrigger>
+					</PlatformTriggered>
+					<PlatformTriggered>
+						<Name type="key">Periodic Task 2</Name>
+						<AutoRepeatEnabled type="key">1</AutoRepeatEnabled>
+						<AutoRepeatBehavior type="key">1</AutoRepeatBehavior>
+						<MultiCaptureHistoryEnabled type="key">0</MultiCaptureHistoryEnabled>
+						<DownsamplingFactor type="key">1</DownsamplingFactor>
+						<StartTrigger type="key">12</StartTrigger>
+						<StopTrigger type="key">13</StopTrigger>
+					</PlatformTriggered>
+				</Rasters>
+				<EnabledHardwarePollingRasters/>
+				<PlatformTriggers>
+					<PlatformTrigger>
+						<UniqueKey type="key">8</UniqueKey>
+						<Name type="key">Platform Trigger 1</Name>
+						<Condition type="key"/>
+						<Delay type="key">0</Delay>
+						<Enabled type="key">0</Enabled>
+						<Timeout type="key">0</Timeout>
+						<TimeoutEnabled type="key">0</TimeoutEnabled>
+						<VariableMappings>
+							<Platform type="key"/>
+						</VariableMappings>
+					</PlatformTrigger>
+					<PlatformTrigger>
+						<UniqueKey type="key">10</UniqueKey>
+						<Name type="key">Platform Trigger 2</Name>
+						<Condition type="key"/>
+						<Delay type="key">0</Delay>
+						<Enabled type="key">0</Enabled>
+						<Timeout type="key">0</Timeout>
+						<TimeoutEnabled type="key">0</TimeoutEnabled>
+						<VariableMappings>
+							<Platform type="key"/>
+						</VariableMappings>
+					</PlatformTrigger>
+					<PlatformTrigger>
+						<UniqueKey type="key">12</UniqueKey>
+						<Name type="key">Platform Trigger 3</Name>
+						<Condition type="key"/>
+						<Delay type="key">0</Delay>
+						<Enabled type="key">0</Enabled>
+						<Timeout type="key">0</Timeout>
+						<TimeoutEnabled type="key">0</TimeoutEnabled>
+						<VariableMappings>
+							<Platform type="key"/>
+						</VariableMappings>
+					</PlatformTrigger>
+				</PlatformTriggers>
+			</Platform>
+			<Platform>
+				<Name type="key">__Calculated</Name>
+				<FilteredRastersView type="key">1</FilteredRastersView>
+				<UseDefaultRasterForParameters type="key">0</UseDefaultRasterForParameters>
+				<Rasters>
+					<Raster>
+						<Name type="key">Merged</Name>
+						<MinimumSamplingPeriod type="key">0.001</MinimumSamplingPeriod>
+					</Raster>
+				</Rasters>
+				<EnabledHardwarePollingRasters/>
+				<PlatformTriggers/>
+			</Platform>
+		</Platforms>
+		<DurationTriggers>
+			<DurationTrigger>
+				<UniqueKey type="key">9</UniqueKey>
+				<Name type="key">Duration Trigger 1</Name>
+				<Delay type="key">0</Delay>
+				<Duration type="key">1</Duration>
+				<Enabled type="key">0</Enabled>
+			</DurationTrigger>
+			<DurationTrigger>
+				<UniqueKey type="key">11</UniqueKey>
+				<Name type="key">Duration Trigger 2</Name>
+				<Delay type="key">0</Delay>
+				<Duration type="key">1</Duration>
+				<Enabled type="key">0</Enabled>
+			</DurationTrigger>
+			<DurationTrigger>
+				<UniqueKey type="key">13</UniqueKey>
+				<Name type="key">Duration Trigger 3</Name>
+				<Delay type="key">0</Delay>
+				<Duration type="key">1</Duration>
+				<Enabled type="key">0</Enabled>
+			</DurationTrigger>
+		</DurationTriggers>
+		<SampleCountTriggers/>
+		<Acquisition>
+			<MeasurementBufferSize type="key">60</MeasurementBufferSize>
+			<BufferOverflowWarningEnabled type="key">0</BufferOverflowWarningEnabled>
+			<BufferOverflowWarningTime type="key">10</BufferOverflowWarningTime>
+			<SaveMeasurementBuffer>
+				<AddToExperimentEnabled type="key">-1</AddToExperimentEnabled>
+				<AutomaticSaveDialogEnabled type="key">0</AutomaticSaveDialogEnabled>
+				<AutomaticExportEnabled type="key">0</AutomaticExportEnabled>
+				<AutomaticExportFileNamePrefix type="key">bufexp_</AutomaticExportFileNamePrefix>
+				<AutomaticExportFileType type="key">ASAM MDF 4.1 Files (*.mf4)</AutomaticExportFileType>
+				<AutomaticExportFolder type="key"/>
+				<AutomaticNamingEnabled type="key">-1</AutomaticNamingEnabled>
+				<AutomaticNamingMinimunDigits type="key">3</AutomaticNamingMinimunDigits>
+				<AutomaticNamingStartIndex type="key">1</AutomaticNamingStartIndex>
+				<Description type="key"/>
+				<FileNamePrefix type="key">buf_</FileNamePrefix>
+				<OpenInMeasurementDataPoolEnabled type="key">0</OpenInMeasurementDataPoolEnabled>
+				<RecordingFileType type="key">ASAM MDF 4.1 Files (*.mf4)</RecordingFileType>
+				<MeasurementTimestampsEnabled type="key">0</MeasurementTimestampsEnabled>
+			</SaveMeasurementBuffer>
+			<SaveDisplayedData>
+				<AddToExperimentEnabled type="key">-1</AddToExperimentEnabled>
+				<AutomaticSaveDialogEnabled type="key">0</AutomaticSaveDialogEnabled>
+				<AutomaticExportEnabled type="key">0</AutomaticExportEnabled>
+				<AutomaticExportFileNamePrefix type="key">sddexp_</AutomaticExportFileNamePrefix>
+				<AutomaticExportFileType type="key">ASAM MDF 4.1 Files (*.mf4)</AutomaticExportFileType>
+				<AutomaticExportFolder type="key"/>
+				<AutomaticNamingEnabled type="key">-1</AutomaticNamingEnabled>
+				<AutomaticNamingMinimunDigits type="key">3</AutomaticNamingMinimunDigits>
+				<AutomaticNamingStartIndex type="key">1</AutomaticNamingStartIndex>
+				<Description type="key"/>
+				<FileNamePrefix type="key">sdd_</FileNamePrefix>
+				<OpenInMeasurementDataPoolEnabled type="key">0</OpenInMeasurementDataPoolEnabled>
+				<RecordingFileType type="key">ASAM MDF 4.1 Files (*.mf4)</RecordingFileType>
+				<MeasurementTimestampsEnabled type="key">0</MeasurementTimestampsEnabled>
+			</SaveDisplayedData>
+			<SaveFlightRecorderData>
+				<AddToExperimentEnabled type="key">-1</AddToExperimentEnabled>
+				<AutomaticSaveDialogEnabled type="key">0</AutomaticSaveDialogEnabled>
+				<AutomaticExportEnabled type="key">0</AutomaticExportEnabled>
+				<AutomaticExportFileNamePrefix type="key">flightrecexp_</AutomaticExportFileNamePrefix>
+				<AutomaticExportFileType type="key">ASAM MDF 4.1 Files (*.mf4)</AutomaticExportFileType>
+				<AutomaticExportFolder type="key"/>
+				<AutomaticNamingEnabled type="key">-1</AutomaticNamingEnabled>
+				<AutomaticNamingMinimunDigits type="key">3</AutomaticNamingMinimunDigits>
+				<AutomaticNamingStartIndex type="key">1</AutomaticNamingStartIndex>
+				<Description type="key"/>
+				<FileNamePrefix type="key">flightrec_</FileNamePrefix>
+				<OpenInMeasurementDataPoolEnabled type="key">0</OpenInMeasurementDataPoolEnabled>
+				<RecordingFileType type="key">ASAM MDF 4.1 Files (*.mf4)</RecordingFileType>
+			</SaveFlightRecorderData>
+		</Acquisition>
+		<Recorders>
+			<Recorder>
+				<Name type="key">Recorder 1</Name>
+				<UniqueKey type="key">1</UniqueKey>
+				<AutomaticSignalConfigurationEnabled type="key">-1</AutomaticSignalConfigurationEnabled>
+				<WriteToFileEnabled type="key">-1</WriteToFileEnabled>
+				<MeasurementTimestampsEnabled type="key">0</MeasurementTimestampsEnabled>
+				<StartAudioSignalEnabled type="key">0</StartAudioSignalEnabled>
+				<StopAudioSignalEnabled type="key">0</StopAudioSignalEnabled>
+				<Active type="key">-1</Active>
+				<StartCondition>
+					<Enabled type="key">0</Enabled>
+					<RecordingCycleCount type="key">1</RecordingCycleCount>
+					<SelectedTriggerRule type="key">Trigger Rule 1</SelectedTriggerRule>
+					<TriggerDelay type="key">0</TriggerDelay>
+				</StartCondition>
+				<StopCondition>
+					<RecordingStopWarningEnabled type="key">-1</RecordingStopWarningEnabled>
+					<RecordingStopWarningTime type="key">60</RecordingStopWarningTime>
+					<SelectedTriggerRule type="key"/>
+					<Type type="key">0</Type>
+					<TimeLimit type="key">12</TimeLimit>
+					<TriggerDelay type="key">0</TriggerDelay>
+				</StopCondition>
+				<StorageInformation>
+					<AddToExperimentEnabled type="key">-1</AddToExperimentEnabled>
+					<AutomaticSaveDialogEnabled type="key">0</AutomaticSaveDialogEnabled>
+					<AutomaticExportEnabled type="key">0</AutomaticExportEnabled>
+					<AutomaticExportFileNamePrefix type="key">exp1_</AutomaticExportFileNamePrefix>
+					<AutomaticExportFileType type="key">ASAM MDF 4.1 Files (*.mf4)</AutomaticExportFileType>
+					<AutomaticExportFolder type="key"/>
+					<AutomaticNamingEnabled type="key">0</AutomaticNamingEnabled>
+					<AutomaticNamingMinimunDigits type="key">3</AutomaticNamingMinimunDigits>
+					<AutomaticNamingStartIndex type="key">54</AutomaticNamingStartIndex>
+					<Description type="key"/>
+					<FileNamePrefix type="key">batch_20261210_180606_719_attempt_001</FileNamePrefix>
+					<OpenInMeasurementDataPoolEnabled type="key">0</OpenInMeasurementDataPoolEnabled>
+					<RecordingFileType type="key">ASAM MDF 4.1 Files (*.mf4)</RecordingFileType>
+				</StorageInformation>
+				<SignalList>
+					<Variable>
+						<Name type="key">Model Root/ASM_adapter/measurement.s</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/ASM_adapter/measurement.vx</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/ASM_adapter/measurement.x</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Clock/Out1</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Fellow/signal1</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Horizon_prep/signal1</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/brake_trq[Nm]</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/command_u0</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/acados_solver/S-Function/Out1</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/acados_solver/S-Function/Out10</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/acados_solver/S-Function/Out11</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/acados_solver/S-Function/Out12</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/acados_solver/S-Function/Out13</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/acados_solver/S-Function/Out14</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/acados_solver/S-Function/Out15</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/acados_solver/S-Function/Out16</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/acados_solver/S-Function/Out17</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/acados_solver/S-Function/Out18</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/acados_solver/S-Function/Out19</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/acados_solver/S-Function/Out2</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/acados_solver/S-Function/Out20</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/acados_solver/S-Function/Out21</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/acados_solver/S-Function/Out22</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/acados_solver/S-Function/Out3</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/acados_solver/S-Function/Out4</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/acados_solver/S-Function/Out5</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/acados_solver/S-Function/Out6</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/acados_solver/S-Function/Out7</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/acados_solver/S-Function/Out8</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/acados_solver/S-Function/Out9</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/assemble_problem/solverInputs.iter_cap</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/assemble_problem/solverInputs.lam_init</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/assemble_problem/solverInputs.lbx_0</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/assemble_problem/solverInputs.lh</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/assemble_problem/solverInputs.lh_0</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/assemble_problem/solverInputs.parameter_traj</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/assemble_problem/solverInputs.pi_init</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/assemble_problem/solverInputs.slacks_init</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/assemble_problem/solverInputs.u_init</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/assemble_problem/solverInputs.ubx_0</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/assemble_problem/solverInputs.uh</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/assemble_problem/solverInputs.uh_0</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/assemble_problem/solverInputs.x_init</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/candidateExists/Value</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">OnChange</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/candidateExistsDelay/InitialCondition</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">OnChange</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/candidateExistsDelay/Out1</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/command_hold/MATLAB Function/planUsable</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/command_hold/MATLAB Function/uApplied</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/isWarmStart/Value</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">OnChange</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/launch_tick_function/firstLaunchTime_s</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/launch_tick_function/jobTick</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/predict_one_step_state/sLaunch</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/predict_one_step_state/xLaunch</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/warm_start/a6_warm_start Function/jobTick</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/warm_start/a6_warm_start Function/jobTickPrev</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/warm_start/a6_warm_start Function/lamInit</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/warm_start/a6_warm_start Function/piInit</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/warm_start/a6_warm_start Function/shiftSteps</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/warm_start/a6_warm_start Function/slacksInit</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/warm_start/a6_warm_start Function/uGuess</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/controller_subsys/warm_start/a6_warm_start Function/xGuess</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/deltaF_cmd_deg</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/drive_trq[Nm]</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/planUsable</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/shiftSteps</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/steering_angle[deg]</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/steering_ratio/Value</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">OnChange</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/telemetry_unwrapped/history_length/Out1</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/telemetry_unwrapped/kkt_residuals/Out1</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/telemetry_unwrapped/lam_stage0/Out1</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/telemetry_unwrapped/linearization_time_s/Out1</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/telemetry_unwrapped/qp_iteration_history/Out1</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/telemetry_unwrapped/qp_time_s/Out1</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/telemetry_unwrapped/residual_history/Out1</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/telemetry_unwrapped/slack_values/Out1</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/telemetry_unwrapped/solver_cost/Out1</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/telemetry_unwrapped/solver_status/Out1</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/telemetry_unwrapped/solver_time_s/Out1</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Subsystem/telemetry_unwrapped/sqp_iterations/Out1</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/V_XY/signal1</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Simulation and RTOS/Application Startup Variables/Ramp-up Time</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">OnChange</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Simulation and RTOS/Application Startup Variables/Scaled Time Interval</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">OnChange</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Simulation and RTOS/Application Startup Variables/Scaling Factor</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">OnChange</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Simulation and RTOS/Task Information Variables/Periodic Task 2/Max Task Turnaround Time</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Simulation and RTOS/Task Information Variables/Periodic Task 2/nmpc_controller_updated_R2024b/Max Turnaround Time - Runnable Function 1 [Periodic Task 1]</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Simulation and RTOS/Task Information Variables/Periodic Task 2/nmpc_controller_updated_R2024b/Turnaround Time - Runnable Function 1 [Periodic Task 1]</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Simulation and RTOS/Task Information Variables/Periodic Task 2/Overrun Count</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Simulation and RTOS/Task Information Variables/Periodic Task 2/Task Call Counter</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Simulation and RTOS/Task Information Variables/Periodic Task 2/Task Turnaround Time</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 2</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Tunable Parameters/resetPlanCmd</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">OnChange</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Tunable Parameters/roadFamilyData</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">OnChange</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Tunable Parameters/roadFamilyId</Name>
+						<Platform type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Platform>
+						<PlatformDisplayName type="key">Platform_3</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">OnChange</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/deltaF_cmd[deg]/signal1</Name>
+						<Platform type="key">6526de05-00e5-4cc3-ad4c-7618efbe38ff</Platform>
+						<PlatformDisplayName type="key">Platform_2</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 1</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/drive_trq[Nm]/signal1</Name>
+						<Platform type="key">6526de05-00e5-4cc3-ad4c-7618efbe38ff</Platform>
+						<PlatformDisplayName type="key">Platform_2</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 1</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/Environment/Maneuver/UserInterface/DISP_Plant/ManeuverState[]/Out1</Name>
+						<Platform type="key">6526de05-00e5-4cc3-ad4c-7618efbe38ff</Platform>
+						<PlatformDisplayName type="key">Platform_2</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 1</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/ext_brake_trq[Nm]/signal1</Name>
+						<Platform type="key">6526de05-00e5-4cc3-ad4c-7618efbe38ff</Platform>
+						<PlatformDisplayName type="key">Platform_2</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 1</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/steering_wheel[deg]/signal1</Name>
+						<Platform type="key">6526de05-00e5-4cc3-ad4c-7618efbe38ff</Platform>
+						<PlatformDisplayName type="key">Platform_2</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 1</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/VehicleDynamics/Plant/UserInterface/DISP_Plant/Positions/Pos_x_Vehicle_CoorSys_E[m]/Out1</Name>
+						<Platform type="key">6526de05-00e5-4cc3-ad4c-7618efbe38ff</Platform>
+						<PlatformDisplayName type="key">Platform_2</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 1</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/VehicleDynamics/Plant/UserInterface/DISP_Plant/Positions/Pos_y_Vehicle_CoorSys_E[m]/Out1</Name>
+						<Platform type="key">6526de05-00e5-4cc3-ad4c-7618efbe38ff</Platform>
+						<PlatformDisplayName type="key">Platform_2</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 1</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/VehicleDynamics/Plant/UserInterface/DISP_Plant/Positions/Pos_z_Vehicle_CoorSys_E[m]/Out1</Name>
+						<Platform type="key">6526de05-00e5-4cc3-ad4c-7618efbe38ff</Platform>
+						<PlatformDisplayName type="key">Platform_2</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 1</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/VehicleDynamics/Plant/UserInterface/DISP_Plant/Positions/s_Vehicle[m]/Out1</Name>
+						<Platform type="key">6526de05-00e5-4cc3-ad4c-7618efbe38ff</Platform>
+						<PlatformDisplayName type="key">Platform_2</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 1</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Model Root/VehicleDynamics/Plant/UserInterface/DISP_Plant/Velocities/v_x_Vehicle_CoG[km|h]/Out1</Name>
+						<Platform type="key">6526de05-00e5-4cc3-ad4c-7618efbe38ff</Platform>
+						<PlatformDisplayName type="key">Platform_2</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 1</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Simulation and RTOS/Application Startup Variables/Ramp-up Time</Name>
+						<Platform type="key">6526de05-00e5-4cc3-ad4c-7618efbe38ff</Platform>
+						<PlatformDisplayName type="key">Platform_2</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">OnChange</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Simulation and RTOS/Application Startup Variables/Scaled Time Interval</Name>
+						<Platform type="key">6526de05-00e5-4cc3-ad4c-7618efbe38ff</Platform>
+						<PlatformDisplayName type="key">Platform_2</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">OnChange</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Simulation and RTOS/Application Startup Variables/Scaling Factor</Name>
+						<Platform type="key">6526de05-00e5-4cc3-ad4c-7618efbe38ff</Platform>
+						<PlatformDisplayName type="key">Platform_2</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">OnChange</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Simulation and RTOS/Task Information Variables/Periodic Task 1/Max Task Turnaround Time</Name>
+						<Platform type="key">6526de05-00e5-4cc3-ad4c-7618efbe38ff</Platform>
+						<PlatformDisplayName type="key">Platform_2</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 1</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Simulation and RTOS/Task Information Variables/Periodic Task 1/Overrun Count</Name>
+						<Platform type="key">6526de05-00e5-4cc3-ad4c-7618efbe38ff</Platform>
+						<PlatformDisplayName type="key">Platform_2</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 1</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Simulation and RTOS/Task Information Variables/Periodic Task 1/Task Call Counter</Name>
+						<Platform type="key">6526de05-00e5-4cc3-ad4c-7618efbe38ff</Platform>
+						<PlatformDisplayName type="key">Platform_2</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 1</Raster>
+						</Signal>
+					</Variable>
+					<Variable>
+						<Name type="key">Simulation and RTOS/Task Information Variables/Periodic Task 1/Task Turnaround Time</Name>
+						<Platform type="key">6526de05-00e5-4cc3-ad4c-7618efbe38ff</Platform>
+						<PlatformDisplayName type="key">Platform_2</PlatformDisplayName>
+						<Recorded type="key">-1</Recorded>
+						<Signal>
+							<Raster type="key">Periodic Task 1</Raster>
+						</Signal>
+					</Variable>
+				</SignalList>
+			</Recorder>
+		</Recorders>
+	</MeasurementConfiguration>
+	<BusNavigator/>
+	<SignalEditor/>
+	<XILAPIEESPort>
+		<XILAPIEESPort>
+			<EESPorts type="key">&lt;EESPorts /&gt;</EESPorts>
+		</XILAPIEESPort>
+	</XILAPIEESPort>
+	<PythonScriptComponent/>
+	<PlatformManagement>
+		<SimulationTimeGroupSupported type="key">-1</SimulationTimeGroupSupported>
+		<DeviceFactory>
+			<Device>
+				<DeviceName type="key">2d6b583b-84fb-4faa-a77f-2008991a3174</DeviceName>
+				<DisplayName type="key">Platform</DisplayName>
+				<DeviceType type="key">240</DeviceType>
+				<applications/>
+				<AssignmentConfiguration>
+					<AssignmentInfo>
+						<AliasName type="key"/>
+						<BoardName type="key"/>
+						<ConnectionType type="key">1</ConnectionType>
+						<MACAddress type="key"/>
+						<Mode type="key">1</Mode>
+						<Children type="key">1</Children>
+						<NetClient type="key"/>
+						<PlatformType type="key">22</PlatformType>
+						<PortAddress type="key">0</PortAddress>
+						<ProcessorName type="key"/>
+						<SerialNumber type="key"/>
+						<TopologyCheck type="key">0</TopologyCheck>
+						<AssignmentProperties>
+							<AssignmentProperty>
+								<Name type="key">PlatformType</Name>
+								<Value type="key">22</Value>
+								<Type type="key">System.Int32</Type>
+							</AssignmentProperty>
+							<AssignmentProperty>
+								<Name type="key">Mode</Name>
+								<Value type="key">1</Value>
+								<Type type="key">System.Int32</Type>
+							</AssignmentProperty>
+							<AssignmentProperty>
+								<Name type="key">ConnectionType</Name>
+								<Value type="key">1</Value>
+								<Type type="key">System.Int32</Type>
+							</AssignmentProperty>
+							<AssignmentProperty>
+								<Name type="key">Children</Name>
+								<Value type="key">1</Value>
+								<Type type="key">System.Int32</Type>
+							</AssignmentProperty>
+							<AssignmentProperty>
+								<Name type="key">BoardName</Name>
+								<Value type="key"/>
+								<Type type="key">System.String</Type>
+							</AssignmentProperty>
+							<AssignmentProperty>
+								<Name type="key">MACAddress</Name>
+								<Value type="key"/>
+								<Type type="key">System.String</Type>
+							</AssignmentProperty>
+							<AssignmentProperty>
+								<Name type="key">NetClient</Name>
+								<Value type="key"/>
+								<Type type="key">System.String</Type>
+							</AssignmentProperty>
+							<AssignmentProperty>
+								<Name type="key">PortAddress</Name>
+								<Value type="key">0</Value>
+								<Type type="key">System.Int32</Type>
+							</AssignmentProperty>
+							<AssignmentProperty>
+								<Name type="key">SerialNumber</Name>
+								<Value type="key"/>
+								<Type type="key">System.String</Type>
+							</AssignmentProperty>
+							<AssignmentProperty>
+								<Name type="key">ProcessorName</Name>
+								<Value type="key"/>
+								<Type type="key">System.String</Type>
+							</AssignmentProperty>
+							<AssignmentProperty>
+								<Name type="key">TopologyCheck</Name>
+								<Value type="key">False</Value>
+								<Type type="key">System.Boolean</Type>
+							</AssignmentProperty>
+							<AssignmentProperty>
+								<Name type="key">AliasName</Name>
+								<Value type="key"/>
+								<Type type="key">System.String</Type>
+							</AssignmentProperty>
+						</AssignmentProperties>
+						<AssignmentInfo>
+							<AliasName type="key"/>
+							<BoardName type="key"/>
+							<ConnectionType type="key">1</ConnectionType>
+							<MACAddress type="key"/>
+							<Mode type="key">1</Mode>
+							<Children type="key">0</Children>
+							<NetClient type="key">192.168.140.10</NetClient>
+							<PlatformType type="key">22</PlatformType>
+							<PortAddress type="key">0</PortAddress>
+							<ProcessorName type="key"/>
+							<SerialNumber type="key"/>
+							<TopologyCheck type="key">0</TopologyCheck>
+							<AssignmentProperties>
+								<AssignmentProperty>
+									<Name type="key">PlatformType</Name>
+									<Value type="key">22</Value>
+									<Type type="key">System.Int32</Type>
+								</AssignmentProperty>
+								<AssignmentProperty>
+									<Name type="key">Mode</Name>
+									<Value type="key">1</Value>
+									<Type type="key">System.Int32</Type>
+								</AssignmentProperty>
+								<AssignmentProperty>
+									<Name type="key">ConnectionType</Name>
+									<Value type="key">1</Value>
+									<Type type="key">System.Int32</Type>
+								</AssignmentProperty>
+								<AssignmentProperty>
+									<Name type="key">Children</Name>
+									<Value type="key">0</Value>
+									<Type type="key">System.Int32</Type>
+								</AssignmentProperty>
+								<AssignmentProperty>
+									<Name type="key">BoardName</Name>
+									<Value type="key"/>
+									<Type type="key">System.String</Type>
+								</AssignmentProperty>
+								<AssignmentProperty>
+									<Name type="key">MACAddress</Name>
+									<Value type="key"/>
+									<Type type="key">System.String</Type>
+								</AssignmentProperty>
+								<AssignmentProperty>
+									<Name type="key">NetClient</Name>
+									<Value type="key">192.168.140.10</Value>
+									<Type type="key">System.String</Type>
+								</AssignmentProperty>
+								<AssignmentProperty>
+									<Name type="key">PortAddress</Name>
+									<Value type="key">0</Value>
+									<Type type="key">System.Int32</Type>
+								</AssignmentProperty>
+								<AssignmentProperty>
+									<Name type="key">SerialNumber</Name>
+									<Value type="key"/>
+									<Type type="key">System.String</Type>
+								</AssignmentProperty>
+								<AssignmentProperty>
+									<Name type="key">ProcessorName</Name>
+									<Value type="key"/>
+									<Type type="key">System.String</Type>
+								</AssignmentProperty>
+								<AssignmentProperty>
+									<Name type="key">TopologyCheck</Name>
+									<Value type="key">False</Value>
+									<Type type="key">System.Boolean</Type>
+								</AssignmentProperty>
+								<AssignmentProperty>
+									<Name type="key">AliasName</Name>
+									<Value type="key"/>
+									<Type type="key">System.String</Type>
+								</AssignmentProperty>
+							</AssignmentProperties>
+						</AssignmentInfo>
+					</AssignmentInfo>
+				</AssignmentConfiguration>
+				<GeneralSettings>
+					<StartOnlineCalibrationBehavior type="key">5</StartOnlineCalibrationBehavior>
+					<DeviceEnableResynchonisation type="key">1</DeviceEnableResynchonisation>
+					<MeasurementService type="key">1</MeasurementService>
+					<ResumeOnlineCalibrationBehaviour type="key">5</ResumeOnlineCalibrationBehaviour>
+					<DisplayStatusInformation type="key">-1</DisplayStatusInformation>
+					<DisplayAutomaticReconnectBehavior type="key">1</DisplayAutomaticReconnectBehavior>
+					<EnablePlatform type="key">1</EnablePlatform>
+					<StartRTA type="key">1</StartRTA>
+					<EnforceStartingRTA type="key">1</EnforceStartingRTA>
+					<IgnoreSmartHardwareScanResult type="key">0</IgnoreSmartHardwareScanResult>
+				</GeneralSettings>
+				<SubstituteFactory>
+					<Substitute>
+						<DeviceName type="key">6526de05-00e5-4cc3-ad4c-7618efbe38ff</DeviceName>
+						<DeviceType type="key">22</DeviceType>
+						<DisplayName type="key">Platform_2</DisplayName>
+						<VarDescPartName type="key">ASM_Traffic.trc</VarDescPartName>
+						<DeviceConfiguration/>
+					</Substitute>
+					<Substitute>
+						<DeviceName type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</DeviceName>
+						<DeviceType type="key">22</DeviceType>
+						<DisplayName type="key">Platform_3</DisplayName>
+						<VarDescPartName type="key">nmpc_controller_updated_R2024b.trc</VarDescPartName>
+						<DeviceConfiguration/>
+					</Substitute>
+				</SubstituteFactory>
+			</Device>
+		</DeviceFactory>
+	</PlatformManagement>
+</Root>

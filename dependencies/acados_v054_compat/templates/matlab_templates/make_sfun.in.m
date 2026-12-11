@@ -469,13 +469,18 @@ i_in = i_in + 1;
 
 sfun_input_names = [
     sfun_input_names
+    {'lam_init'}
     {'iteration_cap [1]'}
 ];
 
 input_note = sprintf( ...
-    '%s%d) iteration_cap - runtime SQP iteration limit\n', ...
-    input_note, numel(sfun_input_names));
+    ['%s%d) lam_init - full stage-major inequality multiplier initialization\n' ...
+     '%d) iteration_cap - runtime SQP iteration limit\n'], ...
+    input_note, numel(sfun_input_names) - 1, numel(sfun_input_names));
 
+sfun_input_names = [sfun_input_names; ...
+    {'solve_enable [1]'; 'run_id [1]'; 'job_tick [1]'}];
+input_note = [input_note 'Run lifecycle inputs appended: solve_enable, run_id, job_tick.\n'];
 fprintf(input_note)
 
 disp(' ')
@@ -617,14 +622,23 @@ sfun_output_names = [
     {'residual_history'}
     {'history_length'}
     {'lam_stage0'}
+    {'pi_before_solve'}
+    {'lam_before_solve'}
+    {'sl_before_solve'}
+    {'su_before_solve'}
+    {'pi_after_solve'}
+    {'lam_after_solve'}
 ];
 
 output_note = sprintf( ...
     ['%sProject diagnostics appended: QP iteration history, ' ...
      'NLP residual history, valid history length, ' ...
-     'and stage-zero multipliers.\n'], ...
+     'stage-zero multipliers, incoming pi/lam/sl/su, and returned pi/lam.\n'], ...
     output_note);
     
+sfun_output_names = [sfun_output_names; ...
+    {'solver_reset_ack'; 'result_valid'; 'result_run_id'; 'result_job_tick'}];
+output_note = [output_note 'Run lifecycle outputs appended: solver_reset_ack, result_valid, result_run_id, result_job_tick.\n'];
 fprintf(output_note)
 
 {%- if simulink_opts.generate_simulink_block == 1 %}

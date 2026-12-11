@@ -166,7 +166,17 @@
           {{ dims_0.ng }} + {{ dims_0.nh_0 }} + \
           {{ dims_0.nphi_0 }} + {{ dims_0.ns_0 }}))
 
-#define ECU_EXTRA_OUTPUTS 4
+/* Stage-major dimensions for NLP initialization and telemetry. */
+#define ECU_PI_SNAPSHOT_SIZE {{ npi_total }}
+#define ECU_SLACK_SNAPSHOT_SIZE {{ ns_total }}
+{% if problem_class == "OCP" %}
+#define ECU_LAM_SNAPSHOT_SIZE (2 * ({{ dims.nbu + dims.nbx_0 + dims.ng + dims.nh_0 + dims.nphi_0 + dims.ns_0 }} + \
+    {{ solver_options.N_horizon - 1 }} * {{ dims.nbu + dims.nbx + dims.ng + dims.nh + dims.nphi + dims.ns }} + \
+    {{ dims.nbx_e + dims.ng_e + dims.nh_e + dims.nphi_e + dims.ns_e }}))
+{% else %}
+{{ throw(message="Project initialization snapshot ports currently require a single OCP.") }}
+{% endif %}
+#define ECU_EXTRA_OUTPUTS 14
 
 static void mdlInitializeSizes (SimStruct *S)
 {
@@ -404,8 +414,8 @@ static void mdlInitializeSizes (SimStruct *S)
   {% endif %}
 
    {# Project extension: append ports after all standard ports. #}
-   {% set n_inputs = n_inputs + 1 %}
-   {% set n_outputs = n_outputs + 4 %}
+   {% set n_inputs = n_inputs + 5 %}
+   {% set n_outputs = n_outputs + 14 %}
 
     // specify the number of input ports
     if ( !ssSetNumInputPorts(S, {{ n_inputs }}) )
@@ -755,12 +765,22 @@ static void mdlInitializeSizes (SimStruct *S)
     ssSetOutputPortVectorDimension(S, {{ i_output }}, {{ dims_0.nu * solver_options.N_horizon * dims_0.nx }} );
   {%- endif %}
 
-    /* Append the project iteration-cap input. */
-    ssSetInputPortVectorDimension(S, {{ n_inputs - 1 }}, 1);
-    ssSetInputPortDataType(S, {{ n_inputs - 1 }}, SS_DOUBLE);
+    /* Append the project multiplier initialization and iteration-cap inputs. */
+    ssSetInputPortVectorDimension(S, {{ n_inputs - 5 }}, ECU_LAM_SNAPSHOT_SIZE);
+    ssSetInputPortDataType(S, {{ n_inputs - 5 }}, SS_DOUBLE);
+    ssSetInputPortVectorDimension(S, {{ n_inputs - 4 }}, 1);
+    ssSetInputPortDataType(S, {{ n_inputs - 4 }}, SS_DOUBLE);
+
+    /* Run control inputs: solve_enable, run_id, job_tick. */
+    for (int port = ssGetNumInputPorts(S) - 3; port < ssGetNumInputPorts(S); ++port)
+    {
+        ssSetInputPortVectorDimension(S, port, 1);
+        ssSetInputPortDataType(S, port, SS_DOUBLE);
+        ssSetInputPortDirectFeedThrough(S, port, 1);
+    }
 
     /* Append the project diagnostic outputs. */
-    const int ecu_first_output = {{ n_outputs - 4 }};
+    const int ecu_first_output = ssGetNumOutputPorts(S) - ECU_EXTRA_OUTPUTS;
 
     ssSetOutputPortVectorDimension(
         S, ecu_first_output, ECU_HISTORY_ROWS);
@@ -773,6 +793,17 @@ static void mdlInitializeSizes (SimStruct *S)
 
     ssSetOutputPortVectorDimension(
         S, ecu_first_output + 3, ECU_LAM_STAGE0_SIZE);
+
+    /* Append new ports AFTER the four existing project diagnostic ports. */
+    ssSetOutputPortVectorDimension(S, ecu_first_output + 4, ECU_PI_SNAPSHOT_SIZE);
+    ssSetOutputPortVectorDimension(S, ecu_first_output + 5, ECU_LAM_SNAPSHOT_SIZE);
+    ssSetOutputPortVectorDimension(S, ecu_first_output + 6, ECU_SLACK_SNAPSHOT_SIZE);
+    ssSetOutputPortVectorDimension(S, ecu_first_output + 7, ECU_SLACK_SNAPSHOT_SIZE);
+    ssSetOutputPortVectorDimension(S, ecu_first_output + 8, ECU_PI_SNAPSHOT_SIZE);
+    ssSetOutputPortVectorDimension(S, ecu_first_output + 9, ECU_LAM_SNAPSHOT_SIZE);
+    /* Completed reset, completed solve, run identifier and solve tick. */
+    for (int port = ecu_first_output + 10; port < ecu_first_output + 14; ++port)
+        ssSetOutputPortVectorDimension(S, port, 1);
 
     for (int port = ecu_first_output;
          port < ecu_first_output + ECU_EXTRA_OUTPUTS;
@@ -877,6 +908,46 @@ static void mdlOutputs(SimStruct *S, int_T tid)
     double tmp_double;
     int tmp_offset, tmp_int;
     {#- NOTE: buffer is necessary as ssGetInputPortRealSignalPtrs does not return double pointer #}
+
+    /* Reset/ready never calls the NLP solver and never publishes a candidate.
+     * Clear all outputs so telemetry cannot retain a previous run's values. */
+    const int run_output = ssGetNumOutputPorts(S) - 4;
+    const int run_input = ssGetNumInputPorts(S) - 3;
+    const double run_enable = *ssGetInputPortRealSignalPtrs(S, run_input)[0];
+    const double run_id = *ssGetInputPortRealSignalPtrs(S, run_input + 1)[0];
+    const double job_tick = *ssGetInputPortRealSignalPtrs(S, run_input + 2)[0];
+    for (int port = 0; port < ssGetNumOutputPorts(S); ++port)
+    {
+        real_T *out = ssGetOutputPortRealSignal(S, port);
+        for (int i = 0; i < ssGetOutputPortWidth(S, port); ++i) out[i] = 0.0;
+    }
+    *ssGetOutputPortRealSignal(S, run_output + 2) = run_id;
+    *ssGetOutputPortRealSignal(S, run_output + 3) = job_tick;
+    if (!isfinite(run_enable) || !isfinite(run_id) || run_id < 1.0 ||
+        run_id != floor(run_id) || !isfinite(job_tick) || job_tick < 0.0 ||
+        job_tick != floor(job_tick))
+    {
+        ssSetErrorStatus(S, "Invalid run control metadata.");
+        return;
+    }
+    /* This project enables the stock reset_solver port. */
+    const double run_reset = *ssGetInputPortRealSignalPtrs(S, 7)[0];
+    if (!isfinite(run_reset))
+    {
+        ssSetErrorStatus(S, "Invalid reset command.");
+        return;
+    }
+    if (run_reset != 0.0 || run_enable == 0.0)
+    {
+        if ({{ name }}_acados_reset(capsule, 1) != 0)
+        {
+            ssSetErrorStatus(S, "Controller solver reset failed.");
+            return;
+        }
+        *ssGetOutputPortRealSignal(S, run_output) = 1.0;
+        *ssGetOutputPortRealSignal(S, 4) = -999.0; /* no solve */
+        return;
+    }
 
     /* go through inputs */
     {%- set i_input = -1 %}
@@ -1312,6 +1383,34 @@ static void mdlOutputs(SimStruct *S, int_T tid)
         ocp_nlp_set_all(nlp_solver, nlp_in, nlp_out, "su", (void *) buffer);
 
       {%- endif %}
+
+        /* lam_init is the port immediately before iteration_cap. Each node
+         * has its own multiplier width, so restore one node at a time. */
+        if (ocp_nlp_dims_get_total_from_attr(nlp_config, nlp_dims, nlp_out, "lam")
+            != ECU_LAM_SNAPSHOT_SIZE)
+        {
+            ssSetErrorStatus(S, "lam_init dimension mismatch.");
+            return;
+        }
+        InputRealPtrsType lam_init =
+            ssGetInputPortRealSignalPtrs(S, ssGetNumInputPorts(S) - 5);
+        int lam_offset = 0;
+        for (int stage = 0; stage <= N; ++stage)
+        {
+            const int width =
+                ocp_nlp_dims_get_from_attr(nlp_config, nlp_dims, nlp_out, stage, "lam");
+            if (width == 0)
+                continue;
+            if (width > (int) (sizeof(buffer) / sizeof(buffer[0])))
+            {
+                ssSetErrorStatus(S, "lam_init stage width exceeds the solver buffer.");
+                return;
+            }
+            for (int j = 0; j < width; ++j)
+                buffer[j] = *lam_init[lam_offset + j];
+            ocp_nlp_out_set(nlp_config, nlp_dims, nlp_out, nlp_in, stage, "lam", buffer);
+            lam_offset += width;
+        }
     }
 
   {%- if simulink_opts.inputs.rti_phase %}  {#- rti_phase #}
@@ -1373,7 +1472,7 @@ static void mdlOutputs(SimStruct *S, int_T tid)
      * Validate before converting the double signal to an integer.
      */
     InputRealPtrsType ecu_cap_input =
-        ssGetInputPortRealSignalPtrs(S, ssGetNumInputPorts(S) - 1);
+        ssGetInputPortRealSignalPtrs(S, ssGetNumInputPorts(S) - 4);
 
     const double ecu_requested_cap = *ecu_cap_input[0];
 
@@ -1396,6 +1495,30 @@ static void mdlOutputs(SimStruct *S, int_T tid)
         capsule->nlp_opts,
         "max_iter",
         &ecu_iteration_cap);
+
+    /*
+     * Snapshot the ACTUAL incoming NLP values AFTER every initialization,
+     * parameter/custom-input update and cap setting, immediately BEFORE solve.
+     * Write to separate output buffers: getters do not initialize/reset/shift
+     * solver memory. These ports are never overwritten by post-solve exports.
+     */
+    const int ecu_snapshot_first = ssGetNumOutputPorts(S) - ECU_EXTRA_OUTPUTS;
+    if (ocp_nlp_dims_get_total_from_attr(nlp_config, nlp_dims, nlp_out, "pi") != ECU_PI_SNAPSHOT_SIZE ||
+        ocp_nlp_dims_get_total_from_attr(nlp_config, nlp_dims, nlp_out, "lam") != ECU_LAM_SNAPSHOT_SIZE ||
+        ocp_nlp_dims_get_total_from_attr(nlp_config, nlp_dims, nlp_out, "sl") != ECU_SLACK_SNAPSHOT_SIZE ||
+        ocp_nlp_dims_get_total_from_attr(nlp_config, nlp_dims, nlp_out, "su") != ECU_SLACK_SNAPSHOT_SIZE)
+    {
+        ssSetErrorStatus(S, "Incoming NLP telemetry dimension mismatch.");
+        return;
+    }
+    ocp_nlp_get_all(nlp_solver, nlp_in, nlp_out, "pi",
+        ssGetOutputPortRealSignal(S, ecu_snapshot_first + 4));
+    ocp_nlp_get_all(nlp_solver, nlp_in, nlp_out, "lam",
+        ssGetOutputPortRealSignal(S, ecu_snapshot_first + 5));
+    ocp_nlp_get_all(nlp_solver, nlp_in, nlp_out, "sl",
+        ssGetOutputPortRealSignal(S, ecu_snapshot_first + 6));
+    ocp_nlp_get_all(nlp_solver, nlp_in, nlp_out, "su",
+        ssGetOutputPortRealSignal(S, ecu_snapshot_first + 7));
 
     /* call solver */
   {%- if custom_update_filename == "" and not simulink_opts.inputs.rti_phase %}
@@ -1467,6 +1590,12 @@ static void mdlOutputs(SimStruct *S, int_T tid)
   {%- else -%}
     Simulink block with custom solver template only works with SQP_RTI!
   {%- endif %}
+
+    /* Returned multipliers, distinct from the pre-solve snapshots. */
+    ocp_nlp_get_all(nlp_solver, nlp_in, nlp_out, "pi",
+        ssGetOutputPortRealSignal(S, ecu_snapshot_first + 8));
+    ocp_nlp_get_all(nlp_solver, nlp_in, nlp_out, "lam",
+        ssGetOutputPortRealSignal(S, ecu_snapshot_first + 9));
 
     /* set outputs */
     double *out_ptr;
@@ -1709,6 +1838,7 @@ static void mdlOutputs(SimStruct *S, int_T tid)
     ocp_nlp_out_get(
         nlp_config, nlp_dims, nlp_out, 0, "lam", ecu_lam_stage0);
 
+    *ssGetOutputPortRealSignal(S, run_output + 1) = 1.0;
 }
 
 static void mdlTerminate(SimStruct *S)

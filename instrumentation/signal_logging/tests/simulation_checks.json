@@ -1,0 +1,11 @@
+{
+  "maximum_output_difference": 0,
+  "warm_and_cold_with_restart": true,
+  "unique_recording_names": true,
+  "recorded_channels": 82,
+  "excluded_nondeterministic_telemetry": [
+    "cpu_time",
+    "cpu_time_qp",
+    "cpu_time_lin"
+  ]
+}

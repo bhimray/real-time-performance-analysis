@@ -1,0 +1,17 @@
+{
+  "id": "fa6ab449-5085-49a8-a3f9-0fa62bc46609",
+  "version": 7,
+  "name": "HandlingTrack",
+  "description": "",
+  "modifiedOn": 1795114162,
+  "type": "ModelDesk",
+  "imageFile": "./Scenarios/fa6ab449-5085-49a8-a3f9-0fa62bc46609/Preview.png",
+  "scenery": {
+    "selection": "aur",
+    "scene": {
+      "name": "HandlingTrack",
+      "path": "/AUR_MapsBasic/Scenes/HandlingTrack/HandlingTrack"
+    },
+    "isAvailable": true
+  }
+}

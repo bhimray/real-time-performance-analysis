@@ -1,0 +1,17 @@
+{
+  "id": "7d4b39d7-0947-45a4-9c4c-17c3dd7dfcd9",
+  "version": 7,
+  "name": "FourWayJunction_4Lanes",
+  "description": "",
+  "modifiedOn": 1795114162,
+  "type": "ModelDesk",
+  "imageFile": "./Scenarios/7d4b39d7-0947-45a4-9c4c-17c3dd7dfcd9/Preview.png",
+  "scenery": {
+    "selection": "aur",
+    "scene": {
+      "name": "FourWayJunction_4Lanes",
+      "path": "/AUR_MapsBasic/Scenes/FourWayJunction_4Lanes/FourWayJunction_4Lanes"
+    },
+    "isAvailable": true
+  }
+}

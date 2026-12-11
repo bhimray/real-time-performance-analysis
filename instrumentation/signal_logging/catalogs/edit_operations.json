@@ -1,0 +1,2592 @@
+{
+  "root": [
+    {
+      "op": "configure",
+      "target": "blk_802374.y1 -> blk_802359.u1",
+      "params": {
+        "Name": "ctrl_measurement_measurement",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_measurement_measurement",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802396.y1 -> blk_802359.u8",
+      "params": {
+        "Name": "ctrl_clock",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_clock",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802378.y1 -> blk_802359.u5",
+      "params": {
+        "Name": "ctrl_f_z_n",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_f_z_n",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802379.y1 -> blk_802359.u3",
+      "params": {
+        "Name": "ctrl_fellow",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_fellow",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802380.y1 -> blk_802359.u7",
+      "params": {
+        "Name": "ctrl_front_angle",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_front_angle",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802381.y1 -> blk_802359.u4",
+      "params": {
+        "Name": "ctrl_fy_wheel",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_fy_wheel",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802382.y1 -> blk_802359.u2",
+      "params": {
+        "Name": "ctrl_horizon_prep",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_horizon_prep",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802375.y1 -> blk_802374.u1",
+      "params": {
+        "Name": "ctrl_k_si",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_k_si",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802376.y1 -> blk_802374.u3",
+      "params": {
+        "Name": "ctrl_r_si",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_r_si",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802359.y1 -> blk_802386.u1",
+      "params": {
+        "Name": "ctrl_if_vehicle_io_drive_trq_nm"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802359.y2 -> blk_802388.u1",
+      "params": {
+        "Name": "ctrl_if_vehicle_io_command_u0"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802359.y3 -> blk_802384.u1",
+      "params": {
+        "Name": "ctrl_if_vehicle_io_brake_trq_nm"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802359.y4 -> blk_802385.u1",
+      "params": {
+        "Name": "ctrl_if_vehicle_io_delta_f_cmd_deg"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802359.y5 -> blk_802389.u1",
+      "params": {
+        "Name": "ctrl_if_vehicle_io_plan_usable"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802359.y6 -> blk_802390.u1",
+      "params": {
+        "Name": "ctrl_if_vehicle_io_shift_steps"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802359.y7 -> blk_802387.u1",
+      "params": {
+        "Name": "ctrl_if_vehicle_io_steering_angle_deg"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802377.y1 -> blk_802374.u2",
+      "params": {
+        "Name": "ctrl_v_xy",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_v_xy",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802383.y1 -> blk_802359.u6",
+      "params": {
+        "Name": "ctrl_tire_feature",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_tire_feature",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "config:nmpc_controller_updated_R2024b",
+      "params": {
+        "SignalLogging": "on",
+        "SignalLoggingName": "ctrl_logs"
+      }
+    }
+  ],
+  "blk_802359": [
+    {
+      "op": "configure",
+      "target": "blk_802360.y1 -> blk_801983.u4",
+      "params": {
+        "Name": "ctrl_in_vehicle_io_meas_states"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802361.y1 -> blk_801983.u1",
+      "params": {
+        "Name": "ctrl_in_vehicle_io_horizon_prep_in"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802362.y1 -> blk_801983.u2",
+      "params": {
+        "Name": "ctrl_in_vehicle_io_fellow"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802363.y1 -> blk_802154.u3",
+      "params": {
+        "Name": "ctrl_in_vehicle_io_fy_wheel"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802364.y1 -> blk_802154.u4",
+      "params": {
+        "Name": "ctrl_in_vehicle_io_fz_wheel"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802365.y1 -> blk_802154.u5",
+      "params": {
+        "Name": "ctrl_in_vehicle_io_tire_feature"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802366.y1 -> blk_802154.u7",
+      "params": {
+        "Name": "ctrl_in_vehicle_io_angle_fl_fr_deg"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802397.y1 -> blk_801983.u5",
+      "params": {
+        "Name": "ctrl_in_vehicle_io_job_launch_time_s"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802154.y1 -> blk_802373.u1",
+      "params": {
+        "Name": "ctrl_actuator_steering_wheel_deg",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_actuator_steering_wheel_deg",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802154.y2 -> blk_802367.u1",
+      "params": {
+        "Name": "ctrl_actuator_drive_torque_nm",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_actuator_drive_torque_nm",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802154.y3 -> blk_802369.u1",
+      "params": {
+        "Name": "ctrl_actuator_brake_torque_nm",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_actuator_brake_torque_nm",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802154.y4 -> blk_802257.u1",
+      "params": {
+        "Name": "ctrl_actuator_delta_f_cmd",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_actuator_delta_f_cmd",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802154.y5 -> blk_802370.u1",
+      "params": {
+        "Name": "ctrl_actuator_delta_f_cmd_deg",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_actuator_delta_f_cmd_deg",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_801983.y1 -> blk_802368.u1",
+      "params": {
+        "Name": "ctrl_if_ctrl_io_command_u0"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_801983.y2 -> blk_802121.u1",
+      "params": {
+        "Name": "ctrl_if_ctrl_io_telemetry"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_801983.y3 -> blk_802154.u1",
+      "params": {
+        "Name": "ctrl_if_ctrl_io_command"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_801983.y4 -> blk_802371.u1",
+      "params": {
+        "Name": "ctrl_if_ctrl_io_plan_usable"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_801983.y5 -> blk_802372.u1",
+      "params": {
+        "Name": "ctrl_if_ctrl_io_shiftsteps"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802114.y1 -> blk_801983.u3",
+      "params": {
+        "Name": "ctrl_if_exec_setting_exec"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802159.y1 -> blk_802154.u6",
+      "params": {
+        "Name": "ctrl_steering_ratio",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_steering_ratio",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    }
+  ],
+  "blk_801983": [
+    {
+      "op": "configure",
+      "target": "blk_802186.y1 -> blk_802243.u1",
+      "params": {
+        "Name": "ctrl_in_ctrl_io_horizon_prep_in"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802189.y1 -> blk_802021.u3",
+      "params": {
+        "Name": "ctrl_in_ctrl_io_fellow"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_801987.y1 -> blk_802445.u2",
+      "params": {
+        "Name": "ctrl_in_ctrl_io_execution"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802319.y1 -> blk_802313.u1",
+      "params": {
+        "Name": "ctrl_in_ctrl_io_measurement"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802321.y1 -> blk_802021.u2",
+      "params": {
+        "Name": "ctrl_in_ctrl_io_measurement_vx"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802322.y1 -> blk_802314.u1",
+      "params": {
+        "Name": "ctrl_in_ctrl_io_measurement_s"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802398.y1 -> blk_802445.u1",
+      "params": {
+        "Name": "ctrl_in_ctrl_io_job_launch_time_s"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_801989.y1 -> blk_802021.u4",
+      "params": {
+        "Name": "ctrl_ctrl_io_reshape",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_ctrl_io_reshape",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_801992.y1 -> blk_802460.u2",
+      "params": {
+        "Name": "ctrl_if_solver_io_solver_outputs"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_801992.y2 -> blk_802445.u3",
+      "params": {
+        "Name": "ctrl_if_solver_io_solver_reset_ack"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_801992.y3 -> blk_802445.u4",
+      "params": {
+        "Name": "ctrl_if_solver_io_result_valid"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_801992.y4 -> blk_802445.u5",
+      "params": {
+        "Name": "ctrl_if_solver_io_result_run_id"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_801992.y5 -> blk_802460.u3",
+      "params": {
+        "Name": "ctrl_if_solver_io_result_job_tick"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802020.y1 -> blk_802022.u1",
+      "params": {
+        "Name": "ctrl_problem_solver_inputs",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_problem_solver_inputs",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802021.y1 -> blk_802020.u2",
+      "params": {
+        "Name": "ctrl_horizon_p",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_horizon_p",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802022.y1 -> blk_801992.u1",
+      "params": {
+        "Name": "ctrl_if_inputs_replay"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802279.y1 -> blk_802079.u7",
+      "params": {
+        "Name": "ctrl_is_warm_start",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_is_warm_start",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802313.y1 -> blk_802020.u1",
+      "params": {
+        "Name": "ctrl_launch_x_launch",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_launch_x_launch",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802313.y2 -> blk_802021.u1",
+      "params": {
+        "Name": "ctrl_launch_s_launch",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_launch_s_launch",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802460.y1 -> blk_802085.u1",
+      "params": {
+        "Name": "ctrl_if_result_candidate_command"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802460.y2 -> blk_802086.u1",
+      "params": {
+        "Name": "ctrl_if_result_telemetry"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802460.y3 -> blk_802297.u1",
+      "params": {
+        "Name": "ctrl_if_result_plan_usable"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802460.y4 -> blk_802313.u2",
+      "params": {
+        "Name": "ctrl_if_result_applied_command"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802460.y5 -> blk_802079.u1",
+      "params": {
+        "Name": "ctrl_if_result_predictions"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802460.y6 -> blk_802079.u3",
+      "params": {
+        "Name": "ctrl_if_result_previous_job_tick"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802445.y1 -> blk_802460.u4",
+      "params": {
+        "Name": "ctrl_if_run_control_reset_active"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802445.y2 -> blk_802313.u3",
+      "params": {
+        "Name": "ctrl_if_run_control_solve_enable"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802445.y3 -> blk_801992.u2",
+      "params": {
+        "Name": "ctrl_if_run_control_solver_reset"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802445.y4 -> blk_801992.u3",
+      "params": {
+        "Name": "ctrl_if_run_control_solver_enable"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802445.y5 -> blk_801992.u4",
+      "params": {
+        "Name": "ctrl_if_run_control_run_id"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802445.y6 -> blk_801992.u5",
+      "params": {
+        "Name": "ctrl_if_run_control_solver_job_tick"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802445.y7 -> blk_802460.u1",
+      "params": {
+        "Name": "ctrl_if_run_control_candidate_valid"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802445.y8 -> blk_802079.u5",
+      "params": {
+        "Name": "ctrl_if_run_control_job_tick"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802445.y9 -> blk_802079.u10",
+      "params": {
+        "Name": "ctrl_if_run_control_reset_applied"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802315.y1 -> blk_802079.u6",
+      "params": {
+        "Name": "ctrl_u_init",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_u_init",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802079.y1 -> blk_802020.u3",
+      "params": {
+        "Name": "ctrl_if_warm_start_x_pred"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802079.y2 -> blk_802020.u4",
+      "params": {
+        "Name": "ctrl_if_warm_start_u_pred"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802079.y3 -> blk_802312.u1",
+      "params": {
+        "Name": "ctrl_if_warm_start_shiftsteps"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802079.y4 -> blk_802020.u5",
+      "params": {
+        "Name": "ctrl_if_warm_start_pi_init"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802079.y5 -> blk_802020.u6",
+      "params": {
+        "Name": "ctrl_if_warm_start_slacks_init"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802079.y6 -> blk_802020.u7",
+      "params": {
+        "Name": "ctrl_if_warm_start_lam_init"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802079.y7 -> blk_802394.u1",
+      "params": {
+        "Name": "ctrl_if_warm_start_job_tick_out"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802079.y8 -> blk_802395.u1",
+      "params": {
+        "Name": "ctrl_if_warm_start_job_tick_prev_out"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802079.y9 -> blk_802407.u1",
+      "params": {
+        "Name": "ctrl_if_warm_start_reset_applied"
+      }
+    }
+  ],
+  "blk_801992": [
+    {
+      "op": "configure",
+      "target": "blk_801993.y1 -> blk_802003.u1",
+      "params": {
+        "Name": "ctrl_in_solver_io_solver_inputs_lbx_0"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_801994.y1 -> blk_802003.u2",
+      "params": {
+        "Name": "ctrl_in_solver_io_solver_inputs_ubx_0"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_801995.y1 -> blk_802003.u3",
+      "params": {
+        "Name": "ctrl_in_solver_io_solver_inputs_parameter_traj"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_801996.y1 -> blk_802003.u4",
+      "params": {
+        "Name": "ctrl_in_solver_io_solver_inputs_lh"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_801997.y1 -> blk_802003.u5",
+      "params": {
+        "Name": "ctrl_in_solver_io_solver_inputs_uh"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_801998.y1 -> blk_802003.u6",
+      "params": {
+        "Name": "ctrl_in_solver_io_solver_inputs_lh_0"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_801999.y1 -> blk_802003.u7",
+      "params": {
+        "Name": "ctrl_in_solver_io_solver_inputs_uh_0"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802000.y1 -> blk_802003.u9",
+      "params": {
+        "Name": "ctrl_in_solver_io_solver_inputs_x_init"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802001.y1 -> blk_802003.u10",
+      "params": {
+        "Name": "ctrl_in_solver_io_solver_inputs_u_init"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802002.y1 -> blk_802003.u11",
+      "params": {
+        "Name": "ctrl_in_solver_io_solver_inputs_pi_init"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802329.y1 -> blk_802003.u12",
+      "params": {
+        "Name": "ctrl_in_solver_io_solver_inputs_slacks_init"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802330.y1 -> blk_802003.u13",
+      "params": {
+        "Name": "ctrl_in_solver_io_solver_inputs_lam_init"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802331.y1 -> blk_802003.u14",
+      "params": {
+        "Name": "ctrl_in_solver_io_solver_inputs_iter_cap"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802441.y1 -> blk_802003.u8",
+      "params": {
+        "Name": "ctrl_in_solver_io_reset_active"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802426.y1 -> blk_802003.u15",
+      "params": {
+        "Name": "ctrl_in_solver_io_solve_enable"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802427.y1 -> blk_802003.u16",
+      "params": {
+        "Name": "ctrl_in_solver_io_run_id"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802428.y1 -> blk_802003.u17",
+      "params": {
+        "Name": "ctrl_in_solver_io_job_tick"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802003.y1 -> blk_802004.u1",
+      "params": {
+        "Name": "ctrl_solver_u0",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_solver_u0",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802003.y2 -> blk_802005.u1",
+      "params": {
+        "Name": "ctrl_solver_utraj",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_solver_utraj",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802003.y3 -> blk_802006.u1",
+      "params": {
+        "Name": "ctrl_solver_xtraj",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_solver_xtraj",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802003.y4 -> blk_802007.u1",
+      "params": {
+        "Name": "ctrl_solver_slack_values",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_solver_slack_values",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802003.y5 -> blk_802008.u1",
+      "params": {
+        "Name": "ctrl_solver_status",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_solver_status",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802003.y6 -> blk_802009.u1",
+      "params": {
+        "Name": "ctrl_solver_cost",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_solver_cost",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802003.y7 -> blk_802010.u1",
+      "params": {
+        "Name": "ctrl_solver_kkt_residuals",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_solver_kkt_residuals",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802003.y8 -> blk_802011.u1",
+      "params": {
+        "Name": "ctrl_solver_x1",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_solver_x1",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802003.y9 -> blk_802012.u1",
+      "params": {
+        "Name": "ctrl_solver_cpu_time",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_solver_cpu_time",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802003.y10 -> blk_802013.u1",
+      "params": {
+        "Name": "ctrl_solver_cpu_time_qp",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_solver_cpu_time_qp",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802003.y11 -> blk_802014.u1",
+      "params": {
+        "Name": "ctrl_solver_cpu_time_lin",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_solver_cpu_time_lin",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802003.y12 -> blk_802015.u1",
+      "params": {
+        "Name": "ctrl_solver_sqp_iter",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_solver_sqp_iter",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802003.y13 -> blk_802016.u1",
+      "params": {
+        "Name": "ctrl_solver_qp_iter_history",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_solver_qp_iter_history",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802003.y14 -> blk_802017.u1",
+      "params": {
+        "Name": "ctrl_solver_residual_history",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_solver_residual_history",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802003.y15 -> blk_802018.u1",
+      "params": {
+        "Name": "ctrl_solver_history_length",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_solver_history_length",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802003.y16 -> blk_802019.u1",
+      "params": {
+        "Name": "ctrl_solver_lam_stage0",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_solver_lam_stage0",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802003.y17 -> blk_802263.u1",
+      "params": {
+        "Name": "ctrl_solver_pi_in",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_solver_pi_in",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802003.y18 -> blk_802264.u1",
+      "params": {
+        "Name": "ctrl_solver_lam_in",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_solver_lam_in",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802003.y19 -> blk_802265.u1",
+      "params": {
+        "Name": "ctrl_solver_sl_in",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_solver_sl_in",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802003.y20 -> blk_802266.u1",
+      "params": {
+        "Name": "ctrl_solver_su_in",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_solver_su_in",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802003.y21 -> blk_802267.u1",
+      "params": {
+        "Name": "ctrl_solver_pi_after",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_solver_pi_after",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802003.y22 -> blk_802328.u1",
+      "params": {
+        "Name": "ctrl_solver_lam_after",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_solver_lam_after",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802003.y23 -> blk_802429.u1",
+      "params": {
+        "Name": "ctrl_solver_reset_ack",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_solver_reset_ack",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802003.y24 -> blk_802430.u1",
+      "params": {
+        "Name": "ctrl_solver_result_valid",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_solver_result_valid",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802003.y25 -> blk_802431.u1",
+      "params": {
+        "Name": "ctrl_solver_result_run_id",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_solver_result_run_id",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802003.y26 -> blk_802432.u1",
+      "params": {
+        "Name": "ctrl_solver_result_job_tick",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_solver_result_job_tick",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    }
+  ],
+  "blk_802022": [
+    {
+      "op": "configure",
+      "target": "blk_802023.y1 -> blk_802033.u1",
+      "params": {
+        "Name": "ctrl_in_inputs_in_bus_lbx_0"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802024.y1 -> blk_802034.u1",
+      "params": {
+        "Name": "ctrl_in_inputs_in_bus_ubx_0"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802025.y1 -> blk_802035.u1",
+      "params": {
+        "Name": "ctrl_in_inputs_in_bus_parameter_traj"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802026.y1 -> blk_802036.u1",
+      "params": {
+        "Name": "ctrl_in_inputs_in_bus_lh"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802027.y1 -> blk_802037.u1",
+      "params": {
+        "Name": "ctrl_in_inputs_in_bus_uh"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802028.y1 -> blk_802038.u1",
+      "params": {
+        "Name": "ctrl_in_inputs_in_bus_lh_0"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802029.y1 -> blk_802039.u1",
+      "params": {
+        "Name": "ctrl_in_inputs_in_bus_uh_0"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802030.y1 -> blk_802040.u1",
+      "params": {
+        "Name": "ctrl_in_inputs_in_bus_x_init"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802031.y1 -> blk_802041.u1",
+      "params": {
+        "Name": "ctrl_in_inputs_in_bus_u_init"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802350.y1 -> blk_802353.u1",
+      "params": {
+        "Name": "ctrl_in_inputs_in_bus_pi_init"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802351.y1 -> blk_802354.u1",
+      "params": {
+        "Name": "ctrl_in_inputs_in_bus_slacks_init"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802352.y1 -> blk_802355.u1",
+      "params": {
+        "Name": "ctrl_in_inputs_in_bus_lam_init"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802032.y1 -> blk_802042.u1",
+      "params": {
+        "Name": "ctrl_in_inputs_in_bus1_cap"
+      }
+    }
+  ],
+  "blk_802460": [
+    {
+      "op": "configure",
+      "target": "blk_802463.y1 -> blk_802280.u3",
+      "params": {
+        "Name": "ctrl_in_result_candidate_valid"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802464.y1 -> blk_802043.u1",
+      "params": {
+        "Name": "ctrl_in_result_solver_outputs"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802465.y1 -> blk_802440.u1",
+      "params": {
+        "Name": "ctrl_in_result_result_job_tick"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802467.y1 -> blk_802444.u2",
+      "params": {
+        "Name": "ctrl_in_result_reset_active"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802440.y1 -> blk_802402.u1",
+      "params": {
+        "Name": "ctrl_result_tick_uint32",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_result_tick_uint32",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802402",
+      "params": {
+        "Name": "previous_job_tick"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802402.y1 -> blk_802473.u1",
+      "params": {
+        "Name": "ctrl_previous_job_tick",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_previous_job_tick",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802443",
+      "params": {
+        "Name": "previous_prediction"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802443.y1 -> blk_802280.u1",
+      "params": {
+        "Name": "ctrl_previous_prediction",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_previous_prediction",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802444",
+      "params": {
+        "Name": "previous_telemetry"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802444.y1 -> blk_802280.u2",
+      "params": {
+        "Name": "ctrl_previous_telemetry",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_previous_telemetry",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802280.y1 -> blk_802470.u1",
+      "params": {
+        "Name": "ctrl_if_applied_plan_usable"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802280.y2 -> blk_802471.u1",
+      "params": {
+        "Name": "ctrl_if_applied_command"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802043.y1 -> blk_802468.u1",
+      "params": {
+        "Name": "ctrl_if_output_routing_command"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802043.y2 -> blk_802443.u1",
+      "params": {
+        "Name": "ctrl_if_output_routing_predictions"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802043.y3 -> blk_802444.u1",
+      "params": {
+        "Name": "ctrl_if_output_routing_telemetry"
+      }
+    }
+  ],
+  "blk_802280": [
+    {
+      "op": "configure",
+      "target": "blk_802288.y1 -> blk_802289.u1",
+      "params": {
+        "Name": "ctrl_in_applied_predictions"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802291.y1 -> blk_802292.u1",
+      "params": {
+        "Name": "ctrl_in_applied_telemetry"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802358.y1 -> blk_802283.u4",
+      "params": {
+        "Name": "ctrl_in_applied_candidate_exist_prev"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802423.y1 -> blk_802283.u8",
+      "params": {
+        "Name": "ctrl_in_applied_reset_active"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802324.y1 -> blk_802325.u1",
+      "params": {
+        "Name": "ctrl_applied_bus_creator"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802289.y1 -> blk_802283.u1",
+      "params": {
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_applied_xtraj",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802289.y2 -> blk_802283.u2",
+      "params": {
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_applied_utraj",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802292.y1 -> blk_802283.u3",
+      "params": {
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_applied_solver_status",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802323",
+      "params": {
+        "Name": "split_applied_command"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802323.y1 -> blk_802324.u1",
+      "params": {
+        "Name": "Fx",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "Fx",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802323.y2 -> blk_802324.u2",
+      "params": {
+        "Name": "Fy",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "Fy",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802323.y3 -> blk_802324.u3",
+      "params": {
+        "Name": "Mz",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "Mz",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802283",
+      "params": {
+        "Name": "select_applied_command"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802283.y1 -> blk_802323.u1",
+      "params": {
+        "Name": "ctrl_command_u_applied",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_command_u_applied",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802283.y2 -> blk_802286.u1",
+      "params": {
+        "Name": "ctrl_command_plan_usable",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_command_plan_usable",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802425",
+      "params": {
+        "Name": "previous_applied_command"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802425.y1 -> blk_802283.u5",
+      "params": {
+        "Name": "ctrl_previous_applied_command",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_previous_applied_command",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802424.y1 -> blk_802283.u9",
+      "params": {
+        "Name": "ctrl_initial_command",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_initial_command",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802293.y1 -> blk_802283.u6",
+      "params": {
+        "Name": "ctrl_u_lower",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_u_lower",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802294.y1 -> blk_802283.u7",
+      "params": {
+        "Name": "ctrl_u_upper",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_u_upper",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    }
+  ],
+  "blk_802043": [
+    {
+      "op": "configure",
+      "target": "blk_802044.y1 -> blk_802060.u1",
+      "params": {
+        "Name": "ctrl_in_output_routing_solver_outputs_u0"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802045.y1 -> blk_802064.u1",
+      "params": {
+        "Name": "ctrl_in_output_routing_solver_outputs_utraj"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802046.y1 -> blk_802065.u1",
+      "params": {
+        "Name": "ctrl_in_output_routing_solver_outputs_xtraj"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802047.y1 -> blk_802067.u1",
+      "params": {
+        "Name": "ctrl_in_output_routing_solver_outputs_slack_values"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802048.y1 -> blk_802068.u1",
+      "params": {
+        "Name": "ctrl_in_output_routing_solver_outputs_solver_status"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802049.y1 -> blk_802069.u1",
+      "params": {
+        "Name": "ctrl_in_output_routing_solver_outputs_cost_value"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802050.y1 -> blk_802070.u1",
+      "params": {
+        "Name": "ctrl_in_output_routing_solver_outputs_kkt_residuals"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802051.y1 -> blk_802066.u1",
+      "params": {
+        "Name": "ctrl_in_output_routing_solver_outputs_x1"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802052.y1 -> blk_802071.u1",
+      "params": {
+        "Name": "ctrl_in_output_routing_solver_outputs_cpu_time"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802053.y1 -> blk_802072.u1",
+      "params": {
+        "Name": "ctrl_in_output_routing_solver_outputs_cpu_time_qp"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802054.y1 -> blk_802073.u1",
+      "params": {
+        "Name": "ctrl_in_output_routing_solver_outputs_cpu_time_lin"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802055.y1 -> blk_802074.u1",
+      "params": {
+        "Name": "ctrl_in_output_routing_solver_outputs_sqp_iter"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802056.y1 -> blk_802075.u1",
+      "params": {
+        "Name": "ctrl_in_output_routing_solver_outputs_qp_iteration_history"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802057.y1 -> blk_802076.u1",
+      "params": {
+        "Name": "ctrl_in_output_routing_solver_outputs_residual_history"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802058.y1 -> blk_802077.u1",
+      "params": {
+        "Name": "ctrl_in_output_routing_solver_outputs_history_length"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802059.y1 -> blk_802078.u1",
+      "params": {
+        "Name": "ctrl_in_output_routing_solver_outputs_lam_stage0"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802332.y1 -> blk_802338.u1",
+      "params": {
+        "Name": "ctrl_in_output_routing_solver_outputs_pi_before_solve"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802333.y1 -> blk_802339.u1",
+      "params": {
+        "Name": "ctrl_in_output_routing_solver_outputs_lam_before_solve"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802334.y1 -> blk_802340.u1",
+      "params": {
+        "Name": "ctrl_in_output_routing_solver_outputs_sl_before_solve"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802335.y1 -> blk_802341.u1",
+      "params": {
+        "Name": "ctrl_in_output_routing_solver_outputs_su_before_solve"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802336.y1 -> blk_802342.u1",
+      "params": {
+        "Name": "ctrl_in_output_routing_solver_outputs_pi_after_solve"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802337.y1 -> blk_802343.u1",
+      "params": {
+        "Name": "ctrl_in_output_routing_solver_outputs_lam_after_solve"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802060",
+      "params": {
+        "Name": "split_command"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802060.y1 -> blk_802061.u1",
+      "params": {
+        "Name": "ctrl_output_routing_fx",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_output_routing_fx",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802060.y2 -> blk_802062.u1",
+      "params": {
+        "Name": "ctrl_output_routing_fy",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_output_routing_fy",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802060.y3 -> blk_802063.u1",
+      "params": {
+        "Name": "ctrl_output_routing_mz",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_output_routing_mz",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    }
+  ],
+  "blk_802445": [
+    {
+      "op": "configure",
+      "target": "blk_802446.y1 -> blk_802399.u1",
+      "params": {
+        "Name": "ctrl_in_run_control_clock_s"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802447.y1 -> blk_802433.u1",
+      "params": {
+        "Name": "ctrl_in_run_control_execution"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802448.y1 -> blk_802434.u1",
+      "params": {
+        "Name": "ctrl_in_run_control_solver_reset_ack"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802449.y1 -> blk_802435.u1",
+      "params": {
+        "Name": "ctrl_in_run_control_result_valid"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802450.y1 -> blk_802436.u1",
+      "params": {
+        "Name": "ctrl_in_run_control_result_run_id"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802438.y1 -> blk_802454.u1",
+      "params": {
+        "Name": "ctrl_enable_double",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_enable_double",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802433.y1 -> blk_802399.u2",
+      "params": {
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_run_control_reset",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802433.y2 -> blk_802399.u3",
+      "params": {
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_run_control_enable",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802437.y1 -> blk_802453.u1",
+      "params": {
+        "Name": "ctrl_reset_double",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_reset_double",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802439.y1 -> blk_802456.u1",
+      "params": {
+        "Name": "ctrl_tick_double",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_tick_double",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802399.y1 -> blk_802458.u1",
+      "params": {
+        "Name": "ctrl_run_job_tick",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_run_job_tick",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802399.y2 -> blk_802401.u1",
+      "params": {
+        "Name": "ctrl_run_first_launch_time_s",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_run_first_launch_time_s",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802399.y3 -> blk_802451.u1",
+      "params": {
+        "Name": "ctrl_run_reset_active",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_run_reset_active",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802399.y4 -> blk_802452.u1",
+      "params": {
+        "Name": "ctrl_run_solve_enable",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_run_solve_enable",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802399.y5 -> blk_802455.u1",
+      "params": {
+        "Name": "ctrl_run_run_id",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_run_run_id",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802399.y6 -> blk_802459.u1",
+      "params": {
+        "Name": "ctrl_run_reset_applied",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_run_reset_applied",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802399.y7 -> blk_802457.u1",
+      "params": {
+        "Name": "ctrl_run_candidate_valid",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_run_candidate_valid",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802434.y1 -> blk_802399.u4",
+      "params": {
+        "Name": "ctrl_solver_reset_ack_prev",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_solver_reset_ack_prev",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802435.y1 -> blk_802399.u5",
+      "params": {
+        "Name": "ctrl_solver_result_valid_prev",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_solver_result_valid_prev",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802436.y1 -> blk_802399.u6",
+      "params": {
+        "Name": "ctrl_solver_run_id_prev",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_solver_run_id_prev",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    }
+  ],
+  "blk_802079": [
+    {
+      "op": "configure",
+      "target": "blk_802080.y1 -> blk_802081.u1",
+      "params": {
+        "Name": "ctrl_in_warm_start_predictions"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802298.y1 -> blk_802082.u6",
+      "params": {
+        "Name": "ctrl_in_warm_start_plan_usable_prev"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802299.y1 -> blk_802082.u7",
+      "params": {
+        "Name": "ctrl_in_warm_start_job_tick_prev"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802300.y1 -> blk_802082.u8",
+      "params": {
+        "Name": "ctrl_in_warm_start_x_launch"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802301.y1 -> blk_802082.u9",
+      "params": {
+        "Name": "ctrl_in_warm_start_job_tick"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802302.y1 -> blk_802082.u10",
+      "params": {
+        "Name": "ctrl_in_warm_start_u_cold"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802303.y1 -> blk_802082.u11",
+      "params": {
+        "Name": "ctrl_in_warm_start_is_warm_start"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802345.y1 -> blk_802346.u1",
+      "params": {
+        "Name": "ctrl_in_warm_start_telemetery"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802403.y1 -> blk_802082.u12",
+      "params": {
+        "Name": "ctrl_in_warm_start_reset_plan"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802442.y1 -> blk_802082.u13",
+      "params": {
+        "Name": "ctrl_in_warm_start_reset_complete"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802081.y1 -> blk_802082.u1",
+      "params": {
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_warm_start_xtraj",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802081.y2 -> blk_802082.u2",
+      "params": {
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_warm_start_utraj",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802081.y3 -> blk_802082.u3",
+      "params": {
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_warm_start_pi_after_solve",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802081.y4 -> blk_802082.u4",
+      "params": {
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_warm_start_lam_after_solve",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802346.y1 -> blk_802082.u5",
+      "params": {
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_warm_start_slack_values",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802082.y1 -> blk_802083.u1",
+      "params": {
+        "Name": "ctrl_warm_x_guess",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_warm_x_guess",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802082.y2 -> blk_802084.u1",
+      "params": {
+        "Name": "ctrl_warm_u_guess",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_warm_u_guess",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802082.y3 -> blk_802305.u1",
+      "params": {
+        "Name": "ctrl_warm_shift_steps",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_warm_shift_steps",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802082.y4 -> blk_802347.u1",
+      "params": {
+        "Name": "ctrl_warm_pi_init",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_warm_pi_init",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802082.y5 -> blk_802348.u1",
+      "params": {
+        "Name": "ctrl_warm_slacks_init",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_warm_slacks_init",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802082.y6 -> blk_802349.u1",
+      "params": {
+        "Name": "ctrl_warm_lam_init",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_warm_lam_init",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802082.y7 -> blk_802392.u1",
+      "params": {
+        "Name": "ctrl_warm_job_tick",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_warm_job_tick",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802082.y8 -> blk_802393.u1",
+      "params": {
+        "Name": "ctrl_warm_job_tick_prev",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_warm_job_tick_prev",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802082.y9 -> blk_802405.u1",
+      "params": {
+        "Name": "ctrl_warm_reset_applied",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_warm_reset_applied",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    }
+  ],
+  "blk_802114": [
+    {
+      "op": "configure",
+      "target": "blk_802117.y1 -> blk_802120.u1",
+      "params": {
+        "Name": "ctrl_cap_const",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_cap_const",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802116.y1 -> blk_802119.u1",
+      "params": {
+        "Name": "ctrl_enable_const",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_enable_const",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802115.y1 -> blk_802118.u1",
+      "params": {
+        "Name": "ctrl_reset_const",
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_reset_const",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    }
+  ],
+  "blk_802121": [
+    {
+      "op": "configure",
+      "target": "blk_802122.y1 -> blk_802097.u1",
+      "params": {
+        "Name": "ctrl_in_telemetry_in1"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802097.y1 -> blk_802198.u1",
+      "params": {
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_telemetry_slack_values",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802097.y2 -> blk_802191.u1",
+      "params": {
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_telemetry_solver_status",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802097.y3 -> blk_802192.u1",
+      "params": {
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_telemetry_cost_value",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802097.y4 -> blk_802193.u1",
+      "params": {
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_telemetry_kkt_residuals",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802097.y5 -> blk_802194.u1",
+      "params": {
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_telemetry_cpu_time",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802097.y6 -> blk_802195.u1",
+      "params": {
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_telemetry_cpu_time_qp",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802097.y7 -> blk_802196.u1",
+      "params": {
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_telemetry_cpu_time_lin",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802097.y8 -> blk_802197.u1",
+      "params": {
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_telemetry_sqp_iter",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802097.y9 -> blk_802199.u1",
+      "params": {
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_telemetry_qp_iteration_history",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802097.y10 -> blk_802200.u1",
+      "params": {
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_telemetry_residual_history",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802097.y11 -> blk_802202.u1",
+      "params": {
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_telemetry_history_length",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802097.y12 -> blk_802201.u1",
+      "params": {
+        "DataLogging": "on",
+        "DataLoggingNameMode": "Custom",
+        "DataLoggingName": "ctrl_telemetry_lam_stage0",
+        "DataLoggingDecimateData": "off",
+        "DataLoggingLimitDataPoints": "off",
+        "TestPoint": "on"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802202.y1 -> blk_802108.u1",
+      "params": {
+        "Name": "ctrl_copy_telemetry_history_length"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802193.y1 -> blk_802101.u1",
+      "params": {
+        "Name": "ctrl_copy_telemetry_kkt_residuals"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802201.y1 -> blk_802109.u1",
+      "params": {
+        "Name": "ctrl_copy_telemetry_lam_stage0"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802196.y1 -> blk_802104.u1",
+      "params": {
+        "Name": "ctrl_copy_telemetry_linearization_time_s"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802199.y1 -> blk_802106.u1",
+      "params": {
+        "Name": "ctrl_copy_telemetry_qp_iteration_history"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802195.y1 -> blk_802103.u1",
+      "params": {
+        "Name": "ctrl_copy_telemetry_qp_time_s"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802200.y1 -> blk_802107.u1",
+      "params": {
+        "Name": "ctrl_copy_telemetry_residual_history"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802198.y1 -> blk_802098.u1",
+      "params": {
+        "Name": "ctrl_copy_telemetry_slack_values"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802192.y1 -> blk_802100.u1",
+      "params": {
+        "Name": "ctrl_copy_telemetry_solver_cost"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802191.y1 -> blk_802099.u1",
+      "params": {
+        "Name": "ctrl_copy_telemetry_solver_status"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802194.y1 -> blk_802102.u1",
+      "params": {
+        "Name": "ctrl_copy_telemetry_solver_time_s"
+      }
+    },
+    {
+      "op": "configure",
+      "target": "blk_802197.y1 -> blk_802105.u1",
+      "params": {
+        "Name": "ctrl_copy_telemetry_sqp_iterations"
+      }
+    }
+  ]
+}

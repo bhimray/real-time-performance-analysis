@@ -1,0 +1,33 @@
+{
+  "id": "e608196f-37d2-426b-938c-a2e4e4b2edb7",
+  "name": "Luxury car",
+  "description": "Luxury car with front camera",
+  "imageFile": "./Vehicles/e608196f-37d2-426b-938c-a2e4e4b2edb7/Preview.png",
+  "modifiedOn": 1795114162,
+  "sensorInstances": [
+    {
+      "id": "07ef47ca-cc19-422b-96d0-90da4c4557d2",
+      "name": "Front camera",
+      "sensorId": "7c1134c7-ae5d-4f9f-aae7-1c8d8dbe15f6",
+      "enable": true,
+      "position": [
+        -1.174898076944521, -0.0031545418696012906, 0.9900916513705977
+      ],
+      "rotation": [0, 0, 0],
+      "isValid": true,
+      "vehicleComponentId": "92eea9f1-8fb4-4456-89ca-40dd69faffbc",
+      "sensorNumber": 1
+    }
+  ],
+  "components": [
+    {
+      "id": "92eea9f1-8fb4-4456-89ca-40dd69faffbc",
+      "name": "Car",
+      "assetPath": "/Vehicles/Cars/BP_GER_Sedan_A",
+      "model3d": "./Vehicles/e608196f-37d2-426b-938c-a2e4e4b2edb7/Model3D.glb",
+      "baseDataStream": "chassis",
+      "assetType": "aurelion-asset"
+    }
+  ],
+  "version": 5
+}

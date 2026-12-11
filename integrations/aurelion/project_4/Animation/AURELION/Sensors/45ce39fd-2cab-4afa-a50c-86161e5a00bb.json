@@ -1,0 +1,10 @@
+{
+  "id": "45ce39fd-2cab-4afa-a50c-86161e5a00bb",
+  "description": "Radar sensor with default parameters",
+  "modifiedOn": 1795213832,
+  "name": "Default Radar",
+  "type": "RADAR",
+  "configFile": "./Sensors/45ce39fd-2cab-4afa-a50c-86161e5a00bb/SensorConfig.json",
+  "additionalFilesDirectory": "./Sensors/45ce39fd-2cab-4afa-a50c-86161e5a00bb/AdditionalFiles",
+  "version": 2
+}

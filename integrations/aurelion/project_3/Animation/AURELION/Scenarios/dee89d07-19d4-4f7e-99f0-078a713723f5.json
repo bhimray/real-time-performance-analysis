@@ -1,0 +1,17 @@
+{
+  "id": "dee89d07-19d4-4f7e-99f0-078a713723f5",
+  "version": 7,
+  "name": "US_Suburb",
+  "description": "",
+  "modifiedOn": 1795114162,
+  "type": "ModelDesk",
+  "imageFile": "./Scenarios/dee89d07-19d4-4f7e-99f0-078a713723f5/Preview.png",
+  "scenery": {
+    "selection": "aur",
+    "scene": {
+      "name": "US_Suburb",
+      "path": "/AUR_MapsBasic/Scenes/US_Suburb/US_Suburb"
+    },
+    "isAvailable": true
+  }
+}

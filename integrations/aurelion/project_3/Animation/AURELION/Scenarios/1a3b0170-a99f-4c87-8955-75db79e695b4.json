@@ -1,0 +1,17 @@
+{
+  "id": "1a3b0170-a99f-4c87-8955-75db79e695b4",
+  "version": 7,
+  "name": "CityTrackRural",
+  "description": "",
+  "modifiedOn": 1795114162,
+  "type": "ModelDesk",
+  "imageFile": "./Scenarios/1a3b0170-a99f-4c87-8955-75db79e695b4/Preview.png",
+  "scenery": {
+    "selection": "aur",
+    "scene": {
+      "name": "CityTrack_Rural",
+      "path": "/AUR_MapsBasic/Scenes/CityTrack_Rural/CityTrack_Rural"
+    },
+    "isAvailable": true
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "84dcb779-439e-41b6-b5d9-ba0d869ae159",
+  "name": "Small car",
+  "description": "Small car with front camera",
+  "imageFile": "./Vehicles/84dcb779-439e-41b6-b5d9-ba0d869ae159/Preview.png",
+  "modifiedOn": 1795114162,
+  "sensorInstances": [
+    {
+      "id": "70b16d36-8cf4-414d-a3e6-759c17662e72",
+      "name": "Front camera",
+      "sensorId": "7c1134c7-ae5d-4f9f-aae7-1c8d8dbe15f6",
+      "enable": true,
+      "position": [
+        -0.7183375470160482, -0.026873018091370326, 0.9855307483072782
+      ],
+      "rotation": [0, 0, 0],
+      "isValid": true,
+      "vehicleComponentId": "214f865f-2717-4da1-ba45-4e85b0cba27c",
+      "sensorNumber": 1
+    }
+  ],
+  "components": [
+    {
+      "id": "214f865f-2717-4da1-ba45-4e85b0cba27c",
+      "name": "Car",
+      "assetPath": "/Vehicles/Cars/BP_GB_CompactCar_A",
+      "model3d": "./Vehicles/84dcb779-439e-41b6-b5d9-ba0d869ae159/Model3D.glb",
+      "baseDataStream": "chassis",
+      "assetType": "aurelion-asset"
+    }
+  ],
+  "version": 5
+}

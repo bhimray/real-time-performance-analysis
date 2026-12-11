@@ -1,0 +1,590 @@
+{
+  "observers": [
+    {
+      "id": "9ec4686e45f24c0491847b1981767b1b",
+      "name": "Rear",
+      "type": "Observer",
+      "properties": [
+        {
+          "name": "Attach to asset",
+          "description": "Name of the asset that the observer will be following.",
+          "value": "<ego_1>",
+          "type": "String",
+          "isReadOnly": false,
+          "range": ""
+        },
+        {
+          "name": "Look at asset",
+          "description": "Name of the asset that the observer will always be looking at.",
+          "value": "",
+          "type": "String",
+          "isReadOnly": false,
+          "range": ""
+        },
+        {
+          "name": "Lock movement",
+          "description": "If enabled, the observer does not move anymore.",
+          "value": "0",
+          "type": "Bool",
+          "isReadOnly": false,
+          "range": ""
+        },
+        {
+          "name": "Location",
+          "description": "World location of the observer.",
+          "value": "X=-16.000 Y=0.000 Z=5.000",
+          "type": "Vector",
+          "isReadOnly": false
+        },
+        {
+          "name": "Rotation",
+          "description": "World rotation of the observer.",
+          "value": "P=10.0000 Y=0.0000 R=0.0000",
+          "type": "Rotator",
+          "isReadOnly": false
+        }
+      ]
+    },
+    {
+      "id": "c2b0bfe64fe5493fbd7374ed6504ad9b",
+      "name": "Front",
+      "type": "Observer",
+      "properties": [
+        {
+          "name": "Attach to asset",
+          "description": "Name of the asset that the observer will be following.",
+          "value": "<ego_1>",
+          "type": "String",
+          "isReadOnly": false,
+          "range": ""
+        },
+        {
+          "name": "Look at asset",
+          "description": "Name of the asset that the observer will always be looking at.",
+          "value": "<ego_1>",
+          "type": "String",
+          "isReadOnly": false,
+          "range": ""
+        },
+        {
+          "name": "Lock movement",
+          "description": "If enabled, the observer does not move anymore.",
+          "value": "0",
+          "type": "Bool",
+          "isReadOnly": false,
+          "range": ""
+        },
+        {
+          "name": "Location",
+          "description": "World location of the observer.",
+          "value": "X=3.000 Y=3.000 Z=0.800",
+          "type": "Vector",
+          "isReadOnly": false
+        },
+        {
+          "name": "Rotation",
+          "description": "World rotation of the observer.",
+          "value": "P=0.0000 Y=0.0000 R=0.0000",
+          "type": "Rotator",
+          "isReadOnly": false
+        }
+      ]
+    },
+    {
+      "id": "e2221acba0f448308f3055336a1f3535",
+      "name": "Driver",
+      "type": "Observer",
+      "properties": [
+        {
+          "name": "Attach to asset",
+          "description": "Name of the asset that the observer will be following.",
+          "value": "<ego_1>",
+          "type": "String",
+          "isReadOnly": false,
+          "range": ""
+        },
+        {
+          "name": "Look at asset",
+          "description": "Name of the asset that the observer will always be looking at.",
+          "value": "",
+          "type": "String",
+          "isReadOnly": false,
+          "range": ""
+        },
+        {
+          "name": "Lock movement",
+          "description": "If enabled, the observer does not move anymore.",
+          "value": "0",
+          "type": "Bool",
+          "isReadOnly": false,
+          "range": ""
+        },
+        {
+          "name": "Location",
+          "description": "World location of the observer.",
+          "value": "X=-1.700 Y=0.400 Z=0.800",
+          "type": "Vector",
+          "isReadOnly": false
+        },
+        {
+          "name": "Rotation",
+          "description": "World rotation of the observer.",
+          "value": "P=10.0000 Y=0.0000 R=0.0000",
+          "type": "Rotator",
+          "isReadOnly": false
+        }
+      ]
+    },
+    {
+      "id": "932f3055fca04444b16f2c4c1facb089",
+      "name": "Near",
+      "type": "Observer",
+      "properties": [
+        {
+          "name": "Attach to asset",
+          "description": "Name of the asset that the observer will be following.",
+          "value": "<ego_1>",
+          "type": "String",
+          "isReadOnly": false,
+          "range": ""
+        },
+        {
+          "name": "Look at asset",
+          "description": "Name of the asset that the observer will always be looking at.",
+          "value": "<ego_1>",
+          "type": "String",
+          "isReadOnly": false,
+          "range": ""
+        },
+        {
+          "name": "Lock movement",
+          "description": "If enabled, the observer does not move anymore.",
+          "value": "0",
+          "type": "Bool",
+          "isReadOnly": false,
+          "range": ""
+        },
+        {
+          "name": "Location",
+          "description": "World location of the observer.",
+          "value": "X=5.000 Y=4.000 Z=1.750",
+          "type": "Vector",
+          "isReadOnly": false
+        },
+        {
+          "name": "Rotation",
+          "description": "World rotation of the observer.",
+          "value": "P=0.0000 Y=0.0000 R=0.0000",
+          "type": "Rotator",
+          "isReadOnly": false
+        }
+      ]
+    },
+    {
+      "id": "0a3ea370b3e44e06aa487bb5b2b8727d",
+      "name": "Top",
+      "type": "Observer",
+      "properties": [
+        {
+          "name": "Attach to asset",
+          "description": "Name of the asset that the observer will be following.",
+          "value": "<ego_1>",
+          "type": "String",
+          "isReadOnly": false,
+          "range": ""
+        },
+        {
+          "name": "Look at asset",
+          "description": "Name of the asset that the observer will always be looking at.",
+          "value": "<ego_1>",
+          "type": "String",
+          "isReadOnly": false,
+          "range": ""
+        },
+        {
+          "name": "Lock movement",
+          "description": "If enabled, the observer does not move anymore.",
+          "value": "0",
+          "type": "Bool",
+          "isReadOnly": false,
+          "range": ""
+        },
+        {
+          "name": "Location",
+          "description": "World location of the observer.",
+          "value": "X=-1.000 Y=0.000 Z=25.000",
+          "type": "Vector",
+          "isReadOnly": false
+        },
+        {
+          "name": "Rotation",
+          "description": "World rotation of the observer.",
+          "value": "P=0.0000 Y=0.0000 R=0.0000",
+          "type": "Rotator",
+          "isReadOnly": false
+        }
+      ]
+    },
+    {
+      "id": "ca6b14af94d6485c871b9ae0cd6389cb",
+      "name": "Overview",
+      "type": "Observer",
+      "properties": [
+        {
+          "name": "Attach to asset",
+          "description": "Name of the asset that the observer will be following.",
+          "value": "<ego_1>",
+          "type": "String",
+          "isReadOnly": false,
+          "range": ""
+        },
+        {
+          "name": "Look at asset",
+          "description": "Name of the asset that the observer will always be looking at.",
+          "value": "<ego_1>",
+          "type": "String",
+          "isReadOnly": false,
+          "range": ""
+        },
+        {
+          "name": "Lock movement",
+          "description": "If enabled, the observer does not move anymore.",
+          "value": "0",
+          "type": "Bool",
+          "isReadOnly": false,
+          "range": ""
+        },
+        {
+          "name": "Location",
+          "description": "World location of the observer.",
+          "value": "X=-16.000 Y=0.000 Z=10.000",
+          "type": "Vector",
+          "isReadOnly": false
+        },
+        {
+          "name": "Rotation",
+          "description": "World rotation of the observer.",
+          "value": "P=0.0000 Y=0.0000 R=0.0000",
+          "type": "Rotator",
+          "isReadOnly": false
+        }
+      ]
+    },
+    {
+      "id": "2d0b3a52ea3c4965a3a5cd7b76519579",
+      "name": "Left",
+      "type": "Observer",
+      "properties": [
+        {
+          "name": "Attach to asset",
+          "description": "Name of the asset that the observer will be following.",
+          "value": "<ego_1>",
+          "type": "String",
+          "isReadOnly": false,
+          "range": ""
+        },
+        {
+          "name": "Look at asset",
+          "description": "Name of the asset that the observer will always be looking at.",
+          "value": "<ego_1>",
+          "type": "String",
+          "isReadOnly": false,
+          "range": ""
+        },
+        {
+          "name": "Lock movement",
+          "description": "If enabled, the observer does not move anymore.",
+          "value": "0",
+          "type": "Bool",
+          "isReadOnly": false,
+          "range": ""
+        },
+        {
+          "name": "Location",
+          "description": "World location of the observer.",
+          "value": "X=-1.300 Y=6.000 Z=1.000",
+          "type": "Vector",
+          "isReadOnly": false
+        },
+        {
+          "name": "Rotation",
+          "description": "World rotation of the observer.",
+          "value": "P=0.0000 Y=0.0000 R=0.0000",
+          "type": "Rotator",
+          "isReadOnly": false
+        }
+      ]
+    },
+    {
+      "id": "de307cb180dd4d739452a6620e5ecc7b",
+      "name": "Right",
+      "type": "Observer",
+      "properties": [
+        {
+          "name": "Attach to asset",
+          "description": "Name of the asset that the observer will be following.",
+          "value": "<ego_1>",
+          "type": "String",
+          "isReadOnly": false,
+          "range": ""
+        },
+        {
+          "name": "Look at asset",
+          "description": "Name of the asset that the observer will always be looking at.",
+          "value": "<ego_1>",
+          "type": "String",
+          "isReadOnly": false,
+          "range": ""
+        },
+        {
+          "name": "Lock movement",
+          "description": "If enabled, the observer does not move anymore.",
+          "value": "0",
+          "type": "Bool",
+          "isReadOnly": false,
+          "range": ""
+        },
+        {
+          "name": "Location",
+          "description": "World location of the observer.",
+          "value": "X=-1.300 Y=-6.000 Z=1.000",
+          "type": "Vector",
+          "isReadOnly": false
+        },
+        {
+          "name": "Rotation",
+          "description": "World rotation of the observer.",
+          "value": "P=0.0000 Y=0.0000 R=0.0000",
+          "type": "Rotator",
+          "isReadOnly": false
+        }
+      ]
+    },
+    {
+      "id": "55e3bd6e3b0a483ebf0fcc3cdd8dbd1a",
+      "name": "F1 rear",
+      "type": "Observer",
+      "properties": [
+        {
+          "name": "Attach to asset",
+          "description": "Name of the asset that the observer will be following.",
+          "value": "<fellow_1>",
+          "type": "String",
+          "isReadOnly": false,
+          "range": ""
+        },
+        {
+          "name": "Look at asset",
+          "description": "Name of the asset that the observer will always be looking at.",
+          "value": "",
+          "type": "String",
+          "isReadOnly": false,
+          "range": ""
+        },
+        {
+          "name": "Lock movement",
+          "description": "If enabled, the observer does not move anymore.",
+          "value": "0",
+          "type": "Bool",
+          "isReadOnly": false,
+          "range": ""
+        },
+        {
+          "name": "Location",
+          "description": "World location of the observer.",
+          "value": "X=-14.000 Y=0.000 Z=5.000",
+          "type": "Vector",
+          "isReadOnly": false
+        },
+        {
+          "name": "Rotation",
+          "description": "World rotation of the observer.",
+          "value": "P=15.0000 Y=0.0000 R=0.0000",
+          "type": "Rotator",
+          "isReadOnly": false
+        }
+      ]
+    },
+    {
+      "id": "ad6ed285403f4180b32bb457bb3e46be",
+      "name": "F2 rear",
+      "type": "Observer",
+      "properties": [
+        {
+          "name": "Attach to asset",
+          "description": "Name of the asset that the observer will be following.",
+          "value": "<fellow_2>",
+          "type": "String",
+          "isReadOnly": false,
+          "range": ""
+        },
+        {
+          "name": "Look at asset",
+          "description": "Name of the asset that the observer will always be looking at.",
+          "value": "",
+          "type": "String",
+          "isReadOnly": false,
+          "range": ""
+        },
+        {
+          "name": "Lock movement",
+          "description": "If enabled, the observer does not move anymore.",
+          "value": "0",
+          "type": "Bool",
+          "isReadOnly": false,
+          "range": ""
+        },
+        {
+          "name": "Location",
+          "description": "World location of the observer.",
+          "value": "X=-14.000 Y=0.000 Z=5.000",
+          "type": "Vector",
+          "isReadOnly": false
+        },
+        {
+          "name": "Rotation",
+          "description": "World rotation of the observer.",
+          "value": "P=15.0000 Y=0.0000 R=0.0000",
+          "type": "Rotator",
+          "isReadOnly": false
+        }
+      ]
+    },
+    {
+      "id": "4ae91adc50694665b1bc1a59e8a5ac13",
+      "name": "F1 top",
+      "type": "Observer",
+      "properties": [
+        {
+          "name": "Attach to asset",
+          "description": "Name of the asset that the observer will be following.",
+          "value": "<fellow_1>",
+          "type": "String",
+          "isReadOnly": false,
+          "range": ""
+        },
+        {
+          "name": "Look at asset",
+          "description": "Name of the asset that the observer will always be looking at.",
+          "value": "<fellow_1>",
+          "type": "String",
+          "isReadOnly": false,
+          "range": ""
+        },
+        {
+          "name": "Lock movement",
+          "description": "If enabled, the observer does not move anymore.",
+          "value": "0",
+          "type": "Bool",
+          "isReadOnly": false,
+          "range": ""
+        },
+        {
+          "name": "Location",
+          "description": "World location of the observer.",
+          "value": "X=-2.000 Y=0.000 Z=80.000",
+          "type": "Vector",
+          "isReadOnly": false
+        },
+        {
+          "name": "Rotation",
+          "description": "World rotation of the observer.",
+          "value": "P=0.0000 Y=0.0000 R=0.0000",
+          "type": "Rotator",
+          "isReadOnly": false
+        }
+      ]
+    },
+    {
+      "id": "5213a9f8c23542c69c76e91b9da49e49",
+      "name": "F2 top",
+      "type": "Observer",
+      "properties": [
+        {
+          "name": "Attach to asset",
+          "description": "Name of the asset that the observer will be following.",
+          "value": "<fellow_2>",
+          "type": "String",
+          "isReadOnly": false,
+          "range": ""
+        },
+        {
+          "name": "Look at asset",
+          "description": "Name of the asset that the observer will always be looking at.",
+          "value": "<fellow_2>",
+          "type": "String",
+          "isReadOnly": false,
+          "range": ""
+        },
+        {
+          "name": "Lock movement",
+          "description": "If enabled, the observer does not move anymore.",
+          "value": "0",
+          "type": "Bool",
+          "isReadOnly": false,
+          "range": ""
+        },
+        {
+          "name": "Location",
+          "description": "World location of the observer.",
+          "value": "X=-2.000 Y=0.000 Z=80.000",
+          "type": "Vector",
+          "isReadOnly": false
+        },
+        {
+          "name": "Rotation",
+          "description": "World rotation of the observer.",
+          "value": "P=0.0000 Y=0.0000 R=0.0000",
+          "type": "Rotator",
+          "isReadOnly": false
+        }
+      ]
+    },
+    {
+      "id": "145a157105f34722a9f36c52925b0b51",
+      "name": "Static origin",
+      "type": "Observer",
+      "properties": [
+        {
+          "name": "Attach to asset",
+          "description": "Name of the asset that the observer will be following.",
+          "value": "",
+          "type": "String",
+          "isReadOnly": false,
+          "range": ""
+        },
+        {
+          "name": "Look at asset",
+          "description": "Name of the asset that the observer will always be looking at.",
+          "value": "<ego_1>",
+          "type": "String",
+          "isReadOnly": false,
+          "range": ""
+        },
+        {
+          "name": "Lock movement",
+          "description": "If enabled, the observer does not move anymore.",
+          "value": "0",
+          "type": "Bool",
+          "isReadOnly": false,
+          "range": ""
+        },
+        {
+          "name": "Location",
+          "description": "World location of the observer.",
+          "value": "X=0.000 Y=0.000 Z=50.000",
+          "type": "Vector",
+          "isReadOnly": false
+        },
+        {
+          "name": "Rotation",
+          "description": "World rotation of the observer.",
+          "value": "P=30.0000 Y=0.0000 R=0.0000",
+          "type": "Rotator",
+          "isReadOnly": false
+        }
+      ]
+    }
+  ],
+  "version": 1
+}

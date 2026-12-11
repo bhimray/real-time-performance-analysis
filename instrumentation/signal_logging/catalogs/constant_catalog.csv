@@ -1,0 +1,10 @@
+﻿block_path,expression,channel,kind,note
+nmpc_controller_updated_R2024b/Subsystem/controller_subsys/isWarmStart,1,ctrl_is_warm_start,configuration_value,Signal measurement is read only; tune the underlying parameter if configured for calibration.
+nmpc_controller_updated_R2024b/Subsystem/controller_subsys/result_handling/command_hold/initialCommand,"prepared.variables.initialUguess(:,1)",ctrl_initial_command,configuration_value,Signal measurement is read only; tune the underlying parameter if configured for calibration.
+nmpc_controller_updated_R2024b/Subsystem/controller_subsys/result_handling/command_hold/uLower,controllerConfig.lbu,ctrl_u_lower,configuration_value,Signal measurement is read only; tune the underlying parameter if configured for calibration.
+nmpc_controller_updated_R2024b/Subsystem/controller_subsys/result_handling/command_hold/uUpper,controllerConfig.ubu,ctrl_u_upper,configuration_value,Signal measurement is read only; tune the underlying parameter if configured for calibration.
+nmpc_controller_updated_R2024b/Subsystem/controller_subsys/u_init,prepared.variables.initialUguess,ctrl_u_init,configuration_value,Signal measurement is read only; tune the underlying parameter if configured for calibration.
+nmpc_controller_updated_R2024b/Subsystem/exec_setting/cap_const,200,ctrl_cap_const,configuration_value,Signal measurement is read only; tune the underlying parameter if configured for calibration.
+nmpc_controller_updated_R2024b/Subsystem/exec_setting/enable_const,controllerEnableCmd,ctrl_enable_const,calibration,Signal measurement is read only; tune the underlying parameter if configured for calibration.
+nmpc_controller_updated_R2024b/Subsystem/exec_setting/reset_const,resetPlanCmd,ctrl_reset_const,calibration,Signal measurement is read only; tune the underlying parameter if configured for calibration.
+nmpc_controller_updated_R2024b/Subsystem/steering_ratio,10,ctrl_steering_ratio,configuration_value,Signal measurement is read only; tune the underlying parameter if configured for calibration.

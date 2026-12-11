@@ -1,0 +1,9 @@
+{
+  "changed_archive_entries": [
+    "metadata/coreProperties.xml",
+    "simulink/blockdiagram.xml",
+    "simulink/stateflow/chart_85.xml"
+  ],
+  "semantic_changes": false,
+  "note": "Only save metadata, model version and MATLAB continuation formatting differ."
+}

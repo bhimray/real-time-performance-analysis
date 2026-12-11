@@ -1,0 +1,10 @@
+{
+  "id": "0bc2c962-4271-4554-a3d2-ac099ad160ad",
+  "description": "Lidar sensor with default parameters",
+  "modifiedOn": 1795213832,
+  "name": "Default Lidar",
+  "type": "LIDAR",
+  "configFile": "./Sensors/0bc2c962-4271-4554-a3d2-ac099ad160ad/SensorConfig.json",
+  "additionalFilesDirectory": "./Sensors/0bc2c962-4271-4554-a3d2-ac099ad160ad/AdditionalFiles",
+  "version": 2
+}

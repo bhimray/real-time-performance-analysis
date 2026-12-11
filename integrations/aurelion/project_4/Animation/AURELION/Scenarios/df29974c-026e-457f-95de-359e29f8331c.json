@@ -1,0 +1,17 @@
+{
+  "id": "df29974c-026e-457f-95de-359e29f8331c",
+  "version": 7,
+  "name": "Village Road Straight",
+  "description": "",
+  "modifiedOn": 1795213832,
+  "type": "ModelDesk",
+  "imageFile": "./Scenarios/df29974c-026e-457f-95de-359e29f8331c/Preview.png",
+  "scenery": {
+    "selection": "aur",
+    "scene": {
+      "name": "Village_Road_Straight",
+      "path": "/AUR_MapsBasic/Scenes/Village_Road_Straight/Village_Road_Straight"
+    },
+    "isAvailable": true
+  }
+}

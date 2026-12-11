@@ -1,0 +1,17 @@
+{
+  "id": "b93bf4b7-1751-435c-aea2-42049f8adcf9",
+  "version": 7,
+  "name": "ParkingGarage",
+  "description": "",
+  "modifiedOn": 1795114162,
+  "type": "ModelDesk",
+  "imageFile": "./Scenarios/b93bf4b7-1751-435c-aea2-42049f8adcf9/Preview.png",
+  "scenery": {
+    "selection": "aur",
+    "scene": {
+      "name": "ParkingGarage",
+      "path": "/AUR_MapsBasic/Scenes/UndergroundParkingGarage/UndergroundParkingGarage"
+    },
+    "isAvailable": true
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "id": "824b701d-7888-4327-b38f-efd0410dbd38",
+  "description": "Ultrasonic sensor with default parameters",
+  "modifiedOn": 1795213832,
+  "name": "Default Ultrasonic",
+  "type": "ULTRASONIC",
+  "configFile": "./Sensors/824b701d-7888-4327-b38f-efd0410dbd38/SensorConfig.json",
+  "additionalFilesDirectory": "./Sensors/824b701d-7888-4327-b38f-efd0410dbd38/AdditionalFiles",
+  "version": 2
+}

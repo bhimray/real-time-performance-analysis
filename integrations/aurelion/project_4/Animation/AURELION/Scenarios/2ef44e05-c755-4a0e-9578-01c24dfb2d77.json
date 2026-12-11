@@ -1,0 +1,17 @@
+{
+  "id": "2ef44e05-c755-4a0e-9578-01c24dfb2d77",
+  "version": 7,
+  "name": "StraightLong",
+  "description": "",
+  "modifiedOn": 1795213832,
+  "type": "ModelDesk",
+  "imageFile": "./Scenarios/2ef44e05-c755-4a0e-9578-01c24dfb2d77/Preview.png",
+  "scenery": {
+    "selection": "aur",
+    "scene": {
+      "name": "StraightLong",
+      "path": "/AUR_MapsBasic/Scenes/StraightLong/StraightLong"
+    },
+    "isAvailable": true
+  }
+}

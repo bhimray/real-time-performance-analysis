@@ -1,0 +1,16 @@
+[System]
+Version=2.1
+SystemType=SingleProcessorSystem
+Status=Start
+DAQService=DsDAQ
+File=ASM_Traffic.osa
+RTP=ASM_Traffic
+[ASM_Traffic]
+ID=AXi0BbMlcWhGNlfcPcHKjraosVOkvaa8qjqIZ4snb13VON4x/tJsfmgx317/wF9SYhpEyJKk72yYwWx2Wr7buo40AeQj+A/VbDgosCg3ZYMos5o7QBFuCGf7MwSSJWbhuMRXGfbVWgAm6xwes7yRZAzEc4Tq82TsAB657mpDS/dO2sLg
+Type=Offline
+BoardName=Offline
+State=Enabled
+ServiceID=1
+TraceFile=ASM_Traffic.trc
+
+

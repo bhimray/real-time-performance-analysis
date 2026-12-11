@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<VariableDescriptionMetaData SchemaVersion="1">
+  <SerializedFileName>Application_001.vdp</SerializedFileName>
+  <IsActive>true</IsActive>
+  <FileName>Application_001.sdf</FileName>
+  <VariableDescriptionSourcePathAndFileName>..\..\..\..\..\..\Project_003\Application_001\Build Results\Application_001.sdf</VariableDescriptionSourcePathAndFileName>
+  <ImportOptions>
+    <DisableLookupDetection>false</DisableLookupDetection>
+    <MeasurementArrayOmitThreshold>10000</MeasurementArrayOmitThreshold>
+    <ValueBlockOmitThreshold>10000</ValueBlockOmitThreshold>
+  </ImportOptions>
+  <BuildResultXilMapping>
+    <IsActive>false</IsActive>
+    <FileName></FileName>
+    <SourcePathAndFileName></SourcePathAndFileName>
+  </BuildResultXilMapping>
+</VariableDescriptionMetaData>

@@ -7,3 +7,4 @@
 *.sldd binary
 *.docx binary
 *.mat binary
+integrations/aurelion/project_3.zip filter=lfs diff=lfs merge=lfs -text

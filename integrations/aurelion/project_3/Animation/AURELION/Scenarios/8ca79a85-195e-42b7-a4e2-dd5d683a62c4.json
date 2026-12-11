@@ -1,0 +1,17 @@
+{
+  "id": "8ca79a85-195e-42b7-a4e2-dd5d683a62c4",
+  "version": 7,
+  "name": "Highway_A33_Paderborn",
+  "description": "",
+  "modifiedOn": 1795114162,
+  "type": "ModelDesk",
+  "imageFile": "./Scenarios/8ca79a85-195e-42b7-a4e2-dd5d683a62c4/Preview.png",
+  "scenery": {
+    "selection": "aur",
+    "scene": {
+      "name": "Highway_A33_Paderborn",
+      "path": "/AUR_MapsBasic/Scenes/Highway_A33_Paderborn/Highway_A33_Paderborn"
+    },
+    "isAvailable": true
+  }
+}

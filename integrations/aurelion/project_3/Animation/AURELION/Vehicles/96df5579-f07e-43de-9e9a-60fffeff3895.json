@@ -1,0 +1,39 @@
+{
+  "id": "96df5579-f07e-43de-9e9a-60fffeff3895",
+  "name": "dSPACE sensor car",
+  "description": "dSPACE sensor car with front camera",
+  "imageFile": "./Vehicles/96df5579-f07e-43de-9e9a-60fffeff3895/Preview.png",
+  "modifiedOn": 1795114162,
+  "sensorInstances": [
+    {
+      "id": "70b16d36-8cf4-414d-a3e6-759c17662e72",
+      "name": "Front camera",
+      "sensorId": "7c1134c7-ae5d-4f9f-aae7-1c8d8dbe15f6",
+      "enable": true,
+      "position": [
+        -1.333,
+        0,
+        1.344
+      ],
+      "rotation": [
+        0,
+        6.7,
+        0
+      ],
+      "isValid": true,
+      "vehicleComponentId": "fef80b30-757d-4500-bf84-f4001529d359",
+      "sensorNumber": 1
+    }
+  ],
+  "components": [
+    {
+      "id": "fef80b30-757d-4500-bf84-f4001529d359",
+      "name": "Car",
+      "assetPath": "/AUR_VehiclesExtended/3DContent/Vehicles/Cars/BP_dSPACE_SensorCar",
+      "model3d": "./Vehicles/96df5579-f07e-43de-9e9a-60fffeff3895/Model3D.glb",
+      "baseDataStream": "chassis",
+      "assetType": "aurelion-asset"
+    }
+  ],
+  "version": 5
+}

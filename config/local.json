@@ -1,6 +1,6 @@
 {
-  "acados_root": "C:\\Users\\bxr240009\\Downloads\\bim\\real-time-performance-analysis\\dependencies\\acados-v054",
-  "casadi_root": "C:\\Users\\bxr240009\\Downloads\\bim\\real-time-performance-analysis\\dependencies\\casadi-3.7.0",
+  "acados_root": "C:/Users/zxw240006/Documents/bxr240009/real-time-performance-analysis/dependencies/acados-v054",
+  "casadi_root": "C:/Users/zxw240006/Documents/bxr240009/real-time-performance-analysis/dependencies/casadi-3.7.0",
   "external_build_root": "C:\\Users\\bxr240009\\Downloads\\bim\\real-time-performance-analysis\\build\\desktop",
   "external_results_root": "",
   "notes": "Validated R2026b / MinGW 14.2.0 / acados 0.5.4 / CasADi 3.7.0 on 2026-10-29. Restart MATLAB after Java configuration.",

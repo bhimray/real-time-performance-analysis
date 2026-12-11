@@ -1,0 +1,24 @@
+{
+  "id": "bd674ebd-b88a-4bdd-bfcc-85838c18c40d",
+  "version": 7,
+  "name": "Active road from ModelDesk",
+  "description": "",
+  "modifiedOn": 1795114162,
+  "type": "ModelDesk",
+  "imageFile": "./Scenarios/bd674ebd-b88a-4bdd-bfcc-85838c18c40d/Preview.png",
+  "scenery": {
+    "selection": "rsg",
+    "vegetationGeneration": {
+      "enabled": true,
+      "density": 30,
+      "generationCorridorMin": 3,
+      "generationCorridorMax": 400,
+      "grassGeneration": true
+    },
+    "materialDamage": {
+      "enabled": true,
+      "roadMarkingDamage": 0,
+      "roadMarkingBrightness": 100
+    }
+  }
+}

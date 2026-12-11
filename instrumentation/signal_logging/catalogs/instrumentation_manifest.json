@@ -1,0 +1,7 @@
+{
+  "instrumented_model_sha256": "037ae1cebd3bdb4b043373a85218a38e20a54f779f14727f7015c26b6b06e682",
+  "model_saved_unix_time": 1796961106.0156908,
+  "model_name": "nmpc_controller_updated_R2024b",
+  "target_build_verified": false,
+  "runtime_acquisition_verified": false
+}

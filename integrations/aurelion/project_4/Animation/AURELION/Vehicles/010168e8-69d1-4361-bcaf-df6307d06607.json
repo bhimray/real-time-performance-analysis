@@ -1,0 +1,33 @@
+{
+  "id": "010168e8-69d1-4361-bcaf-df6307d06607",
+  "name": "Mid size car",
+  "description": "Mid size car with front camera",
+  "imageFile": "./Vehicles/010168e8-69d1-4361-bcaf-df6307d06607/Preview.png",
+  "modifiedOn": 1795213832,
+  "sensorInstances": [
+    {
+      "id": "1173df0c-9534-4365-af91-c54afae02506",
+      "name": "Front camera",
+      "sensorId": "21c9742f-4114-499c-a37f-0048e4996bfd",
+      "enable": true,
+      "position": [
+        -1.307037325954777, 0.012523194382978442, 0.9208316180472961
+      ],
+      "rotation": [0, 0, 0],
+      "isValid": true,
+      "vehicleComponentId": "fc54f8d2-7a33-4727-a3df-b5c986f16d74",
+      "sensorNumber": 1
+    }
+  ],
+  "components": [
+    {
+      "id": "fc54f8d2-7a33-4727-a3df-b5c986f16d74",
+      "name": "Car",
+      "assetPath": "/AUR_AssetMaster/3DContent/Vehicles/Cars/BP_ASM_Coupe",
+      "model3d": "./Vehicles/010168e8-69d1-4361-bcaf-df6307d06607/Model3D.glb",
+      "baseDataStream": "chassis",
+      "assetType": "aurelion-asset"
+    }
+  ],
+  "version": 5
+}

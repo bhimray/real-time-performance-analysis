@@ -1,0 +1,15 @@
+[System]
+Version=2.2
+SystemType=SingleProcessorSystem
+DAQService=DsDAQ
+DsDAQBackground=1
+Status=Start
+File=ASM_Traffic.rta
+RTP=1
+
+[1]
+ID=d511d02f-07c0-476b-a6de-0a100f894038
+Type=DSRTPC
+ServiceID=1
+TraceFile=ASM_Traffic.trc
+

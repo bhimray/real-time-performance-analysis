@@ -1,6 +1,6 @@
 % Run in the base workspace before using ASM_Traffic.
-root = 'C:\Users\bxr240009\Downloads\bim\real-time-performance-analysis';
-
+root = 'C:/Users/zxw240006/Documents/bxr240009/real-time-performance-analysis';
+% root = 'C:\Users\bxr240009\Downloads\bim\real-time-performance-analysis';
 variantFolder = fullfile(root, 'integrations', 'aurelion', ...
     'project_2', 'Simulation', ...
     '_MidSizeCarBrkHydBasicTraffic', 'IniFiles');
