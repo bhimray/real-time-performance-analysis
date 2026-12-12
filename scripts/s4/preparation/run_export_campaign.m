@@ -1,0 +1,16 @@
+%% Inputs (run startup_project first)
+dataRoot = fullfile(ecu.io.dataRoot(),"S4","F1");
+libraryFile = fullfile(dataRoot,"dataset","instances","instance_library_v1.mat");
+library = ecu.s4.support.readArtifact(libraryFile);
+instanceIds = 1; % Pilot first; [] exports all existing library IDs.
+acquisitionStarts = ["warm","cold"];
+repetitions = 1;
+outputFolder = fullfile(dataRoot,"acquisition","definitions","first_batch");
+
+%% Export existing definitions only; no device calls or solver execution
+campaign = ecu.s4.preparation.exportCampaign( ...
+    library, ...
+    InstanceIds=instanceIds, ...
+    AcquisitionStarts=acquisitionStarts, ...
+    Repetitions=repetitions, ...
+    OutputFolder=outputFolder);
