@@ -54,3 +54,5 @@ acceptance checks pass, and update this index. Execution plans preserve history.
 - [Family 1 SCALEXIO acquisition automation](active/scalexio-acquisition-2026-12-11.md): instance export, finite capture coordinator and pending lab commissioning.
 
 - [Isolated JSON-to-ModelDesk mapping and one-run test](active/isolated-instance-run-2026-12-12.md) — 25 m origin adapter, UI-only mapper, guarded single acquisition.
+
+- [Sequential family-instance loop](active/family-instance-loop-2026-12-12.md)

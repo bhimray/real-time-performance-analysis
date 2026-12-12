@@ -22,6 +22,7 @@ def observe_maneuver(backend, timeouts, event, clock=time.monotonic, sleep=time.
     seen_stopping = False
     last_state = None
     previous_native = None
+    waiting_confirmations = 0
     reset_pending_at = None
     last_before_reset = None
     reset_grace = timeouts.get("terminal_reset", 1.0)
@@ -38,7 +39,7 @@ def observe_maneuver(backend, timeouts, event, clock=time.monotonic, sleep=time.
         # visible one sample before the Waiting state reaches the host.
         backwards = previous_native is not None and native_time < previous_native
         reset_candidate = (
-            seen_running and (seen_stopping or state == 4)
+            seen_running and (seen_stopping or state in (4, 5))
             and state in (4, 5) and native_time == 0
             and previous_native is not None and previous_native > 0
         )
@@ -79,12 +80,20 @@ def observe_maneuver(backend, timeouts, event, clock=time.monotonic, sleep=time.
             seen_stopping = True
         elif state == 5 and seen_running:
             if not seen_stopping:
-                raise RuntimeError(
-                    "Stopping state 4 was not observed; retain the recording and review."
-                )
+                if native_time != 0:
+                    raise RuntimeError("Waiting without Stopping requires native time zero.")
+                waiting_confirmations += 1
+                if waiting_confirmations < 2:
+                    sleep(min(timeouts["poll"], max(0, run_deadline - clock())))
+                    if clock() >= run_deadline:
+                        raise TimeoutError("Waiting confirmation exceeded the overall run deadline.")
+                    continue
+                event("stopping_not_sampled", state=5, native_maneuver_time_s=0,
+                      waiting_confirmations=waiting_confirmations)
             return {
                 "running_observed": True,
-                "stopping_observed": True,
+                "stopping_observed": seen_stopping,
+                "waiting_confirmations": waiting_confirmations,
                 "final_state": 5,
                 "last_native_maneuver_time_s": native_time,
                 "terminal_clock_reset_observed": terminal_clock_reset,

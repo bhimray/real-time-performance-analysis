@@ -1,0 +1,6315 @@
+{
+  "schema_version": 1,
+  "family": 1,
+  "data_root": "C:\\Users\\zxw240006\\Documents\\bxr240009\\real-time-performance-analysis-R2024b\\data",
+  "units": {
+    "distance": "m",
+    "speed": "m/s",
+    "acceleration": "m/s^2",
+    "angle": "rad",
+    "time": "s"
+  },
+  "jobs": [
+    {
+      "recording": "F1_0001_warm_run01",
+      "split": "training",
+      "acquisition_start": "warm",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 1,
+        "seed": 1001,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.30623217954880544,
+            0.26506356560750577,
+            0.19606006315115143,
+            0.43052147656704765,
+            0.023113551992055226,
+            0.19578191508398635,
+            0.35280528846872561
+          ],
+          "e0_m": -0.11626069227071673,
+          "psi0_rad": -0.016401657252178674,
+          "vx0_mps": 21.960600631511515,
+          "d0_m": 33.610429531340955,
+          "alead_mps2": -5.9306593440238347,
+          "vt_mps": 13.33107403709942,
+          "dt_m": 23.820132211718139,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 21.960600631511515
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            -0.11626069227071673,
+            -0.016401657252178674,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 21.960600631511515,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 33.610429531340955,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 21.960600631511515,
+            "acceleration_mps2": -5.9306593440238347,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 23.820132211718139,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 13.33107403709942,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0001_cold_run01",
+      "split": "training",
+      "acquisition_start": "cold",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 1,
+        "seed": 1001,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.30623217954880544,
+            0.26506356560750577,
+            0.19606006315115143,
+            0.43052147656704765,
+            0.023113551992055226,
+            0.19578191508398635,
+            0.35280528846872561
+          ],
+          "e0_m": -0.11626069227071673,
+          "psi0_rad": -0.016401657252178674,
+          "vx0_mps": 21.960600631511515,
+          "d0_m": 33.610429531340955,
+          "alead_mps2": -5.9306593440238347,
+          "vt_mps": 13.33107403709942,
+          "dt_m": 23.820132211718139,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 21.960600631511515
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            -0.11626069227071673,
+            -0.016401657252178674,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 21.960600631511515,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 33.610429531340955,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 21.960600631511515,
+            "acceleration_mps2": -5.9306593440238347,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 23.820132211718139,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 13.33107403709942,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0002_warm_run01",
+      "split": "training",
+      "acquisition_start": "warm",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 2,
+        "seed": 1002,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.12898828866186995,
+            0.46115618279230941,
+            0.41615393127344746,
+            0.60272423157656729,
+            0.18306804693728518,
+            0.41791271334206503,
+            0.13408870644786264
+          ],
+          "e0_m": -0.22260702680287803,
+          "psi0_rad": -0.0027118100172681234,
+          "vx0_mps": 24.161539312734476,
+          "d0_m": 37.054484631531345,
+          "alead_mps2": -5.450795859188144,
+          "vt_mps": 17.086928306128932,
+          "dt_m": 18.352217661196566,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 24.161539312734476
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            -0.22260702680287803,
+            -0.0027118100172681234,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 24.161539312734476,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 37.054484631531345,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 24.161539312734476,
+            "acceleration_mps2": -5.450795859188144,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 18.352217661196566,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 17.086928306128932,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0002_cold_run01",
+      "split": "training",
+      "acquisition_start": "cold",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 2,
+        "seed": 1002,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.12898828866186995,
+            0.46115618279230941,
+            0.41615393127344746,
+            0.60272423157656729,
+            0.18306804693728518,
+            0.41791271334206503,
+            0.13408870644786264
+          ],
+          "e0_m": -0.22260702680287803,
+          "psi0_rad": -0.0027118100172681234,
+          "vx0_mps": 24.161539312734476,
+          "d0_m": 37.054484631531345,
+          "alead_mps2": -5.450795859188144,
+          "vt_mps": 17.086928306128932,
+          "dt_m": 18.352217661196566,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 24.161539312734476
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            -0.22260702680287803,
+            -0.0027118100172681234,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 24.161539312734476,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 37.054484631531345,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 24.161539312734476,
+            "acceleration_mps2": -5.450795859188144,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 18.352217661196566,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 17.086928306128932,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0003_warm_run01",
+      "split": "training",
+      "acquisition_start": "warm",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 3,
+        "seed": 1003,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.59780579808997081,
+            0.43593378885993883,
+            0.016869993891598267,
+            0.596687458392203,
+            0.894978101055347,
+            0.53462756446219983,
+            0.0059553037733860448
+          ],
+          "e0_m": 0.058683478853982507,
+          "psi0_rad": -0.00447266529468775,
+          "vx0_mps": 20.168699938915982,
+          "d0_m": 36.933749167844063,
+          "alead_mps2": -3.3150656968339591,
+          "vt_mps": 13.91109289015138,
+          "dt_m": 15.148882594334651,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 20.168699938915982
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            0.058683478853982507,
+            -0.00447266529468775,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 20.168699938915982,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 36.933749167844063,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 20.168699938915982,
+            "acceleration_mps2": -3.3150656968339591,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 15.148882594334651,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 13.91109289015138,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0003_cold_run01",
+      "split": "training",
+      "acquisition_start": "cold",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 3,
+        "seed": 1003,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.59780579808997081,
+            0.43593378885993883,
+            0.016869993891598267,
+            0.596687458392203,
+            0.894978101055347,
+            0.53462756446219983,
+            0.0059553037733860448
+          ],
+          "e0_m": 0.058683478853982507,
+          "psi0_rad": -0.00447266529468775,
+          "vx0_mps": 20.168699938915982,
+          "d0_m": 36.933749167844063,
+          "alead_mps2": -3.3150656968339591,
+          "vt_mps": 13.91109289015138,
+          "dt_m": 15.148882594334651,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 20.168699938915982
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            0.058683478853982507,
+            -0.00447266529468775,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 20.168699938915982,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 36.933749167844063,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 20.168699938915982,
+            "acceleration_mps2": -3.3150656968339591,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 15.148882594334651,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 13.91109289015138,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0004_warm_run01",
+      "split": "training",
+      "acquisition_start": "warm",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 4,
+        "seed": 1004,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.038951638486158124,
+            0.85649586008824008,
+            0.74650030795705979,
+            0.86392789324490593,
+            0.55998440565983754,
+            0.080483073554192708,
+            0.23163629849403133
+          ],
+          "e0_m": -0.2766290169083051,
+          "psi0_rad": 0.02488810611307533,
+          "vx0_mps": 27.4650030795706,
+          "d0_m": 42.278557864898119,
+          "alead_mps2": -4.3200467830204872,
+          "vt_mps": 18.02838459444995,
+          "dt_m": 20.790907462350784,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 27.4650030795706
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            -0.2766290169083051,
+            0.02488810611307533,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 27.4650030795706,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 42.278557864898119,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 27.4650030795706,
+            "acceleration_mps2": -4.3200467830204872,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 20.790907462350784,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 18.02838459444995,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0004_cold_run01",
+      "split": "training",
+      "acquisition_start": "cold",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 4,
+        "seed": 1004,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.038951638486158124,
+            0.85649586008824008,
+            0.74650030795705979,
+            0.86392789324490593,
+            0.55998440565983754,
+            0.080483073554192708,
+            0.23163629849403133
+          ],
+          "e0_m": -0.2766290169083051,
+          "psi0_rad": 0.02488810611307533,
+          "vx0_mps": 27.4650030795706,
+          "d0_m": 42.278557864898119,
+          "alead_mps2": -4.3200467830204872,
+          "vt_mps": 18.02838459444995,
+          "dt_m": 20.790907462350784,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 27.4650030795706
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            -0.2766290169083051,
+            0.02488810611307533,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 27.4650030795706,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 42.278557864898119,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 27.4650030795706,
+            "acceleration_mps2": -4.3200467830204872,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 20.790907462350784,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 18.02838459444995,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0005_warm_run01",
+      "split": "training",
+      "acquisition_start": "warm",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 5,
+        "seed": 1005,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.65921443090764109,
+            0.070801318482696662,
+            0.47047909816749522,
+            0.84298518548292434,
+            0.17508148468105023,
+            0.21224689997206603,
+            0.21788381443233895
+          ],
+          "e0_m": 0.095528658544584644,
+          "psi0_rad": -0.029963720550781902,
+          "vx0_mps": 24.704790981674954,
+          "d0_m": 41.85970370965849,
+          "alead_mps2": -5.4747555459568495,
+          "vt_mps": 16.190519281479418,
+          "dt_m": 20.447095360808476,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 24.704790981674954
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            0.095528658544584644,
+            -0.029963720550781902,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 24.704790981674954,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 41.85970370965849,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 24.704790981674954,
+            "acceleration_mps2": -5.4747555459568495,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 20.447095360808476,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 16.190519281479418,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0005_cold_run01",
+      "split": "training",
+      "acquisition_start": "cold",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 5,
+        "seed": 1005,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.65921443090764109,
+            0.070801318482696662,
+            0.47047909816749522,
+            0.84298518548292434,
+            0.17508148468105023,
+            0.21224689997206603,
+            0.21788381443233895
+          ],
+          "e0_m": 0.095528658544584644,
+          "psi0_rad": -0.029963720550781902,
+          "vx0_mps": 24.704790981674954,
+          "d0_m": 41.85970370965849,
+          "alead_mps2": -5.4747555459568495,
+          "vt_mps": 16.190519281479418,
+          "dt_m": 20.447095360808476,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 24.704790981674954
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            0.095528658544584644,
+            -0.029963720550781902,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 24.704790981674954,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 41.85970370965849,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 24.704790981674954,
+            "acceleration_mps2": -5.4747555459568495,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 20.447095360808476,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 16.190519281479418,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0006_warm_run01",
+      "split": "training",
+      "acquisition_start": "warm",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 6,
+        "seed": 1006,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.74312736219790154,
+            0.22642433492543756,
+            0.64253382973423168,
+            0.882355460160447,
+            0.74069876705812521,
+            0.72126355377697682,
+            0.29534783918396779
+          ],
+          "e0_m": 0.1458764173187409,
+          "psi0_rad": -0.01909918443553749,
+          "vx0_mps": 26.425338297342318,
+          "d0_m": 42.647109203208942,
+          "alead_mps2": -3.7779036988256243,
+          "vt_mps": 21.474183173781157,
+          "dt_m": 22.383695979599196,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 26.425338297342318
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            0.1458764173187409,
+            -0.01909918443553749,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 26.425338297342318,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 42.647109203208942,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 26.425338297342318,
+            "acceleration_mps2": -3.7779036988256243,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 22.383695979599196,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 21.474183173781157,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0006_cold_run01",
+      "split": "training",
+      "acquisition_start": "cold",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 6,
+        "seed": 1006,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.74312736219790154,
+            0.22642433492543756,
+            0.64253382973423168,
+            0.882355460160447,
+            0.74069876705812521,
+            0.72126355377697682,
+            0.29534783918396779
+          ],
+          "e0_m": 0.1458764173187409,
+          "psi0_rad": -0.01909918443553749,
+          "vx0_mps": 26.425338297342318,
+          "d0_m": 42.647109203208942,
+          "alead_mps2": -3.7779036988256243,
+          "vt_mps": 21.474183173781157,
+          "dt_m": 22.383695979599196,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 26.425338297342318
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            0.1458764173187409,
+            -0.01909918443553749,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 26.425338297342318,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 42.647109203208942,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 26.425338297342318,
+            "acceleration_mps2": -3.7779036988256243,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 22.383695979599196,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 21.474183173781157,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0007_warm_run01",
+      "split": "training",
+      "acquisition_start": "warm",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 7,
+        "seed": 1007,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.54824990025459908,
+            0.79722129655245122,
+            0.0061088908864240787,
+            0.71566093102010042,
+            0.53371364637666086,
+            0.26455623046960941,
+            0.70590514521186176
+          ],
+          "e0_m": 0.028949940152759424,
+          "psi0_rad": 0.020749960927546978,
+          "vx0_mps": 20.061088908864242,
+          "d0_m": 39.313218620402012,
+          "alead_mps2": -4.3988590608700173,
+          "vt_mps": 11.912982522151509,
+          "dt_m": 32.647628630296545,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 20.061088908864242
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            0.028949940152759424,
+            0.020749960927546978,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 20.061088908864242,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 39.313218620402012,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 20.061088908864242,
+            "acceleration_mps2": -4.3988590608700173,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 32.647628630296545,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 11.912982522151509,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0007_cold_run01",
+      "split": "training",
+      "acquisition_start": "cold",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 7,
+        "seed": 1007,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.54824990025459908,
+            0.79722129655245122,
+            0.0061088908864240787,
+            0.71566093102010042,
+            0.53371364637666086,
+            0.26455623046960941,
+            0.70590514521186176
+          ],
+          "e0_m": 0.028949940152759424,
+          "psi0_rad": 0.020749960927546978,
+          "vx0_mps": 20.061088908864242,
+          "d0_m": 39.313218620402012,
+          "alead_mps2": -4.3988590608700173,
+          "vt_mps": 11.912982522151509,
+          "dt_m": 32.647628630296545,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 20.061088908864242
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            0.028949940152759424,
+            0.020749960927546978,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 20.061088908864242,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 39.313218620402012,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 20.061088908864242,
+            "acceleration_mps2": -4.3988590608700173,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 32.647628630296545,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 11.912982522151509,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0008_warm_run01",
+      "split": "training",
+      "acquisition_start": "warm",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 8,
+        "seed": 1008,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.61400253259063764,
+            0.92973951048529047,
+            0.25491013122826134,
+            0.61643544050162613,
+            0.34801578387708532,
+            0.10042957788336426,
+            0.8106140035702073
+          ],
+          "e0_m": 0.068401519554382562,
+          "psi0_rad": 0.030001477535508053,
+          "vx0_mps": 22.549101312282612,
+          "d0_m": 37.328708810032524,
+          "alead_mps2": -4.9559526483687435,
+          "vt_mps": 13.252108357466163,
+          "dt_m": 35.265350089255179,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 22.549101312282612
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            0.068401519554382562,
+            0.030001477535508053,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 22.549101312282612,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 37.328708810032524,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 22.549101312282612,
+            "acceleration_mps2": -4.9559526483687435,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 35.265350089255179,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 13.252108357466163,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0008_cold_run01",
+      "split": "training",
+      "acquisition_start": "cold",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 8,
+        "seed": 1008,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.61400253259063764,
+            0.92973951048529047,
+            0.25491013122826134,
+            0.61643544050162613,
+            0.34801578387708532,
+            0.10042957788336426,
+            0.8106140035702073
+          ],
+          "e0_m": 0.068401519554382562,
+          "psi0_rad": 0.030001477535508053,
+          "vx0_mps": 22.549101312282612,
+          "d0_m": 37.328708810032524,
+          "alead_mps2": -4.9559526483687435,
+          "vt_mps": 13.252108357466163,
+          "dt_m": 35.265350089255179,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 22.549101312282612
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            0.068401519554382562,
+            0.030001477535508053,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 22.549101312282612,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 37.328708810032524,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 22.549101312282612,
+            "acceleration_mps2": -4.9559526483687435,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 35.265350089255179,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 13.252108357466163,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0009_warm_run01",
+      "split": "training",
+      "acquisition_start": "warm",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 9,
+        "seed": 1009,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.6148802795643854,
+            0.16457462524340738,
+            0.300991296306903,
+            0.27344889840680608,
+            0.795126622290495,
+            0.54824224508822161,
+            0.48201293417434821
+          ],
+          "e0_m": 0.068928167738631252,
+          "psi0_rad": -0.02341710873695366,
+          "vx0_mps": 23.009912963069031,
+          "d0_m": 30.468977968136123,
+          "alead_mps2": -3.6146201331285148,
+          "vt_mps": 16.847608678686584,
+          "dt_m": 27.050323354358703,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 23.009912963069031
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            0.068928167738631252,
+            -0.02341710873695366,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 23.009912963069031,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 30.468977968136123,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 23.009912963069031,
+            "acceleration_mps2": -3.6146201331285148,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 27.050323354358703,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 16.847608678686584,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0009_cold_run01",
+      "split": "training",
+      "acquisition_start": "cold",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 9,
+        "seed": 1009,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.6148802795643854,
+            0.16457462524340738,
+            0.300991296306903,
+            0.27344889840680608,
+            0.795126622290495,
+            0.54824224508822161,
+            0.48201293417434821
+          ],
+          "e0_m": 0.068928167738631252,
+          "psi0_rad": -0.02341710873695366,
+          "vx0_mps": 23.009912963069031,
+          "d0_m": 30.468977968136123,
+          "alead_mps2": -3.6146201331285148,
+          "vt_mps": 16.847608678686584,
+          "dt_m": 27.050323354358703,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 23.009912963069031
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            0.068928167738631252,
+            -0.02341710873695366,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 23.009912963069031,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 30.468977968136123,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 23.009912963069031,
+            "acceleration_mps2": -3.6146201331285148,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 27.050323354358703,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 16.847608678686584,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0010_warm_run01",
+      "split": "training",
+      "acquisition_start": "warm",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 10,
+        "seed": 1010,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.39425648611720321,
+            0.1755924719507771,
+            0.072705860366621411,
+            0.19188086780745994,
+            0.399804308410452,
+            0.41812333167340221,
+            0.76258210302169049
+          ],
+          "e0_m": -0.063446108329678064,
+          "psi0_rad": -0.022647917930859188,
+          "vx0_mps": 20.727058603666215,
+          "d0_m": 28.8376173561492,
+          "alead_mps2": -4.8005870747686439,
+          "vt_mps": 13.653921925380031,
+          "dt_m": 34.064552575542265,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 20.727058603666215
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            -0.063446108329678064,
+            -0.022647917930859188,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 20.727058603666215,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 28.8376173561492,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 20.727058603666215,
+            "acceleration_mps2": -4.8005870747686439,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 34.064552575542265,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 13.653921925380031,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0010_cold_run01",
+      "split": "training",
+      "acquisition_start": "cold",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 10,
+        "seed": 1010,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.39425648611720321,
+            0.1755924719507771,
+            0.072705860366621411,
+            0.19188086780745994,
+            0.399804308410452,
+            0.41812333167340221,
+            0.76258210302169049
+          ],
+          "e0_m": -0.063446108329678064,
+          "psi0_rad": -0.022647917930859188,
+          "vx0_mps": 20.727058603666215,
+          "d0_m": 28.8376173561492,
+          "alead_mps2": -4.8005870747686439,
+          "vt_mps": 13.653921925380031,
+          "dt_m": 34.064552575542265,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 20.727058603666215
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            -0.063446108329678064,
+            -0.022647917930859188,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 20.727058603666215,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 28.8376173561492,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 20.727058603666215,
+            "acceleration_mps2": -4.8005870747686439,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 34.064552575542265,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 13.653921925380031,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0011_warm_run01",
+      "split": "training",
+      "acquisition_start": "warm",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 11,
+        "seed": 1011,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.65568086633059963,
+            0.385740586463589,
+            0.62651214528037236,
+            0.11218276242880088,
+            0.80802824176979859,
+            0.4778868931234046,
+            0.6265377790118094
+          ],
+          "e0_m": 0.09340851979835979,
+          "psi0_rad": -0.0079768118704326,
+          "vx0_mps": 26.265121452803726,
+          "d0_m": 27.243655248576019,
+          "alead_mps2": -3.5759152746906042,
+          "vt_mps": 19.610329704667556,
+          "dt_m": 30.663444475295236,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 26.265121452803726
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            0.09340851979835979,
+            -0.0079768118704326,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 26.265121452803726,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 27.243655248576019,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 26.265121452803726,
+            "acceleration_mps2": -3.5759152746906042,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 30.663444475295236,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 19.610329704667556,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0011_cold_run01",
+      "split": "training",
+      "acquisition_start": "cold",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 11,
+        "seed": 1011,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.65568086633059963,
+            0.385740586463589,
+            0.62651214528037236,
+            0.11218276242880088,
+            0.80802824176979859,
+            0.4778868931234046,
+            0.6265377790118094
+          ],
+          "e0_m": 0.09340851979835979,
+          "psi0_rad": -0.0079768118704326,
+          "vx0_mps": 26.265121452803726,
+          "d0_m": 27.243655248576019,
+          "alead_mps2": -3.5759152746906042,
+          "vt_mps": 19.610329704667556,
+          "dt_m": 30.663444475295236,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 26.265121452803726
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            0.09340851979835979,
+            -0.0079768118704326,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 26.265121452803726,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 27.243655248576019,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 26.265121452803726,
+            "acceleration_mps2": -3.5759152746906042,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 30.663444475295236,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 19.610329704667556,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0012_warm_run01",
+      "split": "training",
+      "acquisition_start": "warm",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 12,
+        "seed": 1012,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.026729353221241814,
+            0.792796321931629,
+            0.25236475353869836,
+            0.79726584266540579,
+            0.30721521261738693,
+            0.56233201367474,
+            0.64530381876059406
+          ],
+          "e0_m": -0.28396238806725488,
+          "psi0_rad": 0.020441039421744835,
+          "vx0_mps": 22.523647535386985,
+          "d0_m": 40.945316853308114,
+          "alead_mps2": -5.0783543621478389,
+          "vt_mps": 16.459971631110164,
+          "dt_m": 31.132595469014852,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 22.523647535386985
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            -0.28396238806725488,
+            0.020441039421744835,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 22.523647535386985,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 40.945316853308114,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 22.523647535386985,
+            "acceleration_mps2": -5.0783543621478389,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 31.132595469014852,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 16.459971631110164,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0012_cold_run01",
+      "split": "training",
+      "acquisition_start": "cold",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 12,
+        "seed": 1012,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.026729353221241814,
+            0.792796321931629,
+            0.25236475353869836,
+            0.79726584266540579,
+            0.30721521261738693,
+            0.56233201367474,
+            0.64530381876059406
+          ],
+          "e0_m": -0.28396238806725488,
+          "psi0_rad": 0.020441039421744835,
+          "vx0_mps": 22.523647535386985,
+          "d0_m": 40.945316853308114,
+          "alead_mps2": -5.0783543621478389,
+          "vt_mps": 16.459971631110164,
+          "dt_m": 31.132595469014852,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 22.523647535386985
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            -0.28396238806725488,
+            0.020441039421744835,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 22.523647535386985,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 40.945316853308114,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 22.523647535386985,
+            "acceleration_mps2": -5.0783543621478389,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 31.132595469014852,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 16.459971631110164,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0013_warm_run01",
+      "split": "training",
+      "acquisition_start": "warm",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 13,
+        "seed": 1013,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.55703859225683583,
+            0.055170863429052863,
+            0.26398732385729629,
+            0.85940417491130572,
+            0.42018610241437904,
+            0.022317757517967829,
+            0.027098834539045602
+          ],
+          "e0_m": 0.034223155354101475,
+          "psi0_rad": -0.031054932167866187,
+          "vx0_mps": 22.639873238572964,
+          "d0_m": 42.188083498226113,
+          "alead_mps2": -4.7394416927568628,
+          "vt_mps": 12.796097541198739,
+          "dt_m": 15.67747086347614,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 22.639873238572964
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            0.034223155354101475,
+            -0.031054932167866187,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 22.639873238572964,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 42.188083498226113,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 22.639873238572964,
+            "acceleration_mps2": -4.7394416927568628,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 15.67747086347614,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 12.796097541198739,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0013_cold_run01",
+      "split": "training",
+      "acquisition_start": "cold",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 13,
+        "seed": 1013,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.55703859225683583,
+            0.055170863429052863,
+            0.26398732385729629,
+            0.85940417491130572,
+            0.42018610241437904,
+            0.022317757517967829,
+            0.027098834539045602
+          ],
+          "e0_m": 0.034223155354101475,
+          "psi0_rad": -0.031054932167866187,
+          "vx0_mps": 22.639873238572964,
+          "d0_m": 42.188083498226113,
+          "alead_mps2": -4.7394416927568628,
+          "vt_mps": 12.796097541198739,
+          "dt_m": 15.67747086347614,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 22.639873238572964
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            0.034223155354101475,
+            -0.031054932167866187,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 22.639873238572964,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 42.188083498226113,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 22.639873238572964,
+            "acceleration_mps2": -4.7394416927568628,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 15.67747086347614,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 12.796097541198739,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0014_warm_run01",
+      "split": "training",
+      "acquisition_start": "warm",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 14,
+        "seed": 1014,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.23179942487860417,
+            0.70221227461510294,
+            0.33082777668331431,
+            0.090934409756337042,
+            0.72078285133020947,
+            0.93388447541007658,
+            0.75260948336160682
+          ],
+          "e0_m": -0.16092034507283751,
+          "psi0_rad": 0.014117079919921982,
+          "vx0_mps": 23.308277766833143,
+          "d0_m": 26.81868819512674,
+          "alead_mps2": -3.8376514460093718,
+          "vt_mps": 19.845469094703681,
+          "dt_m": 33.81523708404017,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 23.308277766833143
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            -0.16092034507283751,
+            0.014117079919921982,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 23.308277766833143,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 26.81868819512674,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 23.308277766833143,
+            "acceleration_mps2": -3.8376514460093718,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 33.81523708404017,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 19.845469094703681,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0014_cold_run01",
+      "split": "training",
+      "acquisition_start": "cold",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 14,
+        "seed": 1014,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.23179942487860417,
+            0.70221227461510294,
+            0.33082777668331431,
+            0.090934409756337042,
+            0.72078285133020947,
+            0.93388447541007658,
+            0.75260948336160682
+          ],
+          "e0_m": -0.16092034507283751,
+          "psi0_rad": 0.014117079919921982,
+          "vx0_mps": 23.308277766833143,
+          "d0_m": 26.81868819512674,
+          "alead_mps2": -3.8376514460093718,
+          "vt_mps": 19.845469094703681,
+          "dt_m": 33.81523708404017,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 23.308277766833143
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            -0.16092034507283751,
+            0.014117079919921982,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 23.308277766833143,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 26.81868819512674,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 23.308277766833143,
+            "acceleration_mps2": -3.8376514460093718,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 33.81523708404017,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 19.845469094703681,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0015_warm_run01",
+      "split": "training",
+      "acquisition_start": "warm",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 15,
+        "seed": 1015,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.62751146827085447,
+            0.13937651587857947,
+            0.61766843513892067,
+            0.64834981369714939,
+            0.82010245814908433,
+            0.86644131368066224,
+            0.79021116780600031
+          ],
+          "e0_m": 0.07650688096251268,
+          "psi0_rad": -0.025176268631729115,
+          "vx0_mps": 26.176684351389206,
+          "d0_m": 37.966996273942989,
+          "alead_mps2": -3.539692625552747,
+          "vt_mps": 22.241773547153841,
+          "dt_m": 34.75527919515001,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 26.176684351389206
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            0.07650688096251268,
+            -0.025176268631729115,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 26.176684351389206,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 37.966996273942989,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 26.176684351389206,
+            "acceleration_mps2": -3.539692625552747,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 34.75527919515001,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 22.241773547153841,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0015_cold_run01",
+      "split": "training",
+      "acquisition_start": "cold",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 15,
+        "seed": 1015,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.62751146827085447,
+            0.13937651587857947,
+            0.61766843513892067,
+            0.64834981369714939,
+            0.82010245814908433,
+            0.86644131368066224,
+            0.79021116780600031
+          ],
+          "e0_m": 0.07650688096251268,
+          "psi0_rad": -0.025176268631729115,
+          "vx0_mps": 26.176684351389206,
+          "d0_m": 37.966996273942989,
+          "alead_mps2": -3.539692625552747,
+          "vt_mps": 22.241773547153841,
+          "dt_m": 34.75527919515001,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 26.176684351389206
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            0.07650688096251268,
+            -0.025176268631729115,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 26.176684351389206,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 37.966996273942989,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 26.176684351389206,
+            "acceleration_mps2": -3.539692625552747,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 34.75527919515001,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 22.241773547153841,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0016_warm_run01",
+      "split": "training",
+      "acquisition_start": "warm",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 16,
+        "seed": 1016,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.83863602297415474,
+            0.707189698810658,
+            0.782811301167394,
+            0.6793914704835361,
+            0.70073915925027785,
+            0.33238526680886393,
+            0.76106005330168791
+          ],
+          "e0_m": 0.20318161378449279,
+          "psi0_rad": 0.014464569681845443,
+          "vx0_mps": 27.828113011673938,
+          "d0_m": 38.587829409670718,
+          "alead_mps2": -3.8977825222491664,
+          "vt_mps": 20.154809879335986,
+          "dt_m": 34.026501332542196,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 27.828113011673938
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            0.20318161378449279,
+            0.014464569681845443,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 27.828113011673938,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 38.587829409670718,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 27.828113011673938,
+            "acceleration_mps2": -3.8977825222491664,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 34.026501332542196,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 20.154809879335986,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0016_cold_run01",
+      "split": "training",
+      "acquisition_start": "cold",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 16,
+        "seed": 1016,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.83863602297415474,
+            0.707189698810658,
+            0.782811301167394,
+            0.6793914704835361,
+            0.70073915925027785,
+            0.33238526680886393,
+            0.76106005330168791
+          ],
+          "e0_m": 0.20318161378449279,
+          "psi0_rad": 0.014464569681845443,
+          "vx0_mps": 27.828113011673938,
+          "d0_m": 38.587829409670718,
+          "alead_mps2": -3.8977825222491664,
+          "vt_mps": 20.154809879335986,
+          "dt_m": 34.026501332542196,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 27.828113011673938
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            0.20318161378449279,
+            0.014464569681845443,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 27.828113011673938,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 38.587829409670718,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 27.828113011673938,
+            "acceleration_mps2": -3.8977825222491664,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 34.026501332542196,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 20.154809879335986,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0017_warm_run01",
+      "split": "training",
+      "acquisition_start": "warm",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 17,
+        "seed": 1017,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.11253548828874316,
+            0.92045485988247688,
+            0.47301465710974844,
+            0.65905709922173283,
+            0.78308441316065525,
+            0.512620617927427,
+            0.6990764746403445
+          ],
+          "e0_m": -0.23247870702675411,
+          "psi0_rad": 0.029353286643842562,
+          "vx0_mps": 24.730146571097485,
+          "d0_m": 38.18114198443466,
+          "alead_mps2": -3.6507467605180342,
+          "vt_mps": 18.318490896589473,
+          "dt_m": 32.476911866008614,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 24.730146571097485
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            -0.23247870702675411,
+            0.029353286643842562,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 24.730146571097485,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 38.18114198443466,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 24.730146571097485,
+            "acceleration_mps2": -3.6507467605180342,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 32.476911866008614,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 18.318490896589473,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0017_cold_run01",
+      "split": "training",
+      "acquisition_start": "cold",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 17,
+        "seed": 1017,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.11253548828874316,
+            0.92045485988247688,
+            0.47301465710974844,
+            0.65905709922173283,
+            0.78308441316065525,
+            0.512620617927427,
+            0.6990764746403445
+          ],
+          "e0_m": -0.23247870702675411,
+          "psi0_rad": 0.029353286643842562,
+          "vx0_mps": 24.730146571097485,
+          "d0_m": 38.18114198443466,
+          "alead_mps2": -3.6507467605180342,
+          "vt_mps": 18.318490896589473,
+          "dt_m": 32.476911866008614,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 24.730146571097485
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            -0.23247870702675411,
+            0.029353286643842562,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 24.730146571097485,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 38.18114198443466,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 24.730146571097485,
+            "acceleration_mps2": -3.6507467605180342,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 32.476911866008614,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 18.318490896589473,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0018_warm_run01",
+      "split": "training",
+      "acquisition_start": "warm",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 18,
+        "seed": 1018,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.080967493777211907,
+            0.94490268071898209,
+            0.75166297227275891,
+            0.47945118917886453,
+            0.15686459197068725,
+            0.49964188729794634,
+            0.36934680809427822
+          ],
+          "e0_m": -0.25141950373367283,
+          "psi0_rad": 0.031060066517981322,
+          "vx0_mps": 27.51662972272759,
+          "d0_m": 34.589023783577289,
+          "alead_mps2": -5.5294062240879382,
+          "vt_mps": 21.014122933813212,
+          "dt_m": 24.233670202356954,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 27.51662972272759
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            -0.25141950373367283,
+            0.031060066517981322,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 27.51662972272759,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 34.589023783577289,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 27.51662972272759,
+            "acceleration_mps2": -5.5294062240879382,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 24.233670202356954,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 21.014122933813212,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0018_cold_run01",
+      "split": "training",
+      "acquisition_start": "cold",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 18,
+        "seed": 1018,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.080967493777211907,
+            0.94490268071898209,
+            0.75166297227275891,
+            0.47945118917886453,
+            0.15686459197068725,
+            0.49964188729794634,
+            0.36934680809427822
+          ],
+          "e0_m": -0.25141950373367283,
+          "psi0_rad": 0.031060066517981322,
+          "vx0_mps": 27.51662972272759,
+          "d0_m": 34.589023783577289,
+          "alead_mps2": -5.5294062240879382,
+          "vt_mps": 21.014122933813212,
+          "dt_m": 24.233670202356954,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 27.51662972272759
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            -0.25141950373367283,
+            0.031060066517981322,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 27.51662972272759,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 34.589023783577289,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 27.51662972272759,
+            "acceleration_mps2": -5.5294062240879382,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 24.233670202356954,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 21.014122933813212,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0019_warm_run01",
+      "split": "training",
+      "acquisition_start": "warm",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 19,
+        "seed": 1019,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.32391931278820352,
+            0.11767249459620144,
+            0.0058042308806569576,
+            0.86129925216321779,
+            0.7844555517699916,
+            0.20601944701388653,
+            0.30627798904007542
+          ],
+          "e0_m": -0.10564841232707789,
+          "psi0_rad": -0.026691495160930789,
+          "vx0_mps": 20.05804230880657,
+          "d0_m": 42.225985043264359,
+          "alead_mps2": -3.6466333446900254,
+          "vt_mps": 11.500178437903775,
+          "dt_m": 22.656949726001884,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 20.05804230880657
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            -0.10564841232707789,
+            -0.026691495160930789,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 20.05804230880657,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 42.225985043264359,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 20.05804230880657,
+            "acceleration_mps2": -3.6466333446900254,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 22.656949726001884,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 11.500178437903775,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0019_cold_run01",
+      "split": "training",
+      "acquisition_start": "cold",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 19,
+        "seed": 1019,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.32391931278820352,
+            0.11767249459620144,
+            0.0058042308806569576,
+            0.86129925216321779,
+            0.7844555517699916,
+            0.20601944701388653,
+            0.30627798904007542
+          ],
+          "e0_m": -0.10564841232707789,
+          "psi0_rad": -0.026691495160930789,
+          "vx0_mps": 20.05804230880657,
+          "d0_m": 42.225985043264359,
+          "alead_mps2": -3.6466333446900254,
+          "vt_mps": 11.500178437903775,
+          "dt_m": 22.656949726001884,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 20.05804230880657
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            -0.10564841232707789,
+            -0.026691495160930789,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 20.05804230880657,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 42.225985043264359,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 20.05804230880657,
+            "acceleration_mps2": -3.6466333446900254,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 22.656949726001884,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 11.500178437903775,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0020_warm_run01",
+      "split": "training",
+      "acquisition_start": "warm",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 20,
+        "seed": 1020,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.75895304659639806,
+            0.16673131761969695,
+            0.68933230287695724,
+            0.30996879137523725,
+            0.024746670475630839,
+            0.14693272345726072,
+            0.20433219773550448
+          ],
+          "e0_m": 0.15537182795783883,
+          "psi0_rad": -0.023266543205278004,
+          "vx0_mps": 26.893323028769572,
+          "d0_m": 31.199375827504745,
+          "alead_mps2": -5.9257599885731072,
+          "vt_mps": 17.921852092970397,
+          "dt_m": 20.108304943387612,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 26.893323028769572
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            0.15537182795783883,
+            -0.023266543205278004,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 26.893323028769572,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 31.199375827504745,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 26.893323028769572,
+            "acceleration_mps2": -5.9257599885731072,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 20.108304943387612,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 17.921852092970397,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0020_cold_run01",
+      "split": "training",
+      "acquisition_start": "cold",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 20,
+        "seed": 1020,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.75895304659639806,
+            0.16673131761969695,
+            0.68933230287695724,
+            0.30996879137523725,
+            0.024746670475630839,
+            0.14693272345726072,
+            0.20433219773550448
+          ],
+          "e0_m": 0.15537182795783883,
+          "psi0_rad": -0.023266543205278004,
+          "vx0_mps": 26.893323028769572,
+          "d0_m": 31.199375827504745,
+          "alead_mps2": -5.9257599885731072,
+          "vt_mps": 17.921852092970397,
+          "dt_m": 20.108304943387612,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 26.893323028769572
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            0.15537182795783883,
+            -0.023266543205278004,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 26.893323028769572,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 31.199375827504745,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 26.893323028769572,
+            "acceleration_mps2": -5.9257599885731072,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 20.108304943387612,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 17.921852092970397,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0151_warm_run01",
+      "split": "calibration",
+      "acquisition_start": "warm",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 151,
+        "seed": 1151,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.657971619687058,
+            0.45943118536817973,
+            0.71318032805601661,
+            0.3505232756831026,
+            0.607205497528459,
+            0.80889727565093839,
+            0.45334502663338905
+          ],
+          "e0_m": 0.094782971812234773,
+          "psi0_rad": -0.0028322375558260593,
+          "vx0_mps": 27.131803280560167,
+          "d0_m": 32.010465513662055,
+          "alead_mps2": -4.1783835074146225,
+          "vt_mps": 22.794084210116736,
+          "dt_m": 26.333625665834724,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 27.131803280560167
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            0.094782971812234773,
+            -0.0028322375558260593,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 27.131803280560167,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 32.010465513662055,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 27.131803280560167,
+            "acceleration_mps2": -4.1783835074146225,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 26.333625665834724,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 22.794084210116736,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0151_cold_run01",
+      "split": "calibration",
+      "acquisition_start": "cold",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 151,
+        "seed": 1151,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.657971619687058,
+            0.45943118536817973,
+            0.71318032805601661,
+            0.3505232756831026,
+            0.607205497528459,
+            0.80889727565093839,
+            0.45334502663338905
+          ],
+          "e0_m": 0.094782971812234773,
+          "psi0_rad": -0.0028322375558260593,
+          "vx0_mps": 27.131803280560167,
+          "d0_m": 32.010465513662055,
+          "alead_mps2": -4.1783835074146225,
+          "vt_mps": 22.794084210116736,
+          "dt_m": 26.333625665834724,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 27.131803280560167
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            0.094782971812234773,
+            -0.0028322375558260593,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 27.131803280560167,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 32.010465513662055,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 27.131803280560167,
+            "acceleration_mps2": -4.1783835074146225,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 26.333625665834724,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 22.794084210116736,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0152_warm_run01",
+      "split": "calibration",
+      "acquisition_start": "warm",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 152,
+        "seed": 1152,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.75326044251071134,
+            0.86674156929713,
+            0.93497308503428067,
+            0.283354826050486,
+            0.35965321343575052,
+            0.33004475648465259,
+            0.62206508898075441
+          ],
+          "e0_m": 0.15195626550642677,
+          "psi0_rad": 0.025603391552663456,
+          "vx0_mps": 29.349730850342809,
+          "d0_m": 30.667096521009718,
+          "alead_mps2": -4.9210403596927481,
+          "vt_mps": 21.660044145735377,
+          "dt_m": 30.55162722451886,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 29.349730850342809
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            0.15195626550642677,
+            0.025603391552663456,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 29.349730850342809,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 30.667096521009718,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 29.349730850342809,
+            "acceleration_mps2": -4.9210403596927481,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 30.55162722451886,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 21.660044145735377,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0152_cold_run01",
+      "split": "calibration",
+      "acquisition_start": "cold",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 152,
+        "seed": 1152,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.75326044251071134,
+            0.86674156929713,
+            0.93497308503428067,
+            0.283354826050486,
+            0.35965321343575052,
+            0.33004475648465259,
+            0.62206508898075441
+          ],
+          "e0_m": 0.15195626550642677,
+          "psi0_rad": 0.025603391552663456,
+          "vx0_mps": 29.349730850342809,
+          "d0_m": 30.667096521009718,
+          "alead_mps2": -4.9210403596927481,
+          "vt_mps": 21.660044145735377,
+          "dt_m": 30.55162722451886,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 29.349730850342809
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            0.15195626550642677,
+            0.025603391552663456,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 29.349730850342809,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 30.667096521009718,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 29.349730850342809,
+            "acceleration_mps2": -4.9210403596927481,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 30.55162722451886,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 21.660044145735377,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0153_warm_run01",
+      "split": "calibration",
+      "acquisition_start": "warm",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 153,
+        "seed": 1153,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.6876385169723479,
+            0.67671409481625222,
+            0.72522695659434244,
+            0.45792191867495713,
+            0.71814809748815644,
+            0.018213158918812034,
+            0.23451502339429497
+          ],
+          "e0_m": 0.11258311018340872,
+          "psi0_rad": 0.012336971156900181,
+          "vx0_mps": 27.252269565943426,
+          "d0_m": 34.158438373499145,
+          "alead_mps2": -3.8455557075355307,
+          "vt_mps": 17.379761678375111,
+          "dt_m": 20.862875584857374,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 27.252269565943426
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            0.11258311018340872,
+            0.012336971156900181,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 27.252269565943426,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 34.158438373499145,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 27.252269565943426,
+            "acceleration_mps2": -3.8455557075355307,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 20.862875584857374,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 17.379761678375111,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0153_cold_run01",
+      "split": "calibration",
+      "acquisition_start": "cold",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 153,
+        "seed": 1153,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.6876385169723479,
+            0.67671409481625222,
+            0.72522695659434244,
+            0.45792191867495713,
+            0.71814809748815644,
+            0.018213158918812034,
+            0.23451502339429497
+          ],
+          "e0_m": 0.11258311018340872,
+          "psi0_rad": 0.012336971156900181,
+          "vx0_mps": 27.252269565943426,
+          "d0_m": 34.158438373499145,
+          "alead_mps2": -3.8455557075355307,
+          "vt_mps": 17.379761678375111,
+          "dt_m": 20.862875584857374,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 27.252269565943426
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            0.11258311018340872,
+            0.012336971156900181,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 27.252269565943426,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 34.158438373499145,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 27.252269565943426,
+            "acceleration_mps2": -3.8455557075355307,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 20.862875584857374,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 17.379761678375111,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0154_warm_run01",
+      "split": "calibration",
+      "acquisition_start": "warm",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 154,
+        "seed": 1154,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.12615454593058884,
+            0.35677721750081914,
+            0.40587678803923943,
+            0.76767964171947989,
+            0.40780492290187276,
+            0.61755676942392379,
+            0.50664272833570989
+          ],
+          "e0_m": -0.22430727244164669,
+          "psi0_rad": -0.0099988364739136745,
+          "vx0_mps": 24.058767880392395,
+          "d0_m": 40.3535928343896,
+          "alead_mps2": -4.7765852312943817,
+          "vt_mps": 18.38166526635986,
+          "dt_m": 27.666068208392748,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 24.058767880392395
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            -0.22430727244164669,
+            -0.0099988364739136745,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 24.058767880392395,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 40.3535928343896,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 24.058767880392395,
+            "acceleration_mps2": -4.7765852312943817,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 27.666068208392748,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 18.38166526635986,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0154_cold_run01",
+      "split": "calibration",
+      "acquisition_start": "cold",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 154,
+        "seed": 1154,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.12615454593058884,
+            0.35677721750081914,
+            0.40587678803923943,
+            0.76767964171947989,
+            0.40780492290187276,
+            0.61755676942392379,
+            0.50664272833570989
+          ],
+          "e0_m": -0.22430727244164669,
+          "psi0_rad": -0.0099988364739136745,
+          "vx0_mps": 24.058767880392395,
+          "d0_m": 40.3535928343896,
+          "alead_mps2": -4.7765852312943817,
+          "vt_mps": 18.38166526635986,
+          "dt_m": 27.666068208392748,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 24.058767880392395
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            -0.22430727244164669,
+            -0.0099988364739136745,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 24.058767880392395,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 40.3535928343896,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 24.058767880392395,
+            "acceleration_mps2": -4.7765852312943817,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 27.666068208392748,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 18.38166526635986,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0155_warm_run01",
+      "split": "calibration",
+      "acquisition_start": "warm",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 155,
+        "seed": 1155,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.56913998053119963,
+            0.49222058007343672,
+            0.10985130984157077,
+            0.90737983345380169,
+            0.71266558528326207,
+            0.95095531496889629,
+            0.53270119624353962
+          ],
+          "e0_m": 0.0414839883187198,
+          "psi0_rad": -0.0005431059664551389,
+          "vx0_mps": 21.098513098415708,
+          "d0_m": 43.147596669076037,
+          "alead_mps2": -3.8620032441502139,
+          "vt_mps": 17.755200303197981,
+          "dt_m": 28.317529906088488,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 21.098513098415708
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            0.0414839883187198,
+            -0.0005431059664551389,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 21.098513098415708,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 43.147596669076037,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 21.098513098415708,
+            "acceleration_mps2": -3.8620032441502139,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 28.317529906088488,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 17.755200303197981,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0155_cold_run01",
+      "split": "calibration",
+      "acquisition_start": "cold",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 155,
+        "seed": 1155,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.56913998053119963,
+            0.49222058007343672,
+            0.10985130984157077,
+            0.90737983345380169,
+            0.71266558528326207,
+            0.95095531496889629,
+            0.53270119624353962
+          ],
+          "e0_m": 0.0414839883187198,
+          "psi0_rad": -0.0005431059664551389,
+          "vx0_mps": 21.098513098415708,
+          "d0_m": 43.147596669076037,
+          "alead_mps2": -3.8620032441502139,
+          "vt_mps": 17.755200303197981,
+          "dt_m": 28.317529906088488,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 21.098513098415708
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            0.0414839883187198,
+            -0.0005431059664551389,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 21.098513098415708,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 43.147596669076037,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 21.098513098415708,
+            "acceleration_mps2": -3.8620032441502139,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 28.317529906088488,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 17.755200303197981,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0156_warm_run01",
+      "split": "calibration",
+      "acquisition_start": "warm",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 156,
+        "seed": 1156,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.54188875752340115,
+            0.40035854076008948,
+            0.51796111161366365,
+            0.81972249933954466,
+            0.01285967793029974,
+            0.93886142825695251,
+            0.001569908761470562
+          ],
+          "e0_m": 0.025133254514040693,
+          "psi0_rad": -0.0069562861409126608,
+          "vx0_mps": 25.179611116136638,
+          "d0_m": 41.394449986790889,
+          "alead_mps2": -5.9614209662091007,
+          "vt_mps": 21.751641113935307,
+          "dt_m": 15.039247719036764,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 25.179611116136638
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            0.025133254514040693,
+            -0.0069562861409126608,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 25.179611116136638,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 41.394449986790889,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 25.179611116136638,
+            "acceleration_mps2": -5.9614209662091007,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 15.039247719036764,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 21.751641113935307,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0156_cold_run01",
+      "split": "calibration",
+      "acquisition_start": "cold",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 156,
+        "seed": 1156,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.54188875752340115,
+            0.40035854076008948,
+            0.51796111161366365,
+            0.81972249933954466,
+            0.01285967793029974,
+            0.93886142825695251,
+            0.001569908761470562
+          ],
+          "e0_m": 0.025133254514040693,
+          "psi0_rad": -0.0069562861409126608,
+          "vx0_mps": 25.179611116136638,
+          "d0_m": 41.394449986790889,
+          "alead_mps2": -5.9614209662091007,
+          "vt_mps": 21.751641113935307,
+          "dt_m": 15.039247719036764,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 25.179611116136638
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            0.025133254514040693,
+            -0.0069562861409126608,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 25.179611116136638,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 41.394449986790889,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 25.179611116136638,
+            "acceleration_mps2": -5.9614209662091007,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 15.039247719036764,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 21.751641113935307,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0157_warm_run01",
+      "split": "calibration",
+      "acquisition_start": "warm",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 157,
+        "seed": 1157,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.19742108796602775,
+            0.64760503245948231,
+            0.81762889183577925,
+            0.0043337346460483595,
+            0.52403673906899151,
+            0.73977873921294168,
+            0.23555343564244413
+          ],
+          "e0_m": -0.18154734722038335,
+          "psi0_rad": 0.010304775235724279,
+          "vx0_mps": 28.176288918357791,
+          "d0_m": 25.086674692920965,
+          "alead_mps2": -4.4278897827930255,
+          "vt_mps": 23.354740092848381,
+          "dt_m": 20.888835891061103,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 28.176288918357791
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            -0.18154734722038335,
+            0.010304775235724279,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 28.176288918357791,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 25.086674692920965,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 28.176288918357791,
+            "acceleration_mps2": -4.4278897827930255,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 20.888835891061103,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 23.354740092848381,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0157_cold_run01",
+      "split": "calibration",
+      "acquisition_start": "cold",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 157,
+        "seed": 1157,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.19742108796602775,
+            0.64760503245948231,
+            0.81762889183577925,
+            0.0043337346460483595,
+            0.52403673906899151,
+            0.73977873921294168,
+            0.23555343564244413
+          ],
+          "e0_m": -0.18154734722038335,
+          "psi0_rad": 0.010304775235724279,
+          "vx0_mps": 28.176288918357791,
+          "d0_m": 25.086674692920965,
+          "alead_mps2": -4.4278897827930255,
+          "vt_mps": 23.354740092848381,
+          "dt_m": 20.888835891061103,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 28.176288918357791
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            -0.18154734722038335,
+            0.010304775235724279,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 28.176288918357791,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 25.086674692920965,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 28.176288918357791,
+            "acceleration_mps2": -4.4278897827930255,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 20.888835891061103,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 23.354740092848381,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0158_warm_run01",
+      "split": "calibration",
+      "acquisition_start": "warm",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 158,
+        "seed": 1158,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.575383255306957,
+            0.71464386526114054,
+            0.91507198156531566,
+            0.92375131695274193,
+            0.57009508206111359,
+            0.63336532452961625,
+            0.55747311336765071
+          ],
+          "e0_m": 0.045229953184174221,
+          "psi0_rad": 0.014984968672055923,
+          "vx0_mps": 29.150719815653154,
+          "d0_m": 43.475026339054835,
+          "alead_mps2": -4.2897147538166589,
+          "vt_mps": 23.584277087360469,
+          "dt_m": 28.93682783419127,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 29.150719815653154
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            0.045229953184174221,
+            0.014984968672055923,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 29.150719815653154,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 43.475026339054835,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 29.150719815653154,
+            "acceleration_mps2": -4.2897147538166589,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 28.93682783419127,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 23.584277087360469,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0158_cold_run01",
+      "split": "calibration",
+      "acquisition_start": "cold",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 158,
+        "seed": 1158,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.575383255306957,
+            0.71464386526114054,
+            0.91507198156531566,
+            0.92375131695274193,
+            0.57009508206111359,
+            0.63336532452961625,
+            0.55747311336765071
+          ],
+          "e0_m": 0.045229953184174221,
+          "psi0_rad": 0.014984968672055923,
+          "vx0_mps": 29.150719815653154,
+          "d0_m": 43.475026339054835,
+          "alead_mps2": -4.2897147538166589,
+          "vt_mps": 23.584277087360469,
+          "dt_m": 28.93682783419127,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 29.150719815653154
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            0.045229953184174221,
+            0.014984968672055923,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 29.150719815653154,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 43.475026339054835,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 29.150719815653154,
+            "acceleration_mps2": -4.2897147538166589,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 28.93682783419127,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 23.584277087360469,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0159_warm_run01",
+      "split": "calibration",
+      "acquisition_start": "warm",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 159,
+        "seed": 1159,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.13337609564082709,
+            0.81777756654593559,
+            0.47591790182206173,
+            0.0620593291583732,
+            0.36082646111694716,
+            0.60063805522460056,
+            0.21413231248238263
+          ],
+          "e0_m": -0.21997434261550375,
+          "psi0_rad": 0.02218505930080784,
+          "vx0_mps": 24.759179018220618,
+          "d0_m": 26.241186583167465,
+          "alead_mps2": -4.9175206166491581,
+          "vt_mps": 18.963645404792821,
+          "dt_m": 20.353307812059565,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 24.759179018220618
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            -0.21997434261550375,
+            0.02218505930080784,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 24.759179018220618,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 26.241186583167465,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 24.759179018220618,
+            "acceleration_mps2": -4.9175206166491581,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 20.353307812059565,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 18.963645404792821,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0159_cold_run01",
+      "split": "calibration",
+      "acquisition_start": "cold",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 159,
+        "seed": 1159,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.13337609564082709,
+            0.81777756654593559,
+            0.47591790182206173,
+            0.0620593291583732,
+            0.36082646111694716,
+            0.60063805522460056,
+            0.21413231248238263
+          ],
+          "e0_m": -0.21997434261550375,
+          "psi0_rad": 0.02218505930080784,
+          "vx0_mps": 24.759179018220618,
+          "d0_m": 26.241186583167465,
+          "alead_mps2": -4.9175206166491581,
+          "vt_mps": 18.963645404792821,
+          "dt_m": 20.353307812059565,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 24.759179018220618
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            -0.21997434261550375,
+            0.02218505930080784,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 24.759179018220618,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 26.241186583167465,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 24.759179018220618,
+            "acceleration_mps2": -4.9175206166491581,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 20.353307812059565,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 18.963645404792821,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0160_warm_run01",
+      "split": "calibration",
+      "acquisition_start": "warm",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 160,
+        "seed": 1160,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.012387121471997831,
+            0.442113005246098,
+            0.23675216511216768,
+            0.57411382456443294,
+            0.5155200555390439,
+            0.61969325421731192,
+            0.19833303764907118
+          ],
+          "e0_m": -0.29256772711680129,
+          "psi0_rad": -0.0040412746101611,
+          "vx0_mps": 22.367521651121677,
+          "d0_m": 36.482276491288658,
+          "alead_mps2": -4.453439833382868,
+          "vt_mps": 16.705374430642863,
+          "dt_m": 19.958325941226779,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 22.367521651121677
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            -0.29256772711680129,
+            -0.0040412746101611,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 22.367521651121677,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 36.482276491288658,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 22.367521651121677,
+            "acceleration_mps2": -4.453439833382868,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 19.958325941226779,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 16.705374430642863,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    },
+    {
+      "recording": "F1_0160_cold_run01",
+      "split": "calibration",
+      "acquisition_start": "cold",
+      "run_number": 1,
+      "instance": {
+        "schema_version": 1,
+        "family_id": 1,
+        "family_name": "F1 straight, lane change available",
+        "instance_id": 160,
+        "seed": 1160,
+        "rng_algorithm": "twister",
+        "draws": {
+          "order": [
+            "e0",
+            "psi0",
+            "vx0",
+            "d0",
+            "alead",
+            "vt",
+            "dt",
+            "kc"
+          ],
+          "uniform_draws": [
+            0.012387121471997831,
+            0.442113005246098,
+            0.23675216511216768,
+            0.57411382456443294,
+            0.5155200555390439,
+            0.61969325421731192,
+            0.19833303764907118
+          ],
+          "e0_m": -0.29256772711680129,
+          "psi0_rad": -0.0040412746101611,
+          "vx0_mps": 22.367521651121677,
+          "d0_m": 36.482276491288658,
+          "alead_mps2": -4.453439833382868,
+          "vt_mps": 16.705374430642863,
+          "dt_m": 19.958325941226779,
+          "kc_per_m": 0,
+          "curvature_choice_index": []
+        },
+        "road": {
+          "lane_width_m": 3.75,
+          "curvature_per_m": 0,
+          "bounds_m": [
+            -1.75,
+            5.25
+          ],
+          "reference_line": "Center line of the ego lane"
+        },
+        "friction_coefficient": 0.9,
+        "reference": {
+          "speed_mps": 22.367521651121677
+        },
+        "timing": {
+          "duration_s": 8,
+          "controller_period_s": 0.05,
+          "plant_step_s": 0.001,
+          "number_of_control_samples": 160
+        },
+        "ego": {
+          "initial_state": [
+            -0.29256772711680129,
+            -0.0040412746101611,
+            0,
+            0,
+            0
+          ],
+          "initial_longitudinal_speed_mps": 22.367521651121677,
+          "initial_station_m": 0
+        },
+        "obstacles": [
+          {
+            "name": "Lead vehicle                    ",
+            "initial_station_m": 36.482276491288658,
+            "lateral_position_m": 0,
+            "initial_speed_mps": 22.367521651121677,
+            "acceleration_mps2": -4.453439833382868,
+            "braking_start_s": 1
+          },
+          {
+            "name": "Target-lane vehicle             ",
+            "initial_station_m": 19.958325941226779,
+            "lateral_position_m": 3.75,
+            "initial_speed_mps": 16.705374430642863,
+            "acceleration_mps2": 0,
+            "braking_start_s": 0
+          }
+        ],
+        "obstacle_geometry": {
+          "safety_semi_axes_m": [
+            3.2,
+            6.71
+          ],
+          "collision_semi_axes_m": [
+            3,
+            5.75
+          ]
+        },
+        "termination": {
+          "run_off_limit_m": 6
+        }
+      }
+    }
+  ],
+  "scope": "Existing Family 1 definitions; retained five-state/N40 baseline; acquisition and offline start are distinct."
+}

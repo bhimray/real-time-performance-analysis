@@ -153,3 +153,29 @@ After observed Waiting, disable controller and finalize raw MF4 first. Then asse
 
 ### MF4-only acquisition (current behavior)
 Automatic MAT export is disabled; export dependencies are not required by the runner. After raw MF4 finalization, a checksum-verified copy is saved to `<data_root>/S4/F<family>/MeasurementData/<split>/<warm|cold>/<recording>_<split>_attemptXX.mf4`. The original attempt recording and manifest are retained. The organized copy is saved before post-capture reset, so a reset failure does not lose it. Existing destination files block acquisition before application calls. ASM/controller reset and measurement stop remain enabled. MAT conversion is manual; the standalone export utility is optional and never invoked by the runner.
+
+## Sequential family loop
+
+`family_instances_loop_simulation.py` calls `run_single_isolated_run.run_job` rather
+than copying lifecycle logic. Default: Family1, all saved splits, warm, one repetition.
+The all_instances campaign has 20 training and 10 calibration definitions; preserve labels.
+Preview: `python automation_isolated_run/family_instances_loop_simulation.py --family 1 --preview`
+Two-instance pilot: add `--instances 1 2 --run`. Full warm family: `--family 1 --start warm --run`.
+Cold/both require commissioned warm/cold target binding. `--split training` filters cohort;
+`--repetitions N` builds repetition identities without redrawing source instances.
+Future libraries: re-export definitions from saved data; no hardcoded instance count in loop.
+Only Family1 native mapping is supported; other families fail before device calls.
+
+One shared coordinator lock spans the batch. Each job finalizes MF4, resets ASM/controller,
+keeps controller disabled and stops measurement before the next job. Attempt numbers are
+allocated above existing attempts and destination collisions. No MAT conversion or target
+restart. Batch journals live under data/S4/F1/isolated_runs/family_loops/<batch-name>.
+`--resume` requires exactly the same job selection, profile, source and origin; it verifies
+completed MF4 checksums and reset evidence before skipping. Failed/interrupted jobs get a
+new attempt. Existing raw attempts are untouched. A changed campaign needs `--batch-name`.
+Failure or Ctrl+C stops advancement; target/recorder recovery must be verified before resume.
+An unknown recorder/target state is never automatically restarted.
+
+## Warm batch followed by cold batch
+
+Use `--start both --order by-mode` to run every selected instance warm, then every selected instance cold. The default `--order by-instance` retains paired runs. Mode is written while disabled and read back after download/reset before recording. Run manifests include `mode_evidence`; a mismatch fails the job. No extra monitoring is added during the maneuver. Ordering is part of the ordered job hash; by-mode uses a distinct batch folder. A fixed-mode declaration does not verify internal solver cold behavior.

@@ -50,8 +50,14 @@ class WaitingTests(unittest.TestCase):
         with self.assertRaisesRegex(RuntimeError,"not confirmed"):
             observe_maneuver(Backend(),{"start":10,"run":10,"poll":0.1,"terminal_reset":0.5},
                              lambda *a,**k:None,clock=clock,sleep=sleep)
-    def test_waiting_without_stopping_still_fails(self):
-        with self.assertRaises(RuntimeError): self.observe([(3,2),(5,0)])
+    def test_waiting_without_sampled_stopping_is_confirmed(self):
+        result = self.observe([(3,7.662),(5,0),(5,0)])
+        self.assertFalse(result["stopping_observed"])
+        self.assertEqual(result["waiting_confirmations"], 2)
+        self.assertEqual(result["last_native_time_before_waiting_s"], 7.662)
+    def test_waiting_confirmation_rejects_restart(self):
+        with self.assertRaisesRegex(RuntimeError, "nonterminal|backwards"):
+            self.observe([(3,7.662),(5,0),(3,0.1)])
     def test_nonzero_waiting_regression_still_fails(self):
         with self.assertRaisesRegex(RuntimeError,"backwards"):
             self.observe([(3,2),(4,8),(5,1)])
