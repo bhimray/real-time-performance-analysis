@@ -1,4 +1,4 @@
-%% Inputs (run startup_project first)
+%% Inputs (add this checkout's src/config first; see the acquisition guide)
 dataRoot = fullfile(ecu.io.dataRoot(),"S4","F1");
 acquisitionRoot = fullfile(dataRoot,"acquisition");
 outputFolder = fullfile(dataRoot,"dataset","readable");

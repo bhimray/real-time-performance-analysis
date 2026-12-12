@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "family_id": 1,
+  "family_name": "F1 straight, lane change available",
+  "instance_id": 1,
+  "seed": 1001,
+  "rng_algorithm": "twister",
+  "draws": {
+    "order": [
+      "e0",
+      "psi0",
+      "vx0",
+      "d0",
+      "alead",
+      "vt",
+      "dt",
+      "kc"
+    ],
+    "uniform_draws": [
+      0.30623217954880544,
+      0.26506356560750577,
+      0.19606006315115143,
+      0.43052147656704765,
+      0.023113551992055226,
+      0.19578191508398635,
+      0.35280528846872561
+    ],
+    "e0_m": -0.11626069227071673,
+    "psi0_rad": -0.016401657252178674,
+    "vx0_mps": 21.960600631511515,
+    "d0_m": 33.610429531340955,
+    "alead_mps2": -5.9306593440238347,
+    "vt_mps": 13.33107403709942,
+    "dt_m": 23.820132211718139,
+    "kc_per_m": 0,
+    "curvature_choice_index": []
+  },
+  "road": {
+    "lane_width_m": 3.75,
+    "curvature_per_m": 0,
+    "bounds_m": [
+      -1.75,
+      5.25
+    ],
+    "reference_line": "Center line of the ego lane"
+  },
+  "friction_coefficient": 0.9,
+  "reference": {
+    "speed_mps": 21.960600631511515
+  },
+  "timing": {
+    "duration_s": 8,
+    "controller_period_s": 0.05,
+    "plant_step_s": 0.001,
+    "number_of_control_samples": 160
+  },
+  "ego": {
+    "initial_state": [
+      -0.11626069227071673,
+      -0.016401657252178674,
+      0,
+      0,
+      0
+    ],
+    "initial_longitudinal_speed_mps": 21.960600631511515,
+    "initial_station_m": 0
+  },
+  "obstacles": [
+    {
+      "name": "Lead vehicle                    ",
+      "initial_station_m": 33.610429531340955,
+      "lateral_position_m": 0,
+      "initial_speed_mps": 21.960600631511515,
+      "acceleration_mps2": -5.9306593440238347,
+      "braking_start_s": 1
+    },
+    {
+      "name": "Target-lane vehicle             ",
+      "initial_station_m": 23.820132211718139,
+      "lateral_position_m": 3.75,
+      "initial_speed_mps": 13.33107403709942,
+      "acceleration_mps2": 0,
+      "braking_start_s": 0
+    }
+  ],
+  "obstacle_geometry": {
+    "safety_semi_axes_m": [
+      3.2,
+      6.71
+    ],
+    "collision_semi_axes_m": [
+      3,
+      5.75
+    ]
+  },
+  "termination": {
+    "run_off_limit_m": 6
+  }
+}

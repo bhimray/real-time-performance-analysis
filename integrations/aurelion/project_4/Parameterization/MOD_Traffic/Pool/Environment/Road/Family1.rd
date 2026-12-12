@@ -85,7 +85,7 @@
       <PositionMarkers />
       <SurfaceCondition z:Id="i15" i:type="Asphalt">
         <PropertyReferenceList xmlns:d5p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
-        <Friction>1</Friction>
+        <Friction>0.9</Friction>
         <TexturPath></TexturPath>
         <TireParameter>Dry</TireParameter>
       </SurfaceCondition>
@@ -213,7 +213,7 @@
               <Radius>1</Radius>
               <SignalGroupID>0</SignalGroupID>
             </V2XProperties>
-            <Width>3.5</Width>
+            <Width>3.75</Width>
             <LeftLineProperty z:Id="i34">
               <PropertyReferenceList xmlns:d8p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
               <LineConnector z:Id="i35">
@@ -372,7 +372,7 @@
               <Radius>499</Radius>
               <SignalGroupID>0</SignalGroupID>
             </V2XProperties>
-            <Width>3.5</Width>
+            <Width>3.75</Width>
             <LeftLineProperty z:Id="i51">
               <PropertyReferenceList xmlns:d8p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
               <LineConnector z:Id="i52">
@@ -522,10 +522,10 @@
               <GridPoints>2</GridPoints>
               <LaneAttribute>Vehicle</LaneAttribute>
               <LaneSharing>IndividualMotorizedVehicleTraffic</LaneSharing>
-              <Radius>0</Radius>
+              <Radius>499</Radius>
               <SignalGroupID>0</SignalGroupID>
             </V2XProperties>
-            <Width>3.5</Width>
+            <Width>3.75</Width>
             <LeftLineProperty z:Id="i67">
               <PropertyReferenceList xmlns:d8p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
               <LineConnector z:Id="i68">
@@ -608,7 +608,7 @@
                 <GridPoints>2</GridPoints>
                 <LaneAttribute>Vehicle</LaneAttribute>
                 <LaneSharing>IndividualMotorizedVehicleTraffic</LaneSharing>
-                <Radius>0</Radius>
+                <Radius>499</Radius>
                 <SignalGroupID>0</SignalGroupID>
               </V2XProperties>
               <Width>3.75</Width>

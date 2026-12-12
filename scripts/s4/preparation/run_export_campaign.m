@@ -1,4 +1,4 @@
-%% Inputs (run startup_project first)
+%% Inputs (add this checkout's src/config first; see the acquisition guide)
 dataRoot = fullfile(ecu.io.dataRoot(),"S4","F1");
 libraryFile = fullfile(dataRoot,"dataset","instances","instance_library_v1.mat");
 library = ecu.s4.support.readArtifact(libraryFile);
