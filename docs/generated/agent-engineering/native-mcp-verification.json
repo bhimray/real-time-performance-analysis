@@ -1,0 +1,18 @@
+{
+  "matlab": {
+    "content": [
+      {
+        "type": "text",
+        "text": "26.1.0.3346908 (R2026a) Update 5\nC:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\nnmpc_controller\nnmpc_controller\nC:\\Users\\rayyu\\AppData\\Roaming\\MathWorks\\MATLAB Add-Ons\\Toolboxes\\Simulink Agentic Toolkit\\tools\\model_overview\\model_overview.p\nC:\\Users\\rayyu\\AppData\\Roaming\\MathWorks\\MATLAB Add-Ons\\Toolboxes\\Simulink Agentic Toolkit\\tools\\satk_doctor.p\n    {'nmpc_controller'}\n\n"
+      }
+    ]
+  },
+  "overview": {
+    "content": [
+      {
+        "type": "text",
+        "text": "\nans = \n\n    \"\n     blk_0 nmpc_controller [5 | 2/2]\n       blk_8 controller_subsys [16 | 2/2]\n         blk_136 acados_solver [27 | 1/1]\n           blk_165 S-Function [S-Function -> acados_solver_sfunction_ecu_vehicle_nmpc]\n         blk_88 assemble_problem [MATLAB Function]\n         blk_120 horizon_prep [MATLAB Function]\n         blk_97 input_prep [20 | 2/1]\n         blk_39 output_routing [35 | 1/3]\n         blk_90 warm_start [5 | 1/2]\n           blk_93 MATLAB Function [MATLAB Function]\n     interfaces: \n       - blk_8: \n           in: \"In Bus Element, BusElementIn2, BusElementIn, In Bus Element2\"\n           out: \"Out Bus Element, Out Bus Element1\"\n       - blk_136: \n           in: \"BusElementIn, BusElementIn1, BusElementIn2, +7 more\"\n           out: \"Out Bus Element, BusElementOut, BusElementOut1, +13 more\"\n       - blk_97: \n           in: \"BusElementIn, BusElementIn1, BusElementIn2, +7 more\"\n           out: \"Out Bus Element, BusElementOut, BusElementOut1, +7 more\"\n       - blk_39: \n           in: \"BusElementIn, BusElementIn1, BusElementIn2, +13 more\"\n           out: \"BusElementOut, BusElementOut1, BusElementOut2, +15 more\"\n       - blk_90: \n           in: predictions\n           out: \"x_pred, u_pred\"\n     connections: \n       - \"blk_8.Out_Bus_Element1 -> Out Bus Element1\"\n       - \"blk_8.Out_Bus_Element -> Out Bus Element\"\n       - \"In Bus Element1 -> blk_8.In_Bus_Element2\"\n       - \"In Bus Element -> blk_8.In_Bus_Element\"\n     5 Containers (5 internal, 0 external) | depth 2 | 4 connections\"\n\n"
+      }
+    ]
+  }
+}

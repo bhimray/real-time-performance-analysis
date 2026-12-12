@@ -1,0 +1,741 @@
+[
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "method": "initialize",
+      "params": {
+        "protocolVersion": "2024-11-05",
+        "capabilities": {},
+        "clientInfo": {
+          "name": "dspace-readonly-probe",
+          "version": "1.0"
+        }
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "result": {
+        "capabilities": {
+          "logging": {},
+          "resources": {
+            "listChanged": true
+          },
+          "tools": {
+            "listChanged": true
+          }
+        },
+        "instructions": "This server provides tools to inspect, analyze, run, and test MATLAB code using a locally installed MATLAB instance.\n\nAvailable tools:\n\n- List installed MATLAB toolboxes and versions.\n- Statically analyze a MATLAB .m script.\n- Execute inline MATLAB commands.\n- Execute a MATLAB script file (.m or .p).\n- Run a MATLAB test script.\n\nAvailable resources:\n\n- guidelines://coding. Provides comprehensive MATLAB coding standards for improving code readability, maintainability, and collaboration. The guidelines encompass naming conventions, formatting, commenting, performance optimization, and error handling.\n- guidelines://plain-text-live-code. Provides rules and guidelines for generating MATLAB Live Scripts using plain text Live Code .m format, suitable for version control and AI-assisted development. Requires MATLAB R2025a or newer.\n\nBest practices and safety:\n\n- Always inspect tool outputs and catch errors. If execution fails, ask the user for clarification.\n- Do not run untrusted code that could alter the file system or environment settings, without explicit consent from the user.\n- Do not use commands that reset MATLAB's search path (e.g. `restoredefaultpath`) as they remove the MCP server functions from the path and permanently break communication with the MATLAB session.\n",
+        "protocolVersion": "2024-11-05",
+        "serverInfo": {
+          "name": "matlab-mcp-server",
+          "title": "MATLAB MCP Server",
+          "version": "github.com/matlab/matlab-mcp-server v0.16.2"
+        }
+      }
+    }
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 2,
+      "method": "tools/list",
+      "params": {}
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "id": 2,
+      "result": {
+        "tools": [
+          {
+            "annotations": {
+              "destructiveHint": false,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description": "Perform static code analysis on a MATLAB script (`script_path`) using MATLAB's built-in Code Analyzer function in an existing MATLAB session. Returns warnings about coding style, potential errors, deprecated functions, performance issues, and best practice violations. It also includes information about where each issue occurs and how it can be fixed in MATLAB. This is a non-destructive, read-only operation that helps identify code quality issues without executing the script.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "script_path": {
+                  "type": "string",
+                  "description": "The full absolute path to the MATLAB script file to analyze. Must be a .m file that exists. File is not modified during analysis. Example: C:\\Users\\username\\matlab\\myFunction.m or /home/user/scripts/analysis.m."
+                }
+              },
+              "required": [
+                "script_path"
+              ],
+              "additionalProperties": false
+            },
+            "name": "check_matlab_code",
+            "outputSchema": {
+              "type": "object",
+              "properties": {
+                "code_issues": {
+                  "type": [
+                    "null",
+                    "array"
+                  ],
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "description": {
+                        "type": "string",
+                        "description": "Description of the code issue."
+                      },
+                      "line": {
+                        "type": "integer",
+                        "description": "Line number where the issue occurs."
+                      },
+                      "start_column": {
+                        "type": "integer",
+                        "description": "Starting column position of the issue."
+                      },
+                      "end_column": {
+                        "type": "integer",
+                        "description": "Ending column position of the issue."
+                      },
+                      "severity": {
+                        "type": "string",
+                        "description": "Severity level of the issue (e.g., warning, error)."
+                      },
+                      "fixable": {
+                        "type": "boolean",
+                        "description": "Whether the issue can be automatically fixed using MATLAB in-built 'fix' method."
+                      }
+                    },
+                    "required": [
+                      "description",
+                      "line",
+                      "start_column",
+                      "end_column",
+                      "severity",
+                      "fixable"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "description": "Detailed information about each code issue including location, severity, and fixability."
+                }
+              },
+              "required": [
+                "code_issues"
+              ],
+              "additionalProperties": false
+            },
+            "title": "Check MATLAB Code"
+          },
+          {
+            "annotations": {
+              "destructiveHint": true,
+              "openWorldHint": false
+            },
+            "description": "Change the user's MATLAB desktop: open, edit, save and close Editor documents, move the caret, and arrange panels, figures and the desktop layout. The user sees each change on screen: in the desktop or, without one, in windows of their own.\n\nHOW TO CALL - run one operation, {\"op\": name, \"args\": {...}}, against one target. To do several things, make one call for each.\nExample: target=\"editor:/home/me/fit.m\", operation={\"op\":\"goto_line\",\"args\":{\"line\":42}}\n\nTARGETS ARE LITERAL - nothing is inferred from focus. A document operation needs the document's own target: target=\"editor\" offers only open, new and layout operations. open and new return the new document's \"state.target\".\n\nDISCOVER THE OPERATIONS, DO NOT GUESS THEM: read_matlab_desktop on your target lists each one, with its \"args\" and whether it is destructive, and, with properties=[\"operationDetails\"], what each does.\n\nBEFORE A DESTRUCTIVE OPERATION. On the Editor the destructive ones are save, save_as, reload, close, export, set_document_text, append_lines, insert_text and smart_indent. set_document_text can lose unsaved edits, and so can close or reload with args.discardChanges set to true. You cannot undo any of these operations here. If a document's \"modified\" is true, its buffer holds edits not on disk: before an operation that would discard or overwrite them, ASK THE USER unless they asked for exactly that. close and reload refuse a modified buffer unless args.discardChanges is true, and set_document_text refuses a live script, whose rich text it would delete, unless args.discardRichText is true.\n\nREPLIES - a refusal, such as a bad argument or unsaved changes, has \"ran\": false and changed nothing. If \"ok\" is false and \"ran\" is true, the operation failed after it started and might have changed something: read the target before retrying. A failure has \"ok\": false, a \"code\" and a \"message\". Always check \"ok\", and any text after the JSON line is the MATLAB error trace; other output can come before the JSON.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "operation": {
+                  "type": "string",
+                  "description": "One JSON object on one line, as a string: {\"op\":\"goto_line\",\"args\":{\"line\":42}}. \"op\" is required, and arguments go inside \"args\". One per call: an array is rejected. Write a newline inside a string as \\n; a raw line break truncates the operation in transit. Names and arguments differ by target and by release: take them from read_matlab_desktop on your target."
+                },
+                "target": {
+                  "type": "string",
+                  "description": "The target, copied verbatim from a read_matlab_desktop reply: a catalog entry's \"target\", such as \"workspace\" or \"editor\", or that target and one of its instance ids joined by a colon, such as \"editor:/home/me/fit.m\"."
+                }
+              },
+              "required": [
+                "target",
+                "operation"
+              ]
+            },
+            "name": "control_matlab_desktop",
+            "title": "Control MATLAB Desktop"
+          },
+          {
+            "annotations": {
+              "destructiveHint": false,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description": "Returns information about installed MATLAB and toolboxes, including version numbers.",
+            "inputSchema": {
+              "type": "object",
+              "additionalProperties": false
+            },
+            "name": "detect_matlab_toolboxes",
+            "outputSchema": {
+              "type": "object",
+              "properties": {
+                "installation_info": {
+                  "type": "string",
+                  "description": "MATLAB installation information including MATLAB version and installed toolboxes with their versions."
+                }
+              },
+              "required": [
+                "installation_info"
+              ],
+              "additionalProperties": false
+            },
+            "title": "Detect MATLAB Toolboxes"
+          },
+          {
+            "annotations": {
+              "destructiveHint": true,
+              "openWorldHint": true
+            },
+            "description": "Evaluate a string of MATLAB code (`code`) in an existing MATLAB session. Optionally specify a project folder (`project_path`) to set as the current working folder before execution. Returns the command window output from code execution. WARNING: Do not use `restoredefaultpath` as it will remove the MCP server functions from the path and break this tool's ability to communicate with MATLAB.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "project_path": {
+                  "type": "string",
+                  "description": "(Optional) Absolute path to the project folder. When provided, MATLAB sets this as the current working folder. If omitted, code runs in MATLAB's current working folder. Example: C:\\Users\\username\\matlab-project or /home/user/research."
+                },
+                "code": {
+                  "type": "string",
+                  "description": "The MATLAB code to evaluate."
+                }
+              },
+              "required": [
+                "code"
+              ],
+              "additionalProperties": false
+            },
+            "name": "evaluate_matlab_code",
+            "title": "Evaluate MATLAB Code"
+          },
+          {
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description": "Validate a Simulink model for structural issues. Detects unconnected ports, dangling signal lines, and Stateflow edit-time lint errors. Use after model_edit to catch connectivity problems, or to audit an existing model's structural health.\n\nChecks available:\n- unconnected_ports: blocks with inputs/outputs that have no signal connected\n- unconnected_lines: signal lines missing a source or destination\n- stateflow_lint: edit-time lint diagnostics on Chart and StateTransitionTable blocks\n\nReturns issue list with severity (error/warning), block IDs, and actionable messages. Use scope to focus on a specific subsystem for faster, targeted validation.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "checks": {
+                  "type": "string",
+                  "description": "JSON array of check names to run: '[\"all\"]' (default), or selective like '[\"unconnected_ports\", \"unconnected_lines\"]'. Available: unconnected_ports, unconnected_lines, stateflow_lint"
+                },
+                "model": {
+                  "type": "string",
+                  "description": "Model filename (e.g. MyModel.slx) or absolute path to .slx/.mdl file"
+                },
+                "scope": {
+                  "type": "string",
+                  "description": "Validation scope: 'root' for entire model or a block ID like 'blk_10' for a specific subsystem"
+                }
+              },
+              "required": [
+                "model",
+                "scope",
+                "checks"
+              ]
+            },
+            "name": "model_check",
+            "title": "Model Check"
+          },
+          {
+            "annotations": {
+              "destructiveHint": true,
+              "openWorldHint": false
+            },
+            "description": "Make structural changes or configure parameters in a Simulink, System Composer, or Stateflow model within ONE scope per call. Use model_read first to get block IDs.\n\nOperations (executed in array order):\n- add_block: {op, type, name?, ref?, params?, position?} - Add block or SF element. SL params e.g. {Gain: \"2.0\"}; SF types: State, Junction, Box, Data, Event, Message, StateflowFunction, EMFunction, TruthTable\n- connect: {op, target: \"blk_X.y1 -> blk_Y.u1\", params?} - Wire output to input (y=output port, u=input port); for physical ports use blk_X.portName <-> blk_Y.portName; in SF scope use portless \"#src -> #dst\" or \"? -> #dst\" (default transition); replaces existing connection if destination port occupied; params set signal properties (SL) or LabelString/ExecutionOrder (SF)\n- disconnect: {op, target: \"blk_X.y1 -> blk_Y.u1\"} - Remove connection; for physical \"A <-> B\" only the A-B wire goes and every other port on the node stays connected (when that wire cannot be told apart, B leaves the node, with a warning); in SF scope target is transition sf_X, endpoint pair \"sf_X -> sf_Y\", or default \"? -> sf_X\"\n- configure: {op, target, params} - Set Simulink parameters, System Composer component properties, or SF element properties. Target types: blk_X (block params), sf_X (SF element, e.g. {LabelString: \"...\"}), blk_X.y1 -> blk_Y.u1 (signal props), config:ModelName (solver settings), or chart:ModelName (SF chart-level props, e.g. {ActionLanguage: \"MATLAB\"})\n- delete: {op, target: \"blk_X\"} - Remove block\n- replace_block: {op, target: \"blk_X\", type, ref?, params?} - Replace block with different type; preserves name, position, connections\n- create_subsystem: {op, name, ref?, interface: {inputs, outputs}} - Create subsystem; connect via #ref.yN/#ref.uN (N = port number from interface)\n- layout: {op, targets: [\"blk_X\", ...]} - Re-place only these blocks (directly inside scope; #ref allowed) and reroute their wires; other blocks stay put apart from small shifts to make room. Use layout_mode \"incremental\". To re-lay out the WHOLE scope (moves every block), pass operations [] with layout_mode \"full\"\n\nFor parameter-only changes (no structural edits), use configure operations alone.\n\nChaining: Use \"ref\" to name a new block, \"#ref\" to reference it within the same call:\n  [{op: \"add_block\", type: \"Gain\", ref: \"g1\"}, {op: \"connect\", target: \"blk_5.y1 -> #g1.u1\"}]\n\nResponse \"created\" map shows ref \u2192 blk_id (or sf_X in SF scope). In subsequent calls, use the returned ID instead of #ref. Use model_query_params to discover valid parameter names. Operations continue on error.\n\nIMPORTANT: The operations parameter MUST be single-line JSON with no newlines.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "layout_mode": {
+                  "type": "string",
+                  "description": "Layout mode for this call: 'full' (use when scope is empty/building from scratch, or with empty operations to re-lay out the whole scope) or 'incremental' (use when adding to existing model, and for layout ops). Always provide this parameter.",
+                  "enum": [
+                    "full",
+                    "incremental"
+                  ]
+                },
+                "model": {
+                  "type": "string",
+                  "description": "Model filename (e.g. MyModel.slx) or absolute path to .slx/.mdl file"
+                },
+                "operations": {
+                  "type": "string",
+                  "description": "JSON array of operation objects (MUST be single-line, no newlines). Each has 'op' (add_block|connect|disconnect|configure|delete|replace_block|create_subsystem|layout) and operation-specific fields."
+                },
+                "scope": {
+                  "type": "string",
+                  "description": "Where to operate: 'root', subsystem block ID 'blk_5', or Stateflow scope 'sf_X' (chart/state/box). Chart blk_X auto-detects as SF. All ops within this scope."
+                }
+              },
+              "required": [
+                "model",
+                "scope",
+                "operations",
+                "layout_mode"
+              ]
+            },
+            "name": "model_edit",
+            "title": "Model Edit"
+          },
+          {
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description": "Get a high-level view of the model showing subsystem hierarchy, interfaces, and connections. Use this when first encountering a model to understand the big picture before diving into details. The output of this function will contain syntax [x | y/z] where x=#blocks, y=#inputs, z=#outputs",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "detail": {
+                  "type": "string",
+                  "description": "Level of detail: 'tree' (component hierarchy only \u2014 no port or signal info), 'interfaces' (component hierarchy + input/output port names for each component), or 'full' (component hierarchy + port names + top-level component signal connections)"
+                },
+                "model": {
+                  "type": "string",
+                  "description": "Model filename (e.g. MyModel.slx) or absolute path to .slx/.mdl file"
+                },
+                "scope": {
+                  "type": "string",
+                  "description": "Focus on specific subsystem. Use 'root' for entire model or a block ID like 'blk_10' for a specific subsystem"
+                }
+              },
+              "required": [
+                "model",
+                "scope",
+                "detail"
+              ]
+            },
+            "name": "model_overview",
+            "title": "Model Overview"
+          },
+          {
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description": "Provides random access to any Simulink parameter on blocks, signals, or model configuration. Complements model_read by exposing values not included in the model graph.\n\nUse when you need:\n- Parameters not in model_read expressions (sample times, state names, port dimensions)\n- Model configuration (Solver, StopTime, RelTol, code generation options)\n- Signal properties beyond names (DataLogging, OutDataTypeStr, Min, Max)\n- Targeted verification after model_configure without re-reading the full graph\n\nIf model_read already shows the value in an expression (e.g., @Gain(Kp)), you have the set-value. Use model_resolve_params to resolve variable references to numeric values.\n\nUse compile=true only if certain the parameter requires compilation (e.g., CompiledPortWidths). If unsure, use default; PARAM_UNAVAILABLE error will indicate if compile is needed.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "compile": {
+                  "type": "string",
+                  "description": "Compile model before querying ('true' or 'false'). Required for compiled params like CompiledPortWidths"
+                },
+                "model": {
+                  "type": "string",
+                  "description": "Model filename (e.g. MyModel.slx) or absolute path to .slx/.mdl file"
+                },
+                "params": {
+                  "type": "string",
+                  "description": "JSON array of param names like '[\"Gain\", \"SampleTime\"]' or '[\"all\"]' for all parameters"
+                },
+                "targets": {
+                  "type": "string",
+                  "description": "JSON array of target IDs - blocks (blk_5), signals (blk_5.y1 -> blk_8.u1), or config (config:ModelName)"
+                }
+              },
+              "required": [
+                "model",
+                "targets",
+                "params",
+                "compile"
+              ]
+            },
+            "name": "model_query_params",
+            "title": "Model Query Params"
+          },
+          {
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description": "Inspect the structure and algorithmic behavior of a Simulink model. Returns block topology, connections, and expressions showing what each block does.\n\nExpression notation: uN(source) = input port N with source block.port in parentheses; yN = output port N; @Param(value) = parameter with actual set-value from the block. Example: y1 = @Gain(Kp) * u1(blk_5.y1) means output 1 = Gain parameter times input 1 (from block 5's output 1). When value is numeric (e.g., @Gain(5000)), you have the final value. When value is a variable reference (e.g., @Gain(Kp)), use model_resolve_params to get the numeric value.\n\nModel Reference, Subsystem Reference, and Library blocks show interfaces only, not internal content.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "depth": {
+                  "type": "string",
+                  "description": "Hierarchy depth limit as string. '0'=current level only, '1'=one level down, 'inf'=full hierarchy"
+                },
+                "model": {
+                  "type": "string",
+                  "description": "Model filename (e.g. MyModel.slx) or absolute path to .slx/.mdl file"
+                },
+                "scope": {
+                  "type": "string",
+                  "description": "Starting scope - use 'root' for model top level or a block ID like 'blk_16'"
+                }
+              },
+              "required": [
+                "model",
+                "scope",
+                "depth"
+              ]
+            },
+            "name": "model_read",
+            "title": "Model Read"
+          },
+          {
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description": "Retrieve diagnostic messages (errors, warnings, info) from the latest Diagnostic Viewer stage for a loaded Simulink model. Returns structured output with blk_X IDs consistent with model_read.\n\nUse after any operation that triggers compilation, simulation, or code generation (e.g., update diagram via evaluate_matlab_code) to see what went wrong or what warnings were produced. Each message includes severity, originating block ID, message text, and message identifier.\n\nAn empty result means no diagnostics matched the filters \u2014 it does NOT prove the model is error-free unless an update/simulation was triggered beforehand.\n\nThis tool never triggers compilation or simulation. It only reads existing diagnostics from the Diagnostic Viewer.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "detail": {
+                  "type": "string",
+                  "description": "Output detail level: 'full' (default, individual messages with block IDs) or 'summary' (severity counts and message ID grouping)"
+                },
+                "limit": {
+                  "type": "string",
+                  "description": "Max messages per page as string, 1-200 (default '50')"
+                },
+                "message_id": {
+                  "type": "string",
+                  "description": "Filter to a specific MATLAB message identifier (e.g. 'Simulink:Engine:SolverConsecutiveZCNum')"
+                },
+                "model": {
+                  "type": "string",
+                  "description": "Model filename (e.g. MyModel.slx) or absolute path to .slx/.mdl file"
+                },
+                "offset": {
+                  "type": "string",
+                  "description": "Paging offset as string, 0-based (default '0')"
+                },
+                "scope": {
+                  "type": "string",
+                  "description": "Diagnostic scope: 'root' for entire model (default) or a block ID like 'blk_10' to filter to a subsystem subtree"
+                },
+                "severity": {
+                  "type": "string",
+                  "description": "Filter by severity: 'all' (default), 'error', 'warning', 'info', or a JSON array subset like '[\"error\",\"warning\"]'"
+                },
+                "sort_by": {
+                  "type": "string",
+                  "description": "Sort order for results: 'severity' (default), 'message_id', or 'block_path'"
+                },
+                "token_limit": {
+                  "type": "string",
+                  "description": "Max tokens in response as string (default '25000'). Lower to save context budget."
+                }
+              },
+              "required": [
+                "model",
+                "severity",
+                "scope",
+                "message_id",
+                "detail",
+                "sort_by",
+                "limit",
+                "offset",
+                "token_limit"
+              ]
+            },
+            "name": "model_read_diagnostics",
+            "title": "Model Read Diagnostics"
+          },
+          {
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description": "Resolve variable references from model_read expressions to actual numeric values. When model_read shows @Param(Kp), this tool returns the value of Kp from MATLAB workspaces.\n\nPass expressions exactly as seen in model_read (e.g., \"Kp\", \"cfg.gains.Ki\", \"TableData(1,:)\"). Searches base workspace, model workspace, mask workspaces, and data dictionaries.\n\nResults organized by workspace source; shadowed variables include users list to identify which blocks use each definition.\n\nUnsupported: arithmetic (Kp+Ki), function calls (sqrt(2)), matrix literals ([1 2 3]). Use evaluate_matlab_code for these.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "expressions": {
+                  "type": "string",
+                  "description": "JSON array of expressions to resolve, e.g. '[\"Kp\", \"cfg.gains.Ki\"]'"
+                },
+                "model": {
+                  "type": "string",
+                  "description": "Model filename (e.g. MyModel.slx) or absolute path to .slx/.mdl file"
+                }
+              },
+              "required": [
+                "model",
+                "expressions"
+              ]
+            },
+            "name": "model_resolve_params",
+            "title": "Model Resolve Params"
+          },
+          {
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description": "Regex search the raw .slx file on disk to locate a SPECIFIC block, parameter value, or string. Extremely fast (<100ms). Returns blk_X IDs usable with model_edit.\n\nWHEN TO USE \u2014 only for targeted searches:\n- Find a specific named block: \"PID.*Controller\", \"ErrorSum\"\n- Find blocks using a workspace variable: \"Kp\", \"SampleTime\"\n- Find commented/disabled blocks: \"Commented\"\n- Check if a specific item exists before editing: \"(?i)controller\"\n\nWHEN NOT TO USE \u2014 use the dedicated tool instead:\n- Model structure, hierarchy, or subsystem list \u2192 use model_overview\n- How blocks are connected or signal flow \u2192 use model_overview (detail=full)\n- What a subsystem computes or its algorithm \u2192 use model_read\n- Port names, interfaces, or I/O lists \u2192 use model_overview (detail=interfaces)\n- Counting blocks or subsystems \u2192 use model_overview (detail=tree)\n- Understanding block behavior or expressions \u2192 use model_read\n\nDo NOT use broad patterns like \"SubSystem\", \"Block\", or \".\" to discover model structure \u2014 model_overview exists for that and gives structured results.\n\nWHAT IS SEARCHED: the raw XML inside the saved .slx \u2014 block elements, parameter elements, and Stateflow chart XML. Config sets, package metadata, and _rels files are filtered out of the results. Patterns are Go RE2 applied to the UNESCAPED XML: write '<P Name=\"Gain\">', not '&lt;P Name=&quot;Gain&quot;&gt;'. No lookaround and no backreferences; use '(?i)' for case-insensitive matching.\n\nIMPORTANT: The grep results include id/owner_id fields (blk_X format) that are directly usable with model_edit. Do NOT call evaluate_matlab_code with find_system to re-discover block IDs \u2014 they are already in the output.\n\nLimitations:\n- Reads the SAVED .slx on disk, never the in-memory model. A model with unsaved changes returns MODEL_LOCKED \u2014 save it and retry, or use model_read (structure, expressions) / model_query_params (specific values), which read the loaded model. Expect this immediately after model_edit: scan before you edit, or save between the edit and the scan.\n- Does not resolve workspace variables or compiled types \u2014 use model_resolve_params for that.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "command": {
+                  "type": "string",
+                  "description": "Scan command: 'grep' for regex search across all model content",
+                  "enum": [
+                    "grep"
+                  ]
+                },
+                "model": {
+                  "type": "string",
+                  "description": "Model filename (e.g. MyModel.slx) or absolute path to .slx/.mdl file"
+                },
+                "pattern": {
+                  "type": "string",
+                  "description": "Regex pattern for grep command. Examples: 'Gain', 'Controller', '(?i)pid'"
+                }
+              },
+              "required": [
+                "model",
+                "command",
+                "pattern"
+              ]
+            },
+            "name": "model_scan",
+            "title": "Model Scan"
+          },
+          {
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false
+            },
+            "description": "Execute behavioral tests against a Simulink model using a Gherkin-format specification file. Auto-creates test artifacts and returns pytest-style results. IMPORTANT: Load the 'simulink-test-model' skill before writing .feature files \u2014 the Gherkin format requires TOML front-matter and custom step syntax not found in standard Gherkin. ROUTING: When a user asks to 'generate tests', 'write test cases', or 'verify requirements' for a Simulink model or subsystem, ALWAYS use this tool with the simulink-test-model skill \u2014 never write matlab.unittest.TestCase classes that reimplement model logic in MATLAB.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "coverage": {
+                  "type": "string",
+                  "description": "Coverage metric to collect: 'none' (default) or 'decision'. Requires Simulink Coverage toolbox.",
+                  "enum": [
+                    "none",
+                    "decision"
+                  ]
+                },
+                "draft_mode": {
+                  "type": "string",
+                  "description": "Skip main model compile for faster iteration ('true' or 'false'). Use 'true' by default for rapid test development (~3s vs ~60s). If draft mode fails due to type/bus/dimension issues, re-run with 'false'. Default: false"
+                },
+                "gherkin_file": {
+                  "type": "string",
+                  "description": "Path to Gherkin test specification file"
+                },
+                "model": {
+                  "type": "string",
+                  "description": "Model filename (e.g. MyModel.slx) or absolute path to .slx/.mdl file"
+                },
+                "scenarios": {
+                  "type": "string",
+                  "description": "JSON array of scenario names to run, e.g. '[\"Scenario1\", \"Scenario2\"]'. Use '[]' to run all scenarios."
+                },
+                "verbose": {
+                  "type": "string",
+                  "description": "Include signal traces on failure ('true' or 'false'). Default: false"
+                }
+              },
+              "required": [
+                "model",
+                "gherkin_file",
+                "scenarios",
+                "verbose",
+                "draft_mode",
+                "coverage"
+              ]
+            },
+            "name": "model_test",
+            "title": "Model Test"
+          },
+          {
+            "annotations": {
+              "destructiveHint": false,
+              "idempotentHint": true,
+              "openWorldHint": false,
+              "readOnlyHint": true
+            },
+            "description": "Read what is on the user's MATLAB desktop: open Editor documents and their unsaved edits, the selection, which panels are open and where, and the layout. It reads live state, not files on disk, and panel layout, not panel contents such as Workspace variables (use evaluate_matlab_code for those). To change anything, use control_matlab_desktop.\n\nWHEN TO USE - FIRST, before reading files from disk, whenever the user refers to their screen rather than to a path: \"the code I've selected\", \"this file\", \"my script\", \"move the Workspace to the right\". An open buffer might hold unsaved edits, and a selection exists only in the Editor.\n\nHOW TO NAVIGATE - copy targets and ids verbatim from a reply.\n1. target=\"\" returns the CATALOG: each entry's \"target\", \"title\", a \"type\" (\"panel\", \"group\", \"sidebar\", \"toolstrip\" or \"documentGrid\"), \"instanceCount\" and \"takesIds\", and a panel's \"state\": \"opened\", \"showing\" and \"sidebar\". An entry with \"takesIds\" false is addressed by its target alone, whatever its \"instanceCount\". The catalog lists a document group only while a document is open in it; the catalog always lists the Editor. A \"desktopNote\" says when there is no desktop, and \"unavailable\" lists targets that cannot be reached here, with why.\n2. target=<an entry's target> returns its state, its \"instances\", the extra \"properties\" it can add and its \"operations\", each with its \"args\" and whether it is destructive. Name one instance as \"{target}:{instanceId}\", such as \"editor:/home/me/fit.m\".",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "properties": {
+                  "type": "string",
+                  "description": "Always send it: either \"\" for the default read (the right first call) or a JSON array of the extra properties to include beyond it, such as [\"text\"] or [\"text\",\"selectedText\"]. Each target offers its own property names, and a read of that target lists them as \"properties\" - an Editor document offers \"text\" (the whole buffer, unsaved edits included, up to 5000 lines) and \"selectedText\". A name the target does not offer is not an error: the reply carries a {name}Omitted field saying why and which names it does offer."
+                },
+                "target": {
+                  "type": "string",
+                  "description": "What to ask about. \"\" = the catalog of every target you can address, and the right first call. \"{target}\" = one target, as a catalog entry names it: a panel such as workspace, a document group such as editor, or sidebar, toolstrip or documentGrid (the document grid of the main MATLAB window). \"{target}:{instanceId}\" = one instance of that target - an Editor document, or a sidebar such as sidebar:left. Instance ids come from that target's \"instances\" list; an Editor id is the document's ABSOLUTE PATH for a saved file, and a name like untitled9.m for an unsaved buffer. Only the FIRST colon splits, so an instance id is never parsed further and a Windows path survives verbatim as editor:C:\\work\\a.m. Copy targets and ids from a reply rather than constructing them. In a panel's \"state\", \"showing\" is false when the panel is collapsed, its sidebar is collapsed, or another panel is in front of it. \"showing\" is null if unknown."
+                }
+              },
+              "required": [
+                "target",
+                "properties"
+              ]
+            },
+            "name": "read_matlab_desktop",
+            "title": "Read MATLAB Desktop"
+          },
+          {
+            "annotations": {
+              "destructiveHint": true,
+              "openWorldHint": true
+            },
+            "description": "Execute a MATLAB script file (`script_path`) in an existing MATLAB session and capture its command window output. The script runs with the working folder automatically set to the script's location. The script must exist and be a valid MATLAB source file (.m) or P-code file (.p). If a MATLAB source file (.m) and a P-code file (.p) have the same name and are in the same folder, MATLAB runs the .p file. Returns the command window output or a success message if no output is generated.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "script_path": {
+                  "type": "string",
+                  "description": "The full absolute path to the MATLAB script file to execute. Must be an existing MATLAB source file (.m) or P-code file (.p). Example: C:\\Users\\username\\projects\\analysis.m or /home/user/matlab/simulation.m."
+                }
+              },
+              "required": [
+                "script_path"
+              ],
+              "additionalProperties": false
+            },
+            "name": "run_matlab_file",
+            "title": "Run MATLAB File"
+          },
+          {
+            "annotations": {
+              "destructiveHint": true,
+              "openWorldHint": true
+            },
+            "description": "Execute a MATLAB test script (`script_path`) using MATLAB's built-in runtests function and return comprehensive test results. Designed specifically for MATLAB unit test files that follow MATLAB's testing framework conventions.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "script_path": {
+                  "type": "string",
+                  "description": "The full absolute path to the MATLAB test script file. Must be a MATLAB source file (.m) or P-code file (.p) containing MATLAB unit tests. Example: C:\\Users\\username\\tests\\testMyFunction.m or /home/user/matlab/tests/test_analysis.m."
+                }
+              },
+              "required": [
+                "script_path"
+              ],
+              "additionalProperties": false
+            },
+            "name": "run_matlab_test_file",
+            "title": "Run MATLAB test file"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 3,
+      "method": "tools/call",
+      "params": {
+        "name": "evaluate_matlab_code",
+        "arguments": {
+          "code": "disp(version); disp(pwd); disp(find_system('type','block_diagram')); disp(gcs); disp(bdroot);"
+        }
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "id": 3,
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "26.1.0.3346908 (R2026a) Update 5\nC:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\n    {'nmpc_controller'}\n\nnmpc_controller\nnmpc_controller\n"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 4,
+      "method": "tools/call",
+      "params": {
+        "name": "evaluate_matlab_code",
+        "arguments": {
+          "code": "disp(get_param('nmpc_controller','FileName')); disp(get_param('nmpc_controller','Dirty')); disp(get_param('nmpc_controller','SimulationStatus')); disp(get_param('nmpc_controller','SolverType')); disp(get_param('nmpc_controller','FixedStep')); disp(which('shareMATLABSession')); disp(which('satk_doctor'));"
+        }
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "id": 4,
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "C:\\Users\\rayyu\\OneDrive\\Desktop\\UTD\\dSPACE\\Project\\ECU_RealTime_Control_Performance\\models\\harnesses\\nmpc_controller.slx\non\nstopped\nFixed-step\n0.05\nC:\\Users\\rayyu\\AppData\\Roaming\\MathWorks\\MATLAB Add-Ons\\Toolboxes\\MATLAB MCP Server Toolbox\\shareMATLABSession.m\n"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 5,
+      "method": "tools/call",
+      "params": {
+        "name": "model_overview",
+        "arguments": {
+          "model": "nmpc_controller",
+          "scope": "root",
+          "detail": "full"
+        }
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "id": 5,
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "matlab error: Unrecognized function or variable 'model_overview'.\n \n"
+          }
+        ],
+        "isError": true
+      }
+    }
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 6,
+      "method": "tools/call",
+      "params": {
+        "name": "evaluate_matlab_code",
+        "arguments": {
+          "code": "disp(matlab.addons.installedAddons); disp(find_system('nmpc_controller','SearchDepth',1,'Type','Block')); disp(find_system('nmpc_controller','SearchDepth',2,'BlockType','SubSystem'));"
+        }
+      }
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "id": 6,
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "                            <strong>Name</strong>                               <strong>Version</strong>      <strong>Enabled</strong>                  <strong>Identifier</strong>              \n    <strong>_____________________________________________________</strong>    <strong>___________</strong>    <strong>_______</strong>    <strong>______________________________________</strong>\n\n    \"MATLAB MCP Server Toolbox\"                              \"0.5.0\"         true      \"fce99a56-1b63-4d49-9d70-c32c5605e4eb\"\n    \"Control System Toolbox\"                                 \"26.1\"          true      \"CT\"                                  \n    \"gif\"                                                    \"1.0.0.1\"       true      \"2b1be9e3-edad-4717-a976-1aaf8db16d72\"\n    \"MathWorks Agentic Toolkit Setup\"                        \"1.4.7\"         true      \"e7a3f1b2-6c4d-4e8f-9a2b-3d5c7f8e1a4b\"\n    \"NoSleep\"                                                \"0.1.1\"         true      \"3cae281b-ceeb-464a-8fcb-27c625499696\"\n    \"Embedded Coder\"                                         \"26.1\"          true      \"EC\"                                  \n    \"Quanser Interactive Labs for MATLAB\"                    \"2.24.0.15\"     true      \"10b5302e-ce6e-4dec-8fa7-e6544bf6d35f\"\n    \"MATLAB Compiler\"                                        \"26.1\"          true      \"CO\"                                  \n    \"System Identification Toolbox\"                          \"26.1\"          true      \"ID\"                                  \n    \"MATLAB Coder\"                                           \"26.1\"          true      \"ME\"                                  \n    \"MATLAB Compiler SDK\"                                    \"26.1\"          true      \"MJ\"                                  \n    \"MATLAB Support for MinGW-w64 C/C++/Fortran Compiler\"    \"26.1.0\"        true      \"ML_MINGW\"                            \n    \"Simulink\"                                               \"26.1\"          true      \"SL\"                                  \n    \"Optimization Toolbox\"                                   \"26.1\"          true      \"OP\"                                  \n    \"Simulink Coder\"                                         \"26.1\"          true      \"RT\"                                  \n    \"Vehicle Dynamics Blockset\"                              \"26.1\"          true      \"VE\"                                  \n\n    {'nmpc_controller/In Bus Element'   }\n    {'nmpc_controller/In Bus Element1'  }\n    {'nmpc_controller/controller_subsys'}\n    {'nmpc_controller/Out Bus Element'  }\n    {'nmpc_controller/Out Bus Element1' }\n\n    {'nmpc_controller/controller_subsys'                 }\n    {'nmpc_controller/controller_subsys/acados_solver'   }\n    {'nmpc_controller/controller_subsys/assemble_problem'}\n    {'nmpc_controller/controller_subsys/horizon_prep'    }\n    {'nmpc_controller/controller_subsys/input_prep'      }\n    {'nmpc_controller/controller_subsys/output_routing'  }\n    {'nmpc_controller/controller_subsys/warm_start'      }\n\n"
+          }
+        ]
+      }
+    }
+  }
+]

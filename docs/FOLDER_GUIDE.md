@@ -1,51 +1,75 @@
-# Project folder guide
+# Source and data folder guide
 
-| Folder | Contents |
-| --- | --- |
-| `config/` | Authoritative MATLAB configuration and ignored local installation paths |
-| `src/+ecu/+model/` | Controller equations, plant RHS, context and RK4 integrator |
-| `src/+ecu/+control/` | OCP, controller step, initialization and diagnostics |
-| `src/+ecu/+scenario/` | Scenario, obstacle, lane and horizon algorithms |
-| `src/+ecu/+experiment/` | Reusable run orchestration and options |
-| `src/+ecu/+logging/` | Multirate capture, data writer and provenance |
-| `src/+ecu/+analysis/` | Offline summaries and future derived analysis |
-| `src/+ecu/+replay/` | Reserved for Week 3 offline replay |
-| `experiments/week02/` | Week 2 entry point, README and protocol |
-| `experiments/week03/` | Week 3 protocol and future entry points |
-| `scripts/setup/` | Dependency setup, environment checks and initial project creation |
-| `scripts/build/` | MATLAB controller and later S-function build entry points |
-| `scripts/validation/` | Foundation/controller/layout verification entry points |
-| `scripts/scenarios/` | Scenario/lane export and geometry preview entry points |
-| `scripts/plotting/` | Offline plotting from a saved run MAT file |
-| `scripts/` | Project startup and status display only |
-| `tests/` | Reusable checks for controller, plant, scenarios and lanes |
-| `scenarios/a6/instances/` | Deterministic scenario inputs and index |
-| `scenarios/a6/lanes_0p01m/` | Active 0.01 m MAT/CSV lane references |
-| `scenarios/a6/archive/lanes_0p5m/` | Previous coarse exports; not selected by the runner |
-| `results/week02/<run-id>/` | Saved run data, metadata and later offline plot batches |
-| `docs/validation/` | Compact verification reports; not full experiment datasets |
-| `docs/figures/a6/` | Scenario and road documentation illustrations |
-| `docs/references/` | Original supplied project requirements |
-| `build/logs/` | Build/validation console output |
-| `build/archive/` | Previous source backups; never added to the MATLAB path |
-| `models/` | User-owned Simulink components, harnesses and dictionaries |
-| `integrations/` | ASM/AURELION projects, assets and adapters |
-| `platforms/` | Desktop/VEOS/SCALEXIO recipes and deployment files |
-| `dependencies/` | Pinned toolchain identity and local compatibility adapter |
-| `resources/project/` | MATLAB-managed native project metadata |
+Current structure after the 2026-12-06 refactor:
 
-Opening the .prj restores explicit paths for source, config, script groups and
-the Week 2 experiment entry point. Function names and command syntax are
-unchanged. Never add the entire repository recursively to the MATLAB path:
-archives, generated solvers and snapshots can contain duplicate function names.
-
-Examples:
-```matlab
-[run, bundle] = run_matlab_closed_loop(1, 1);
-artifacts = plot_matlab_run(run.files.run_mat);
-report = validate_project_organization();
+```text
+startup_project.m                 Safe path-only bootstrap
+AGENTS.md / ARCHITECTURE.md        Working rules and system boundaries
+src/+ecu/                         Reusable domain and infrastructure functions
+  +project/                       Checkout identity and maintained path discovery
+  +io/                            Sole data-root resolver, unique bundles, guards
+  +offline_analysis/              Replay/reference/label kernels and data adapters
+workflows/                        Public runS3a/runS3b/runS4...runS8b entry points
+  offline_analysis/reference_study/ VEOS-named multi-record development stages
+experiments/                      Existing study protocols and execution drivers
+scripts/                          Build/setup/integration and development adapters
+config/                           Shared controller/scenario config; ignored local profiles
+models/                           Maintained Simulink models
+tests/                            Contract and regression checks
+docs/                             Requirements, baseline register and technical guides
+refactor/                         Dated refactor plan, preservation/migration/validation evidence
+data/                             Single scientific-data root (ignored by Git)
+  shared/scenarios/               Preserved shared scenario datasets
+  legacy/results/                 Immutable historical recordings/results; original hierarchy
+  legacy/scripts/                 Preserved loose development MAT evidence
+  S3a/ ... S8b/                   New assignment-block experiment/run-id bundles
+build*/ integrations/ dependencies/ Generated code and external tooling; not scientific results
 ```
 
-The current folder audit is in docs/validation/folder_organization_validation.json.
-Previous run data and validation reports retain the paths recorded at creation;
-they are historical evidence, not the authoritative current folder map.
+Each new run has raw/processed/tables/figures/reports/logs and provenance metadata.
+Simulation runners retain their established data/metadata contract inside recording-specific
+directories; they are not rewritten into a second numerical pipeline. Generated
+solver MAT build records are build artifacts, distinct from scientific recordings.
+
+`results/` and `scenarios/` are narrow local compatibility junctions, not second
+storage locations. Never recursively add either to MATLAB's path. Raw/old run
+files are immutable; derived analyses get a new run directory. New subfolders in
+maintained code roots are discovered on the next startup; adding a new top-level
+code root requires updating setupPaths explicitly.
+
+Start with [REPRODUCING_RESULTS.md](data-and-analysis/REPRODUCING_RESULTS.md). Requirements and the
+dated baseline/deviations register jointly govern changes. Planning follows
+[PLANS.md](PLANS.md); the active refactor record is
+[refactor_2026-12-06.md](../refactor/refactor_2026-12-06.md).
+
+The seven previously tracked scenario baseline/metadata files and historical
+results README are tracked at their central `data/shared/scenarios` and
+`data/legacy/results` paths. This retains the existing small baseline fixtures
+on clone; the remaining large datasets stay excluded from Git. Historical Week 2
+comparison figures/tables are preserved under `data/legacy/experiments` with an
+old-path compatibility junction. Validation artifacts are under
+`data/S3b/refactor-validation/2026-12-06`; see the migration/validation manifests.
+
+## Follow-up code consolidation
+Recording converters and their run adapters live in scripts/recordings; profiler,
+prediction and recording-analysis runners live in scripts/analysis. Existing
+function names are unchanged. Run startup_project after updating the checkout.
+File checksums share ecu.io.fileSha256; old logging/simulation APIs delegate to it.
+See refactor/code-usage-audit-2026-12-06.json for retained zero-caller candidates
+and the confirmed scratch removals. Do not delete a file merely for lacking a
+text caller: models, tools and external users may invoke public APIs dynamically.
+
+## Results alias removed — 2026-12-06
+The root results/ compatibility junction was removed at the user's request. Historical results exist only at data/legacy/results. Use ecu.io.legacyResults() for historical reads; do not recreate the alias. No data files were deleted.
+
+
+Current output contract: recording-based names; repeated derived analyses overwrite their own outputs. Raw inputs and other recording/analysis folders are preserved. Historical evidence may describe the superseded versioned policy.
+
+## Individual S3b objectives
+
+See [scripts/s3b](../scripts/s3b/README.md) for variables-plus-one-call entry
+scripts, grouped by preparation, offline tools, nine failure tests, checks 01-13,
+reporting and separate plotting. Reusable functions are in src/+ecu/+s3b; existing
+ecu.offline_analysis remains the numerical calculation layer. Derived outputs use
+only dataRoot/S3b/analysis/<recording-or-campaign>/..., with per-objective overwrite.
+No new raw recording copies, generated result campaigns or path aliases are needed.
