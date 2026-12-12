@@ -52,3 +52,5 @@ acceptance checks pass, and update this index. Execution plans preserve history.
 - [Family 1 S4 implementation](active/s4-family1-2026-12-09.md): implemented code and synthetic validation; new recordings and target commissioning pending.
 
 - [Family 1 SCALEXIO acquisition automation](active/scalexio-acquisition-2026-12-11.md): instance export, finite capture coordinator and pending lab commissioning.
+
+- [Isolated JSON-to-ModelDesk mapping and one-run test](active/isolated-instance-run-2026-12-12.md) — 25 m origin adapter, UI-only mapper, guarded single acquisition.

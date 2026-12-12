@@ -22,10 +22,26 @@ original support automation_script.py: its top-level loop is deliberately left i
 
 Use the existing S4 instance library, not another random generator. In MATLAB:
 
+From the lab checkout root, add only its maintained MATLAB folders. This
+R2024b checkout does not contain `startup_project.m`:
+
 ```matlab
-startup_project
-run_export_campaign
+projectRoot = pwd; % real-time-performance-analysis-R2024b
+addpath(fullfile(projectRoot, "src"), fullfile(projectRoot, "config"));
+run(fullfile(projectRoot, "scripts", "s4", "preparation", "run_export_campaign.m"));
 ```
+
+If the saved instance library does not exist yet, first run:
+
+```matlab
+run(fullfile(projectRoot, "scripts", "s4", "preparation", "run_prepare_instances.m"));
+```
+
+That preparation creates scenario definitions only, using the existing generator.
+Round 0 contains training IDs 1-20 and calibration IDs 151-160. It does not start
+ModelDesk or execute a solver. Run the exporter afterwards; its default pilot is
+instance 1 in warm and cold acquisition modes. Neither command was run as part
+of the lab integration check.
 
 Edit InstanceIds, AcquisitionStarts and Repetitions in
 scripts/s4/preparation/run_export_campaign.m. Start with instance 1. It exports the

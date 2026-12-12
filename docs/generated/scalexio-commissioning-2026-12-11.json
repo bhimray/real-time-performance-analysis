@@ -1,0 +1,101 @@
+{
+  "checked_at": "2026-12-11T22:38:21.668013",
+  "scope": "connection and preview commissioning; no live acquisition",
+  "python_tests_passed": 26,
+  "pilot": {
+    "mode": "preview",
+    "jobs": 1,
+    "device_calls": 0,
+    "plans": [
+      {
+        "recording": "F1_0001_warm_run01",
+        "writes": [
+          {
+            "binding": {
+              "source": "instance.family_id",
+              "owner": "controller",
+              "variable_path": "Platform()://nmpc_controller_updated_R2024b/Tunable Parameters/roadFamilyId",
+              "verified": true,
+              "absolute_tolerance": 0,
+              "relative_tolerance": 0
+            },
+            "value": 1.0
+          }
+        ],
+        "issues": [
+          "Unverified parameter binding: instance.ego.initial_longitudinal_speed_mps",
+          "Missing mapping: instance.ego.initial_longitudinal_speed_mps",
+          "Missing mapping: instance.ego.initial_state.0",
+          "Missing mapping: instance.ego.initial_state.1",
+          "Missing mapping: instance.ego.initial_station_m",
+          "Missing mapping: instance.reference.speed_mps",
+          "Missing mapping: instance.friction_coefficient",
+          "Missing mapping: instance.road.lane_width_m",
+          "Missing mapping: instance.road.bounds_m.0",
+          "Missing mapping: instance.road.bounds_m.1",
+          "Missing mapping: instance.timing.duration_s",
+          "Missing mapping: instance.obstacles.0.initial_station_m",
+          "Missing mapping: instance.obstacles.0.lateral_position_m",
+          "Missing mapping: instance.obstacles.0.initial_speed_mps",
+          "Missing mapping: instance.obstacles.0.acceleration_mps2",
+          "Missing mapping: instance.obstacles.0.braking_start_s",
+          "Missing mapping: instance.obstacles.1.initial_station_m",
+          "Missing mapping: instance.obstacles.1.lateral_position_m",
+          "Missing mapping: instance.obstacles.1.initial_speed_mps",
+          "Missing mapping: acquisition_start",
+          "Verify that controller horizon/reference scene values match this same instance."
+        ]
+      }
+    ]
+  },
+  "connections": {
+    "aurelion": {
+      "api_url": "http://localhost:8584",
+      "legacy_simulation_state_http_status": 200,
+      "instance_version": "26.1.0",
+      "instance_reachable": true,
+      "sensor_platform_connected": true,
+      "warning": "Unmapped sensor instances; not all sensors will synchronize."
+    },
+    "modeldesk": {
+      "version": "25.2",
+      "get_active_object": "fails although application is running",
+      "com_activation": "verified",
+      "project": "C:\\Users\\zxw240006\\Documents\\bxr240009\\real-time-performance-analysis-R2024b\\integrations\\aurelion\\project_4\\Parameterization\\MOD_Traffic\\MOD_Traffic.CDP",
+      "experiment": "Experiment_001",
+      "experiment_index": 0,
+      "road": "Family1",
+      "traffic_scenario": "Family1",
+      "active_parameter_set": "LuxuryCar"
+    },
+    "controldesk": {
+      "version": "25.2",
+      "project": "CD_Traffic",
+      "experiment": "Experiment_001",
+      "online": true,
+      "measuring": false,
+      "recorder_state": "RecordingState_Idling",
+      "configured_signals": 120,
+      "record_enabled_signals": 120,
+      "required_selection_verified": false,
+      "automatic_export_enabled": false,
+      "enable": 1,
+      "reset": 0,
+      "iteration_cap": 200,
+      "road_family": 1,
+      "variable_description_source": "..\\..\\..\\..\\..\\..\\Project_003_Bim-CURRENT_PROJECT\\Application_001\\Build Results\\Application_001.sdf",
+      "loaded_binary_identity_confirmed": false
+    }
+  },
+  "remaining": [
+    "19 per-instance/warm-start bindings",
+    "Controller reference/horizon scene consistency",
+    "Coordinate/unit mappings and affected download resources",
+    "Required signal identities and native timing",
+    "Loaded binary identity",
+    "Genuine MAT export",
+    "One complete acquisition and explicit interrupted-run recovery"
+  ],
+  "live_acquisition_performed": false,
+  "runtime_parameters_changed": false
+}

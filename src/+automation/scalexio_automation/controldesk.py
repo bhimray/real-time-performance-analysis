@@ -4,6 +4,7 @@ import math
 from pathlib import Path
 import time
 from .waiting import wait_until
+from .task_health import TaskHealth, OVERRUN_PATH
 
 
 class ControlDesk:
@@ -13,17 +14,29 @@ class ControlDesk:
         self.application = None
         self.measurement = None
         self.recorder = None
+        self.task_health = None
+        self.health_fault = False
+        self.native_path = None
+        self.cleanup_evidence = {}
 
     def connect(self):
         from win32com.client import GetActiveObject
 
         self.application = GetActiveObject("ControlDeskNG.Application")
+        # Passive metadata only: no polling or task-overrun intervention.
+        self.health_warning = None
+        try:
+            health = self.profile.get("task_health", {})
+            counter = self.find(health.get("overrun_path", OVERRUN_PATH))
+            self.task_health = TaskHealth(lambda: counter.ValueConverted)
+        except Exception as error:
+            self.health_warning = str(error)
         self.measurement = self.application.MeasurementDataManagement
         self.recorder = self.measurement.MainRecorder
         for key, path in self.profile["controls"].items():
             if path:
                 self.variables[key] = self.find(path)
-        for path in self.profile["required_signal_paths"]:
+        for path in self.profile.get("required_signal_paths", []):
             self.find(
                 path
             )  # Existence is not proof that recorder selection includes it.
@@ -131,8 +144,19 @@ class ControlDesk:
     def read_binding(self, binding):
         return self.find(binding["variable_path"]).ValueConverted
 
+    def health_sample(self):
+        if self.task_health is None:
+            return {"warning": self.health_warning}
+        try:
+            return self.task_health.sample()
+        except Exception as error:
+            self.health_warning = str(error)
+            return dict(self.task_health.snapshot(), warning=str(error))
+
     def start_recording(self, path):
         path = Path(path)
+        self.health_sample()
+        self.native_path = path
         if path.exists():
             raise FileExistsError("Native recording already exists: " + str(path))
         self.recorder.Active = True
@@ -150,6 +174,12 @@ class ControlDesk:
             "Recorder did not start.",
         )
 
+    def stop_measurement(self):
+        if self.measurement.IsMeasuring:
+            self.measurement.Stop()
+            self.wait(lambda: not self.measurement.IsMeasuring, "save",
+                      "Measurement did not stop after recording finalization.")
+
     def check_recording(self):
         if (
             not self.measurement.IsMeasuring
@@ -159,6 +189,7 @@ class ControlDesk:
 
     def finish_recording(self, path):
         self.recorder.Stop()
+        self.health_sample()  # One end snapshot after recorder stop; never interrupts the maneuver.
         self.wait(
             lambda: self.recorder.State == self.profile["recorder_states"]["idle"],
             "save",
@@ -190,18 +221,33 @@ class ControlDesk:
         return found
 
     def stop_owned_run(self):
-        self.write("enable", 0)
-        if self.read("maneuver_state") != 5:
-            self.pulse("maneuver_stop")
-        self.wait(
-            lambda: self.read("maneuver_state") == 5,
-            "reset",
-            "Owned maneuver did not stop.",
-        )
-        self.recorder.Stop()
-        self.wait(
-            lambda: self.recorder.State == self.profile["recorder_states"]["idle"],
-            "save",
-            "Owned recorder did not finalize during cleanup.",
-        )
-        self.write("reset", 0)
+        errors = []
+        def attempt(label, action):
+            try:
+                action()
+            except Exception as error:
+                errors.append(label + ": " + str(error))
+        # Never let a stopped target prevent host-side recorder finalization.
+        if not self.health_fault:
+            attempt("disable controller", lambda: self.write("enable", 0))
+            def stop_maneuver():
+                if self.read("maneuver_state") != 5:
+                    self.pulse("maneuver_stop")
+                self.wait(lambda: self.read("maneuver_state") == 5, "reset",
+                          "Owned maneuver did not stop.")
+            attempt("stop maneuver", stop_maneuver)
+        else:
+            errors.append("Target commands skipped after health failure; target state unverified.")
+        if self.native_path is not None:
+            def finalize():
+                file = self.finish_recording(self.native_path)
+                self.cleanup_evidence["partial_recording"] = str(file)
+            attempt("finalize partial recording", finalize)
+        else:
+            attempt("stop recorder", self.recorder.Stop)
+        if not self.health_fault:
+            attempt("release reset", lambda: self.write("reset", 0))
+        attempt("stop measurement", self.stop_measurement)
+        self.cleanup_evidence.update(errors=errors, task_health=self.health_sample())
+        if errors:
+            raise RuntimeError("; ".join(errors))

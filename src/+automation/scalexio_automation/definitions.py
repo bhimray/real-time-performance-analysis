@@ -167,6 +167,10 @@ def parameter_plan(job, profile):
 
 
 def check_live_profile(profile):
+    if profile.get("modeldesk_connection", "active_object") not in (
+        "active_object", "com_activation"
+    ):
+        raise ValueError("Unknown ModelDesk connection method.")
     required = [
         "modeldesk_project",
         "experiment_name",

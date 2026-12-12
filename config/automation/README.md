@@ -43,3 +43,15 @@ not merely present in ControlDesk. This existence check alone cannot validate a 
 
 Set application_build_identity to the actual loaded application identity. The Git
 reference is not an SDF/binary fingerprint. No source change rebuilds that application.
+
+
+### ModelDesk COM attachment
+
+`modeldesk_connection` defaults to `active_object`, which attaches only to an
+application registered in the running object table. The inspected lab ModelDesk
+25.2 is running but does not expose that object. Its existing project is accessible
+through the verified `Dispatch("ModelDesk.Application")` COM activation path.
+Set `modeldesk_connection` to `com_activation` explicitly to use that method.
+COM activation may launch ModelDesk if it is closed; it is not a silent fallback.
+The lab local profile selects it. This does not verify parameter/unit mappings or
+commission a live acquisition. Keep the other live flags false until verified.

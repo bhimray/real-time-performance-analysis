@@ -44,12 +44,20 @@ class ModelDesk:
         self.experiment = None
 
     def connect(self):
-        from win32com.client import GetActiveObject
+        from win32com.client import GetActiveObject, Dispatch
 
+        connection = self.profile.get("modeldesk_connection", "active_object")
+        if connection not in ("active_object", "com_activation"):
+            raise ValueError("Unknown ModelDesk connection method.")
         path = Path(self.profile["modeldesk_project"])
         if not path.is_file():
             raise FileNotFoundError(path)
-        self.application = GetActiveObject("ModelDesk.Application")
+        # Explicit opt-in: COM activation may launch ModelDesk if it is closed.
+        # Some running ModelDesk versions do not register an active ROT object.
+        if connection == "com_activation":
+            self.application = Dispatch("ModelDesk.Application")
+        else:
+            self.application = GetActiveObject("ModelDesk.Application")
         self.project = self.application.OpenProject(str(path))
         candidate = self.project.Experiments.Item(self.profile["experiment_index"])
         if str(candidate.Name) != self.profile["experiment_name"]:
