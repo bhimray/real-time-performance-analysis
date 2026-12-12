@@ -1,4 +1,4 @@
-function instance = gen_instance(familyId, instanceId)
+function instance = gen_instance(familyId, instanceId, config)
 %GEN_INSTANCE Generate one reproducible scenario from Sheet A6.
 %
 %   INSTANCE = ECU.SCENARIO.GEN_INSTANCE(F, I) uses
@@ -12,7 +12,9 @@ function instance = gen_instance(familyId, instanceId)
 validateattributes(familyId, {'double'}, ...
     {'scalar', 'integer', '>=', 1, '<=', 4});
 
-config = scenario_config();
+if nargin < 3
+    config = scenario_config();
+end
 
 validateattributes(instanceId, {'double'}, ...
     {'scalar', 'integer', '>=', 1, '<=', config.instances_per_family});

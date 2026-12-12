@@ -1,0 +1,74 @@
+{
+  "reference_branch": "scalexio_model_lab",
+  "reference_commit": "53d9f4d0",
+  "setup_notes": [
+    "Copy to scalexio_lab.local.json on the lab computer; never run the support script by importing it.",
+    "Do not merge/replace lab models merely to install this Python package.",
+    "Fill exact ModelDesk names, verified bindings and recorder states before apply/acquire.",
+    "The application must already be loaded; no implicit reload/Download All is performed."
+  ],
+  "data_root_override": "",
+  "modeldesk_project": "",
+  "experiment_name": "",
+  "experiment_index": null,
+  "road_name": "",
+  "scenario_name": "",
+  "application_build_identity": "",
+  "application_identity_confirmed": false,
+  "controller_scene_mapping_verified": false,
+  "coordinate_mapping_verified": false,
+  "download_resources_verified": false,
+  "recorder_selection_verified": false,
+  "calibration_started_state": "OnlineCalibrationState_Started",
+  "recorder_states": {
+    "idle": "RecordingState_Idling",
+    "running": "RecordingState_Running"
+  },
+  "command_hold_s": 0.2,
+  "reset_tolerance_s": 1e-09,
+  "timeouts": {
+    "reset": 10.0,
+    "start": 30.0,
+    "run": 60.0,
+    "save": 30.0,
+    "poll": 0.1
+  },
+  "campaign_wall_timeout_s": 3600,
+  "controls": {
+    "reset": "Platform()://nmpc_controller_updated_R2024b/Tunable Parameters/resetPlanCmd",
+    "enable": "Platform()://nmpc_controller_updated_R2024b/Tunable Parameters/controllerEnableCmd",
+    "reset_applied": "Platform()://nmpc_controller_updated_R2024b/Model Root/Subsystem/controller_subsys/warm_start/resetApplied",
+    "maneuver_stop": "Platform()://ASM_Traffic/Model Root/Environment/Maneuver/UserInterface/PAR_Plant/ManeuverControl/MANEUVER_STOP/MDLDCtrl_ManeuverStop",
+    "maneuver_time": "Platform()://ASM_Traffic/Model Root/Environment/Maneuver/UserInterface/DISP_Plant/ManeuverTime[s]/Out1",
+    "maneuver_state": "Platform()://ASM_Traffic/Model Root/Environment/Maneuver/UserInterface/DISP_Plant/ManeuverState[]/Out1"
+  },
+  "required_signal_paths": [],
+  "additional_downloads": [],
+  "bindings": [
+    {
+      "source": "instance.family_id",
+      "owner": "controller",
+      "variable_path": "Platform()://nmpc_controller_updated_R2024b/Tunable Parameters/roadFamilyId",
+      "verified": true,
+      "absolute_tolerance": 0,
+      "relative_tolerance": 0
+    },
+    {
+      "source": "instance.ego.initial_longitudinal_speed_mps",
+      "owner": "experiment",
+      "path": [],
+      "verified": false,
+      "scale": 1.0,
+      "offset": 0.0,
+      "absolute_tolerance": 1e-09,
+      "relative_tolerance": 1e-09
+    }
+  ],
+  "aurelion": {
+    "enabled": false,
+    "url": "http://localhost:8584",
+    "project": "",
+    "sync_timeout_s": 300.0,
+    "ready_timeout_s": 60.0
+  }
+}
