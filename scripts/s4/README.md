@@ -60,3 +60,57 @@ by installing this code.
 
 Source: [GitHub](https://github.com/bhimray/real-time-performance-analysis/tree/refactor/reproducible-workflows-2026-12-06).
 [Requirements](../../docs/references/requirements.md) | [Baseline](../../docs/references/implementation-baseline-and-deviations.md)
+
+## MeasurementData preparation input
+
+`preparation/run_prepare_acquisitions.m` now points to
+`<dataRoot>/S4/F1/MeasurementData` and selects `SourceLayout="measurement_data"`.
+It discovers all MAT files recursively under training/calibration and warm/cold;
+readable output remains `<dataRoot>/S4/F1/dataset/readable/<recording>/`.
+The default prepareAcquisitions API retains SourceLayout="acquisition" for existing
+acquisition-manifest callers. The verified direct solver decoder now supports Out1?Out26 and the run_control
+launch tick. The old shifted-prediction layout remains supported separately.
+Run `startup_project`, then `run_prepare_acquisitions` to prepare the whole raw
+folder. No solver is created or called by this preparation stage. Each output MAT
+contains `record`; all native channels/samples/clocks are preserved. Direct solver
+values are exposed under `record.solverOutputs`, with a `PortMap`; returned X/U are
+under `record.horizon.X` and `.U`. Inputs and incoming initialization remain separate.
+The batch prints progress and writes `readable_preparation_summary.csv` in the
+readable root. Inspect every Status/Reason, not merely whether the script returned.
+StoppingExitObserved=false remains explicit when the capture ends in state 4.
+This does not certify a complete stopping tail or a successful closed-loop outcome.
+
+Validation (2026-12-14): five targeted contract tests passed; one real warm and
+one real cold recording prepared in memory with exact native-sample verification.
+The two files had 266 and 187 solver samples respectively. These checks saved no
+recording MAT files and ran no solvers. The remaining 58 recordings have not been
+converted by the agent. The recording/configuration manifest, offline label/reference
+studies and assembled dataset are subsequent steps before `v1_process`.
+
+## Manifest handoff after readable preparation
+
+Run `startup_project`, then `run_prepare_dataset`. If recordings.csv is missing,
+the runner indexes readable_preparation_summary.csv and the existing acquisition
+metadata under isolated_runs. It reuses the saved instance library; scenarios are
+not redrawn. The owner confirmed on 2026-12-14 that the archived replay configuration
+matches the recorded controller; extra S-function ports only add recording I/O.
+A stable copy is kept as dataset/recorded_solver_config.mat. No solver is built or
+called by this step. Existing manually supplied manifest rows remain authoritative.
+
+For EvidenceMode=readable_direct, full verified readable channels are the frozen
+input/output evidence. Empty supplemental FrozenEvidenceFile/SampleMapFile fields
+mean native evidence is used, not that values are fabricated. Actual result job IDs,
+run IDs and original numeric clocks define the map. Reset/no-result rows are not
+invented solver jobs. The full original recording remains unchanged. Only genuine
+history results for the same run are used. The saved combined library is supported
+as InstanceFile; no duplicate per-instance MAT files are needed.
+
+All 60 source rows stay listed, including failed preparation. prepared_dataset.mat
+contains Issues and Readiness; its Readiness CSV reports selected label counts,
+complete/partial/blocked coverage, missing required k and reasons. Missing label jobs
+are never filled or renumbered. The inspected warm/cold examples had 15/11 of the
+20 requested labels respectively; this is partial coverage, not full S4 conformity.
+Resolve recorded issues before run_studies; its existing fail-closed gate remains.
+Descriptors/run-outcome supplements are separate evidence contracts for assembly;
+empty paths do not certify those downstream quantities. Raw acquisitions are not
+repeated, and offline studies have not been run by this manifest maintenance task.

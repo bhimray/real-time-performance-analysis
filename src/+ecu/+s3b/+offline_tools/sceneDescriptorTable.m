@@ -1,5 +1,12 @@
-function scene = sceneDescriptorTable(selection, readable, signals)
-%SCENEDESCRIPTORTABLE Extract scene-only quantities from recorded launch data.
+function [scene, provenance] = sceneDescriptorTable(selection, readable, signals, options)
+%SCENEDESCRIPTORTABLE Extract recorded scene values and separate their provenance.
+arguments
+    selection (1,1) struct
+    readable (1,1) struct
+    signals (1,1) struct
+    options.SceneMetadata (1,1) struct = struct()
+end
+signals = ecu.s3b.offline_tools.resolveDescriptorSignals(readable,signals);
 records = selection.Records;
 time = [records.Time_s].';
 count = numel(records);
@@ -13,6 +20,17 @@ family(valid) = "F" + string(familySignal.Values(valid));
 instance = repmat(string(selection.Recording),count,1);
 k = [records.Index].';
 values = NaN(count,11);
+provenance = struct( ...
+    'SpeedSources', ...
+    strings(count,2), ...
+    'TrafficSlots', ...
+    nan(count,2), ...
+    'PredictionOffset_s', ...
+    nan(count,1), ...
+    'AccelerationSource', ...
+    strings(count,1), ...
+    'Reason', ...
+    strings(count,1));
 layout = ecu.control.parameter_layout();
 for row = 1:count
     record = records(row);
@@ -37,28 +55,32 @@ for row = 1:count
         relativeTime = time(row)-windows.RunningStart_s(window);
     end
     speeds = [leadSpeed.Values(row),targetSpeed.Values(row)];
-    % Traffic speed is usable only when a unique active slot matches the
-    % recorded obstacle's station AND lateral offset exactly. No nearest slot
-    % or ordering convention is guessed.
-    if isfield(readable,'traffic') && readable.traffic.Available
-        traffic = readable.traffic;
-        trafficRow = find(traffic.Time_s <= time(row),1,'last');
-        if ~isempty(trafficRow)
-            obstacleRows = {layout.obstacle1,layout.obstacle2};
-            for obstacle = 1:2
-                geometry = p(obstacleRows{obstacle});
-                slots = find(traffic.Active(trafficRow,:) & ...
-                    traffic.Station_m(trafficRow,:) == geometry(1) & ...
-                    traffic.Offset_m(trafficRow,:) == geometry(2));
-                if isnan(speeds(obstacle)) && isscalar(slots)
-                    speeds(obstacle) = traffic.Speed_mps(trafficRow,slots);
-                end
-            end
+    traffic = ecu.s3b.offline_tools.measuredTrafficSpeeds(readable,record,selection.Config);
+    absent = ~isfinite(speeds);
+    speeds(absent) = traffic.Values(absent);
+    provenance.SpeedSources(row,:) = "explicit recorded channel";
+    provenance.SpeedSources(row,absent) = traffic.Source;
+    provenance.TrafficSlots(row,:) = traffic.Slots;
+    provenance.PredictionOffset_s(row) = traffic.Offset_s;
+    provenance.Reason(row) = traffic.Reason;
+    acceleration = leadAcceleration.Values(row);
+    provenance.AccelerationSource(row) = "explicit recorded channel";
+    if ~isfinite(acceleration)
+        acceleration = ecu.s3b.offline_tools.commandedLeadAcceleration( ...
+            options.SceneMetadata,relativeTime,speeds(1));
+        provenance.AccelerationSource(row) = "unavailable";
+        if isfield(options.SceneMetadata,'Available') && options.SceneMetadata.Available
+            provenance.AccelerationSource(row) = options.SceneMetadata.Source + ...
+                "; phase from recorded speed under the verified constant-braking profile";
         end
+    end
+    if ~isfinite(acceleration)
+        provenance.Reason(row) = provenance.Reason(row) + ...
+            " Verified commanded acceleration/phase is unavailable; no measured derivative is substituted.";
     end
     values(row,:) = [mu,p(layout.dpsi_pr),abs(p(layout.dpsi_pr)),p(layout.emax), ...
         p(layout.vr),relativeTime,p(layout.obstacle1(1)),speeds(1), ...
-        leadAcceleration.Values(row),p(layout.obstacle2(1)),speeds(2)];
+        acceleration,p(layout.obstacle2(1)),speeds(2)];
 end
 scene = [table(family,instance,k),array2table(values,'VariableNames', ...
     {'mu','curvature_per_m','abs_curvature_per_m','road_upper_m','reference_speed_mps', ...

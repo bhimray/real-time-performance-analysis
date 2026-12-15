@@ -43,21 +43,8 @@ for recordingIndex = 1:numel(recordingNames)
     data = ecu.offline_analysis.import_data(view, previous.Config);
     ecu.offline_analysis.require_recorded_initialization(data);
     records = data.Records;
-    [times, order] = sort([records.Time_s]);
     count = options.SampleCount;
-
-    assert(numel(records) >= count, "Not enough recorded samples for %s.", name);
-
-    targets = linspace(nativeBounds(1), nativeBounds(2), count);
-    chosen = zeros(count, 1);
-    last = 0;
-    for targetIndex = 1:count
-        candidates = (last + 1):(numel(records) - (count - targetIndex));
-        [~, nearest] = min(abs(times(candidates) - targets(targetIndex)));
-        chosen(targetIndex) = candidates(nearest);
-        last = chosen(targetIndex);
-    end
-    selected = records(order(chosen));
+    selected = ecu.s3b.sample_analysis.selectWindowRecords(records,nativeBounds,count);
     indices = [selected.Index].';
     nativeTimes = [selected.Time_s].';
     statuses = [selected.RecordedStatus].';
@@ -85,7 +72,7 @@ for recordingIndex = 1:numel(recordingNames)
     selection.TimeRange_s = nativeBounds;
     selection.TimeFromRunning_s = options.TimeFromRunning_s;
     selection.Preparation = record.preparation;
-    selection.SelectionPolicy = "20-point time-window selection; no status or obstacle filter";
+    selection.SelectionPolicy = "Recorded time-window selection; no status or obstacle filter";
     selection.RequestedSampleCount = count;
     selection.GeometryRule = "Not used: selection is based only on recorded time.";
     source = dir(sourceFile);

@@ -98,3 +98,23 @@ training/calibration rows. Rows with unverified activity are excluded from that
 comparison. H-F compares all three predictors on a common complete DS1 cohort and
 reports excluded feature rows. Missing columns are an error; missing row values are
 not imputed. Thus the first launch with no history need not invalidate all later rows.
+
+## Verified direct-readable evidence mode (2026-12-14)
+
+A manifest explicitly declaring EvidenceMode=readable_direct can use the full,
+verified direct S-function channels in ReadableFile instead of duplicated frozen
+MAT/sample-map files. The preparer requires the direct decoder, exact source-sample
+verification and complete recorded incoming initialization. It builds k from actual
+resultJobTick, requiring resultValid, the same run and matching launch job identity
+inside Running. Numeric metadata clocks are used without a duration round trip,
+rounding, interpolation or invented rows. Missing k remain explicit coverage gaps.
+
+InstanceFile may reference the existing artifact/Cohort/Instances library. The
+requested acquisition definition is checked against that library. Failed source
+preparation remains an explicit SourcePreparationStatus/Reason row; the preparer
+returns an Issue rather than silently deleting that trajectory. Supplementary
+LoggedIterates, verified activity/feature supplements and measured run outcomes
+remain necessary for the downstream objectives that require them; this mode does
+not fabricate these quantities. ConfigMatchConfirmed records the owner's declared
+configuration equivalence; captured SDF paths remain declared application identity,
+not newly verified binary fingerprints.

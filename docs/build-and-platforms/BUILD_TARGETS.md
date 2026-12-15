@@ -96,3 +96,7 @@ build/SCALEXIO_ASM/run_20261117_160643_297/validated_build.json
 ```
 
 ConfigurationDesk linking in the lab and execution on hardware remain untested.
+
+## Desktop solver cache reuse
+
+Named desktop builds compare configuration, toolchain and an explicit list of OCP-generation sources. Unrelated ASM adapters, plots and runtime helpers do not invalidate a solver. Older settings records are compared against the required dependency subset without rewriting the cache. Solver-generation and profile changes still invalidate it; cache failures report the reason. See the [cache correction record](../exec-plans/completed/desktop-solver-cache-dependencies.md). Update the explicit list in solver_build_settings.m when adding generation dependencies.

@@ -39,7 +39,24 @@ The adapter computes e = -sin(road heading)*(vehicle X - road X)
 + cos(road heading)*(vehicle Y - road Y).
 With theta = vehicle yaw minus road heading, the adapter evaluates
 psi = wrap(theta - psi_pvr) and
-v = (vx*cos(theta) - vy*sin(theta))/(1 - curvature*e) - reference_speed.
+v = vx*cos(theta) - vy*sin(theta) - reference_speed, as required by A3 for ASM.
 It assumes the reference inputs describe the current ego sample in a
 usable Frenet frame. Run `test_asm_measurement_adapter` for a MATLAB
 check of the conversion.
+
+
+## Speed-error definition correction (2026-12-08)
+
+The source adapter now calls ecu.model.asm_speed_error for the A3 ASM definition.
+There is no division by 1-curvature*e, even on curved roads. Other adapter states,
+heading wrapping, units and interface dimensions are unchanged. Updating the source
+does not modify old recordings, loaded/embedded model code or existing SCALEXIO
+binaries. This task performs no model edit, build, deployment or data regeneration.
+Old recordings can therefore disagree with the corrected formula; report the error
+rather than changing their stored measurement.x[2].
+
+Check 11's ASM mode compares the definition with logged adapter outputs on their
+common native clock. It is labelled asm_speed_error_conversion, separate from the
+nominal A3 invariant. No low-speed flag is needed to evaluate this algebraic identity.
+The explicit conversion tolerance is a check setting; it is not a newly asserted
+assignment tolerance for ASM dynamics.

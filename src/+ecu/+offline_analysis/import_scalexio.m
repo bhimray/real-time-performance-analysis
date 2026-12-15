@@ -1,7 +1,10 @@
 function data = import_scalexio(raw, config)
 %IMPORT_SCALEXIO Preserve native times, parameters, bounds and recorded outputs.
 h = raw.horizon;
-assert(h.Available,'Readable record has no decoded prediction horizons.');
+inputOnly=~h.Available;
+if inputOnly
+    h=ecu.offline_analysis.read_frozen_inputs(raw,config);
+end
 N = config.N;
 [warmX, tx] = ecu.offline_analysis.read_recorded_grid(raw,"solverInputs.x_init",5,N+1);
 [warmU, tu] = ecu.offline_analysis.read_recorded_grid(raw,"solverInputs.u_init",config.nu,N);
@@ -15,6 +18,11 @@ end
 for k = 1:numel(tx)
     r = records(k);
     r.Index = k; r.Time_s = tx(k);
+    if isfield(raw,'selection')
+        clockRow=find(startsWith(string(raw.channelDictionary.OriginalName),"solverInputs.x_init["),1);
+        tag=string(raw.channelDictionary.Timetable(clockRow));
+        r.Index=raw.selection.SourceRows.(tag)(k);
+    end
     r.InputTimeEstimate_s = h.EstimatedInputTime_s(k);
     r.X0 = h.X0(:,k); r.P = h.P(:,:,k);
     r.WarmX = warmX(:,:,k); r.WarmU = warmU(:,:,k);
@@ -38,7 +46,10 @@ for k = 1:numel(tx)
     r.BoundsOrigin = "recorded solver input";
     r.RecordedX = h.X(:,:,k);
     % Node zero is reconstructed from the input, not a returned solver output.
-    r.RecordedX(:,1) = NaN;
+    returnedX0 = isfield(h,'ReturnedX0Available') && h.ReturnedX0Available;
+    if ~returnedX0
+        r.RecordedX(:,1) = NaN;
+    end
     r.RecordedU = h.U(:,:,k); % Unrecorded returned U0 stays NaN.
     r.RecordedLowerSlack = h.LowerSlack(:,:,k);
     r.RecordedUpperSlack = h.UpperSlack(:,:,k);
@@ -51,9 +62,18 @@ for k = 1:numel(tx)
         r.RecordedResiduals = raw.solverHistory.Residuals(:,1:count,k).';
         r.RecordedQpIterations = raw.solverHistory.QpIterations(1:count,k);
     end
+    if isfield(h,'LamStage0')
+        r.RecordedLam0 = h.LamStage0(:,k);
+    end
     r.Notes = ["Input time is recording time minus logged solve duration, an estimate.";
         "Returned X0 and U0 are unavailable; output comparison excludes them.";
         "Recorded slacks and lam0 are outputs, not incoming warm-start values."];
+    if returnedX0 && isfield(h,'U0Available') && h.U0Available
+        r.Notes(2) = "Direct returned X0/U0 are available and preserved; outputs are not warm-start guesses.";
+    end
+    if inputOnly
+        r.Notes(end+1)="Imported actual frozen inputs. Returned X/U are not decoded; their comparisons remain NaN. Input boxes/references follow the supplied matching config and existing replay policy.";
+    end
     if initialization.Available
         r.Notes(end+1)="Separate actual incoming pi/lam/sl/su snapshots are available and restored; returned values are not substituted.";
     end

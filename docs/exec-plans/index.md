@@ -1,5 +1,9 @@
 # Execution plans
 
+- [Selected S4 table-export destination repair](completed/s4-selected-table-export.md): reuse analysis campaign exports while retaining the existing dataset input path.
+
+- [Temporary job-based prediction error](completed/job-based-prediction-error.md): user-approved descriptor timing convention, provenance and targeted validation.
+
 - [Completed working-baseline policy](completed/007-working-baseline-policy.md): current implementation and deviation register.
 - [Audit closed with reduced scope](completed/006-implementation-v5-audit.md): chat findings only; not a completed full conformance audit.
 
@@ -25,6 +29,48 @@ acceptance checks pass, and update this index. Execution plans preserve history.
 
 - [Fresh SCALEXIO S3b preparation](active/s3b-recorded-data-preparation-2026-12-07.md) — active; preparation only, no solver/result production.
 
+- [Named offline solver cache](active/named-offline-solver-cache-2026-12-07.md) — direct settings checks; new replay build pending CasADi recovery.
+
+- [Shared S3b sample selection](active/shared-s3b-selection-2026-12-07.md) — saved status/obstacle selections; preparation only.
+
+- [Recorded descriptor wiring](active/s3b-descriptor-wiring-2026-12-07.md) — selected launch features plus full recorded usable-solve history; code-only checks.
+
+- [A8 saved-table writer wiring](active/s3b-a8-writer-wiring-2026-12-08.md) — automatic selected-sample inputs; code-only validation.
+
+- [Selected saved-evidence check wiring](active/s3b-selected-check-wiring-2026-12-08.md) — 01/04/09/05/12a/12b, one-family coverage, synthetic validation only.
+
+- [Selected hard-sample timeout check](active/s3b-timeout-check-2026-12-08.md) — dedicated 2 ms experiment; synthetic validation only.
+
+- [Reference coverage and plant invariant wiring](active/s3b-coverage-plant-wiring-2026-12-08.md) — separate variants, one-family pairing and full native plant evidence.
+
+- [Selected regularization-neutrality check](active/s3b-regularization-check-2026-12-08.md) — saved online pairing and isolated test_no_regularize execution.
+
+- [Selected-reference costate calibration](active/s3b-costate-check-2026-12-08.md) — saved bases, full-row eligibility and existing refine reuse.
+
+- [ASM speed-error correction and check 11](active/asm-speed-error-check11-2026-12-08.md) — required definition, actual recorded identities and synthetic validation.
+
+- [Observed one-family S3b report](active/one-family-s3b-report-2026-12-08.md) — certificate/campaign generated solely from saved observations.
+
+- [Selected replay equality wiring](active/s3b-replay-equality-wiring-2026-12-08.md) — logged cap/returned-output matching; synthetic validation only.
+
 - [Family 1 S4 implementation](active/s4-family1-2026-12-09.md): implemented code and synthetic validation; new recordings and target commissioning pending.
 
 - [Family 1 SCALEXIO acquisition automation](active/scalexio-acquisition-2026-12-11.md): instance export, finite capture coordinator and pending lab commissioning.
+
+- [S5 Family 1 implementation plan](active/s5-family1-implementation-plan.md): data preparation, coupling interventions, fixed-cap loops and offline ASM comparison; planning only.
+
+- [S4 direct solver recording adapter](active/s4-direct-solver-recording-adapter-2026-12-14.md): verified Out1?Out26 decoding and batch readable preparation; representative validation only.
+
+- [S4 manifest handoff](active/s4-manifest-handoff-2026-12-14.md): direct-readable cohort indexing, archived configuration and native job mapping; no offline studies.
+
+- [S4 reference/label subset](active/s4-reference-label-subset-2026-12-14.md): copied S3b tools, 25+25 native samples and both-profile comparison before labels.
+
+- [Desktop solver cache dependencies](completed/desktop-solver-cache-dependencies.md): narrowed generation-source checks and legacy cache compatibility; no solver execution.
+
+- [Returned descriptor activity](completed/returned-descriptor-activity.md): direct returned X/U/slacks by default; explicit legacy proxy, scoped synthetic validation.
+
+- [S4 reference fallback analysis](completed/s4-reference-fallback-analysis.md): separate campaign routes, saved QP diagnostics, comparison and choice wiring; no solver execution.
+
+- [S4 selected dataset handoff](active/s4-selected-dataset-handoff.md): saved labels/descriptors to dataset_v1; scoped MATLAB tests passed, current feature/calibration gaps recorded.
+
+- [Direct descriptor bindings](completed/direct-descriptor-bindings.md): recorded traffic speeds, verified acquisition metadata and same-run returned history; targeted tests/read-only warm/cold validation only.

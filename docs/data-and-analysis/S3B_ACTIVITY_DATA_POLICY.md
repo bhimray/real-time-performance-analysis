@@ -1,71 +1,125 @@
-# Temporary S3b activity-data decision
-
-Decision date: 2026-12-07. Owner: project user. Status: accepted temporary method;
-implemented in descriptor activity on 2026-12-07 under explicit user instruction.
+# S3b descriptor activity data policy
 
 ## Current decision
-For the current reporting work, use recorded X/U initialization guesses as an
-activity proxy where actual returned trajectories are unavailable. Reuse the
-existing geometry/activity definitions. Keep the actual incoming arrays intact.
-Do not claim exact reconstruction of a returned plan or silently reverse shifts,
-replace dropped stages, interpolate missing jobs or invent missing values.
 
-Warm-start guesses can contain shifted previous returned plans; cold-start guesses
-can instead be canonical initializations. Record which source, native sample/job
-identity and recorded shift were used. Retain the previous-usable-job association
-from full recording history; a previous selected sample is not a replacement.
-This temporary choice does not change usability, solver settings or constraints.
+The user approved replacing the temporary guess proxy with returned-solution
+activity. New descriptor runs default to `ActivitySource="returned"` in S3b and
+the shared S4 analysis path. Existing saved descriptors/results are not rewritten.
+This supersedes the earlier approval gate for this specific, now-authorized change.
 
-Slacks must have explicit provenance: Out19/20 are before-solve lower/upper slacks;
-telemetry_unwrapped/slack_values contains returned slacks. State which slack source
-is used with the proxy. Do not silently describe incoming/returned mixtures as a
-single actual solver iterate. Unknown activity remains unknown where the accepted
-proxy still cannot provide the required inputs.
+Use `RecordedX`, `RecordedU`, `RecordedLowerSlack` and `RecordedUpperSlack`
+from the same solve. Reuse `reference_metadata` for the existing physical-unit
+margin/slack classifications, row scales and stage layout. Preserve DEV-03/04
+and the other numerical baseline differences; solver settings are unchanged.
 
-## Future-agent action when new recordings arrive
-During relevant data-preparation, logging or descriptor work, inspect the new
-recording's channel metadata for actual returned X/U trajectories, returned
-slacks, job/sample identities and timestamps. Do not repeatedly scan unrelated
-files or start a solver merely to detect channel availability.
+## Verification and history
 
-Verify that the candidate channels are outputs after solve, not shifted guesses;
-check dimensions, stage ordering, complete coverage and correspondence to the
-frozen problem. Names such as x_pred alone are insufficient proof.
+`verifyReturnedActivity` requires the readable horizon's verified direct S-function
+source, complete finite X/U (including X0/U0) and returned slacks. Native output
+time must uniquely equal the frozen record time; result validity must be one and
+the returned result job tick must equal that earlier solve's launch job tick.
+Arrays must exactly match the corresponding direct horizon slice. No timestamp
+rounding, interpolation, unshifting, reconstructed node zero or guess substitution.
 
-When suitable returned-plan data are verified, STOP before changing the activity
-source. Ask the user for approval, citing this document, and explain:
-- which new recording/channels supply actual outputs;
-- which descriptor/activity-history calculations would switch sources;
-- which existing derived outputs would need regeneration.
+`historyDescriptorTable` still finds the previous usable solve using recorded
+usability/result job IDs from the full recording within the maneuver boundary.
+Activity changes compare its returned activity with the immediately preceding
+recorded solve only when launch ticks are consecutive. Missing preceding outputs
+leave changes unavailable; current/future outputs are never substituted.
+Returned multipliers are not required for these existing margin/slack activity
+counts. Unknown multiplier entries stay unknown; no duals are fabricated.
 
-Only after approval, replace the temporary proxy for the applicable recordings,
-reuse the existing numerical helpers, and check only affected code/dependencies.
-Do not automatically rerun studies, regenerate data, alter raw recordings or
-rewrite past results. Respect the recording-based overwrite policy for any
-separately authorized regeneration.
+## Options and provenance
 
-## Implementation and provenance
-recordedActivityRows now evaluates the earlier usable job's own recorded X/U
-initialization (WarmX/WarmU: names are historical) against that same job's frozen
-parameters/bounds and InitialIterate.sl/su before-solve snapshots. It preserves
-all input entries, including node zero, and never combines those guesses with
-returned slacks or attempts to undo shifts. These are initialization-activity
-proxies, including canonical cold guesses, not certified returned-solution activity.
-The existing reference_metadata row classifications and scales are reused.
+```matlab
+activitySource = "returned"; % Default for direct solver-output recordings.
+% activitySource = "initial_guess"; % Explicit legacy proxy for older recordings.
+result = ecu.s3b.offline_tools.runDescriptorsBatch(recordingFolder, ...
+    ActivitySource=activitySource, ...
+    OutputFolder=outputFolder);
+```
 
-historyDescriptorTable uses this same proxy for both sides of an activity-change
-comparison. Last-usable identification, real iterations/residuals/cap flags and
-past-only full-history matching are unchanged. Missing initialization remains
-unavailable rather than silently falling back to returned slacks or guesses from
-another record. Missing/nonfinite row entries remain unknown.
+Both `run_descriptors.m` and `run_s4_descriptors.m` expose this variable at the top.
+The S4 dataset preparation builder explicitly requests returned activity.
+Missing/unverified returned data leave affected activity fields NaN and record a
+reason; there is no silent proxy fallback. Other available history features remain.
 
-Saved descriptor tables retain activity_source, activity_slack_source,
-activity_job_tick, activity_recorded_shift_steps and returned_activity_data_available,
-alongside last_usable_record_index/time. The shift is recorded, not applied or
-inferred. None of these provenance columns enter DS0/DS1/DS2 predictors.
+Saved provenance retains `activity_source`, `activity_slack_source`,
+`activity_job_tick`, `activity_recorded_shift_steps`,
+`returned_activity_data_available`, and previous-usable record index/time.
+Returned mode writes `recorded_returned_solution`; explicit proxy mode writes
+`recorded_initial_guess`. Shift steps remain contextual metadata, never an
+operation applied to returned trajectories. Provenance is not a predictor.
 
-returned_activity_data_available only detects candidate future output coverage;
-it does NOT switch the calculation. Future agents must still verify source/stage
-semantics and ask for the approval described above before replacing this proxy.
-Only small synthetic validation is authorized for this implementation; no solver,
-real descriptor batch or scientific result regeneration is part of this task.
+## Explicit legacy proxy
+
+`initial_guess` uses the earlier job's own WarmX/WarmU and before-solve
+InitialIterate.sl/su. Names are historical: cold guesses may be canonical, while
+warm guesses may contain shifted plans. Preserve inputs exactly, including node
+zero; do not mix returned slacks with guesses or claim exact returned activity.
+Returned-data availability alone does not override the chosen source mode.
+
+## Existing artifacts and regeneration
+
+Saved tables retain their original source until separately regenerated. To adopt
+the new method later, regenerate descriptors from compatible direct-output readable
+recordings/selections, then any exported tables or downstream fitted artifacts
+that depend on those changed columns. Replays, references and labels do not need
+rerunning solely for this descriptor-source change. Recording-based overwrite
+rules apply only to a separately requested generation run; raw data stay protected.
+
+Six small synthetic tests cover returned arrays/slacks, explicit proxy mode,
+missing/stale/invalid output rejection and past-only activity changes. No solver,
+real descriptor batch or scientific result generation was run for this change.
+
+## Direct recording channel integration
+
+The direct layout now binds planUsable/previousJobTick under result_handling and
+jobTick/runId under run_control, retaining explicit custom and legacy bindings.
+History additionally verifies same-run result-valid/job correspondence before
+using returned activity. Final residuals use decoded direct Out7. Consecutive-job
+requirements preserve unknown activity changes across observed gaps. No prior
+genuine solve uses the A16 zero-change convention. The separately approved
+temporary prediction-error convention is described below.
+
+Measured traffic speeds and commanded acceleration metadata are separate scene
+inputs, with provenance outside predictor columns. See
+[the direct descriptor guide](../../scripts/s4/analysis/offline_tools/README.md#direct-recording-descriptor-bindings).
+Saved historical proxy or incomplete descriptors are not rewritten automatically.
+
+## Temporary job-based prediction error
+
+The user approved using recorded job ticks and warm-start shifts for now, despite
+RTOS overruns. This affects only direct-output prediction-error descriptors; it
+does not change returned activity, the online controller or warm-start operation.
+
+`jobPredictionErrors` reuses the matched previous usable returned plan in the same
+run and maneuver. Compute age = currentJobTick - baseJobTick and stage = age - 1.
+The offset follows the one-step-ahead launch convention: returned stage zero
+predicts the sample after the base job. Compare that stage with the exact native
+`ASM_adapter/measurement.x[0:4]` at the selected controller row. Do not use xLaunch,
+the overwritten first guess state, reconstructed guesses, or future outputs.
+
+Both warm-start jobTick and jobTickPrev must match the selected current/base jobs;
+recorded shiftSteps must equal age. Missing/ambiguous or incompatible-clock signals,
+run changes, invalid bases, nonpositive/noninteger ages, mismatched shifts,
+out-of-horizon stages or nonfinite states leave the norm NaN with a reason.
+
+The existing predictor is norm(measuredState - predictedState,2), without new
+scaling. It mixes physical state units and is not the K0/D_U-scaled e_pred metric.
+Separate provenance stores the error vector, base/current ticks, age in jobs,
+shift, zero-based stage, measurement timestamp, method and unavailable reason.
+Only prediction_error_norm enters the existing DS2 predictor list.
+
+Method: `recorded_returned_job_age_temporary`. It is not verified physical-time
+alignment. In the inspected warm recording, RTOS overrun counts increased while
+job ticks advanced by one and shiftSteps stayed one. RTOS turnaround also appeared
+one recording row after its corresponding solver duration. Do not infer missed
+physical periods from job age, round timestamps, or automatically change stages
+using acquisition-time differences.
+
+When reliable measurement-capture/plan-base timing is established, report the
+evidence and ask the user before replacing this temporary convention. Existing
+artifacts retain their original values until the user regenerates descriptors and
+dependent datasets/tables. References, labels and solver studies need no rerun
+solely for this extraction change.

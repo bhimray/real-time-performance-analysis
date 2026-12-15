@@ -7,6 +7,9 @@ arguments
     config struct = struct()
 end
 source = "in-memory structure";
+if isstruct(input) && isfield(input,'sourceFile') && strlength(string(input.sourceFile))>0
+    source=string(input.sourceFile);
+end
 if ischar(input) || isstring(input)
     source = string(input);
     loaded = load(source);

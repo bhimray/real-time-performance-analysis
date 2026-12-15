@@ -1,6 +1,16 @@
 function [ticks, identity] = readJobTiming(raw, period, device)
     %READJOBTIMING Expose exact launch/warm ticks and transparent arithmetic diagnostics.
-    launch=ecu.s3b.preparation.readChannel(raw,"/launch_tick_function",Name="jobTick",Device=device);
+    launchPath = "/launch_tick_function";
+    legacy = endsWith(string({raw.Y.Path}),launchPath) & ...
+        string({raw.Y.Name}) == "jobTick" & string({raw.Y.Device}) == device;
+    if ~any(legacy)
+        launchPath = "/run_control";
+    end
+    launch = ecu.s3b.preparation.readChannel( ...
+        raw, ...
+        launchPath, ...
+        Name="jobTick", ...
+        Device=device);
     warm=ecu.s3b.preparation.readChannel(raw,"/warm_start/a6_warm_start Function",Name="jobTick",Device=device);
     previous=ecu.s3b.preparation.readChannel(raw,"/warm_start/a6_warm_start Function",Name="jobTickPrev",Device=device);
 

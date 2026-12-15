@@ -1,4 +1,4 @@
-function solver = create_solver(config, projectRoot, profile, robustQpLimit)
+function solver = create_solver(config, projectRoot, profile, robustQpLimit, allowBuild)
 %CREATE_SOLVER Load a matching desktop solver or build it if needed.
 % Use "online" for replay, or "reference_mirror" / "reference_project"
 % for reference solves. Pass 100 or 200 as the fourth argument to build
@@ -29,7 +29,12 @@ if ~isempty(robustQpLimit)
         'A ROBUST QP limit of 100 or 200 requires a reference profile.');
 end
 
-% The build ID includes the settings, project source and toolchain.
+if nargin < 5
+    allowBuild = true; % Preserve existing callers; the cap-study runner passes false.
+end
+validateattributes(allowBuild,{'logical'},{'scalar'});
+
+% Reuse named builds only when their solver settings, sources and toolchain match.
 [found, projectFolder] = fileattrib(char(projectRoot));
 assert(found && isscalar(projectFolder) && projectFolder.directory, ...
     'Project folder not found: %s', char(projectRoot));
@@ -55,7 +60,6 @@ end
 if ~isempty(robustQpLimit)
     buildConfig.offline_robust_qp_limit = robustQpLimit;
 end
-fingerprint = ecu.control.build_fingerprint(buildConfig, projectRoot, environment);
 folderName = char(profile);
 if profile == "online"
     folderName = 'replay';
@@ -63,7 +67,24 @@ end
 if ~isempty(robustQpLimit)
     folderName = sprintf('%s_robust_%d', folderName, robustQpLimit);
 end
+% BEGIN OPTIONAL FALLBACK CACHE
+if isfield(config,'offline_reference_fallback')
+    assert(startsWith(profile,"reference_") && isempty(robustQpLimit), ...
+        'ecu:offline:FallbackProfile', 'A fallback route requires a reference profile without a legacy ROBUST suffix.');
+    route = string(config.offline_reference_fallback);
+    ecu.offline_analysis.apply_reference_fallback(struct(),route);
+    assert(route ~= "baseline", 'ecu:offline:FallbackProfile', 'Omit the fallback field for baseline builds.');
+    folderName = [folderName '_' char(route)];
+% BEGIN OPTIONAL FALLBACK QP200 PATH
+    if route == "funnel_robust_qp200"
+        % MinGW dependency-file paths otherwise exceed the Windows path limit.
+        folderName = [char(erase(profile,"reference_")) '_funnel_qp200'];
+    end
+% END OPTIONAL FALLBACK QP200 PATH
+end
+% END OPTIONAL FALLBACK CACHE
 buildConfig.model_name = ['eo_' folderName];
+buildSettings = ecu.offline_analysis.solver_build_settings(buildConfig,projectRoot,environment);
 
 % A short local path avoids Windows compiler path-length limits.
 buildFolder = fullfile(getenv('LOCALAPPDATA'), 'ECUControl', 'offline', folderName);
@@ -73,6 +94,7 @@ solverJson = fullfile(buildFolder, 'ocp.json');
 buildRecord = fullfile(buildFolder, 'offline_build.mat');
 
 if ~isfolder(buildFolder)
+    assert(allowBuild,'ecu:offline:BuildRequired','No cached build folder; explicit build permission is required.');
     mkdir(buildFolder);
 end
 originalFolder = pwd;
@@ -81,10 +103,14 @@ cd(buildFolder);
 
 % Reuse the compiled solver when the completed build is available.
 reuseBuild = false;
+reuseReason = "The build record or ocp.json is missing.";
 if isfile(buildRecord) && isfile(solverJson)
-    previousBuild = load(buildRecord, 'fingerprint');
-    reuseBuild = isfield(previousBuild, 'fingerprint') && ...
-        strcmp(previousBuild.fingerprint, fingerprint);
+    previousBuild = load(buildRecord);
+    reuseReason = "The build record has no solver settings.";
+    if isfield(previousBuild, 'buildSettings')
+        [reuseBuild, reuseReason] = ecu.offline_analysis.solver_settings_match( ...
+            previousBuild.buildSettings, buildSettings);
+    end
 end
 if reuseBuild
     addpath(sourceFolder, mexFolder);
@@ -95,6 +121,10 @@ if reuseBuild
     fprintf('Reused dedicated offline solver: %s\n', buildFolder);
     return
 end
+
+assert(allowBuild,'ecu:offline:BuildRequired', ...
+    'Cannot reuse the named solver: %s No build was started; explicitly enable AllowBuild to rebuild.', ...
+    char(reuseReason));
 
 % Build using the standard controller model. These starting values are for
 % code generation. The replay supplies the recorded inputs before solving.
@@ -115,6 +145,12 @@ if ~isempty(robustQpLimit)
     ocp.solver_options.qp_solver_iter_max = robustQpLimit;
 end
 
+% BEGIN OPTIONAL FALLBACK OPTIONS
+if isfield(config,'offline_reference_fallback')
+    ocp.solver_options = ecu.offline_analysis.apply_reference_fallback( ...
+        ocp.solver_options, config.offline_reference_fallback);
+end
+% END OPTIONAL FALLBACK OPTIONS
 % Windows may lock the old MEX files while this MATLAB session uses them.
 [~, loadedMex] = inmem('-completenames');
 loadedNames = string(loadedMex);
@@ -126,7 +162,12 @@ if isfile(buildRecord)
     delete(buildRecord);
 end
 solver = AcadosOcpSolver(ocp, struct('output_dir', mexFolder));
-save(buildRecord, 'config', 'buildConfig', 'fingerprint', 'environment');
+save( ...
+    buildRecord, ...
+    'config', ...
+    'buildConfig', ...
+    'buildSettings', ...
+    'environment');
 fprintf('Built dedicated offline solver: %s\n', buildFolder);
 end
 

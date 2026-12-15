@@ -4,7 +4,7 @@ preparedFile = fullfile(dataRoot, "dataset", "prepared_dataset.mat");
 prepared = ecu.s4.support.readArtifact(preparedFile);
 referenceProfile = "reference_mirror"; % Set the campaign choice, not a per-sample switch.
 outputFolder = fullfile(dataRoot, "studies");
-allowExecution = false; % Set true only when ready to execute studies.
+allowExecution = true; % Set true only when ready to execute studies.
 allowBuild = false;
 
 %% Run one objective

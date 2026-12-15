@@ -1,5 +1,6 @@
 function settings = solver_build_settings(config, projectRoot, environment)
-%SOLVER_BUILD_SETTINGS Describe a named solver build without computing a hash.
+%SOLVER_BUILD_SETTINGS Record configuration, toolchain and generation sources.
+% Cache-management helpers and runtime-only code do not generate the solver.
 arguments
     config (1,1) struct
     projectRoot (1,1) string
@@ -8,23 +9,25 @@ end
 % Keep this list aligned with the symbolic OCP and its build-time helpers.
 relativeFiles = [ ...
     "src/+ecu/+offline_analysis/create_solver.m"
-    "src/+ecu/+offline_analysis/solver_build_settings.m"
     "src/+ecu/+control/simulink_options.m"
     "src/+ecu/+control/ocp_nmpc_setup.m"
     "src/+ecu/+control/controller_initialization.m"
-    "src/+ecu/+control/initial_guess.m"
     "src/+ecu/+control/feedforward.m"
     "src/+ecu/+control/constraint_expressions.m"
     "src/+ecu/+control/constraint_bounds.m"
     "src/+ecu/+control/validate_config.m"
     "src/+ecu/+control/parameter_layout.m"
-    "src/+ecu/+s3b/+offline_tools/applyTestVariant.m"
-    "src/+ecu/+s3b/+offline_tools/testVariant.m"
+    "src/+ecu/+model/vehicle_model.m"
+    "src/+ecu/+model/vehicle_rhs.m"
+    "dependencies/acados_v054_compat/render_file.m"
 ];
-sourceFolders = ["src/+ecu/+model", "dependencies/acados_v054_compat"];
-for folder = sourceFolders
-    files = dir(fullfile(projectRoot,folder,'*.m'));
-    relativeFiles = [relativeFiles; folder + "/" + string({files.name}).']; %#ok<AGROW>
+if isfield(config, 'offline_profile') && startsWith(config.offline_profile, "test_")
+    relativeFiles = [relativeFiles; ...
+        "src/+ecu/+s3b/+offline_tools/applyTestVariant.m"; ...
+        "src/+ecu/+s3b/+offline_tools/testVariant.m"];
+end
+if isfield(config,'offline_reference_fallback')
+    relativeFiles(end+1,1) = "src/+ecu/+offline_analysis/apply_reference_fallback.m";
 end
 relativeFiles = sort(unique(relativeFiles));
 sourceText = strings(size(relativeFiles));
@@ -36,7 +39,7 @@ if isfield(environment.compiler,'checked_utc')
     environment.compiler = rmfield(environment.compiler,'checked_utc');
 end
 settings = struct( ...
-    'Format', "named_solver_settings_v1", ...
+    'Format', "named_solver_settings_v2", ...
     'Configuration', config, ...
     'Environment', environment, ...
     'SourceFiles', relativeFiles, ...

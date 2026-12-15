@@ -10,6 +10,7 @@ assert(all(manifest.Instance >= 1 & manifest.Instance <= 200 & mod(manifest.Inst
 
 for name = required(2:end)
     manifest.(name) = string(manifest.(name));
+    manifest.(name)(ismissing(manifest.(name))) = "";
 end
 expected = repmat("training", height(manifest), 1);
 expected(manifest.Instance >= 151) = "calibration";

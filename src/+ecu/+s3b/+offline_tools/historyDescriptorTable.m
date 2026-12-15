@@ -1,20 +1,24 @@
-function history = historyDescriptorTable(selection, readable, records, scene, signals)
+function history = historyDescriptorTable(selection, readable, records, scene, signals, options)
 %HISTORYDESCRIPTORTABLE Use recorded previous-job usability, never future solves.
-times = [records.Time_s].';
-usable = ecu.s3b.offline_tools.descriptorSignal(readable,signals.Usable);
-resultTicks = ecu.s3b.offline_tools.descriptorSignal(readable,signals.ResultJobTick,usable.Time_s);
-launchTicks = ecu.s3b.offline_tools.descriptorSignal(readable,signals.LaunchJobTick,times);
-caps = ecu.s3b.offline_tools.descriptorSignal(readable,signals.Cap,times);
+arguments
+    selection (1,1) struct
+    readable (1,1) struct
+    records struct
+    scene table
+    signals (1,1) struct
+    options.ActivitySource (1,1) string {mustBeMember(options.ActivitySource, ...
+        ["returned", "initial_guess"])} = "returned"
+end
+signals = ecu.s3b.offline_tools.resolveDescriptorSignals(readable,signals);
+source = ecu.s3b.offline_tools.descriptorHistorySignals(readable,records,signals);
+times = source.Times;
+usable = source.Usable;
+resultTicks = source.ResultTicks;
+launchTicks = source.LaunchTicks;
+caps = source.Caps;
+residuals = source.Residuals;
 selectedTime = [selection.Records.Time_s].';
 predictionError = ecu.s3b.offline_tools.descriptorSignal(readable,signals.PredictionErrorNorm,selectedTime);
-residuals = NaN(numel(records),4);
-residualNames = ["solver_kkt_stationarity","solver_kkt_equality", ...
-    "solver_kkt_inequality","solver_kkt_complementarity"];
-for column = 1:4
-    signal = ecu.s3b.offline_tools.descriptorSignal(readable,struct('SignalName',residualNames(column)),times);
-    exact = signal.SampleTime_s == times;
-    residuals(exact,column) = signal.Values(exact);
-end
 count = numel(selection.Records);
 values = NaN(count,9);
 values(:,9) = predictionError.Values;
@@ -36,8 +40,7 @@ shift = ecu.s3b.offline_tools.descriptorSignal( ...
         'PathSuffix', ...
         "/warm_start/a6_warm_start Function"), ...
     times);
-clocksKnown = usable.Available && resultTicks.Available && launchTicks.Available && ...
-    isequal(usable.Time_s,resultTicks.SampleTime_s) && isequal(times,launchTicks.SampleTime_s);
+clocksKnown = source.ClocksKnown;
 groups = {["obstacle 1","obstacle 2"],["vy","yaw rate"],"road",["Fx","Fy","Mz"]};
 for row = 1:count
     if ~clocksKnown
@@ -52,13 +55,24 @@ for row = 1:count
         continue
     end
     startTime = windows.RunningStart_s(window);
-    event = find(usable.Time_s <= currentTime & usable.Time_s >= startTime & usable.Values == 1,1,'last');
+    current = find(times == currentTime);
+    if ~isscalar(current) || (source.Direct && ~isfinite(source.RunPerSolve(current)))
+        reason(row) = "Selected launch lacks a unique recorded run identity.";
+        continue
+    end
+    sameRun = true(numel(usable.Time_s),1);
+    if source.Direct
+        sameRun = source.RunAtEvent == source.RunPerSolve(current) & resultTicks.Values > 0;
+    end
+    event = find(usable.Time_s <= currentTime & usable.Time_s >= startTime & ...
+        usable.Values == 1 & sameRun,1,'last');
     if isempty(event)
         reason(row) = "No recorded previous usable result is available at this launch.";
         continue
     end
     base = find(launchTicks.Values == resultTicks.Values(event) & times < currentTime & ...
-        times < usable.Time_s(event) & times >= startTime);
+        times < usable.Time_s(event) & times >= startTime & source.ValidSolve & ...
+        source.RunPerSolve == source.RunPerSolve(current));
     if ~isscalar(base)
         reason(row) = "Recorded usable-result job tick has no unique earlier frozen solve in the full history.";
         continue
@@ -80,7 +94,12 @@ for row = 1:count
     end
     try
         if isempty(cache{base})
-            [cache{base},sourceCache{base}] = ecu.s3b.offline_tools.recordedActivityRows(previous,selection.Config);
+            [cache{base},sourceCache{base}] = ecu.s3b.offline_tools.recordedActivityRows( ...
+                previous, ...
+                selection.Config, ...
+                ActivitySource=options.ActivitySource, ...
+                Readable=readable, ...
+                JobTick=launchTicks.Values(base));
         end
         activity = cache{base};
         activitySource(row) = sourceCache{base}.ActivitySource;
@@ -96,10 +115,19 @@ for row = 1:count
                 values(row,3+group) = nnz(ismember(states,["at_bound","violated"]));
             end
         end
-        before = find(times < previous.Time_s & times >= startTime,1,'last');
+        before = find(times < previous.Time_s & times >= startTime & source.ValidSolve & ...
+            source.RunPerSolve == source.RunPerSolve(current),1,'last');
+        if isempty(before)
+            values(row,8) = 0; % A16 convention only when no earlier solve exists.
+        end
         if ~isempty(before) && launchTicks.Values(base)-launchTicks.Values(before) == 1
             if isempty(cache{before})
-                [cache{before},sourceCache{before}] = ecu.s3b.offline_tools.recordedActivityRows(records(before),selection.Config);
+                [cache{before},sourceCache{before}] = ecu.s3b.offline_tools.recordedActivityRows( ...
+                    records(before), ...
+                    selection.Config, ...
+                    ActivitySource=options.ActivitySource, ...
+                    Readable=readable, ...
+                    JobTick=launchTicks.Values(before));
             end
             old = cache{before};
             if isequal(activity(:,{'Stage','Name','Side'}),old(:,{'Stage','Name','Side'})) && ...
@@ -110,9 +138,24 @@ for row = 1:count
     catch exception
         reason(row) = string(exception.identifier) + ": " + string(exception.message);
     end
-    if any(isnan(values(row,:)))
-        reason(row) = reason(row) + " Recorded initialization snapshots, preceding solve or verified prediction-error channel are incomplete; missing features remain NaN.";
+    if any(isnan(values(row,1:8)))
+        reason(row) = reason(row) + " Recorded history/activity or consecutive preceding-job evidence is incomplete.";
     end
+end
+predictionEvidence = table();
+if source.Direct
+    predictionEvidence = ecu.s3b.offline_tools.jobPredictionErrors( ...
+        selection, ...
+        readable, ...
+        records, ...
+        source, ...
+        lastIndex);
+    values(:,9) = predictionEvidence.Norm;
+    unavailable = isnan(values(:,9));
+    reason(unavailable) = reason(unavailable) + " " + predictionEvidence.Reason(unavailable);
+else
+    unavailable = isnan(values(:,9));
+    reason(unavailable) = reason(unavailable) + " Recorded prediction-error norm is unavailable.";
 end
 history = [scene(:,{'family','instance','k'}),array2table(values,'VariableNames', ...
     {'last_usable_iterations','last_cap_hit','last_log10_rdiag','last_obstacle_count', ...
@@ -125,4 +168,15 @@ history.activity_slack_source = slackSource;
 history.activity_job_tick = activityJobTick;
 history.activity_recorded_shift_steps = activityShift;
 history.returned_activity_data_available = returnedAvailable;
+if source.Direct
+    history.prediction_error_vector = predictionEvidence.Error;
+    history.prediction_base_job_tick = predictionEvidence.BaseJobTick;
+    history.prediction_current_job_tick = predictionEvidence.CurrentJobTick;
+    history.prediction_age_jobs = predictionEvidence.Age;
+    history.prediction_shift_steps = predictionEvidence.ShiftSteps;
+    history.prediction_stage = predictionEvidence.Stage;
+    history.prediction_measurement_time_s = predictionEvidence.MeasurementTime_s;
+    history.prediction_error_source = predictionEvidence.Source;
+    history.prediction_error_reason = predictionEvidence.Reason;
+end
 end

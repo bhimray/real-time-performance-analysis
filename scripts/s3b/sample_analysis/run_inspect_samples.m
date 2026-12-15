@@ -1,6 +1,6 @@
 %% Inputs: original sample IDs, not selection row numbers
 analysisRoot = fullfile(ecu.io.dataRoot(), "S3b", "analysis");
-recordingName = "rec1_048_cold";
+recordingName = "rec1_038_warm";
 sampleIndices = []; % Empty: every saved selected sample in this recording.
 
 %% Load recorded selection only

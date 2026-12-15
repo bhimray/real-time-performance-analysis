@@ -7,6 +7,8 @@ end
 labels = dataset.Labels;
 stream = RandStream('mt19937ar',Seed=options.Seed);
 figures = gobjects(0);
+
+%% plot for the accuracy in warm and cold with SQP iterations
 for start = ["warm","cold"]
     data = labels(string(labels.start) == start,:);
     chosen = randperm(stream,height(data),min(20,height(data)));
@@ -26,8 +28,9 @@ for start = ["warm","cold"]
         end
     end
     yline(0.01,'--','target 0.01');
-    xlabel('SQP iteration'); ylabel('Scaled first-input error'); grid on
-    title("Family 1 "+start+"; zero points marked at 10^{-12} (display only)");
+    xlabel('SQP iteration'); 
+    ylabel('Scaled first-input error'); grid on
+    title("Family 1 "+start+"; zero points marked at 10^{-12}");
     if start == "cold"
         subtitle('Provisional cold-start curves');
     end
@@ -81,6 +84,16 @@ if isfield(dataset,'Traces') && ~isempty(dataset.Traces)
     for index = 1:min(10,numel(traces))
         nexttile
         trace = traces{index};
+        [valid, reason] = ecu.s4.plotting.validateRunTrace(trace);
+        if ~valid
+            text( ...
+                0.1, ...
+                0.5, ...
+                reason, ...
+                Interpreter="none");
+            axis off
+            continue
+        end
         plot(trace.Time_s,trace.Iterations); hold on
         changed = [false; any(diff(trace.ActivityState,1,1) ~= 0,2)];
         scatter( ...

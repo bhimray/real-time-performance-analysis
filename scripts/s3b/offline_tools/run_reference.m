@@ -4,9 +4,9 @@ onlineReplayFolder = recordingFolder;
 replaySubfolder = fullfile("run_online_replay","sample_000001");
 outputFolder = recordingFolder; % "" disables saving.
 starts = ["warm","cold"];
-referenceProfiles = ["reference_mirror","reference_project"];
+referenceProfiles = ["reference_project"];
 allowExecution = true;
-allowBuild = false; % Reuse each separate compiled reference cache.
+allowBuild = true; % Reuse each separate compiled reference cache.
 
 %% Both variants reuse saved online outputs and unchanged reference_for logic
 result = ecu.s3b.support.runWithProgress("run_reference", ...

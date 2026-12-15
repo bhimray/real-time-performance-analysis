@@ -3,6 +3,12 @@ function record=decode_recorded_arrays(record,step)
 % Native tables remain authoritative. These views do not resample signals.
 % Current model: nx=5, nu=3, np=19, N=40, five nonlinear constraints.
 d=record.channelDictionary;
+% The verified direct-port layout is separate from legacy shifted predictions.
+if any(endsWith(string(d.OriginalPath),"/acados_solver/S-Function") & ...
+        string(d.OriginalName) == "Out26")
+    record = ecu.scalexio_analysis.decodeDirectSolver(record, step);
+    return
+end
 record.initialization=ecu.scalexio_analysis.read_initialization_snapshots(record);
 record.horizon=struct('Available',false,'Reason',"Complete prediction channels were not recorded.");
 record.traffic=struct('Available',false);
