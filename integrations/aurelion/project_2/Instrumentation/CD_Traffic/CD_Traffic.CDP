@@ -176,7 +176,7 @@
 	<DiagnosticsManagement/>
 	<Instrumentation Version="1">
 		<UniqueIds Version="3">
-			<Count type="key">9</Count>
+			<Count type="key">10</Count>
 			<File1 type="key">Experiment_001/Telemetry</File1>
 			<Id1 type="key">0</Id1>
 			<File2 type="key">Experiment_001/Input_Optimal</File2>
@@ -195,6 +195,8 @@
 			<Id8 type="key">7</Id8>
 			<File9 type="key">Experiment_001/switch</File9>
 			<Id9 type="key">8</Id9>
+			<File10 type="key">Experiment_001/roadFamilyData</File10>
+			<Id10 type="key">9</Id10>
 		</UniqueIds>
 	</Instrumentation>
 	<MeasureDataManagement/>

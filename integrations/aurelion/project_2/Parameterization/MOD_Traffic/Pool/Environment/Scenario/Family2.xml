@@ -319,13 +319,12 @@
                 <Description></Description>
                 <ID>ac2b726c-c362-443c-8f8e-e48019be104d</ID>
                 <ConditionList>
-                  <Condition z:Id="i48" i:type="TimeBasedCondition">
+                  <Condition z:Id="i48" i:type="ImmediateCondition">
                     <PropertyReferenceList />
                     <Name></Name>
                     <Description></Description>
-                    <ID>c1108ee4-3cdf-4dd6-b654-722a45972531</ID>
-                    <Type>Time</Type>
-                    <Time>1</Time>
+                    <ID>2789b034-08ce-4daf-bda8-4a6f9ceb4675</ID>
+                    <Type>Immediate</Type>
                   </Condition>
                 </ConditionList>
                 <Delay>0</Delay>
@@ -1193,13 +1192,12 @@
                 <Description></Description>
                 <ID>6857e933-9d57-4865-b43d-633cc00d0e08</ID>
                 <ConditionList>
-                  <Condition z:Id="i186" i:type="TimeBasedCondition">
+                  <Condition z:Id="i186" i:type="ImmediateCondition">
                     <PropertyReferenceList />
                     <Name></Name>
                     <Description></Description>
-                    <ID>24a19659-6cf3-4af9-be5b-816a9cb27b02</ID>
-                    <Type>Time</Type>
-                    <Time>1</Time>
+                    <ID>ea5067fb-2f39-4255-8bba-47fd0f30210a</ID>
+                    <Type>Immediate</Type>
                   </Condition>
                 </ConditionList>
                 <Delay>0</Delay>
@@ -1474,13 +1472,12 @@
                 <Description></Description>
                 <ID>db587424-fab0-4032-ad33-5d1921d09359</ID>
                 <ConditionList>
-                  <Condition z:Id="i228" i:type="TimeBasedCondition">
+                  <Condition z:Id="i228" i:type="ImmediateCondition">
                     <PropertyReferenceList />
                     <Name></Name>
                     <Description></Description>
-                    <ID>671f02b9-d883-4daf-bc56-c0398daab93b</ID>
-                    <Type>Time</Type>
-                    <Time>1</Time>
+                    <ID>8dd7fb69-ca8f-4910-8f2c-f2bba103cc01</ID>
+                    <Type>Immediate</Type>
                   </Condition>
                 </ConditionList>
                 <Delay>0</Delay>
@@ -1530,7 +1527,7 @@
     </TriggerManager>
   </ListManager>
   <Road>Family2.rd</Road>
-  <Version>19690</Version>
+  <Version>19720</Version>
   <Comment></Comment>
   <AliasListTraffic z:Id="i234">
     <AliasType xmlns="http://www.dspace.com/XMLSchema/ScenarioAccess/Scenario/Common">Traffic</AliasType>

@@ -3,7 +3,7 @@
 	<ProjectExperiment>
 		<viewflags>
 			<Name type="key">Experiment_001.CDE</Name>
-			<ViewFlags type="key">5</ViewFlags>
+			<ViewFlags type="key">1</ViewFlags>
 			<item>
 				<Name type="key">Experiment_001</Name>
 				<ViewFlags type="key">1</ViewFlags>
@@ -27,15 +27,15 @@
 					<Name type="key">Road</Name>
 					<ViewFlags type="key">1</ViewFlags>
 					<item>
-						<Name type="key">Family1.rd</Name>
-						<ViewFlags type="key">1</ViewFlags>
+						<Name type="key">Family2.rd</Name>
+						<ViewFlags type="key">5</ViewFlags>
 					</item>
 				</item>
 				<item>
 					<Name type="key">Scenario</Name>
 					<ViewFlags type="key">1</ViewFlags>
 					<item>
-						<Name type="key">Family1.xml</Name>
+						<Name type="key">Family2.xml</Name>
 						<ViewFlags type="key">1</ViewFlags>
 					</item>
 				</item>
@@ -70,4 +70,5 @@
 			</item>
 		</viewflags>
 	</ProjectExperiment>
+	<Interpreter/>
 </Root>

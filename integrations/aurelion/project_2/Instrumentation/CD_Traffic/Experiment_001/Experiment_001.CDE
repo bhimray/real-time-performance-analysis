@@ -215,6 +215,21 @@
 					<ItemInfoAddInfoDb type="key"/>
 					<ItemInfoAuthor type="key">bxr240009</ItemInfoAuthor>
 				</item>
+				<item>
+					<Component type="key">Instrumentation</Component>
+					<Name type="key">roadFamilyData.lay</Name>
+					<DisplayName type="key">roadFamilyData.lay</DisplayName>
+					<Path type="key">.\Experiment Layouts</Path>
+					<Flags type="key">16448</Flags>
+					<Type type="key">10</Type>
+					<UniqueID type="key">49825584</UniqueID>
+					<EntityID type="key">{3661CD2F-77B2-40D2-87FD-F762EE20BB9F}</EntityID>
+					<ItemInfoDate type="key">2026-12-10 12:18:50</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">bxr240009</ItemInfoAuthor>
+				</item>
 			</item>
 			<item>
 				<Targets type="key">devicemanagement,platformmanagement,diagnosticsmanagement</Targets>
@@ -267,9 +282,9 @@
 							<Path type="key">.\Variable Descriptions\ASM_Traffic.sdf</Path>
 							<Flags type="key">18692</Flags>
 							<Type type="key">4</Type>
-							<UniqueID type="key">228528745</UniqueID>
-							<EntityID type="key">{7DEF9FB2-1685-4536-B6C1-803D54F0C9BA}</EntityID>
-							<ItemInfoDate type="key">2026-12-04 11:21:47</ItemInfoDate>
+							<UniqueID type="key">705309589</UniqueID>
+							<EntityID type="key">{5524997A-5CE1-4170-AE73-C8C98662FCA1}</EntityID>
+							<ItemInfoDate type="key">2026-12-10 12:26:04</ItemInfoDate>
 							<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
 							<ItemInfoDescr type="key"/>
 							<ItemInfoAddInfoDb type="key"/>
@@ -282,9 +297,9 @@
 							<Path type="key">.\Variable Descriptions\ASM_Traffic.sdf</Path>
 							<Flags type="key">18692</Flags>
 							<Type type="key">4</Type>
-							<UniqueID type="key">988653255</UniqueID>
-							<EntityID type="key">{717034A3-9046-4928-B2B1-1322BD6B9974}</EntityID>
-							<ItemInfoDate type="key">2026-12-04 11:21:45</ItemInfoDate>
+							<UniqueID type="key">849893432</UniqueID>
+							<EntityID type="key">{7883BD0C-4D84-4C53-802F-E17E0FA5F4B4}</EntityID>
+							<ItemInfoDate type="key">2026-12-10 12:26:02</ItemInfoDate>
 							<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
 							<ItemInfoDescr type="key"/>
 							<ItemInfoAddInfoDb type="key"/>
@@ -297,9 +312,9 @@
 							<Path type="key">.\Variable Descriptions\ASM_Traffic.sdf</Path>
 							<Flags type="key">18692</Flags>
 							<Type type="key">4</Type>
-							<UniqueID type="key">1002093194</UniqueID>
-							<EntityID type="key">{DA240F7D-8065-4F1E-BD2E-C76B51EF183B}</EntityID>
-							<ItemInfoDate type="key">2026-12-04 11:21:45</ItemInfoDate>
+							<UniqueID type="key">1028028430</UniqueID>
+							<EntityID type="key">{8F9BFA3E-22CE-49B5-A21C-7C03B70D52FF}</EntityID>
+							<ItemInfoDate type="key">2026-12-10 12:26:02</ItemInfoDate>
 							<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
 							<ItemInfoDescr type="key"/>
 							<ItemInfoAddInfoDb type="key"/>
@@ -312,9 +327,9 @@
 							<Path type="key">.\Variable Descriptions\ASM_Traffic.sdf</Path>
 							<Flags type="key">18692</Flags>
 							<Type type="key">4</Type>
-							<UniqueID type="key">510832397</UniqueID>
-							<EntityID type="key">{FF9439E8-6989-437E-A289-32BADD90CA6E}</EntityID>
-							<ItemInfoDate type="key">2026-12-04 11:21:45</ItemInfoDate>
+							<UniqueID type="key">372165722</UniqueID>
+							<EntityID type="key">{3DC7B011-F8B0-44D7-B458-919FA814DBCD}</EntityID>
+							<ItemInfoDate type="key">2026-12-10 12:26:02</ItemInfoDate>
 							<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
 							<ItemInfoDescr type="key"/>
 							<ItemInfoAddInfoDb type="key"/>
@@ -327,9 +342,9 @@
 							<Path type="key">.\Variable Descriptions\ASM_Traffic.sdf</Path>
 							<Flags type="key">18692</Flags>
 							<Type type="key">4</Type>
-							<UniqueID type="key">53426233</UniqueID>
-							<EntityID type="key">{307F5461-5287-492E-A577-9793499ED186}</EntityID>
-							<ItemInfoDate type="key">2026-12-04 11:21:45</ItemInfoDate>
+							<UniqueID type="key">221345982</UniqueID>
+							<EntityID type="key">{329267DB-3390-4F21-83E3-A4C6A1C3E0BB}</EntityID>
+							<ItemInfoDate type="key">2026-12-10 12:26:02</ItemInfoDate>
 							<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
 							<ItemInfoDescr type="key"/>
 							<ItemInfoAddInfoDb type="key"/>
@@ -342,9 +357,9 @@
 							<Path type="key">.\Variable Descriptions\ASM_Traffic.sdf</Path>
 							<Flags type="key">18692</Flags>
 							<Type type="key">4</Type>
-							<UniqueID type="key">451795016</UniqueID>
-							<EntityID type="key">{EE3FC27C-607F-450A-92C4-AA742D94C025}</EntityID>
-							<ItemInfoDate type="key">2026-12-04 11:21:45</ItemInfoDate>
+							<UniqueID type="key">925770093</UniqueID>
+							<EntityID type="key">{BD0D214B-D0B0-4B41-A539-1C0280B4D493}</EntityID>
+							<ItemInfoDate type="key">2026-12-10 12:26:02</ItemInfoDate>
 							<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
 							<ItemInfoDescr type="key"/>
 							<ItemInfoAddInfoDb type="key"/>
@@ -1050,6 +1065,51 @@
 					<ItemInfoAddInfoDb type="key"/>
 					<ItemInfoAuthor type="key">bxr240009</ItemInfoAuthor>
 				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_043.mf4</Name>
+					<DisplayName type="key">rec1_043.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">647744976</UniqueID>
+					<EntityID type="key">{DA7CB581-5308-41A9-81D4-851EC3E82E9D}</EntityID>
+					<ItemInfoDate type="key">2026-12-04 14:18:31</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">bxr240009</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_044.mf4</Name>
+					<DisplayName type="key">rec1_044.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">747614044</UniqueID>
+					<EntityID type="key">{70969B76-242F-4ED4-A259-A80AA21130EC}</EntityID>
+					<ItemInfoDate type="key">2026-12-04 14:19:17</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">bxr240009</ItemInfoAuthor>
+				</item>
+				<item>
+					<Component type="key">MeasureDataManagement</Component>
+					<Name type="key">rec1_045.mf4</Name>
+					<DisplayName type="key">rec1_045.mf4</DisplayName>
+					<Path type="key">.\Measurement Data</Path>
+					<Flags type="key">1088</Flags>
+					<Type type="key">9</Type>
+					<UniqueID type="key">579776800</UniqueID>
+					<EntityID type="key">{67C6348B-C5CB-4811-85AE-7424D7917009}</EntityID>
+					<ItemInfoDate type="key">2026-12-04 14:20:01</ItemInfoDate>
+					<ItemInfoPath type="key">$FPATH$</ItemInfoPath>
+					<ItemInfoDescr type="key"/>
+					<ItemInfoAddInfoDb type="key"/>
+					<ItemInfoAuthor type="key">bxr240009</ItemInfoAuthor>
+				</item>
 			</item>
 			<item>
 				<Targets type="key">variablefilters,.vfex</Targets>
@@ -1292,7 +1352,7 @@
 		</BookmarkTypes>
 	</MeasureDataManagement>
 	<MeasurementConfiguration>
-		<NextUniqueKey type="key">111</NextUniqueKey>
+		<NextUniqueKey type="key">118</NextUniqueKey>
 		<SortedColumn type="key">1</SortedColumn>
 		<SortAscending type="key">-1</SortAscending>
 		<SignalList>
@@ -1969,14 +2029,6 @@
 				</Signal>
 			</Variable>
 			<Variable>
-				<Name type="key">Tunable Parameters/roadFamilyData</Name>
-				<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
-				<Active type="key">-1</Active>
-				<Signal>
-					<Raster type="key">OnChange</Raster>
-				</Signal>
-			</Variable>
-			<Variable>
 				<Name type="key">Tunable Parameters/roadFamilyId</Name>
 				<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
 				<Active type="key">-1</Active>
@@ -1998,8 +2050,8 @@
 						<AutoRepeatBehavior type="key">1</AutoRepeatBehavior>
 						<MultiCaptureHistoryEnabled type="key">0</MultiCaptureHistoryEnabled>
 						<DownsamplingFactor type="key">1</DownsamplingFactor>
-						<StartTrigger type="key">109</StartTrigger>
-						<StopTrigger type="key">110</StopTrigger>
+						<StartTrigger type="key">116</StartTrigger>
+						<StopTrigger type="key">117</StopTrigger>
 					</PlatformTriggered>
 				</Rasters>
 				<EnabledHardwarePollingRasters/>
@@ -2104,7 +2156,7 @@
 					<AutomaticExportFolder type="key"/>
 					<AutomaticNamingEnabled type="key">-1</AutomaticNamingEnabled>
 					<AutomaticNamingMinimunDigits type="key">3</AutomaticNamingMinimunDigits>
-					<AutomaticNamingStartIndex type="key">43</AutomaticNamingStartIndex>
+					<AutomaticNamingStartIndex type="key">46</AutomaticNamingStartIndex>
 					<Description type="key"/>
 					<FileNamePrefix type="key">rec1_</FileNamePrefix>
 					<OpenInMeasurementDataPoolEnabled type="key">0</OpenInMeasurementDataPoolEnabled>
@@ -2860,15 +2912,6 @@
 					</Variable>
 					<Variable>
 						<Name type="key">Tunable Parameters/mu</Name>
-						<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
-						<PlatformDisplayName type="key">Platform</PlatformDisplayName>
-						<Recorded type="key">-1</Recorded>
-						<Signal>
-							<Raster type="key">OnChange</Raster>
-						</Signal>
-					</Variable>
-					<Variable>
-						<Name type="key">Tunable Parameters/roadFamilyData</Name>
 						<Platform type="key">79a9a21b-69e9-44fe-93a1-921e46f3adbb</Platform>
 						<PlatformDisplayName type="key">Platform</PlatformDisplayName>
 						<Recorded type="key">-1</Recorded>
