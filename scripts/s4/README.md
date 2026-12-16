@@ -1,3 +1,9 @@
+> Start with the [detailed Family 1 runbook](runbook/README.md): exact run order,
+> input settings, outputs, stop/resume rules and remaining integration blockers.
+> Follow that guide for the current incremental workflow; the overview below
+> includes earlier pilot/legacy assumptions. The complete unattended study is
+> not yet commissioned.
+
 # S4 — Family 1
 
 Dataset -> processing -> rate fits -> H-T/H-F -> state sweep -> Gate A preparation.
