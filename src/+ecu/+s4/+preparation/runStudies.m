@@ -11,16 +11,39 @@ arguments
 end
 
 assert(options.AllowExecution, 'ecu:s4:ExecutionDisabled', 'Enable execution deliberately in the study runner.');
-assert(all(strlength(prepared.Issues) == 0), 'ecu:s4:Preparation', 'Resolve dataset import issues before solving.');
+% Keep manifest indices stable and exclude only failed preparation rows.
+numberOfRecordings = height(prepared.Manifest);
+assert(numel(prepared.Issues) == numberOfRecordings && ...
+    iscell(prepared.Selections) && numel(prepared.Selections) == numberOfRecordings, ...
+    'ecu:s4:PreparationAlignment', 'Manifest, Issues and Selections must align.');
+issues = string(prepared.Issues(:));
+issues(ismissing(issues)) = "Missing preparation status.";
+hasSelection = ~cellfun(@isempty,prepared.Selections(:));
+issues(~hasSelection & strlength(issues) == 0) = "Prepared selection is empty.";
+validRows = strlength(issues) == 0 & hasSelection;
+blockedRows = ~validRows;
+fprintf('S4 readiness: %d ready, %d blocked.\n',nnz(validRows),nnz(blockedRows));
+if any(blockedRows)
+    warning('ecu:s4:BlockedRecordings', ...
+        '%d recordings blocked by preparation; see recording_progress.csv after execution.', ...
+        nnz(blockedRows));
+    disp(table(prepared.Manifest.Recording(blockedRows),issues(blockedRows), ...
+        VariableNames={'Recording','PreparationIssue'}));
+end
 assert(ismember(options.ReferenceProfile,["reference_mirror","reference_project"]), ...
     'ecu:s4:Reference', 'Choose a campaign reference profile explicitly.');
 
 clock = tic;
-summaries = cell(height(prepared.Manifest),1);
+summaries = cell(numberOfRecordings,1);
+recordingStatus = repmat("pending",numberOfRecordings,1);
+recordingStatus(blockedRows) = "blocked_preparation";
 onlineSolver = [];
 referenceSolver = [];
 solverConfig = struct();
-for runIndex = 1:numel(prepared.Selections)
+for runIndex = 1:numberOfRecordings
+    if blockedRows(runIndex)
+        continue
+    end
     if toc(clock) >= options.MaximumHours*3600
         break
     end
@@ -44,7 +67,7 @@ for runIndex = 1:numel(prepared.Selections)
     assert(isequaln(solverConfig,selection.Config), ...
         'ecu:s4:StudyConfig', 'This batch requires one verified matching configuration.');
 
-    statuses = strings(numel(selection.Records),1);
+    statuses = repmat("pending",numel(selection.Records),1);
     for sampleIndex = 1:numel(selection.Records)
         if toc(clock) >= options.MaximumHours*3600
             break
@@ -114,15 +137,30 @@ for runIndex = 1:numel(prepared.Selections)
         statuses(sampleIndex) = "saved";
     end
     summaries{runIndex} = table(selection.SampleMap.k,statuses,VariableNames={'k','Status'});
+    completedSamples = statuses == "saved" | statuses == "reused";
+    if ~isempty(completedSamples) && all(completedSamples)
+        recordingStatus(runIndex) = "completed";
+    elseif any(completedSamples)
+        recordingStatus(runIndex) = "partial";
+    end
 end
+recordingReport = table(prepared.Manifest.Recording,prepared.Manifest.Instance, ...
+    validRows,recordingStatus,issues, ...
+    VariableNames={'Recording','Instance','Ready','Status','PreparationIssue'});
 artifact = struct( ...
     'Manifest', ...
     prepared.Manifest, ...
     'Summaries', ...
     {summaries}, ...
+    'RecordingReport', ...
+    recordingReport, ...
     'ElapsedHours', ...
     toc(clock)/3600, ...
     'ReferenceProfile', ...
     options.ReferenceProfile);
 ecu.s4.support.saveArtifact(options.OutputFolder,"study_progress",artifact);
+writetable(recordingReport,fullfile(options.OutputFolder,"recording_progress.csv"));
+fprintf('S4 studies: %d completed, %d partial, %d blocked, %d pending.\n', ...
+    nnz(recordingStatus == "completed"),nnz(recordingStatus == "partial"), ...
+    nnz(blockedRows),nnz(recordingStatus == "pending"));
 end
