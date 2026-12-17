@@ -1,0 +1,10 @@
+{
+    "servers": {
+        "controlDesk": {
+            "type": "stdio",
+            "command": "C:\Users\zxw240006\Downloads\ControlDeskMCP.exe",
+            "args": [],
+            "cwd": "${C:\Users\zxw240006\Documents\bxr240009\real-time-performance-analysis-R2024b}"
+        }
+    }
+}

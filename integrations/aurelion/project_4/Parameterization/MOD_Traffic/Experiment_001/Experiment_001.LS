@@ -16,7 +16,7 @@
 					</item>
 					<item>
 						<Name type="key">Application_001.sdf</Name>
-						<ViewFlags type="key">5</ViewFlags>
+						<ViewFlags type="key">1</ViewFlags>
 					</item>
 					<item>
 						<Name type="key">ASM_Traffic.sdf</Name>
@@ -74,4 +74,5 @@
 			</item>
 		</viewflags>
 	</ProjectExperiment>
+	<Interpreter/>
 </Root>

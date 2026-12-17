@@ -3,7 +3,7 @@
   <SerializedFileName>Application_001.vdp</SerializedFileName>
   <IsActive>true</IsActive>
   <FileName>Application_001.sdf</FileName>
-  <VariableDescriptionSourcePathAndFileName>..\..\..\..\..\..\Project_003\Application_001\Build Results\Application_001.sdf</VariableDescriptionSourcePathAndFileName>
+  <VariableDescriptionSourcePathAndFileName>..\..\..\..\..\..\Project_003_Bim-CURRENT_PROJECT\Application_001\Build Results\Application_001.sdf</VariableDescriptionSourcePathAndFileName>
   <ImportOptions>
     <DisableLookupDetection>false</DisableLookupDetection>
     <MeasurementArrayOmitThreshold>10000</MeasurementArrayOmitThreshold>
@@ -11,7 +11,7 @@
   </ImportOptions>
   <BuildResultXilMapping>
     <IsActive>false</IsActive>
-    <FileName></FileName>
-    <SourcePathAndFileName></SourcePathAndFileName>
+    <FileName />
+    <SourcePathAndFileName />
   </BuildResultXilMapping>
 </VariableDescriptionMetaData>
