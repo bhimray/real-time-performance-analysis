@@ -1,0 +1,3 @@
+# Project consistency and standards plan — 2026-12-06
+
+Order: (1) reconcile project registrations using native MATLAB APIs; (2) align recording overwrite code/tests/docs; (3) review infrastructure standards/interfaces. Preserve all S3b calculations and DEV-01 through DEV-14. No deployment or model save. Snapshot current metadata, source and model hashes before execution; retain unrelated working changes without staging them. Validate zero missing registrations, isolated recording replacement and raw-input preservation, scoped lint and existing offline regression. Report standards audit coverage honestly; public compatibility names are retained. Progress and evidence will be appended here.
