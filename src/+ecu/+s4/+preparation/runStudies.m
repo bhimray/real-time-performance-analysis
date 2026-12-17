@@ -10,6 +10,7 @@ arguments
     options.MaximumHours (1,1) double = Inf
 end
 
+disp(prepared.Issues);
 assert(options.AllowExecution, 'ecu:s4:ExecutionDisabled', 'Enable execution deliberately in the study runner.');
 assert(all(strlength(prepared.Issues) == 0), 'ecu:s4:Preparation', 'Resolve dataset import issues before solving.');
 assert(ismember(options.ReferenceProfile,["reference_mirror","reference_project"]), ...

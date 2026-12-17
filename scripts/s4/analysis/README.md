@@ -27,18 +27,18 @@ untouched; the new batch uses the preparation scripts below.
 Run startup_project first so the maintained script folders are discovered.
 
 ```matlab
-run_s4_prepare_selected_records  % Save the ten-recording/fifty-problem selection.
-run_s4_online_replay             % Reuse/create the matching desktop online solver.
-run_s4_reference                 % MIRROR AND PROJECT, same saved online outputs.
-run_s4_compare_references        % Saved-data Check 10 scoring; no solver call.
-run_s4_labels                   % Requires the saved current campaign decision.
-run_s4_descriptors
-run_s4_write_tables
+run_s4_prepare_selected_records  % 	Extract individual optimization problems
+run_s4_online_replay             % 	Replay optimization problems using the online solver
+run_s4_reference                 % 	Generate MIRROR and PROJECT reference solutions
+run_s4_compare_references        % 	Evaluate reference agreement
+run_s4_labels                    % Calculate iteration-needed labels
+run_s4_descriptors               %  Calculate problem and state descriptors
+run_s4_write_tables              % 	Generate analysis tables   
 ```
 
 Execution scripts have allowExecution=true for deliberate interactive use;
 allowBuild=false reuses matching compiled caches and stops if rebuilding is needed.
-No solver was built or run while implementing this workflow. Building is a separate
+ Building is a separate
 operator action; S-function recording ports are not required by desktop solver APIs.
 
 run_s4_prepare_recordings only validates/saves the input index because the readable

@@ -1,7 +1,11 @@
-# S4 — Family 1 S4 map
+# S4 — S4 pilot setup
 
-[Family 1](F1/README.md)
+Configuration definitions, not acquired results. Source: the current scalexio_model_lab checkout; generated in memory by src/+ecu/+s4/+preparation/prepareInstances.m and exportCampaign.m using the existing scenario generator. No solver or hardware run was performed.
 
-Origin and reproduction: [S4 workflow](https://github.com/bhimray/real-time-performance-analysis/tree/refactor/reproducible-workflows-2026-12-06/scripts/s4) and HOWTO_regenerate_v1.md.
+Pilot: F1_0001_warm_run01, seed 1001, one repetition. campaign.json contains schema_version, family, data_root, units and jobs; F1_0001.json contains the unchanged instance definition. Read with json.load or MATLAB jsondecode. Existing campaign files are protected from overwrite.
 
-These folders initially contain documentation only. No recordings or scientific results were generated during implementation. MAT artifacts use variable artifact; inspect source identities, statuses and exclusions before reuse.
+Producer: [S4 preparation](../../src/+ecu/+s4/+preparation/). Follow scripts/s4/preparation/run_prepare_instances.m, then run_export_campaign.m; select instance 1, warm, one repetition for this pilot. Live mappings, application identity, channel selection and MAT export remain unverified.
+
+- [F1](F1/README.md)
+
+[Portable path rules](../../scripts/s4/HOWTO_regenerate_v1.md#portable-paths)

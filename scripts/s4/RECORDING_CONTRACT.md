@@ -17,7 +17,7 @@ One row per complete acquired trajectory. Required columns:
 | RunEvidenceFile | Measured closed-loop outcomes and full history trace |
 | BuildIdentity | Actual recording build identity; current source revision is not a substitute |
 
-Use absolute paths or paths resolved relative to the source checkout. Preserve
+Write file columns relative to the source checkout using forward slashes. Existing absolute paths are accepted for older manifests. Preserve acquisition build identity as provenance. See [portable path rules](HOWTO_regenerate_v1.md#portable-paths). Preserve
 native millisecond/sub-millisecond timestamps. A missing acquisition sample is not
 an early-finished run; record each case honestly rather than renumbering rows.
 

@@ -14,7 +14,7 @@ Read TableOutputFolder in dataset_v1.mat for the exact combined export location.
 
 Reproduction: follow scripts/s4/HOWTO_regenerate_v1.md in the matching GitHub revision. Solver tasks require explicitly enabled execution; saved-data processing does not solve. Derived files overwrite their own objective only.
 
-[Source and workflow](https://github.com/bhimray/real-time-performance-analysis/tree/refactor/reproducible-workflows-2026-12-06/scripts/s4) | [Parent map](../README.md)
+[Source and workflow](../../../../scripts/s4/) | [Parent map](../README.md)
 
 - [F1_0001_cold_run01_training_attempt01](F1_0001_cold_run01_training_attempt01/README.md)
 

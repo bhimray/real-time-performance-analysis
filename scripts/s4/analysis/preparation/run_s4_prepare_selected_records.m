@@ -18,7 +18,7 @@ analysisRoot = fullfile( ...
     "analysis");
 instanceIds = 1:5;
 timeFromRunning_s = [3 5];
-samplesPerRecording = 5;
+samplesPerRecording = 20;
 maneuverIndex = 1;
 cohortSeed = 20261207;
 
