@@ -35,6 +35,11 @@
     ],
     "fallback_to_msvc": false,
     "required_version": "14.2.0",
-    "reason": "R2026b: native acados libraries and MEX use MinGW 14.2.0"
+    "reason": "Offline builds accept approved MinGW versions matching native acados libraries. required_version retains the original controller build policy.",
+    "allowed_versions": [
+      "8.1.0",
+      "14.2.0"
+    ],
+    "offline_selection": "match_native_acados_build"
   }
 }

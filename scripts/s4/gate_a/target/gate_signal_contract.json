@@ -1,0 +1,422 @@
+{
+  "schema_version": 1,
+  "study": "Gate A",
+  "scope": "F1 retained five-state N40 baseline",
+  "status": "specification_frozen_native_bindings_pending",
+  "trial_key": [
+    "session_id",
+    "condition_id",
+    "solve_id"
+  ],
+  "record_key": [
+    "library_sha256",
+    "record_id"
+  ],
+  "conditions": {
+    "0": "no_load_model",
+    "1": "with_load_model"
+  },
+  "load_levels_pct": [
+    0,
+    1,
+    2,
+    5,
+    10,
+    25,
+    50,
+    75,
+    100
+  ],
+  "cap": 5,
+  "repetitions_per_record_condition": 20,
+  "sessions_on_separate_days": 3,
+  "signal_definitions": [
+    {
+      "name": "command_u0",
+      "owner": "replay_model",
+      "state": "present",
+      "required": true,
+      "model_output": "command_u0",
+      "controldesk_path": null,
+      "path_verified": false,
+      "capture": "native_controller_task"
+    },
+    {
+      "name": "solver_status",
+      "owner": "replay_model",
+      "state": "present",
+      "required": true,
+      "model_output": "solver_status",
+      "controldesk_path": null,
+      "path_verified": false,
+      "capture": "native_controller_task"
+    },
+    {
+      "name": "solver_time_s",
+      "owner": "replay_model",
+      "state": "present",
+      "required": true,
+      "model_output": "solver_time_s",
+      "controldesk_path": null,
+      "path_verified": false,
+      "capture": "native_controller_task"
+    },
+    {
+      "name": "qp_time_s",
+      "owner": "replay_model",
+      "state": "present",
+      "required": true,
+      "model_output": "qp_time_s",
+      "controldesk_path": null,
+      "path_verified": false,
+      "capture": "native_controller_task"
+    },
+    {
+      "name": "linearization_time_s",
+      "owner": "replay_model",
+      "state": "present",
+      "required": true,
+      "model_output": "linearization_time_s",
+      "controldesk_path": null,
+      "path_verified": false,
+      "capture": "native_controller_task"
+    },
+    {
+      "name": "sqp_iterations",
+      "owner": "replay_model",
+      "state": "present",
+      "required": true,
+      "model_output": "sqp_iterations",
+      "controldesk_path": null,
+      "path_verified": false,
+      "capture": "native_controller_task"
+    },
+    {
+      "name": "solver_reset_ack",
+      "owner": "replay_model",
+      "state": "present",
+      "required": true,
+      "model_output": "solver_reset_ack",
+      "controldesk_path": null,
+      "path_verified": false,
+      "capture": "native_controller_task"
+    },
+    {
+      "name": "result_valid",
+      "owner": "replay_model",
+      "state": "present",
+      "required": true,
+      "model_output": "result_valid",
+      "controldesk_path": null,
+      "path_verified": false,
+      "capture": "native_controller_task"
+    },
+    {
+      "name": "record_id",
+      "owner": "replay_model",
+      "state": "present",
+      "required": true,
+      "model_output": "record_id",
+      "controldesk_path": null,
+      "path_verified": false,
+      "capture": "native_controller_task"
+    },
+    {
+      "name": "job_tick",
+      "owner": "replay_model",
+      "state": "present",
+      "required": true,
+      "model_output": "job_tick",
+      "controldesk_path": null,
+      "path_verified": false,
+      "capture": "native_controller_task"
+    },
+    {
+      "name": "done",
+      "owner": "replay_model",
+      "state": "present",
+      "required": true,
+      "model_output": "done",
+      "controldesk_path": null,
+      "path_verified": false,
+      "capture": "native_controller_task"
+    },
+    {
+      "name": "driver_fault",
+      "owner": "replay_model",
+      "state": "present",
+      "required": true,
+      "model_output": "driver_fault",
+      "controldesk_path": null,
+      "path_verified": false,
+      "capture": "native_controller_task"
+    },
+    {
+      "name": "session_id",
+      "owner": "replay_model",
+      "state": "to_implement",
+      "required": true,
+      "model_output": null,
+      "controldesk_path": null,
+      "path_verified": false,
+      "capture": "native_controller_task"
+    },
+    {
+      "name": "condition_id",
+      "owner": "replay_model",
+      "state": "to_implement",
+      "required": true,
+      "model_output": null,
+      "controldesk_path": null,
+      "path_verified": false,
+      "capture": "native_controller_task"
+    },
+    {
+      "name": "repetition_id",
+      "owner": "replay_model",
+      "state": "to_implement",
+      "required": true,
+      "model_output": null,
+      "controldesk_path": null,
+      "path_verified": false,
+      "capture": "native_controller_task"
+    },
+    {
+      "name": "solve_id",
+      "owner": "replay_model",
+      "state": "to_implement",
+      "required": true,
+      "model_output": null,
+      "controldesk_path": null,
+      "path_verified": false,
+      "capture": "native_controller_task"
+    },
+    {
+      "name": "requested_record_id",
+      "owner": "replay_model",
+      "state": "to_implement",
+      "required": true,
+      "model_output": null,
+      "controldesk_path": null,
+      "path_verified": false,
+      "capture": "native_controller_task"
+    },
+    {
+      "name": "commanded_cap",
+      "owner": "replay_model",
+      "state": "to_implement",
+      "required": true,
+      "model_output": null,
+      "controldesk_path": null,
+      "path_verified": false,
+      "capture": "native_controller_task"
+    },
+    {
+      "name": "phase",
+      "owner": "replay_model",
+      "state": "to_implement",
+      "required": true,
+      "model_output": null,
+      "controldesk_path": null,
+      "path_verified": false,
+      "capture": "native_controller_task"
+    },
+    {
+      "name": "armed",
+      "owner": "replay_model",
+      "state": "to_implement",
+      "required": true,
+      "model_output": null,
+      "controldesk_path": null,
+      "path_verified": false,
+      "capture": "native_controller_task"
+    },
+    {
+      "name": "busy",
+      "owner": "replay_model",
+      "state": "to_implement",
+      "required": true,
+      "model_output": null,
+      "controldesk_path": null,
+      "path_verified": false,
+      "capture": "native_controller_task"
+    },
+    {
+      "name": "failure_reason",
+      "owner": "replay_model",
+      "state": "to_implement",
+      "required": true,
+      "model_output": null,
+      "controldesk_path": null,
+      "path_verified": false,
+      "capture": "native_controller_task"
+    },
+    {
+      "name": "load_level_pct",
+      "owner": "replay_model",
+      "state": "to_implement",
+      "required": true,
+      "model_output": null,
+      "controldesk_path": null,
+      "path_verified": false,
+      "capture": "native_controller_task"
+    },
+    {
+      "name": "cache_lines_requested",
+      "owner": "replay_model",
+      "state": "to_implement",
+      "required": true,
+      "model_output": null,
+      "controldesk_path": null,
+      "path_verified": false,
+      "capture": "native_controller_task"
+    },
+    {
+      "name": "load_model_present",
+      "owner": "replay_model",
+      "state": "to_implement",
+      "required": true,
+      "model_output": null,
+      "controldesk_path": null,
+      "path_verified": false,
+      "capture": "native_controller_task"
+    },
+    {
+      "name": "warmup_active",
+      "owner": "replay_model",
+      "state": "to_implement",
+      "required": true,
+      "model_output": null,
+      "controldesk_path": null,
+      "path_verified": false,
+      "capture": "native_controller_task"
+    },
+    {
+      "name": "expected_solve_count",
+      "owner": "replay_model",
+      "state": "to_implement",
+      "required": true,
+      "model_output": null,
+      "controldesk_path": null,
+      "path_verified": false,
+      "capture": "native_controller_task"
+    },
+    {
+      "name": "completed_solve_count",
+      "owner": "replay_model",
+      "state": "to_implement",
+      "required": true,
+      "model_output": null,
+      "controldesk_path": null,
+      "path_verified": false,
+      "capture": "native_controller_task"
+    },
+    {
+      "name": "result_solve_id",
+      "owner": "replay_model",
+      "state": "to_implement",
+      "required": true,
+      "model_output": null,
+      "controldesk_path": null,
+      "path_verified": false,
+      "capture": "native_controller_task"
+    },
+    {
+      "name": "controller_task_turnaround_s",
+      "owner": "native_rtos",
+      "state": "to_bind_after_build",
+      "required": true,
+      "model_output": null,
+      "controldesk_path": null,
+      "path_verified": false,
+      "capture": "native_controller_task"
+    },
+    {
+      "name": "controller_task_call_counter",
+      "owner": "native_rtos",
+      "state": "to_bind_after_build",
+      "required": true,
+      "model_output": null,
+      "controldesk_path": null,
+      "path_verified": false,
+      "capture": "native_controller_task"
+    },
+    {
+      "name": "controller_task_overrun_count",
+      "owner": "native_rtos",
+      "state": "to_bind_after_build",
+      "required": true,
+      "model_output": null,
+      "controldesk_path": null,
+      "path_verified": false,
+      "capture": "native_controller_task"
+    },
+    {
+      "name": "load_task_turnaround_s",
+      "owner": "native_rtos",
+      "state": "to_bind_after_build",
+      "required": true,
+      "model_output": null,
+      "controldesk_path": null,
+      "path_verified": false,
+      "capture": "native_1ms_task"
+    },
+    {
+      "name": "load_task_call_counter",
+      "owner": "native_rtos",
+      "state": "to_bind_after_build",
+      "required": true,
+      "model_output": null,
+      "controldesk_path": null,
+      "path_verified": false,
+      "capture": "native_1ms_task"
+    },
+    {
+      "name": "load_task_overrun_count",
+      "owner": "native_rtos",
+      "state": "to_bind_after_build",
+      "required": true,
+      "model_output": null,
+      "controldesk_path": null,
+      "path_verified": false,
+      "capture": "native_1ms_task"
+    },
+    {
+      "name": "cache_lines_applied",
+      "owner": "load_model",
+      "state": "to_implement",
+      "required": true,
+      "model_output": null,
+      "controldesk_path": null,
+      "path_verified": false,
+      "capture": "native_1ms_task"
+    },
+    {
+      "name": "load_init_status",
+      "owner": "load_model",
+      "state": "to_implement",
+      "required": true,
+      "model_output": null,
+      "controldesk_path": null,
+      "path_verified": false,
+      "capture": "native_1ms_task"
+    },
+    {
+      "name": "load_step_status",
+      "owner": "load_model",
+      "state": "to_implement",
+      "required": true,
+      "model_output": null,
+      "controldesk_path": null,
+      "path_verified": false,
+      "capture": "native_1ms_task"
+    }
+  ],
+  "convention_check": "on_hold",
+  "notes": [
+    "No invented ControlDesk paths. Bind from the built target and verify recorder membership.",
+    "run_id at the solver interface will carry a unique solve ID; record_id remains the immutable library index.",
+    "No-load arm marks load channels not applicable in its manifest; never synthesize zero measurements.",
+    "Preserve native clocks; determine turnaround-to-result association before acquisition."
+  ]
+}

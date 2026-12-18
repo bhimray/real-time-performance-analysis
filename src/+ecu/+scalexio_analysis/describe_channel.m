@@ -2,6 +2,18 @@ function [name,group,unit]=describe_channel(raw,path)
 %DESCRIBE_CHANNEL Human-readable names for the project's ControlDesk export.
 % Source indices are zero-based. Prediction names use colNN deliberately:
 % warm_start columns are shifted, so col00 must not be called raw MPC node 0.
+if raw=="jobTick" && endsWith(path,"/launch_tick_function")
+    name="launch_job_tick"; group="Job timing"; unit="tick"; return
+elseif raw=="jobTick" && contains(path,"/warm_start/")
+    name="warm_job_tick"; group="Job timing"; unit="tick"; return
+elseif raw=="jobTickPrev" && contains(path,"/warm_start/")
+    name="warm_job_tick_prev"; group="Job timing"; unit="tick"; return
+end
+if raw=="shiftSteps" && contains(path,"/warm_start/")
+    name="warm_shift_steps"; group="Job timing"; unit="stage"; return
+elseif raw=="shiftSteps" && endsWith(path,"/Subsystem")
+    name="recorded_shift_steps"; group="Job timing"; unit="stage"; return
+end
 [snapshotField,snapshotIndex]=ecu.scalexio_analysis.initialization_channel(raw,path);
 if snapshotField~=""
     name="solver_"+snapshotField+"_i"+compose('%04d',snapshotIndex);

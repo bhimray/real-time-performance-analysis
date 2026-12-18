@@ -1,4 +1,5 @@
 function p = panel_margin(d)
+%PANEL_MARGIN Prepare the margin recording/prediction panel.
 ds = d.Station(:,1) - d.Station(:,2:3);
 de = d.Offset(:,1) - d.Offset(:,2:3);
 history = (de./d.Safety(:,1).').^2 + (ds./d.Safety(:,2).').^2 - 1;

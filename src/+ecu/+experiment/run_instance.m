@@ -88,10 +88,8 @@ plantState = [
     instance.ego.initial_station_m
 ];
 
-identifier = char(java.util.UUID.randomUUID());
 run.schema_version = 1;
-run.id = ['F', num2str(instance.family_id), '_', ...
-    sprintf('%04d', instance.instance_id), '_', identifier(1:8)];
+run.id = sprintf('F%d_%04d', instance.family_id, instance.instance_id);
 
 run.instance = instance;
 run.channels = ecu.logging.channel_dictionary();
@@ -325,7 +323,7 @@ run.output_directory = '';
 run.files = struct();
 
 if options.save_results
-    run.output_directory = fullfile(options.output_root, run.id);
+    run.output_directory = ecu.io.namedDirectory(string(options.output_root),string(run.id));
     run.files = ecu.logging.run_file_paths(run.output_directory, run.id);
     ecu.logging.save_run(run);
 end

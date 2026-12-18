@@ -6,12 +6,7 @@ project = currentProject();
 % Only maintained sources and model entry points belong on the session path.
 % Builders own dependency paths; generated and archived trees are excluded.
 root = char(project.RootFolder);
-addpath(root,fullfile(root,'src'),fullfile(root,'config'),'-begin');
-addpath(genpath(fullfile(root,'scripts')),'-end');
-addpath(genpath(fullfile(root,'models')),'-end');
-simulationFolder = fullfile(root,'integrations','aurelion','project_2','Simulation');
-addpath(simulationFolder,fullfile(simulationFolder,'Models'),'-end');
-addpath(fullfile(char(project.RootFolder),'scripts','build'),'-begin');
+ecu.project.setupPaths(string(root));
 select_controller_target('NONE',Root=project.RootFolder);
 
 % Prefer this project's controller code before preparing its parameters.

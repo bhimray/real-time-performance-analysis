@@ -102,3 +102,8 @@ Existing archives retain their original contract and are not rewritten by this
 source change. Use a new run to validate the updated model and contract together.
 
 Current output contract: recording-based names; repeated derived analyses overwrite their own outputs. Raw inputs and other recording/analysis folders are preserved. Historical evidence may describe the superseded versioned policy.
+
+## Full SQP iterate histories (next instrumented build)
+See [SQP iterate logging](SQP_ITERATE_LOGGING.md) for the appended Out27:Out33
+contract, build settings, new acquisition steps, decoder behavior and measured
+overhead boundary. Existing X/U and multiplier snapshots remain unchanged.

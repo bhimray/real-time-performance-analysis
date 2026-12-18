@@ -1,181 +1,169 @@
-# Isolated Family 1 mapping and one-run test
+﻿# Family 1 SCALEXIO automation
 
-Run these scripts from the R2024b checkout root using the lab Python 3.12 interpreter.
-They use the selected JSON instance as the source of truth. They never modify its
-seed, draws, logical stations or other values, and never generate replacement instances.
+Run commands from the `real-time-performance-analysis-R2024b` checkout root using the lab Python 3.12 interpreter. These scripts apply saved JSON instances; they do not generate new instances. Only the verified Family 1 mapping is supported.
 
-| File | Purpose |
-|---|---|
-| map_instance_2_modeldesk.py | Default: apply one instance to the existing ModelDesk UI and verify readbacks. No Save, Download, Reset or Start. |
-| run_single_isolated_run.py | Default: preview one run. `--run` explicitly applies, downloads, synchronizes, resets and records exactly one maneuver. |
-| isolated_mapping.py | Shared conversion and verified Family1-template editing logic. |
-| _common.py | File selection, CLI arguments and scientific evidence paths. |
-| test_isolated_mapping.py | Hardware-free tests. |
+## Scripts by task
 
-## Map instance 1 and see the changes
+| Script | Task | Default behavior |
+| --- | --- | --- |
+| `map_instance_2_modeldesk.py` | Apply one scene to the open ModelDesk UI | Changes the in-memory scene and verifies readbacks; no download or simulation. Use `--preview` for inspection only. |
+| `run_single_isolated_run.py` | Record one instance in warm or cold mode | Preview; acquisition requires `--run`. |
+| `family_instances_loop_simulation.py` | Run selected instances sequentially | Preview; acquisition requires `--run`. Reuses the single-run executor. |
+| `isolated_mapping.py` | Shared coordinate conversion and scene mapping | Library; use the entry scripts above. |
+| `post_capture.py` | Reset controller/ASM and stop measurement after capture | Called by the runner. |
+| `measurement_storage.py` | Save identified MF4 copies | Called by the runner. |
+| `recording_export.py` | Recorder inventory and optional legacy MAT conversion utility | The acquisition runners do not invoke MAT conversion. |
+| `_common.py` | Shared arguments, profile and evidence paths | Library. |
 
-Keep the dedicated ModelDesk project/experiment open on Family1, with its maneuver
-Waiting (5). The existing ignored `config/automation/scalexio_lab.local.json` supplies
-the exact project, experiment, road and scenario names. No different project is opened.
+## Before running
 
-First inspect the conversion without any application connection:
+Open the intended ControlDesk project/experiment and ModelDesk project/experiment. The SCALEXIO application must already be running, the maneuver must be Waiting (5), and the recorder must be idle. Verify AURELION synchronization settings in the local profile. The scripts do not reload or restart the real-time application.
+
+Configuration comes from `config/automation/scalexio_lab.local.json`; override with `--profile path/to/profile.json`. This machine-local file supplies project names, control paths, recorder state values, readiness declarations, timeouts and `data_root_override`. Declarations must describe the actual loaded application; a preview with no issues does not prove live readiness.
+
+## Map an instance without simulation
+
+Preview:
 
 ```powershell
 python automation_isolated_run/map_instance_2_modeldesk.py --instance 1 --preview
 ```
 
-Then apply it to the open ModelDesk UI:
+Apply to ModelDesk:
 
 ```powershell
 python automation_isolated_run/map_instance_2_modeldesk.py --instance 1
 ```
 
-The default selection is Family 1, instance 1, warm, repetition 1. Select another
-instance with `--instance 2` after exporting that definition into the campaign, or
-supply `--instance-json path/to/F1_0002.json --instance 2`. `--campaign` can select
-another campaign JSON. This adapter deliberately rejects other families until their
-road/template contracts have been implemented; it must not apply a straight-road
-template to a curved-road instance.
-
-Inspect ModelDesk after mapping. The script changes its in-memory scene; it does
-not save your project or download anything to the target. A derived mapping report
-is written under `<data root>/S4/F1/isolated_runs/mapping/` and can be replaced by a
-repeat mapping of the same job. If mapping fails, inspect the partial-edit report;
-automatic rollback is not claimed. Reload a preserved template if necessary.
-
-## Coordinates, units and profiles
-
-- JSON ego station remains 0. Default road origin is 25 m, configurable with
-  `--origin-m`. Ego and both fellow absolute positions receive `origin + JSON station`.
-  For current instance 1: ego 25 m, lead 58.6104295313 m, target 48.8201322117 m.
-- JSON speeds are m/s; ModelDesk initial/reference/velocity-profile values are km/h
-  and receive `speed * 3.6`. Initial/reference speed for instance 1 is about 79.0582 km/h.
-- Initial heading is converted from radians to degrees; lateral offset remains metres.
-  Existing template lane selectors 0 and 1 represent the ego/adjacent lanes. Verify
-  the actual lateral sign and heading conventions through native initial-state readings
-  before declaring coordinates commissioned. UI readback is not that evidence.
-- Both lane widths and road friction come from JSON. Other geometry/road objects
-  are preserved. This mapper does not create another road or reorder maneuvers.
-- The lead uses position -> constant velocity -> signed constant acceleration ->
-  zero velocity. It replaces StopWithin and appends one stop segment if needed.
-  Braking begins at the JSON time, lasts `initial_speed / abs(acceleration)`, then
-  remains stopped, matching `ecu.scenario.obstacle_states`. Repeat mapping reuses
-  the fourth segment. Conflicting Endless/Duration conditions are replaced by one
-  explicit condition per transition. The target uses position -> constant velocity.
-- The ego segment's duration is JSON duration (currently 8 s), not a fixed 12 s.
-  Acquisition retains all Stopping until Waiting; it is not cropped at that duration.
-- Changing the UI does not select warm/cold mode in the running controller.
-
-## Preview and run exactly one simulation
+The mapping script and single-run script default to `data/S4/F1/acquisition/definitions/first_batch/campaign.json`. For other instance IDs, explicitly select the full campaign:
 
 ```powershell
-python automation_isolated_run/run_single_isolated_run.py --instance 1 --preview
+python automation_isolated_run/map_instance_2_modeldesk.py --instance 2 --campaign data/S4/F1/acquisition/definitions/all_instances/campaign.json
 ```
 
-This prints the plan and outstanding commissioning declarations without device calls.
-Only after those checks are satisfied:
+Mapping writes a report under `isolated_runs/mapping`. It does not save the ModelDesk project. A failed mapping may leave partial UI edits; inspect the report and scene before retrying.
+
+## Record one instance
+
+Preview first, then run using an unused explicit attempt number:
 
 ```powershell
-python automation_isolated_run/run_single_isolated_run.py --instance 1 --run --attempt 1
+python automation_isolated_run/run_single_isolated_run.py --instance 1 --start warm --preview
+python automation_isolated_run/run_single_isolated_run.py --instance 1 --start warm --run --attempt 10
+python automation_isolated_run/run_single_isolated_run.py --instance 1 --start cold --run --attempt 10
 ```
 
-The run script uses the existing recorder/reset/AURELION/polling/storage adapters.
-It shares the main campaign lock and refuses to overwrite an existing raw attempt.
-It applies the scene, verifies controller `roadFamilyData`, `roadFamilyId` and `mu`,
-downloads the verified resources, synchronizes AURELION, resets, records, starts one
-maneuver and waits for Running -> Stopping -> Waiting. It preserves the other family's
-controller column and refuses a safety-geometry mismatch. Target station signals must
-both use absolute road station; no extra 25 m subtraction is inserted into the controller.
-The manifest records `instance-local station = native station - origin` for analysis.
+Attempt 10 is an example, not automatically available. Existing attempts are protected. Use `--campaign` as shown above for IDs absent from the pilot campaign; `--instance-json` can select a standalone instance definition.
 
-The local profile still requires truthful application identity, selected recorder
-channels, coordinate/controller-scene agreement and download verification. Add:
+## Run a family batch
+
+Two instances, all warm jobs followed by all cold jobs:
+
+```powershell
+python automation_isolated_run/family_instances_loop_simulation.py --family 1 --instances 1 2 --start both --order by-mode --preview
+python automation_isolated_run/family_instances_loop_simulation.py --family 1 --instances 1 2 --start both --order by-mode --batch-name lab_check_01 --run
+```
+
+Order: instance 1 warm, instance 2 warm, instance 1 cold, instance 2 cold. Default `--order by-instance` instead pairs warm/cold for each instance. Runs are sequential, never simultaneous.
+
+All available instances, warm first then cold:
+
+```powershell
+python automation_isolated_run/family_instances_loop_simulation.py --family 1 --start both --order by-mode --batch-name full_family_01 --run
+```
+
+Other task options:
+
+| Task | Options |
+| --- | --- |
+| Warm only | `--start warm` |
+| Cold only | `--start cold` |
+| Selected instances | `--instances 1 2 3` |
+| Training only | `--split training` |
+| Calibration only | `--split calibration` |
+| Repeat each selected mode twice | `--repetitions 2` |
+| Different saved campaign | `--campaign path/to/campaign.json` |
+
+The current full campaign contains 30 scene instances: 20 training and 10 calibration. Both modes give 60 jobs. Labels come from JSON; selecting evaluation does not relabel calibration data. Future exported campaigns can contain more instances.
+
+## Fresh batch versus resume
+
+For a fresh batch, choose a new `--batch-name`; previous recordings remain protected and the loop allocates new attempt numbers. With `--order by-mode`, the folder name receives a `_by-mode` suffix automatically.
+
+To continue the example batch:
+
+```powershell
+python automation_isolated_run/family_instances_loop_simulation.py --family 1 --instances 1 2 --start both --order by-mode --batch-name lab_check_01 --run --resume
+```
+
+Use the original selection, profile, campaign, origin and batch name. Resume checks completed MF4 checksums and reset evidence, skips completed jobs, and retries failed jobs with new attempt numbers. It does not jump to an arbitrary job number. Changing profile or campaign identity requires a new batch. A failed batch stops advancement; inspect recorder/target state before resuming. A shared coordinator lock prevents overlapping acquisitions.
+
+## Dynamic warm/cold mode
+
+The local profile uses this controller binding in its `bindings` array:
 
 ```json
-"isolated_controller_station_frame": "absolute_road",
-"isolated_fixed_start_mode": "warm",
-"isolated_fixed_start_mode_verified": false
+{
+  "source": "acquisition_start",
+  "owner": "controller",
+  "variable_path": "Platform()://nmpc_controller_updated_R2024b/Model Root/Subsystem/controller_subsys/isWarmStart/Value",
+  "verified": true,
+  "values": {"warm": 1, "cold": 0},
+  "absolute_tolerance": 0,
+  "relative_tolerance": 0
+}
 ```
 
-Set the last declaration true only after verifying the actual target is fixed in
-warm mode. Alternatively supply a verified controller `acquisition_start` binding
-with explicit warm/cold values. A warm confirmation never authorizes a cold run.
-Existing readiness flags are not bypassed; the current incomplete lab profile
-will block `--run`. Target paths can be overridden with `isolated_controller_paths`
-keys `roadFamilyData`, `roadFamilyId`, `mu` if the loaded application uses other names.
+Verify the path and meaning against the actual build before declaring it verified. This binding replaces reliance on `isolated_fixed_start_mode` declarations for mixed batches. Each job writes the selected value while disabled and reads it back before download and after reset, before recording starts. Mismatch fails the run. Evidence is saved in `mode_evidence`.
 
-Raw MF4 and manifests are retained under
-`<data root>/S4/F1/isolated_runs/recordings/<recording>/attempt_XX/`. New attempts must
-be explicit. Cleanup requests stop/finalization on failure; a cleanup exception
-records target state as unknown. No automatic retry, deployment or application reload.
-Genuine MAT export, avoidance validation and S4 certification are separate steps.
+Warm mode clears saved plans at the run boundary, starts with cold guesses, and can reuse later usable plans. Cold mode selects cold guesses. Internal solver memory clearing at every cold solve is not yet validated against the deployed application; mode readback alone does not establish pure-cold behavior.
 
-## Checks and limits
+## Run sequence and timing
+
+Each job maps scene/controller settings, downloads verified resources, synchronizes AURELION, resets controller and ASM, starts recording, starts the maneuver, then writes controller enable. On completion it disables the controller, finalizes MF4, saves the identified copy, resets controller/ASM, verifies reset acknowledgements and Waiting/time zero, and stops measurement.
+
+Maneuver start and controller enable are separate host commands. Recorded runs have shown variable controller activation delays; synchronized target-side activation has not been implemented. Initial-state equality, collision avoidance and fair warm/cold timing comparisons require recorded validation. Warm and cold jobs share the same JSON scene, but that does not establish identical realized initial states.
+
+The observer accepts terminal native-time reset to zero. If polling misses Stopping, it requires two consecutive Waiting/time-zero samples and records `stopping_observed=false`. Clock regressions during Running and restarts remain errors. No extra periodic health monitoring is added during the maneuver.
+
+## Coordinates and units
+
+JSON stations remain instance-local. Default `--origin-m 25` adds 25 m to ego and fellow road stations once; relative gaps stay unchanged. Target/controller station frames must be verified as absolute road station. JSON speeds are m/s; ModelDesk profile speeds receive conversion to km/h. Headings convert radians to degrees; lateral distances remain metres.
+
+Fellow 1 cruises, brakes at the JSON time using signed constant acceleration, then remains stopped. ModelDesk 25.2 uses the acceleration source `SimpleConstant`; this source does not support `HoldCurrentValue`. Fellow 2 uses constant speed. Maneuver duration comes from JSON (currently 8 s), not a forced 12 s; recording continues through terminal transitions.
+
+## Saved data
+
+All paths below are relative to the profile's `data_root_override`:
+
+```text
+S4/F1/MeasurementData/<split>/<warm|cold>/<recording>_<split>_attemptXX.mf4
+S4/F1/isolated_runs/recordings/<recording>/attempt_XX/raw/<identified-file>.mf4
+S4/F1/isolated_runs/recordings/<recording>/attempt_XX/run_manifest.json
+S4/F1/isolated_runs/family_loops/<batch-name>/batch_manifest.json
+S4/F1/isolated_runs/mapping/
+```
+
+Example: `MeasurementData/training/cold/F1_0001_cold_run01_training_attempt10.mf4`.
+
+Per-attempt evidence includes requested instance, machine profile, applied configuration, recorder inventory and run manifest. Raw files are retained; identified copies are checksum verified. Failed runs may retain partial recording evidence. MF4-to-MAT conversion is manual; acquisition does not require installing the optional export dependencies.
+
+## Recorder selection and failures
+
+Select channels on the ControlDesk main recorder. The runner discovers active, recording-enabled signals; hundreds of paths need not be pasted into JSON. Optional `required_signal_paths` and `essential_signal_paths` enforce specific channels. The reset acknowledgement channel remains required.
+
+For `Could not start measurement`, inspect the original COM exception, attached startup states and ControlDesk application log under `%LOCALAPPDATA%/dSPACE`. A running target and online calibration do not prove acquisition readiness. The observed `DeviceCoordinatorProvider`/`0x80131509` refusal remains unresolved by the cleanup repair. There is no automatic start retry or application reload.
+
+If an attempt or batch already exists, use a new explicit single-run attempt, a new batch name, or resume the matching batch. Do not delete raw recordings to bypass collision protection.
+
+## Focused synthetic checks
+
+From the checkout root:
 
 ```powershell
-python -B -m unittest discover -s automation_isolated_run -p test_isolated_mapping.py -v
+python -B -m unittest discover -s automation_isolated_run -p test_family_instances_loop.py -q
+python -B -m unittest discover -s tests/automation -p test_waiting_terminal_reset.py -q
+python -B -m unittest discover -s tests/automation -p test_measurement_start_cleanup.py -q
 ```
 
-Tests verify origin/gap invariants, conversions, source immutability, readbacks,
-transition replacement, the stop segment, idempotence, running-state guards,
-controller-geometry preservation and initialization-mode gates. Native interfaces
-were inspected read-only. These scripts have not been applied to the live scene or
-used for a target acquisition during implementation. Their first actual apply must
-be inspected in ModelDesk, followed by measured initial-state verification.
-
-
-Native API correction: ModelDesk 25.2 uses Acceleration -> SimpleConstant (IMASimpleConstant). Only Constant is written; HoldCurrentValue is not supported on this source. The test fixture now models these restrictions.
-
-## Recorder inventory and MAT export
-Install once: `python -m pip install -r automation_isolated_run/requirements-export.txt`.
-The isolated runner discovers active, recording-enabled main-recorder signals. No full manual
-list is required. Optional `required_signal_paths` and `essential_signal_paths` enforce selected
-channels; reset acknowledgement is always required. Existing commissioning flags still apply.
-The attempt folder remains `data/S4/F1/isolated_runs/recordings/<recording>/attemptXX/`.
-Raw MF4 is retained under raw/; derived MAT is under processed/. Both basenames include
-recording identity, JSON split and attempt. Each MAT channel uses group/channel identifiers
-with separate samples, native timestamps, optional invalidation bits and physical samples.
-`channel_inventory_json` maps identifiers to names/units. Read using MATLAB `load`.
-No resampling or time-zero shift is applied. Name-only duplicate matches are marked ambiguous.
-The run stores recorder_inventory.json and channel_verification.json. MAT v5 export fails
-explicitly for unsupported/oversized arrays; export failure retains MF4 and capture status.
-No live acquisition has been commissioned by these changes.
-
-Retry failed conversion without acquisition: `python automation_isolated_run/recording_export.py "<attempt_folder>"`. This verifies the MF4 checksum and refuses an existing MAT. Install the requirements in the same Python used to launch the runner. Essential scientific channels must be supplied as the small `essential_signal_paths` list; discovery does not itself certify scientific coverage.
-
-Recorder selection readiness is established by native inventory, not a manually set flag. If the recorded reset acknowledgement has a different connection path from the control readback, set `recorder_reset_ack_path` to its verified recorder path. No profile fields are changed automatically.
-
-### Research measurement boundary
-Overrun monitoring is passive: one counter snapshot before recording and one after recorder stop, stored in run_manifest.json task_health (start/last/delta). No health reads in the maneuver polling loop, no abort threshold, no added recorder channels, no solver or scheduler changes. Snapshot failures are warnings. Counter reset is diagnostic only. Native target overrun-stop configuration is unchanged. On an existing acquisition failure, recorder finalization is attempted without target stop/reset commands; application state remains unverified. Passive metadata does not establish target liveness or fix overruns.
-
-### Post-capture completion
-After observed Waiting, disable controller and finalize raw MF4 first. Then assert controller reset, reset ASM maneuver, verify Waiting/native time zero, release controller reset, verify disabled state, and stop measurement before MAT conversion. Measurement stop is attempted even if post-capture reset fails; raw capture remains saved and failure remains in manifest. No forced duration, target restart or in-run health polling added. Console reports the finalized MF4, reset/measurement completion and MAT export start.
-
-### MF4-only acquisition (current behavior)
-Automatic MAT export is disabled; export dependencies are not required by the runner. After raw MF4 finalization, a checksum-verified copy is saved to `<data_root>/S4/F<family>/MeasurementData/<split>/<warm|cold>/<recording>_<split>_attemptXX.mf4`. The original attempt recording and manifest are retained. The organized copy is saved before post-capture reset, so a reset failure does not lose it. Existing destination files block acquisition before application calls. ASM/controller reset and measurement stop remain enabled. MAT conversion is manual; the standalone export utility is optional and never invoked by the runner.
-
-## Sequential family loop
-
-`family_instances_loop_simulation.py` calls `run_single_isolated_run.run_job` rather
-than copying lifecycle logic. Default: Family1, all saved splits, warm, one repetition.
-The all_instances campaign has 20 training and 10 calibration definitions; preserve labels.
-Preview: `python automation_isolated_run/family_instances_loop_simulation.py --family 1 --preview`
-Two-instance pilot: add `--instances 1 2 --run`. Full warm family: `--family 1 --start warm --run`.
-Cold/both require commissioned warm/cold target binding. `--split training` filters cohort;
-`--repetitions N` builds repetition identities without redrawing source instances.
-Future libraries: re-export definitions from saved data; no hardcoded instance count in loop.
-Only Family1 native mapping is supported; other families fail before device calls.
-
-One shared coordinator lock spans the batch. Each job finalizes MF4, resets ASM/controller,
-keeps controller disabled and stops measurement before the next job. Attempt numbers are
-allocated above existing attempts and destination collisions. No MAT conversion or target
-restart. Batch journals live under data/S4/F1/isolated_runs/family_loops/<batch-name>.
-`--resume` requires exactly the same job selection, profile, source and origin; it verifies
-completed MF4 checksums and reset evidence before skipping. Failed/interrupted jobs get a
-new attempt. Existing raw attempts are untouched. A changed campaign needs `--batch-name`.
-Failure or Ctrl+C stops advancement; target/recorder recovery must be verified before resume.
-An unknown recorder/target state is never automatically restarted.
-
-## Warm batch followed by cold batch
-
-Use `--start both --order by-mode` to run every selected instance warm, then every selected instance cold. The default `--order by-instance` retains paired runs. Mode is written while disabled and read back after download/reset before recording. Run manifests include `mode_evidence`; a mismatch fails the job. No extra monitoring is added during the maneuver. Ordering is part of the ordered job hash; by-mode uses a distinct batch folder. A fixed-mode declaration does not verify internal solver cold behavior.
+These checks do not start the lab simulation. Passing synthetic checks does not establish physical collision freedom, correct deployed solver initialization, or synchronized warm/cold experiments.

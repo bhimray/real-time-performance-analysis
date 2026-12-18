@@ -1,5 +1,5 @@
 projectRoot = char(currentProject().RootFolder);
-caseDir = fullfile(projectRoot, 'scenarios', 'a6', 'fixed_test');
+caseDir = fullfile(projectRoot, "scenarios", 'a6', 'fixed_test');
 
 % Column 1 is selected by roadFamilyId = 1, column 2 by roadFamilyId = 2.
 caseFiles = {
@@ -48,5 +48,11 @@ assert(abs(roadFamilyData(1, 1)) < 1e-12, ...
 roadFamilyId = Simulink.Parameter(uint8(1));
 roadFamilyId.DataType = 'uint8';
 roadFamilyId.Min = 1;
-roadFamilyId.Max = 2;
+roadFamilyId.Max = 4;
 roadFamilyId.CoderInfo.StorageClass = 'ExportedGlobal';
+
+% Parameter used by the assemble_problem MATLAB Function block.
+selectedScenario = load(caseFiles{double(roadFamilyId.Value)}, 'laneData');
+mu = double(selectedScenario.laneData.instance.friction_coefficient);
+assert(isfinite(mu) && mu > 0, ...
+    'Selected scenario has an invalid friction coefficient.');

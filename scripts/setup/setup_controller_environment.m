@@ -1,7 +1,7 @@
-function environment = setup_controller_environment()
+function [environment, localConfig] = setup_controller_environment()
 %SETUP_CONTROLLER_ENVIRONMENT Activate the project's pinned acados toolchain.
 %
-%   Reads installation paths from config/local.json and verifies the acados
+%   Reads the local installation paths and verifies the acados
 %   source/library commit before changing this MATLAB session's paths.
 %
 %   This function does not download, upgrade or modify the dependency.
@@ -9,13 +9,7 @@ function environment = setup_controller_environment()
 %% Read machine-specific paths and the required dependency identity
 
 projectRoot = char(currentProject().RootFolder);
-localConfigFile = fullfile(projectRoot, 'config', 'local.json');
-
-assert(isfile(localConfigFile), ...
-    'ecu:LocalConfig', ...
-    'Configure config/local.json first.');
-
-localConfig = jsondecode(fileread(localConfigFile));
+localConfig = ecu.read_local_config(projectRoot);
 if isfield(localConfig, 'tool_paths')
     toolPaths = cellstr(string(localConfig.tool_paths));
     assert(all(cellfun(@isfolder, toolPaths)), ...

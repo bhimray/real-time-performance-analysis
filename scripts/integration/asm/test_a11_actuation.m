@@ -5,38 +5,33 @@ addpath(fullfile(folder,'adapters'));
 o = a11_actuation_config();
 i = a11_actuation_initial_conditions();
 c = i.candidate; c.u=[1000;0;0]; c.valid=true; c.new_sample=true;
-[q,h,d] = command_hold_and_validity(c,0,true,true,false,i.hold,i.fallback,o.hold);
+[q,h,d] = command_hold_and_validity(c,0,true,true,false,i.hold,o.hold);
 assert(q.valid && q.source==1 && d.accepted_new && h.initialized);
 c.new_sample=false;
-[q,~,~] = command_hold_and_validity(c,0.05,true,true,false,h,i.fallback,o.hold);
+[q,~,~] = command_hold_and_validity(c,0.05,true,true,false,h,o.hold);
 assert(q.valid && q.source==2 && q.timestamp_s==0);
 roundoffHistory=h; roundoffHistory.timestamp_s=.05;
 [q,~,~] = command_hold_and_validity(c,.1+.05,true,true,false, ...
-    roundoffHistory,i.fallback,o.hold);
+    roundoffHistory,o.hold);
 assert(q.valid); % Boundary equality must survive normal floating-point roundoff.
-[q,~,d] = command_hold_and_validity(c,0.1001,true,true,false,h,i.fallback,o.hold);
-assert(~q.valid && d.expired);
-f=i.fallback; f.u=[-1000;0;0]; f.timestamp_s=0.11; f.valid=true;
-[q,hh,~] = command_hold_and_validity(c,0.11,true,true,false,h,f,o.hold);
-assert(q.valid && q.source==3 && hh.timestamp_s==0);
-[q,~,~] = command_hold_and_validity(c,0.20,true,true,false,h,f,o.hold);
-assert(~q.valid); % Fallback has its own age limit.
-c.new_sample=true; c.timestamp_s=.05; c.solver_status=99;
-[q,~,d] = command_hold_and_validity(c,.05,true,true,false,h,i.fallback,o.hold);
-assert(q.valid && q.source==2 && d.candidate_rejected);
+[q,~,d] = command_hold_and_validity(c,0.1001,true,true,false,h,o.hold);
+assert(~q.valid && q.source==0 && all(isnan(q.u)) && d.expired && d.reason==3);
+c.new_sample=true; c.timestamp_s=.05; c.solver_status=4;
+[q,~,d] = command_hold_and_validity(c,.05,true,true,false,h,o.hold);
+assert(q.valid && q.source==2 && isequal(q.u,h.u) && d.candidate_rejected);
 c.solver_status=0; c.timestamp_s=1;
-[q,~,d] = command_hold_and_validity(c,.05,true,true,false,h,i.fallback,o.hold);
+[q,~,d] = command_hold_and_validity(c,.05,true,true,false,h,o.hold);
 assert(q.source==2 && d.candidate_rejected); % Future candidate not accepted.
-[q,hh,~] = command_hold_and_validity(c,.05,true,true,true,h,f,o.hold);
+[q,hh,~] = command_hold_and_validity(c,.05,true,true,true,h,o.hold);
 assert(~q.valid && ~hh.initialized);
-[q,hh,~] = command_hold_and_validity(c,-.01,true,true,false,h,f,o.hold);
+[q,hh,~] = command_hold_and_validity(c,-.01,true,true,false,h,o.hold);
 assert(~q.valid && ~hh.initialized); % Clock rollback invalidates old scenario commands.
-[q,hh,~] = command_hold_and_validity(c,.05,false,true,false,h,f,o.hold);
+[q,hh,~] = command_hold_and_validity(c,.05,false,true,false,h,o.hold);
 assert(~q.valid && ~hh.initialized);
-[q,hh,~] = command_hold_and_validity(c,.05,true,false,false,h,f,o.hold);
+[q,hh,~] = command_hold_and_validity(c,.05,true,false,false,h,o.hold);
 assert(~q.valid && ~hh.initialized);
 c.timestamp_s=.05; c.u(1)=NaN;
-[~,~,d] = command_hold_and_validity(c,.05,true,true,false,h,f,o.hold);
+[~,~,d] = command_hold_and_validity(c,.05,true,true,false,h,o.hold);
 assert(d.candidate_rejected);
 
 % TEST-ONLY actuator calibration/limits. Not values to deploy to ASM.

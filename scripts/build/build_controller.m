@@ -29,7 +29,7 @@ end
 projectRoot = char(currentProject().RootFolder);
 
 ecu.control.validate_config(config);
-environment = setup_controller_environment();
+[environment, localConfig] = setup_controller_environment();
 
 %% Identify this build
 
@@ -39,9 +39,6 @@ fingerprint = ecu.control.build_fingerprint( ...
 buildId = 'controller';
 
 %% Select a generated-output directory
-
-localConfigFile = fullfile(projectRoot, 'config', 'local.json');
-localConfig = jsondecode(fileread(localConfigFile));
 
 if isfield(localConfig, 'external_build_root') && ...
         ~isempty(localConfig.external_build_root)

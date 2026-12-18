@@ -1,10 +1,10 @@
 """Recorder/reset adapter following scalexio_model_lab and the supplied MATLAB loop."""
 
 import math
+import json
 from pathlib import Path
 import time
 from .waiting import wait_until
-from .task_health import TaskHealth, OVERRUN_PATH
 
 
 class ControlDesk:
@@ -14,29 +14,22 @@ class ControlDesk:
         self.application = None
         self.measurement = None
         self.recorder = None
-        self.task_health = None
         self.health_fault = False
         self.native_path = None
         self.cleanup_evidence = {}
+        self.task_health = None
+        self.health_warning = "Passive task-health collection disabled in local adapter."
 
     def connect(self):
         from win32com.client import GetActiveObject
 
         self.application = GetActiveObject("ControlDeskNG.Application")
-        # Passive metadata only: no polling or task-overrun intervention.
-        self.health_warning = None
-        try:
-            health = self.profile.get("task_health", {})
-            counter = self.find(health.get("overrun_path", OVERRUN_PATH))
-            self.task_health = TaskHealth(lambda: counter.ValueConverted)
-        except Exception as error:
-            self.health_warning = str(error)
         self.measurement = self.application.MeasurementDataManagement
         self.recorder = self.measurement.MainRecorder
         for key, path in self.profile["controls"].items():
             if path:
                 self.variables[key] = self.find(path)
-        for path in self.profile.get("required_signal_paths", []):
+        for path in self.profile["required_signal_paths"]:
             self.find(
                 path
             )  # Existence is not proof that recorder selection includes it.
@@ -95,12 +88,36 @@ class ControlDesk:
                 "Online calibration did not start.",
             )
         if not self.measurement.IsMeasuring:
-            self.measurement.Start()
-            self.wait(
-                lambda: bool(self.measurement.IsMeasuring),
-                "start",
-                "Measurement did not start.",
-            )
+            try:
+                self.measurement.Start()
+                self.wait(lambda: bool(self.measurement.IsMeasuring), "start",
+                          "Measurement did not start.")
+            except Exception as error:
+                details = {}
+                for label, read in (
+                    ("calibration_state", lambda: calibration.State),
+                    ("is_measuring", lambda: bool(self.measurement.IsMeasuring)),
+                    ("recorder_state", lambda: self.recorder.State),
+                ):
+                    try:
+                        details[label] = read()
+                    except Exception as diagnostic_error:
+                        details[label] = "unavailable: " + str(diagnostic_error)
+                self.cleanup_evidence["measurement_start_failure"] = details
+                error.add_note("ControlDesk measurement-start diagnostics: " + json.dumps(details, default=str)
+                               + ". Inspect ControlDesk application logs under %LOCALAPPDATA%/dSPACE."
+                               + " No automatic retry or application restart was attempted.")
+                raise
+
+    def stop_measurement(self):
+        if self.measurement is not None and self.measurement.IsMeasuring:
+            self.measurement.Stop()
+            self.wait(lambda: not self.measurement.IsMeasuring, "save",
+                      "Measurement did not stop after recording finalization.")
+
+    def health_sample(self):
+        # Compatibility only: no target counter reads or periodic health collection.
+        return {"warning": self.health_warning}
 
     def reset_controller(self):
         self.write("enable", 0)
@@ -144,19 +161,8 @@ class ControlDesk:
     def read_binding(self, binding):
         return self.find(binding["variable_path"]).ValueConverted
 
-    def health_sample(self):
-        if self.task_health is None:
-            return {"warning": self.health_warning}
-        try:
-            return self.task_health.sample()
-        except Exception as error:
-            self.health_warning = str(error)
-            return dict(self.task_health.snapshot(), warning=str(error))
-
     def start_recording(self, path):
         path = Path(path)
-        self.health_sample()
-        self.native_path = path
         if path.exists():
             raise FileExistsError("Native recording already exists: " + str(path))
         self.recorder.Active = True
@@ -167,18 +173,13 @@ class ControlDesk:
         self.recorder.StopCondition.Enabled = False
         # Absolute BaseFileName is used by the lab branch's run_single_experiment.
         self.recorder.BaseFileName = str(path)
+        self.native_path = path
         self.recorder.Start(False, False)
         self.wait(
             lambda: self.recorder.State == self.profile["recorder_states"]["running"],
             "start",
             "Recorder did not start.",
         )
-
-    def stop_measurement(self):
-        if self.measurement.IsMeasuring:
-            self.measurement.Stop()
-            self.wait(lambda: not self.measurement.IsMeasuring, "save",
-                      "Measurement did not stop after recording finalization.")
 
     def check_recording(self):
         if (
@@ -189,7 +190,6 @@ class ControlDesk:
 
     def finish_recording(self, path):
         self.recorder.Stop()
-        self.health_sample()  # One end snapshot after recorder stop; never interrupts the maneuver.
         self.wait(
             lambda: self.recorder.State == self.profile["recorder_states"]["idle"],
             "save",

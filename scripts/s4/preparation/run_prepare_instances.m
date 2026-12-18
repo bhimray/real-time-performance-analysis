@@ -1,4 +1,4 @@
-%% Inputs and options (add this checkout's src/config first; see the acquisition guide)
+%% Inputs and options (run startup_project first)
 dataRoot = fullfile(ecu.io.dataRoot(), "S4", "F1");
 roundNumber = 0; % 0: first batch; 1:10: A7 expansion rounds.
 outputFolder = fullfile(dataRoot, "dataset", "instances");

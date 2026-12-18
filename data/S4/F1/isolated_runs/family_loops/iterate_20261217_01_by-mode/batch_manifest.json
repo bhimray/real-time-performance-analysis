@@ -1,0 +1,34 @@
+{
+  "jobs_sha256": "92079702e72349f21335f37e2cdeccb915a513805d1df16e597e137da7917e0a",
+  "profile_sha256": "720abe4b92fc5ac9e7a12de6873e9361b3c39dd41fbdeceb093d6815626bdf85",
+  "source_sha256": "2ac23b3a1d0ea48f7347b2e95f705da2580dabb9643e44d5c1502f8e155b0bc0",
+  "station_origin_m": 25.0,
+  "phase": "failed",
+  "source": "C:\\Users\\zxw240006\\Documents\\bxr240009\\real-time-performance-analysis-R2024b\\data\\S4\\F1\\acquisition\\definitions\\all_instances\\campaign.json",
+  "jobs": [
+    {
+      "recording": "F1_0001_warm_run01",
+      "split": "training",
+      "status": "failed",
+      "attempt": 1,
+      "attempt_folder": "C:\\Users\\zxw240006\\Documents\\bxr240009\\real-time-performance-analysis-R2024b\\data\\S4\\F1\\isolated_runs\\recordings\\F1_0001_warm_run01\\attempt_01",
+      "error": "",
+      "error_type": "KeyboardInterrupt"
+    },
+    {
+      "recording": "F1_0002_warm_run01",
+      "split": "training",
+      "status": "pending"
+    },
+    {
+      "recording": "F1_0001_cold_run01",
+      "split": "training",
+      "status": "pending"
+    },
+    {
+      "recording": "F1_0002_cold_run01",
+      "split": "training",
+      "status": "pending"
+    }
+  ]
+}

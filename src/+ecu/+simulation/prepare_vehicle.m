@@ -55,7 +55,7 @@ plan.plant_step_s = instance.timing.plant_step_s;
 plan.controller_period_s = config.Ts;
 plan.results_root = options.ResultsRoot;
 if strlength(plan.results_root) == 0
-    plan.results_root = fullfile(options.Root,'results','simulink');
+    plan.results_root = fullfile(ecu.io.dataRoot(string(options.Root)), "S3a", "simulink");
 end
 % ResultsRoot is the base folder; stage separates Week 2 and Week 3 runs.
 plan.results_root = fullfile(plan.results_root,options.ExperimentStage);

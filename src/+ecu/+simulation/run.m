@@ -1,15 +1,13 @@
 function result = run(plan)
-%RUN Execute one resolved plan; identical settings replace previous outputs.
+%RUN Execute one resolved plan in a new immutable output directory.
 % Raw output is saved before extraction. Plotting never runs here.
 arguments
     plan (1,1) struct
 end
 identity = ecu.simulation.run_identity(plan);
 id = identity.id;
-[directory, lockCleanup] = ecu.simulation.prepare_run_directory( ...
-    plan.results_root,identity); %#ok<NASGU>
+[directory, lockCleanup] = ecu.simulation.prepare_run_directory(plan.results_root, identity); %#ok<ASGLU>
 stamp = char(datetime('now',TimeZone='UTC',Format="yyyyMMdd'T'HHmmssSSS'Z'"));
-i go
 manifest.schema_version = 2;
 manifest.run_id = id;
 manifest.settings_sha256 = identity.sha256;
@@ -63,7 +61,7 @@ try
     %-------
     output = sim(input);
     save(fullfile(directory,'data','raw.mat'),'output','-v7.3');
-    
+
     manifest.raw_sha256 = ecu.simulation.file_hash( ...
         fullfile(directory,'data','raw.mat'));
     if strlength(string(output.ErrorMessage)) > 0

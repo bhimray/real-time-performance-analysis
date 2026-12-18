@@ -30,6 +30,7 @@ if nargin < 4
     customTemplateNames = {
         'acados_solver_sfun.in.c'
         'make_sfun.in.m'
+        'make_mex.in.m'
     };
     
     if any(strcmp(in_file, customTemplateNames))

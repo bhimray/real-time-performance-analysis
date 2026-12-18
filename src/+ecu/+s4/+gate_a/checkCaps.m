@@ -1,0 +1,33 @@
+function artifact = checkCaps(record, config, solver, options)
+%CHECKCAPS Verify timing-variant actual iteration counts at 1,3,10 on PC.
+arguments
+    record (1,1) struct
+    config (1,1) struct
+    solver
+    options.AllowExecution (1,1) logical = false
+    options.OutputFolder (1,1) string = ""
+end
+
+assert(options.AllowExecution, 'ecu:s4:CapExecution', 'Cap verification executes solver calls.');
+
+caps = [1;3;10];
+iterations = nan(size(caps));
+statuses = nan(size(caps));
+for index = 1:numel(caps)
+    output = ecu.s4.gate_a.solveHardwareReplay( ...
+        record, ...
+        config, ...
+        solver, ...
+        caps(index));
+    iterations(index) = output.Iterations;
+    statuses(index) = output.Status;
+end
+artifact = struct( ...
+    'Trials', ...
+    table(caps,iterations,statuses), ...
+    'Passed', ...
+    all(caps == iterations), ...
+    'Scope', ...
+    "PC timing solver count check; verify target S-function cap wiring separately");
+ecu.s4.support.saveArtifact(options.OutputFolder,"cap_port_check",artifact);
+end

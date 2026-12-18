@@ -1,0 +1,15 @@
+{
+  "Level_pct": 0,
+  "CacheLines": 0,
+  "MeasuredTurnaround_s": 8.175715520735855e-07,
+  "ControllerIdle": true,
+  "RecordingFile": "C:\\Users\\zxw240006\\Documents\\bxr240009\\GateA_workload\\Experiment_001\\Measurement Data\\load_000pct_K000000_trial02.mf4",
+  "P05_s": 7.908445692312806e-07,
+  "P95_s": 8.908994280768325e-07,
+  "OverrunDelta": 0,
+  "Status": "accepted_K0_baseline",
+  "SourceSHA256": "9ce2ac9a5b137972a328c0501ab33fce19d0470d482008a6e09fe72871fa8e3f",
+  "WindowStart_s": 13.600347894677736,
+  "WindowEnd_s": 18.600347894677736,
+  "SampleCount": 5000
+}

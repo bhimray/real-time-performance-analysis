@@ -3,7 +3,8 @@ function [xGuess, uGuess, shiftSteps, piInit, slacksInit, lamInit, ...
     xPlanPrev, uPlanPrev, ...
     piPlanPrev, lamPlanPrev, slackPlanPrev, ...
     planUsablePrev, jobTickPrev, ...
-    xLaunch, jobTick, uCold, isWarmStart, resetPlan, resetComplete)
+    xLaunch, jobTick, uCold, isWarmStart, resetPlan, resetComplete, ...
+    solveTimePrev_s)
 %#codegen
 %A6_WARM_START Build cold-start or shifted warm-start solver inputs.
 %
@@ -14,12 +15,17 @@ function [xGuess, uGuess, shiftSteps, piInit, slacksInit, lamInit, ...
 % resetApplied forwards the run coordinator's complete reset acknowledgement.
 % resetPlan clears local memory during both reset and the disabled ready state.
 %
-% jobTick and jobTickPrev pass through unchanged.
+% Optional solveTimePrev_s is in seconds, paired with the previous plan.
+% Omit it to retain tick-only behavior. jobTick/jobTickPrev remain raw IDs.
 %
 % The coordinator also resets delayed results, held commands and solver memory.
 
 persistent savedX savedU savedPi savedSlacks savedLam
-persistent savedJobTick hasSavedPlan
+persistent savedJobTick savedSolveTime_s hasSavedPlan
+
+if nargin < 14
+    solveTimePrev_s = 0;
+end
 
 %% Initialize or reset saved plan
 if isempty(hasSavedPlan) || resetPlan
@@ -30,6 +36,7 @@ if isempty(hasSavedPlan) || resetPlan
     savedLam = zeros(1050, 1);
 
     savedJobTick = uint32(0);
+    savedSolveTime_s = 0;
     hasSavedPlan = false;
 end
 
@@ -62,6 +69,7 @@ if planUsablePrev && jobTickPrev < jobTick && ...
     savedLam = reshape(lamPlanPrev, 1050, 1);
 
     savedJobTick = jobTickPrev;
+    savedSolveTime_s = solveTimePrev_s;
     hasSavedPlan = true;
 end
 
@@ -70,7 +78,9 @@ useWarmStart = isWarmStart && hasSavedPlan && ...
     jobTick > savedJobTick;
 
 if useWarmStart
-    shiftSteps = double(jobTick - savedJobTick);
+    tickSteps = double(jobTick - savedJobTick);
+    shiftSteps = ecu.control.warm_shift_steps( ...
+        tickSteps, savedSolveTime_s, 0.05);
 
     % Shift states and inputs; repeat the final column at the tail.
     stateColumns = min((1:41) + shiftSteps, 41);

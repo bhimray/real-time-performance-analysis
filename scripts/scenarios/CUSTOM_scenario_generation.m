@@ -1,14 +1,14 @@
-familyId = 4;
+familyId = 2;
 instanceId = 1;
 instance = ecu.scenario.gen_instance(familyId, instanceId);
 
 % Fixed test values. Units are m, m/s, m/s^2, degrees, and 1/m.
-curvature = 0;
+curvature = 1/600;
 egoSpeed = 30;
 egoLateralError = 0;
 egoHeadingError = deg2rad(0);
-leadGap = 5; % 5 for 4 and 45 for rest
-leadDeceleration = -5; % -5 for rest and -3 for 3
+leadGap = 45;
+leadDeceleration = -5;
 targetGap = 25;
 targetSpeed = 17;
 
@@ -42,7 +42,7 @@ instance.draws.curvature_choice_index = [];
 
 % Write the lane reference used by buildHorizon.
 projectRoot = char(currentProject().RootFolder);
-outputDir = fullfile(projectRoot, 'scenarios', 'a6', 'fixed_test');
+outputDir = fullfile(projectRoot, "scenarios", 'a6', 'fixed_test');
 station = (0:0.01:500).';
 files = ecu.scenario.save_lane_data(instance, station, outputDir);
 disp(files)

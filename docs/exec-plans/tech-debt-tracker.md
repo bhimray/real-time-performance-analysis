@@ -12,3 +12,5 @@ Updated 2026-12-06. These items describe open work, not completed checks.
 | Baseline simulation pending in adoption workflow | Active adoption plan | Immutable run, validated logging, and applicable checks |
 
 Unresolved research requirements remain in [OPEN_QUESTIONS](../policies/OPEN_QUESTIONS.md).
+
+- Gate A target commissioning remains open: study IDs/arming/repetitions, timing instrumentation audit, load model/core mapping, acquisition/calibration and separate-day sessions. Convention check paused by user. See [completion plan](active/gate-a-completion-2026-12-17.md).

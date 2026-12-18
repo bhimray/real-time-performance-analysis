@@ -24,7 +24,7 @@ assert(numel(unique(instanceIds)) == numel(instanceIds), ...
 
 if nargin < 2
     projectRoot = char(currentProject().RootFolder);
-    outputDirectory = fullfile(projectRoot, 'scenarios', 'a6', 'instances');
+    outputDirectory = fullfile(ecu.io.dataRoot(string(projectRoot)), "shared", "scenarios", 'a6', 'instances');
 end
 
 if ~isfolder(outputDirectory)

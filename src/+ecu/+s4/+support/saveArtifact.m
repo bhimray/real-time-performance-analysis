@@ -1,9 +1,10 @@
-function saveArtifact(folder, name, artifact)
+function saveArtifact(folder, name, artifact, options)
 %SAVEARTIFACT Save one derived objective without deleting sibling evidence.
 arguments
     folder (1,1) string
     name (1,1) string
     artifact (1,1) struct
+    options.ExportTables (1,1) logical = true
 end
 if strlength(folder) == 0
     return
@@ -16,7 +17,7 @@ ecu.s4.support.ensureReadmeMap(folder);
 save(fullfile(folder, name + ".mat"), 'artifact', '-v7.3');
 fields = fieldnames(artifact);
 for index = 1:numel(fields)
-    if istable(artifact.(fields{index}))
+    if options.ExportTables && istable(artifact.(fields{index}))
         writetable(artifact.(fields{index}), fullfile(folder, name + "_" + fields{index} + ".csv"));
     end
 end

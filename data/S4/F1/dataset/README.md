@@ -7,3 +7,5 @@ Reproduction: follow scripts/s4/HOWTO_regenerate_v1.md in the matching GitHub re
 [Source and workflow](https://github.com/bhimray/real-time-performance-analysis/tree/refactor/reproducible-workflows-2026-12-06/scripts/s4) | [Parent map](../README.md)
 
 - [instances](instances/README.md)
+
+- [readable](readable/README.md)

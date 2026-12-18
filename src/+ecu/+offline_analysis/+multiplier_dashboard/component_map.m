@@ -1,0 +1,13 @@
+function map = component_map()
+%COMPONENT_MAP Exact stage-zero ordering for the project's 36-element lam.
+state=["lateral error","heading error","speed error","lateral velocity","yaw rate"];
+input=["Fx","Fy","Mz"];
+constraint=["lateral velocity","yaw rate","road offset","obstacle 1","obstacle 2"];
+Name=["Lower input: "+input,"Lower x0: "+state, ...
+    "Lower constraint: "+constraint,"Upper input: "+input, ...
+    "Upper x0: "+state,"Upper constraint: "+constraint, ...
+    "Lower slack >= 0: "+constraint,"Upper slack >= 0: "+constraint].';
+Component=(0:35).'; Group=[ones(3,1);2*ones(5,1);3*ones(5,1); ...
+    4*ones(3,1);5*ones(5,1);6*ones(5,1);7*ones(5,1);8*ones(5,1)];
+map=table(Component,Name,Group);
+end

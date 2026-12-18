@@ -9,7 +9,7 @@
     &lt;property name="EnableWin32Compatibility"&gt;true&lt;/property&gt;
     &lt;property name="FloatingDocumentContainer"&gt;DocumentHost&lt;/property&gt;
     &lt;property name="FloatingMode"&gt;Desktop&lt;/property&gt;
-    &lt;property name="Items" iskey="true" value="10"&gt;
+    &lt;property name="Items" iskey="true" value="8"&gt;
       &lt;property name="Item1" isnull="true" iskey="true"&gt;
         &lt;property name="DestroyOnClosingChildren"&gt;false&lt;/property&gt;
         &lt;property name="Orientation"&gt;Vertical&lt;/property&gt;
@@ -27,7 +27,7 @@
       &lt;/property&gt;
       &lt;property name="Item2" isnull="true" iskey="true"&gt;
         &lt;property name="DestroyOnClosingChildren"&gt;false&lt;/property&gt;
-        &lt;property name="SerializableSelectedTabPageIndex"&gt;6&lt;/property&gt;
+        &lt;property name="SerializableSelectedTabPageIndex"&gt;0&lt;/property&gt;
         &lt;property name="SerializableDockSituation" iskey="true" value="0" /&gt;
         &lt;property name="SerializationInfo" isnull="true" iskey="true"&gt;
           &lt;property name="IsUserDefined"&gt;true&lt;/property&gt;
@@ -74,8 +74,8 @@
         &lt;property name="DocumentGroup.Pinned" OwnerType="DevExpress.Xpf.Docking.DocumentGroup" DependencyPropertyType="System.Boolean"&gt;false&lt;/property&gt;
         &lt;property name="Name"&gt;Instrumentatioǹ7c̀53b3ae46̀2d̀dfe6̀2d̀4b1c̀2d̀bdec̀2d̀a0d5108db752̀2f̀0&lt;/property&gt;
         &lt;property name="SerializableMDIBounds"&gt;0,0,NaN,NaN&lt;/property&gt;
-        &lt;property name="TabCaption" type="System.String"&gt;states*&lt;/property&gt;
-        &lt;property name="Caption" type="System.String"&gt;states*&lt;/property&gt;
+        &lt;property name="TabCaption" type="System.String"&gt;states&lt;/property&gt;
+        &lt;property name="Caption" type="System.String"&gt;states&lt;/property&gt;
       &lt;/property&gt;
       &lt;property name="Item5" isnull="true" iskey="true"&gt;
         &lt;property name="MDILocation"&gt;0,0&lt;/property&gt;
@@ -94,8 +94,8 @@
         &lt;property name="DocumentGroup.Pinned" OwnerType="DevExpress.Xpf.Docking.DocumentGroup" DependencyPropertyType="System.Boolean"&gt;false&lt;/property&gt;
         &lt;property name="Name"&gt;Instrumentatioǹ7c̀fadb6b37̀2d̀c8f6̀2d̀41e6̀2d̀a566̀2d̀fbd4e2f1563b̀2f̀9&lt;/property&gt;
         &lt;property name="SerializableMDIBounds"&gt;0,0,NaN,NaN&lt;/property&gt;
-        &lt;property name="TabCaption" type="System.String"&gt;telemetery*&lt;/property&gt;
-        &lt;property name="Caption" type="System.String"&gt;telemetery*&lt;/property&gt;
+        &lt;property name="TabCaption" type="System.String"&gt;telemetery&lt;/property&gt;
+        &lt;property name="Caption" type="System.String"&gt;telemetery&lt;/property&gt;
       &lt;/property&gt;
       &lt;property name="Item6" isnull="true" iskey="true"&gt;
         &lt;property name="MDILocation"&gt;0,0&lt;/property&gt;
@@ -138,24 +138,6 @@
         &lt;property name="Caption" type="System.String"&gt;RTOS_ASM&lt;/property&gt;
       &lt;/property&gt;
       &lt;property name="Item8" isnull="true" iskey="true"&gt;
-        &lt;property name="SerializableFloatingBounds"&gt;0,0,0,0&lt;/property&gt;
-        &lt;property name="SerializableFloatingOffset"&gt;0,0&lt;/property&gt;
-        &lt;property name="AllowClose"&gt;true&lt;/property&gt;
-        &lt;property name="AllowFloat"&gt;true&lt;/property&gt;
-        &lt;property name="IsActive"&gt;false&lt;/property&gt;
-        &lt;property name="SerializableDockSituation" iskey="true" value="0" /&gt;
-        &lt;property name="SerializationInfo" isnull="true" iskey="true" /&gt;
-        &lt;property name="ToolTip" isnull="true" /&gt;
-        &lt;property name="TypeName"&gt;DocumentPanel&lt;/property&gt;
-        &lt;property name="ParentName"&gt;WorkingArea&lt;/property&gt;
-        &lt;property name="ParentCollectionName" isnull="true" /&gt;
-        &lt;property name="DocumentGroup.Pinned" OwnerType="DevExpress.Xpf.Docking.DocumentGroup" DependencyPropertyType="System.Boolean"&gt;false&lt;/property&gt;
-        &lt;property name="Name"&gt;NXFrameLogViewer̀7c̀LogFile&lt;/property&gt;
-        &lt;property name="SerializableMDIBounds"&gt;0,0,NaN,NaN&lt;/property&gt;
-        &lt;property name="TabCaption" type="System.String"&gt;dSPACE Log&lt;/property&gt;
-        &lt;property name="Caption" type="System.String"&gt;dSPACE Log&lt;/property&gt;
-      &lt;/property&gt;
-      &lt;property name="Item9" isnull="true" iskey="true"&gt;
         &lt;property name="MDILocation"&gt;0,0&lt;/property&gt;
         &lt;property name="MDISize"&gt;NaN,NaN&lt;/property&gt;
         &lt;property name="SerializableFloatingBounds"&gt;0,0,0,0&lt;/property&gt;
@@ -172,37 +154,19 @@
         &lt;property name="DocumentGroup.Pinned" OwnerType="DevExpress.Xpf.Docking.DocumentGroup" DependencyPropertyType="System.Boolean"&gt;false&lt;/property&gt;
         &lt;property name="Name"&gt;Instrumentatioǹ7c̀e8eb007è2d̀271è2d̀4520̀2d̀8e98̀2d̀b4a81e6ddb08̀2f̀11&lt;/property&gt;
         &lt;property name="SerializableMDIBounds"&gt;0,0,NaN,NaN&lt;/property&gt;
-        &lt;property name="TabCaption" type="System.String"&gt;RTOS*&lt;/property&gt;
-        &lt;property name="Caption" type="System.String"&gt;RTOS*&lt;/property&gt;
-      &lt;/property&gt;
-      &lt;property name="Item10" isnull="true" iskey="true"&gt;
-        &lt;property name="FloatLocation"&gt;1121,234&lt;/property&gt;
-        &lt;property name="SerializableZOrder"&gt;0&lt;/property&gt;
-        &lt;property name="ShouldRestoreOnActivate"&gt;false&lt;/property&gt;
-        &lt;property name="SerializableSelectedTabPageIndex"&gt;-1&lt;/property&gt;
-        &lt;property name="FloatSize"&gt;1159,363&lt;/property&gt;
-        &lt;property name="SerializableDockSituation" iskey="true" value="0" /&gt;
-        &lt;property name="SerializationInfo" isnull="true" iskey="true"&gt;
-          &lt;property name="FloatOffsetBeforeClose"&gt;430,164&lt;/property&gt;
-          &lt;property name="FloatState"&gt;Normal&lt;/property&gt;
-          &lt;property name="PreviousFloatState"&gt;Normal&lt;/property&gt;
-          &lt;property name="IsUserDefined"&gt;false&lt;/property&gt;
-        &lt;/property&gt;
-        &lt;property name="TypeName"&gt;FloatGroup&lt;/property&gt;
-        &lt;property name="ParentName" isnull="true" /&gt;
-        &lt;property name="ParentCollectionName"&gt;$DecomposedItems&lt;/property&gt;
-        &lt;property name="Name"&gt;dockItem1&lt;/property&gt;
+        &lt;property name="TabCaption" type="System.String"&gt;RTOS&lt;/property&gt;
+        &lt;property name="Caption" type="System.String"&gt;RTOS&lt;/property&gt;
       &lt;/property&gt;
     &lt;/property&gt;
     &lt;property name="ManualClosedPanelsBarVisibility"&gt;false&lt;/property&gt;
     &lt;property name="ShowFloatWindowsInTaskbar"&gt;true&lt;/property&gt;
-    &lt;property name="RestoreLayoutOptions.FloatPanelsRestoreOffset" OwnerType="DevExpress.Xpf.Docking.RestoreLayoutOptions" DependencyPropertyType="System.Windows.Point"&gt;430,164&lt;/property&gt;
+    &lt;property name="RestoreLayoutOptions.FloatPanelsRestoreOffset" OwnerType="DevExpress.Xpf.Docking.RestoreLayoutOptions" DependencyPropertyType="System.Windows.Point"&gt;957,252&lt;/property&gt;
   &lt;/property&gt;
 &lt;/XtraSerializer&gt;</RelativeDocumentPlacement>
 		</window>
 		<viewflags>
 			<Name type="key">Experiment_001.CDE</Name>
-			<ViewFlags type="key">1</ViewFlags>
+			<ViewFlags type="key">5</ViewFlags>
 			<item>
 				<Name type="key">CalculatedVariables.vdp</Name>
 				<ViewFlags type="key">1</ViewFlags>
@@ -318,7 +282,7 @@
 						</item>
 						<item>
 							<Name type="key">6526de05-00e5-4cc3-ad4c-7618efbe38ff</Name>
-							<ViewFlags type="key">0</ViewFlags>
+							<ViewFlags type="key">4</ViewFlags>
 							<item>
 								<ViewFlags type="key">1</ViewFlags>
 								<item>
@@ -363,442 +327,6 @@
 				<item>
 					<Name type="key">Measurement Data</Name>
 					<ViewFlags type="key">1</ViewFlags>
-					<item>
-						<Name type="key">rec1_001.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">rec1_002.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">rec1_015.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">rec1_016.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">rec1_017.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">rec1_018.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">rec1_019.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">rec1_020.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">rec1_021.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">rec1_022.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">rec1_023.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">rec1_024.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">rec1_025.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">rec1_026.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">rec1_027.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">rec1_028.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">rec1_029.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">rec1_030.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">rec1_032.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">rec1_035.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">rec1_037.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">rec1_038.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">rec1_039.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">rec1_040.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">rec1_042.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">rec1_043.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">rec1_044.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">rec1_045.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">rec1_046.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">rec1_047.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">rec1_048.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">rec1_049.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">rec1_050.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">rec1_051.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">rec1_052.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">rec1_053.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">batch_20261210_173516_634_attempt_001.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">batch_20261210_174053_593_attempt_001.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">batch_20261210_180606_719_attempt_001.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0001_warm_run01_training_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0001_warm_run01_training_attempt02.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0001_warm_run01_training_attempt03.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0001_warm_run01_training_attempt04.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0001_warm_run01_training_attempt05.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0001_warm_run01_training_attempt06.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0001_warm_run01_training_attempt07.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0002_warm_run01_training_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0001_warm_run01_training_attempt08.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0002_warm_run01_training_attempt02.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0003_warm_run01_training_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0004_warm_run01_training_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0005_warm_run01_training_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0006_warm_run01_training_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0007_warm_run01_training_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0008_warm_run01_training_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0009_warm_run01_training_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0010_warm_run01_training_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0011_warm_run01_training_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0012_warm_run01_training_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0013_warm_run01_training_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0014_warm_run01_training_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0015_warm_run01_training_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0016_warm_run01_training_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0017_warm_run01_training_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0018_warm_run01_training_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0019_warm_run01_training_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0020_warm_run01_training_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0151_warm_run01_calibration_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0152_warm_run01_calibration_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0153_warm_run01_calibration_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0154_warm_run01_calibration_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0155_warm_run01_calibration_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0156_warm_run01_calibration_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0157_warm_run01_calibration_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0158_warm_run01_calibration_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0159_warm_run01_calibration_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0160_warm_run01_calibration_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0001_cold_run01_training_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0002_cold_run01_training_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0003_cold_run01_training_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0004_cold_run01_training_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0005_cold_run01_training_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0006_cold_run01_training_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0007_cold_run01_training_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0008_cold_run01_training_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0009_cold_run01_training_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0010_cold_run01_training_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0011_cold_run01_training_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0012_cold_run01_training_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0012_cold_run01_training_attempt02.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0013_cold_run01_training_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0014_cold_run01_training_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0015_cold_run01_training_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0016_cold_run01_training_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0017_cold_run01_training_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0018_cold_run01_training_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0019_cold_run01_training_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0020_cold_run01_training_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0151_cold_run01_calibration_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0152_cold_run01_calibration_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0153_cold_run01_calibration_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0154_cold_run01_calibration_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0155_cold_run01_calibration_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0156_cold_run01_calibration_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0157_cold_run01_calibration_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0158_cold_run01_calibration_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0159_cold_run01_calibration_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">F1_0160_cold_run01_calibration_attempt01.mf4</Name>
-						<ViewFlags type="key">1</ViewFlags>
-					</item>
-					<item>
-						<Name type="key">s4</Name>
-						<ViewFlags type="key">5</ViewFlags>
-					</item>
 				</item>
 				<item>
 					<Name type="key">Variable Filters</Name>

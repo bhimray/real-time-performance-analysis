@@ -60,7 +60,7 @@
                           <PropertyReferenceList />
                           <Name></Name>
                           <Description></Description>
-                          <ID>3b5f005a-2bac-4596-ab50-006750bc9886</ID>
+                          <ID>46e957ea-9e41-49e1-aa43-2e253091bdc6</ID>
                           <Type>Time</Type>
                           <Time>8</Time>
                         </Condition>
@@ -279,7 +279,7 @@
                               <MaxValue>10000000</MaxValue>
                               <MinValue>-10000000</MinValue>
                               <Unit>km/h</Unit>
-                              <Value>80.52307794403804</Value>
+                              <Value>86.98154152584412</Value>
                             </Constant>
                             <HoldCurrentValue>false</HoldCurrentValue>
                           </ActiveSource>
@@ -355,7 +355,7 @@
                 <MaxValue>10000000</MaxValue>
                 <MinValue>-10000000</MinValue>
                 <Unit>m</Unit>
-                <Value>-0.2925677271168013</Value>
+                <Value>-0.22260702680287803</Value>
               </AdditionalLateralOffset>
               <InitialHeight z:Id="i53">
                 <PropertyReferenceList />
@@ -383,7 +383,7 @@
                 <MaxValue>10000000</MaxValue>
                 <MinValue>0</MinValue>
                 <Unit>km/h</Unit>
-                <Value>80.52307794403804</Value>
+                <Value>86.98154152584412</Value>
               </InitialLongitudinalVelocity>
               <StartPosition z:Id="i56">
                 <PropertyReferenceList />
@@ -401,7 +401,7 @@
                 <MaxValue>180</MaxValue>
                 <MinValue>-180</MinValue>
                 <Unit>°</Unit>
-                <Value>-0.23154797901560809</Value>
+                <Value>-0.15537526883076236</Value>
               </VehicleOrientation>
             </StartSegmentManeuverActivity>
           </StartList>
@@ -887,7 +887,7 @@
                                             <PropertyReferenceList />
                                             <Name></Name>
                                             <Description></Description>
-                                            <ID>9aa5b674-83e9-4939-a760-ccd596e670c4</ID>
+                                            <ID>33ccf39f-0bac-4766-bbdf-8558b3ffc2d2</ID>
                                             <Type>Endless</Type>
                                           </Condition>
                                         </ConditionList>
@@ -989,9 +989,9 @@
                                       <PropertyReferenceList />
                                       <Name></Name>
                                       <Description></Description>
-                                      <ID>f315ac7d-44db-49f5-b2c1-cc69fa4b51a5</ID>
+                                      <ID>a6f274bf-bdaa-4be0-9859-f049883efa9a</ID>
                                       <Type>Time</Type>
-                                      <Time>5.022526965213569</Time>
+                                      <Time>4.432662667417003</Time>
                                     </Condition>
                                   </ConditionList>
                                   <Delay>0</Delay>
@@ -1061,7 +1061,7 @@
                                           <MaxValue>10000000</MaxValue>
                                           <MinValue>-10000000</MinValue>
                                           <Unit>m/s²</Unit>
-                                          <Value>-4.453439833382868</Value>
+                                          <Value>-5.450795859188144</Value>
                                         </Constant>
                                       </ActiveSource>
                                     </SourceManager>
@@ -1081,7 +1081,7 @@
                                 <PropertyReferenceList />
                                 <Name></Name>
                                 <Description></Description>
-                                <ID>24474487-7e5c-4801-9160-8613f1e34e77</ID>
+                                <ID>d866761d-3ebc-4bc4-8e14-2b9cfc31e949</ID>
                                 <Type>Time</Type>
                                 <Time>1</Time>
                               </Condition>
@@ -1153,7 +1153,7 @@
                                     <MaxValue>10000000</MaxValue>
                                     <MinValue>-10000000</MinValue>
                                     <Unit>km/h</Unit>
-                                    <Value>80.52307794403804</Value>
+                                    <Value>86.98154152584412</Value>
                                   </Constant>
                                   <HoldCurrentValue>false</HoldCurrentValue>
                                 </ActiveSource>
@@ -1184,7 +1184,7 @@
                           <PropertyReferenceList />
                           <Name></Name>
                           <Description></Description>
-                          <ID>98c250b5-e4cd-4421-ab7a-2076865823db</ID>
+                          <ID>59b58243-7b42-4bac-8bd6-5fe035cb7141</ID>
                           <Type>Immediate</Type>
                         </Condition>
                       </ConditionList>
@@ -1255,7 +1255,7 @@
                               <MaxValue>10000000</MaxValue>
                               <MinValue>-10000000</MinValue>
                               <Unit>m</Unit>
-                              <Value>61.48227649128866</Value>
+                              <Value>62.054484631531345</Value>
                             </Constant>
                             <HoldCurrentValue>false</HoldCurrentValue>
                             <YawAngle z:Id="i199">
@@ -1362,7 +1362,7 @@
                                 <PropertyReferenceList />
                                 <Name></Name>
                                 <Description></Description>
-                                <ID>3cedeecb-2c90-41ec-9ba4-59fea3c2097c</ID>
+                                <ID>3fcbbdca-d614-40dd-9a26-ba866e965fb7</ID>
                                 <Type>Endless</Type>
                               </Condition>
                             </ConditionList>
@@ -1433,7 +1433,7 @@
                                     <MaxValue>10000000</MaxValue>
                                     <MinValue>-10000000</MinValue>
                                     <Unit>km/h</Unit>
-                                    <Value>60.13934795031431</Value>
+                                    <Value>61.512941902064156</Value>
                                   </Constant>
                                   <HoldCurrentValue>false</HoldCurrentValue>
                                 </ActiveSource>
@@ -1464,7 +1464,7 @@
                           <PropertyReferenceList />
                           <Name></Name>
                           <Description></Description>
-                          <ID>60aed3fb-4128-4373-a854-20894a9ec435</ID>
+                          <ID>782cc64c-d774-43b7-a052-97b083bc4c19</ID>
                           <Type>Immediate</Type>
                         </Condition>
                       </ConditionList>
@@ -1535,7 +1535,7 @@
                               <MaxValue>10000000</MaxValue>
                               <MinValue>-10000000</MinValue>
                               <Unit>m</Unit>
-                              <Value>44.958325941226775</Value>
+                              <Value>43.35221766119656</Value>
                             </Constant>
                             <HoldCurrentValue>false</HoldCurrentValue>
                             <YawAngle z:Id="i241">

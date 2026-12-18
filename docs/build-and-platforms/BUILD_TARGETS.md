@@ -96,3 +96,9 @@ build/SCALEXIO_ASM/run_20261117_160643_297/validated_build.json
 ```
 
 ConfigurationDesk linking in the lab and execution on hardware remain untested.
+
+## Full SQP iterate telemetry
+The next `build_scalexio` enables stored SQP iterates and appended history outputs.
+See [recording instructions](../data-and-analysis/SQP_ITERATE_LOGGING.md).
+A rebuild/new recording is required to acquire these values; source changes do
+not retrofit existing binaries, model wiring, ControlDesk selection or MAT files.

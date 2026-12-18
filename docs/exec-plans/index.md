@@ -56,3 +56,7 @@ acceptance checks pass, and update this index. Execution plans preserve history.
 - [Isolated JSON-to-ModelDesk mapping and one-run test](active/isolated-instance-run-2026-12-12.md) — 25 m origin adapter, UI-only mapper, guarded single acquisition.
 
 - [Sequential family-instance loop](active/family-instance-loop-2026-12-12.md)
+
+- [Gate A completion sequence (2026-12-17)](active/gate-a-completion-2026-12-17.md) — target replay, logging contract, load calibration, dry run and full sessions; convention check paused.
+
+- [Gate A solver variants and build workflow](active/gate-a-solver-variants-2026-12-17.md) — planned full_iterates/no_iterates builds, safe switching, numerical and cap verification.
