@@ -9,7 +9,9 @@ arguments
     options.ActivitySource (1,1) string {mustBeMember(options.ActivitySource, ...
         ["returned", "initial_guess"])} = "returned"
 end
+%%
 signals = ecu.s3b.offline_tools.resolveDescriptorSignals(readable,signals);
+%% source file
 source = ecu.s3b.offline_tools.descriptorHistorySignals(readable,records,signals);
 times = source.Times;
 usable = source.Usable;
@@ -41,8 +43,9 @@ shift = ecu.s3b.offline_tools.descriptorSignal( ...
         "/warm_start/a6_warm_start Function"), ...
     times);
 clocksKnown = source.ClocksKnown;
+%% find number of active rows (stages); means violation of below constraints
 groups = {["obstacle 1","obstacle 2"],["vy","yaw rate"],"road",["Fx","Fy","Mz"]};
-for row = 1:count
+for row = 1:count % iterating over number of records
     if ~clocksKnown
         reason(row) = "Previous-job usability/tick channels are missing, ambiguous or on incompatible native clocks.";
         continue
@@ -54,7 +57,7 @@ for row = 1:count
         reason(row) = "Selected sample has no unique maneuver boundary.";
         continue
     end
-    startTime = windows.RunningStart_s(window);
+    startTime = windows.RunningStart_s(window); %% taken from the maneuverStart index
     current = find(times == currentTime);
     if ~isscalar(current) || (source.Direct && ~isfinite(source.RunPerSolve(current)))
         reason(row) = "Selected launch lacks a unique recorded run identity.";
@@ -70,6 +73,7 @@ for row = 1:count
         reason(row) = "No recorded previous usable result is available at this launch.";
         continue
     end
+    %previous time
     base = find(launchTicks.Values == resultTicks.Values(event) & times < currentTime & ...
         times < usable.Time_s(event) & times >= startTime & source.ValidSolve & ...
         source.RunPerSolve == source.RunPerSolve(current));
@@ -84,7 +88,7 @@ for row = 1:count
     if caps.SampleTime_s(base) == times(base) && isfinite(caps.Values(base))
         values(row,2) = double(previous.RecordedStatus == 2 && previous.RecordedIterations == caps.Values(base));
     end
-    if all(isfinite(residuals(base,:))) && previous.RecordedStatus ~= 4
+    if all(isfinite(residuals(base,:))) && previous.RecordedStatus ~= 4 % discarding status 4 result for residual
         maximum = max(abs(residuals(base,:)));
         if maximum > 0
             values(row,3) = log10(maximum);
@@ -104,23 +108,25 @@ for row = 1:count
         activity = cache{base};
         activitySource(row) = sourceCache{base}.ActivitySource;
         slackSource(row) = sourceCache{base}.SlackSource;
-        activityJobTick(row) = launchTicks.Values(base);
+        activityJobTick(row) = launchTicks.Values(base); % jobTick time
         returnedAvailable(row) = double(sourceCache{base}.ReturnedDataAvailable);
         if shift.SampleTime_s(base) == times(base)
             activityShift(row) = shift.Values(base);
         end
+        %% Constraint violation count --------------------------
         for group = 1:4
             states = string(activity.State(ismember(string(activity.Name),groups{group})));
             if ~isempty(states) && all(states ~= "invalid")
-                values(row,3+group) = nnz(ismember(states,["at_bound","violated"]));
+                values(row,3+group) = nnz(ismember(states,["at_bound","violated"])); % count the number of violation
             end
         end
+        % selects the latest earlier valid recorded solve
         before = find(times < previous.Time_s & times >= startTime & source.ValidSolve & ...
             source.RunPerSolve == source.RunPerSolve(current),1,'last');
         if isempty(before)
             values(row,8) = 0; % A16 convention only when no earlier solve exists.
         end
-        if ~isempty(before) && launchTicks.Values(base)-launchTicks.Values(before) == 1
+        if ~isempty(before)
             if isempty(cache{before})
                 [cache{before},sourceCache{before}] = ecu.s3b.offline_tools.recordedActivityRows( ...
                     records(before), ...
@@ -130,16 +136,17 @@ for row = 1:count
                     JobTick=launchTicks.Values(before));
             end
             old = cache{before};
+            %% activity state change ------------------------------------
             if isequal(activity(:,{'Stage','Name','Side'}),old(:,{'Stage','Name','Side'})) && ...
                     all(string(activity.State) ~= "invalid") && all(string(old.State) ~= "invalid")
-                values(row,8) = nnz(string(activity.State) ~= string(old.State));
+                values(row,8) = nnz(string(activity.State) ~= string(old.State)); % activity state changes a9.8
             end
         end
     catch exception
         reason(row) = string(exception.identifier) + ": " + string(exception.message);
     end
     if any(isnan(values(row,1:8)))
-        reason(row) = reason(row) + " Recorded history/activity or consecutive preceding-job evidence is incomplete.";
+        reason(row) = reason(row) + " Recorded history/activity or preceding-solve evidence is incomplete.";
     end
 end
 predictionEvidence = table();
@@ -150,7 +157,7 @@ if source.Direct
         records, ...
         source, ...
         lastIndex);
-    values(:,9) = predictionEvidence.Norm;
+    values(:,9) = predictionEvidence.Norm; % prediction norm values
     unavailable = isnan(values(:,9));
     reason(unavailable) = reason(unavailable) + " " + predictionEvidence.Reason(unavailable);
 else

@@ -1,5 +1,6 @@
 function data = import_data(input, config)
-%IMPORT_DATA Import a readable SCALEXIO record, legacy run, or canonical data.
+%IMPORT_DATA Import a READABLE SCALEXIO record (NOT RAW BUT PROCESSSED),
+% legacy run, or canonical data.
 % input may be a MAT filename or an already loaded scalar structure.
 % SCALEXIO needs the configuration used to generate its solver, explicitly.
 arguments
@@ -10,6 +11,8 @@ source = "in-memory structure";
 if isstruct(input) && isfield(input,'sourceFile') && strlength(string(input.sourceFile))>0
     source=string(input.sourceFile);
 end
+% to get data from the table, and table name can be :- record, run, data so
+% it identifies and get the input data
 if ischar(input) || isstring(input)
     source = string(input);
     loaded = load(source);
@@ -24,12 +27,14 @@ if ischar(input) || isstring(input)
     end
 end
 assert(isstruct(input) && isscalar(input),'Input must be a scalar structure.');
+% if input doesn't have Records table it will import the raw data.
 if isfield(input,'Records') && isfield(input,'Config')
     data = input;
     if isfield(input,'Source'), source=string(input.Source); end
-elseif isfield(input,'horizon')
+elseif isfield(input,'horizon') % horizon is the fields inside the readable table
     assert(~isempty(fieldnames(config)), ...
         'Pass Config from the five-state solver used for this capture.');
+    %% that means, input: is raw data and it will process the raw data and return it
     data = ecu.offline_analysis.import_scalexio(input,config);
 elseif isfield(input,'instances') && isfield(input,'log')
     data = ecu.offline_analysis.import_matlab_run(input);
@@ -38,7 +43,7 @@ else
 end
 data.Source = source;
 assert(data.Config.nx==5,'Only the five-state model is supported.');
-for k = 1:numel(data.Records)
-    ecu.offline_analysis.validate_record(data.Records(k),data.Config);
+for k = 1:numel(data.Records) % after processing the data, it is recorded in Records table
+    ecu.offline_analysis.validate_record(data.Records(k),data.Config); % validate data matches config file
 end
 end

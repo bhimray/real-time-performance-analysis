@@ -138,6 +138,18 @@ verifyEqual(testCase,evidence.Error(1),2.875);
 verifyEqual(testCase,evidence.Norm,sqrt(2.875^2+4^2));
 end
 
+function testExtraMeasurementTicksUseExactHistoryTimes(testCase)
+[selection,readable,records,source] = fixture();
+readable.metadata.TimeBases.Data = [0;1;1.5;2;2.5;3;4];
+readable.signals.native = readable.signals.native([1 1 1 2 2 3 3],:);
+
+evidence = ecu.s3b.offline_tools.jobPredictionErrors( ...
+    selection,readable,records,source,102);
+verifyEqual(testCase,evidence.Error,[3 4 0 0 0]);
+verifyEqual(testCase,evidence.Norm,5);
+verifyEqual(testCase,evidence.Reason,"");
+end
+
 function [selection,readable,records,source] = fixture()
 records = repmat(struct('Index',0,'Time_s',0,'RecordedX',zeros(5,4)),3,1);
 for row = 1:3

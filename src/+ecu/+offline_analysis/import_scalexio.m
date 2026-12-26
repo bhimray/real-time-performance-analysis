@@ -1,11 +1,12 @@
 function data = import_scalexio(raw, config)
 %IMPORT_SCALEXIO Preserve native times, parameters, bounds and recorded outputs.
 h = raw.horizon;
-inputOnly=~h.Available;
+inputOnly=~h.Available; % is raw data available, ~1 means yes
 if inputOnly
     h=ecu.offline_analysis.read_frozen_inputs(raw,config);
 end
 N = config.N;
+%% get the state and time for the given variable/base from the raw data for given dimension
 [warmX, tx] = ecu.offline_analysis.read_recorded_grid(raw,"solverInputs.x_init",5,N+1);
 [warmU, tu] = ecu.offline_analysis.read_recorded_grid(raw,"solverInputs.u_init",config.nu,N);
 assert(isequal(tx,h.Time_s(:)) && isequal(tu,tx), ...
@@ -68,6 +69,7 @@ for k = 1:numel(tx)
     r.Notes = ["Input time is recording time minus logged solve duration, an estimate.";
         "Returned X0 and U0 are unavailable; output comparison excludes them.";
         "Recorded slacks and lam0 are outputs, not incoming warm-start values."];
+    %% it is important because it is crucial part of our research.
     if returnedX0 && isfield(h,'U0Available') && h.U0Available
         r.Notes(2) = "Direct returned X0/U0 are available and preserved; outputs are not warm-start guesses.";
     end

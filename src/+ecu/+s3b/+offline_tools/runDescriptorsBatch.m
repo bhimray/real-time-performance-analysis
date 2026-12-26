@@ -8,6 +8,8 @@ arguments
         ["returned", "initial_guess"])} = "returned"
     options.SignalMap (1,1) struct = ecu.s3b.offline_tools.descriptorSignalMap()
 end
+% get the selected sample recorded data for each raw data from
+% data/s4/F*/analysis/...
 files = dir(fullfile( ...
     folder, ...
     '*', ...
@@ -25,25 +27,40 @@ summary = table( ...
     strings(numel(files),1), ...
     'VariableNames', ...
     {'Recording','Status','Samples','DS0Complete','DS1Complete','DS2Complete','OutputFile','Error'});
+
 for fileIndex = 1:numel(files)
+    %select the folder of corresponding file (.mat file)
     recordingPath = string(fileparts(files(fileIndex).folder));
     [~,name] = fileparts(recordingPath);
     summary.Recording(fileIndex) = name;
+
+    % log how many files has been processed. Progress
     ecu.s3b.support.reportProgress( ...
         "descriptor recordings", ...
         fileIndex-1, ...
         numel(files), ...
         Message=name);
     try
+        % sample data filename is same as folder name so it will select the
+        % data corresponding to the folder name.
+        % it will also check if the source data has changed and need
+        % attention.
         selection = ecu.s3b.preparation.loadStudySelection(recordingPath);
-        saved = load(selection.SourceFile,'record');
+
+        saved = load(selection.SourceFile,'record'); % load readable file (.mat) from path
         assert(isfield(saved,'record'),'ecu:s3b:ReadableFile','Full readable recording is missing.');
-        readable = saved.record;
+        readable = saved.record; % readable .mat file
+
+        % it will process the raw data and return it with iteration
+        % history, activity changes, and prediction error
         data = ecu.offline_analysis.import_data(readable,selection.Config);
         [present,positions] = ismember([selection.Records.Index],[data.Records.Index]);
         assert(all(present) && isequaln(data.Records(positions),selection.Records), ...
             'ecu:s3b:DescriptorSource','Selected problems differ from the full recording history.');
+        % check the signal name, give proper name based on recording raw
+        % data
         signals = ecu.s3b.offline_tools.resolveDescriptorSignals(readable,options.SignalMap);
+        % check scene (modelDesk data) mismatch with recording data
         metadata = ecu.s4.preparation.readSceneMetadata(selection,options.SceneMetadataFile);
         [scene,sceneProvenance] = ecu.s3b.offline_tools.sceneDescriptorTable( ...
             selection, ...
@@ -51,10 +68,11 @@ for fileIndex = 1:numel(files)
             signals, ...
             SceneMetadata=metadata);
         launch = ecu.s3b.offline_tools.launchDescriptorTable(selection,scene);
+        % prediction history
         history = ecu.s3b.offline_tools.historyDescriptorTable( ...
             selection, ...
             readable, ...
-            data.Records, ...
+            data.Records, ... %% history, activity changes, and prediction error
             scene, ...
             signals, ...
             ActivitySource=options.ActivitySource);
@@ -81,11 +99,21 @@ for fileIndex = 1:numel(files)
         availability = combinedTable(:,{'family','instance','k'});
         availability.DS0Complete = all(isfinite(combinedTable{:,cellstr(ds0)}),2) & strlength(combinedTable.family) > 0;
         availability.DS1Complete = all(isfinite(combinedTable{:,cellstr(ds1)}),2) & strlength(combinedTable.family) > 0;
-        availability.DS2Complete = all(isfinite(combinedTable{:,cellstr([ds1,historyColumns])}),2) & strlength(combinedTable.family) > 0;
-        missing = strings(height(combinedTable),1);
         allColumns = [ds1,historyColumns];
+        featureValues = combinedTable{:,cellstr(allColumns)};
+        featurePresent = isfinite(featureValues);
+        residualColumn = allColumns == "last_log10_rdiag";
+        % A zero residual has an available logarithm of negative infinity.
+        featurePresent(:,residualColumn) = ...
+            featurePresent(:,residualColumn) | ...
+            featureValues(:,residualColumn) == -Inf;
+        availability.DS2Complete = all(featurePresent,2) & ...
+            strlength(combinedTable.family) > 0;
+        % Fitting routines still require their own finite-predictor checks.
+        availability.ZeroResidual = combinedTable.last_log10_rdiag == -Inf;
+        missing = strings(height(combinedTable),1);
         for row = 1:height(combinedTable)
-            missing(row) = strjoin(allColumns(~isfinite(combinedTable{row,cellstr(allColumns)})),", ");
+            missing(row) = strjoin(allColumns(~featurePresent(row,:)),", ");
         end
         availability.MissingFeatures = missing;
         result.Measurements.Availability = availability;

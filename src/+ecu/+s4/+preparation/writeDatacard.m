@@ -17,6 +17,13 @@ fprintf(fid,'# Family 1 dataset v1\n\n');
 fprintf(fid,'Scope: retained five-state N40 physical-input baseline. Reference profile: %s.\n\n',dataset.ReferenceProfile);
 fprintf(fid,'Manifest rows: %d. Label rows: %d. Descriptor launches: %d.\n\n', ...
     height(dataset.Manifest),height(dataset.Labels),height(dataset.Descriptors));
+if isfield(dataset,'AssemblyReport')
+    fprintf(fid,'Assembled recordings: %d. Preparation exclusions: %d. Missing outcome evidence: %d.\n\n', ...
+        nnz(dataset.AssemblyReport.Status == "assembled"), ...
+        nnz(dataset.AssemblyReport.Status == "blocked_preparation"), ...
+        nnz(dataset.AssemblyReport.OutcomeStatus == "unavailable"));
+    fprintf(fid,'Inspect assembly_coverage.csv, descriptor_availability.csv and dataset_readiness_HT/HF.csv. Missing outcome evidence is unavailable, not a successful closed-loop outcome.\n\n');
+end
 if isfield(dataset,'TableOutputFolder') && strlength(dataset.TableOutputFolder) > 0
     fprintf(fid,'Combined A8 tables and recording-row identity map: %s.\n\n',dataset.TableOutputFolder);
 end

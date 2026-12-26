@@ -10,14 +10,15 @@ for start = ["warm","cold"]
     subset = data(string(data.start) == start,:);
     unresolved = string(subset.ref_status) == "unresolved";
     excluded = nnz(unresolved);
-    subset = subset(~unresolved,:);
+    subset = subset(~unresolved,:); % drop the unresolved rows
+    % quality of the input, charge: number of executed sqp iterations
     [quality,charged] = ecu.s4.statistics.qualityGrid(subset,counts);
 
     assert(all(isfinite(quality),'all') && all(quality >= 0,'all'), ...
         'ecu:s4:HFHistory', 'Missing executed error history; cannot invent a returned quality.');
 
     columnsForCohort = string(dataset.ColumnSets.DS1);
-    complete = all(isfinite(subset{:,cellstr(columnsForCohort)}),2);
+    complete = all(isfinite(subset{:,cellstr(columnsForCohort)}),2); % if one columns is NaN, row is discarded
     excludedFeatures = nnz(~complete);
     subset = subset(complete,:);
     quality = quality(complete,:);
@@ -56,8 +57,8 @@ for start = ["warm","cold"]
     for price = prices
         measured = quality(test,:) + price*charged(test,:);
         [optimal,choice] = min(measured,[],2);
-        frequency = accumarray(choice,1,[numel(counts),1]);
-        degenerate = max(frequency)/numel(choice) > 0.9;
+        frequency = accumarray(choice,1,[numel(counts),1]); % number of times repeated for each counter
+        degenerate = max(frequency)/numel(choice) > 0.9; % check if any one is selected more than 90 %
         mismatch = nan(nnz(test),3);
         regret = nan(nnz(test),3);
         names = ["constant","DS0","DS1"];

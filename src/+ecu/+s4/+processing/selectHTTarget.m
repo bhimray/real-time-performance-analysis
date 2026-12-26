@@ -1,4 +1,4 @@
-function selected = selectHTTarget(combined, target, fitSet)
+,function selected = selectHTTarget(combined, target, fitSet)
 %SELECTHTTARGET Select existing H-T scores, comparisons and models by target.
 % Preserve fitted coefficients/scaling/penalties and bootstrap metadata exactly.
 % This only partitions an artifact; it performs no fitting or file operations.

@@ -1,7 +1,7 @@
 function [rows, source] = recordedActivityRows(record, config, options)
 %RECORDEDACTIVITYROWS Evaluate activity from one recorded solve's arrays.
 % Default: verified direct returned X/U and returned slacks for the same job.
-% Explicit initial_guess mode retains the legacy proxy; no automatic fallback.
+% Explicit initial_guess mode retains the legacy proxy;
 arguments
     record (1,1) struct
     config (1,1) struct
@@ -89,7 +89,7 @@ lam = cell(config.N+1,1);
 for stage = 1:config.N
     lam{stage} = NaN(26+10*(stage==1),1);
 end
-lam{end} = zeros(0,1); % Known current OCP layout: no terminal inequality rows.
+lam{end} = zeros(0,1); % no terminal inequality rows.
 result.FinalIterate.lam = lam;
 metadata = ecu.offline_analysis.reference_metadata(result,record,config);
 rows = metadata.Rows;

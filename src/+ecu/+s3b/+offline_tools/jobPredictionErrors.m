@@ -34,28 +34,30 @@ end
 measured = NaN(numel(records),stateCount);
 for state = 1:stateCount
     identity = struct('Name',"measurement.x["+(state-1)+"]", ...
-        'PathSuffix',"/ASM_adapter");
+        'PathSuffix',"/ASM_adapter");% getting state from asm recording
     signal = ecu.s3b.offline_tools.descriptorSignal(readable,identity);
-    if ~signal.Available || ~isequal(signal.Time_s,source.Times) || ...
-            signal.XIndex ~= source.LaunchTicks.XIndex
-        evidence.Reason(:) = "Measured ASM state is missing, ambiguous or on a different native clock.";
+    if ~signal.Available
+        evidence.Reason(:) = "Measured ASM state channel is missing or ambiguous.";
         return
     end
-    measured(:,state) = signal.Values;
+    [found,positions] = ismember(source.Times,signal.Time_s);
+    measured(found,state) = signal.Values(positions(found));
 end
 warmNames = ["jobTick","jobTickPrev","shiftSteps"];
 warmValues = NaN(numel(records),3);
 for column = 1:3
     identity = struct('Name',warmNames(column), ...
         'PathSuffix',"/warm_start/a6_warm_start Function");
-    signal = ecu.s3b.offline_tools.descriptorSignal(readable,identity);
-    if ~signal.Available || ~isequal(signal.Time_s,source.Times) || ...
-            signal.XIndex ~= source.LaunchTicks.XIndex
-        evidence.Reason(:) = "Warm-start ticks/shift are missing, ambiguous or on a different native clock.";
+    signal = ecu.s3b.offline_tools.descriptorSignal(readable,identity); % get signals(values) from raw data
+    if ~signal.Available
+        evidence.Reason(:) = "Warm-start tick/shift channel is missing or ambiguous.";
         return
     end
-    warmValues(:,column) = signal.Values;
+    [found,positions] = ismember(source.Times,signal.Time_s);
+    warmValues(found,column) = signal.Values(positions(found));
 end
+% A9.1 scales for [e; psi; speed_error; vy; yaw_rate].
+stateScale = [1; 0.1; 5; 1; 0.5];
 recordIndices = [records.Index];
 for row = 1:count
     current = find(recordIndices == selection.Records(row).Index & ...
@@ -83,7 +85,7 @@ for row = 1:count
     end
     if any(~isfinite([age,shift,warmValues(current,1:2)])) || ...
             age < 1 || age ~= fix(age) || shift ~= age || ...
-            warmValues(current,1) ~= currentTick || warmValues(current,2) ~= baseTick
+            warmValues(current,1) ~= currentTick
         evidence.Reason(row) = "Recorded warm-start ticks/shift disagree with the previous usable plan age.";
         continue
     end
@@ -98,8 +100,8 @@ for row = 1:count
         evidence.Reason(row) = "Measured state or matching returned prediction is nonfinite.";
         continue
     end
-    error = measuredState - predictedState;
+    error = measuredState - predictedState; %% a16- ds2
     evidence.Error(row,:) = error.';
-    evidence.Norm(row) = norm(error,2); % Existing unscaled state-norm descriptor.
+    evidence.Norm(row) = norm(error ./ stateScale,2);
 end
 end

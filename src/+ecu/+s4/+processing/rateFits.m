@@ -5,7 +5,7 @@ arguments
     options.OutputFolder (1,1) string = ""
 end
 labels = dataset.Labels;
-labels = labels(string(labels.start) == "warm",:);
+labels = labels(string(labels.start) == "warm",:); % only warm start data
 count = height(labels);
 first = nan(count,1);
 last = nan(count,1);
@@ -16,19 +16,19 @@ r2Residual = nan(count,1);
 firstRatio = nan(count,1);
 reason = strings(count,1);
 for row = 1:count
-    endpoint = min(labels.n_iter_online(row),60);
+    endpoint = min(labels.n_iter_online(row),60); %sqp iteration for l-needed
     if labels.status_online(row) == 4
-        endpoint = min(endpoint, labels.n_iter_online(row)-1);
+        endpoint = min(endpoint, labels.n_iter_online(row)-1); % why ?
     end
-    if endpoint < 1 || ~isfinite(endpoint)
+    if endpoint < 1 || ~isfinite(endpoint) % if no iteration happens
         reason(row) = "no_positive_executed_iterate";
         continue
     end
-    error = labels{row,cellstr("eps_"+string(0:60))};
-    residual = labels{row,cellstr("rdiag_"+string(0:60))};
-    activity = labels{row,cellstr("obs_"+string(0:60))};
+    error = labels{row,cellstr("eps_"+string(0:60))}; % input quality
+    residual = labels{row,cellstr("rdiag_"+string(0:60))}; % multiplier residual
+    activity = labels{row,cellstr("obs_"+string(0:60))}; % constraint violation
     if isfinite(error(1)) && error(1) > 0 && isfinite(error(2))
-        firstRatio(row) = error(2)/error(1);
+        firstRatio(row) = error(2)/error(1); % why we need this ?
     end
     eligible = isfinite(error) & error > 1e-12 & ...
         isfinite(residual) & residual > 0 & isfinite(activity);

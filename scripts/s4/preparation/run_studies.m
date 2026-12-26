@@ -2,10 +2,10 @@
 dataRoot = fullfile(ecu.io.dataRoot(), "S4", "F1");
 preparedFile = fullfile(dataRoot, "dataset", "prepared_dataset.mat");
 prepared = ecu.s4.support.readArtifact(preparedFile);
-referenceProfile = "reference_mirror"; % Set the campaign choice, not a per-sample switch.
+referenceProfile = "reference_project"; % Set the campaign choice, not a per-sample switch.
 outputFolder = fullfile(dataRoot, "studies");
 allowExecution = true; % Set true only when ready to execute studies.
-allowBuild = false;
+allowBuild = true;
 
 %% Run one objective
 progress = ecu.s4.preparation.runStudies( ...

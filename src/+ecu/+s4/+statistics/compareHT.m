@@ -7,12 +7,12 @@ models = cell(0,1);
 for start = ["warm","cold"]
     for targetName = ["l_needed","l_needed_plus"]
         for hardOnly = [false true]
-            subset = data(string(data.start) == start,:);
+            subset = data(string(data.start) == start,:); % get the data with matching start
             if hardOnly
-                subset = subset(subset.l_needed_plus >= 2,:);
+                subset = subset(subset.l_needed_plus >= 2,:); % filter out for l_needed_plus data
             end
-            exact = string(subset.(targetName + "_status")) == "exact";
-            target = double(subset.(targetName));
+            exact = string(subset.(targetName + "_status")) == "exact"; % get l_needed_status/plus  = exact
+            target = double(subset.(targetName)); % get l_needed/_plus data
             allColumns = string(dataset.ColumnSets.DS2);
             complete = all(isfinite(subset{:,cellstr(allColumns)}),2);
             if ismember('ActivityVerified',subset.Properties.VariableNames)
@@ -20,28 +20,30 @@ for start = ["warm","cold"]
             end
             excludedTraining = nnz(string(subset.split) == "training" & exact & ~complete);
             excludedCalibration = nnz(string(subset.split) == "calibration" & exact & ~complete);
-            train = string(subset.split) == "training" & exact & isfinite(target) & complete;
-            test = string(subset.split) == "calibration" & exact & isfinite(target) & complete;
+            train = string(subset.split) == "training" & exact & isfinite(target) & complete; % get training data
+            test = string(subset.split) == "calibration" & exact & isfinite(target) & complete; % get calibration
             if ~any(train) || ~any(test)
                 error('ecu:s4:HTCohort', 'H-T requires exact training and calibration labels for every start/subset.');
             end
-            trajectories = string(subset.instance(test)) + "/" + string(subset.recording(test));
+            trajectories = string(subset.instance(test)) + "/" + string(subset.recording(test)); %calibration file
             predictions = nan(nnz(test),4);
-            predictions(:,1) = ecu.s4.statistics.quantile(target(train),0.5);
+            predictions(:,1) = ecu.s4.statistics.quantile(target(train),0.5); % medians of l_needed/_plus
             penalties = nan(1,4);
             dropped = strings(1,4);
             for modelIndex = 2:4
                 setName = "DS" + string(modelIndex-2);
-                columns = string(dataset.ColumnSets.(setName));
-                features = subset{:,cellstr(columns)};
+                columns = string(dataset.ColumnSets.(setName)); % get the DS columns
+                features = subset{:,cellstr(columns)}; % get all the values for given columns
 
                 assert(all(isfinite(features(train | test,:)),'all'), ...
                     'ecu:s4:HTFeatures', 'Missing/nonfinite %s values; do not impute or change its column set.', setName);
-
+                
+                % fit the model using training data only for given columns
+                % and l_needed data
                 model = ecu.s4.statistics.fitRidge(features(train,:),target(train),subset.instance(train));
                 predictions(:,modelIndex) = ecu.s4.statistics.predictRidge(model,features(test,:));
-                penalties(modelIndex) = model.Penalty;
-                dropped(modelIndex) = strjoin(columns(~model.Kept), ", ");
+                penalties(modelIndex) = model.Penalty; % penalties
+                dropped(modelIndex) = strjoin(columns(~model.Kept), ", "); % dropped
                 models{end+1,1} = struct( ...
                     'Start', ...
                     start, ...
@@ -92,7 +94,7 @@ for start = ["warm","cold"]
                     'DroppedColumns', ...
                     dropped(modelIndex));
                 resultRows{end+1,1} = row; %#ok<AGROW>
-                if modelIndex > 1
+                if modelIndex > 1 % not for constant
                     improvement = ecu.s4.statistics.bootstrap(loss(:,modelIndex-1)-loss(:,modelIndex),trajectories);
                     threshold = max(0.25,0.1*mean(loss(:,modelIndex-1)));
                     comparisonRows{end+1,1} = struct( ...

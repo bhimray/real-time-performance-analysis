@@ -8,7 +8,7 @@ for row = 1:height(labels)
         last = max(0,last-1);
     end
     for column = 1:numel(counts)
-        executed = min(counts(column),last);
+        executed = min(counts(column),last); % number of successful executed iterations
         charged(row,column) = executed;
         quality(row,column) = labels.("eps_"+string(executed))(row);
     end

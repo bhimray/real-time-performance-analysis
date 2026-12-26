@@ -1,15 +1,12 @@
 > Start with the [detailed Family 1 runbook](runbook/README.md): exact run order,
 > input settings, outputs, stop/resume rules and remaining integration blockers.
 > Follow that guide for the current incremental workflow; the overview below
-> includes earlier pilot/legacy assumptions. The complete unattended study is
-> not yet commissioned.
+> includes earlier pilot/legacy assumptions.
 
 # S4 — Family 1
 
 Dataset -> processing -> rate fits -> H-T/H-F -> state sweep -> Gate A preparation.
-Entry scripts have values at the top and one main objective call. Numerical kernels
-remain in `ecu.offline_analysis`; S3b evidence, raw recordings and ordinary solver
-caches are not replaced by these scripts.
+Entry scripts have values at the top and one main objective call.
 
 | Step | Runner | Inputs -> outputs |
 | --- | --- | --- |
@@ -17,7 +14,7 @@ caches are not replaced by these scripts.
 | 1 | preparation/run_prepare_dataset.m | Verified recordings.csv -> imported regular selections |
 | 1 | preparation/run_studies.m | Selections -> resumable per-sample warm/cold trials |
 | 1 | preparation/run_assemble_dataset.m | Trials + verified feature/run evidence -> dataset_v1.mat, CSVs, datacard |
-| 1 | preparation/run_expansion.m | Successful first processing + available future recordings -> A7 rounds within 24 hours |
+| 1 | preparation/run_expansion.m | Successful first processing + available future recordings|
 | 2 | processing/v1_process.m | Saved dataset -> label/status tables and paired counts |
 | 2 | plotting/run_plot_processing.m | Saved dataset -> figures only |
 | 2 | processing/run_calibrate_timing.m | Distinct F1 records + actual fingerprint -> A9.12 c_ref |

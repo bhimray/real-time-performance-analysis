@@ -17,8 +17,10 @@ end
 
 assert(isfile(file), 'ecu:s4:SceneMetadata', 'Scene metadata index is missing: %s', file);
 
-index = jsondecode(fileread(file));
-entries = index.Recordings;
+%% reads the json file for each instance metadata (used to create scene) 
+% while performing simulation: so it's modeldesk scene and road config
+index = jsondecode(fileread(file)); % json file is created using run_prepare_scene_metadata.m 
+entries = index.Recordings; % it is multiple instances metadata
 row = find(string({entries.Recording}) == string(selection.Recording));
 if isempty(row)
     metadata.Reason = "No metadata index entry matches this recording.";
@@ -37,6 +39,8 @@ requested = jsondecode(fileread(requestedFile));
 applied = jsondecode(fileread(appliedFile));
 instance = requested.instance;
 
+% all the instances metadata need to match with the recording data for
+% reliability of the work
 assert(manifest.capture_complete && string(manifest.output_stem) == string(selection.Recording) && ...
     instance.family_id == 1 && instance.instance_id == entry.Instance && ...
     instance.instance_id == selection.Instance && ...

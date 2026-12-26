@@ -18,7 +18,7 @@ signal = struct( ...
     "Channel identity is not configured.");
 signal.XIndex = NaN;
 signal.Device = "";
-d = readable.channelDictionary;
+d = readable.channelDictionary; % from raw data
 if isfield(identity,'SignalName') && strlength(identity.SignalName) > 0
     match = string(d.SignalName) == identity.SignalName;
 elseif isfield(identity,'Name') && strlength(identity.Name) > 0
@@ -29,14 +29,14 @@ end
 if isfield(identity,'PathSuffix') && strlength(identity.PathSuffix) > 0
     match = match & endsWith(string(d.OriginalPath),identity.PathSuffix);
 end
-row = find(match);
-if ~isscalar(row)
+row = find(match); % find the matching variables
+if ~isscalar(row) % it has to be only one
     signal.Reason = "Configured channel is missing or ambiguous.";
     return
 end
 signal.XIndex = double(d.XIndex(row));
 if ismember('Device',d.Properties.VariableNames)
-    signal.Device = string(d.Device(row));
+    signal.Device = string(d.Device(row)); % get corresponding device names
 end
 time = double(readable.metadata.TimeBases(d.XIndex(row)).Data(:));
 values = double(readable.signals.(string(d.Timetable(row))).(string(d.SignalName(row))));

@@ -5,6 +5,8 @@ arguments
     studyRoot (1,1) string
     options.ReferenceProfile (1,1) string = "reference_mirror"
     options.OutputFolder (1,1) string = ""
+    options.TableOutputFolder (1,1) string = fullfile( ...
+        ecu.io.dataRoot(),"S4","F1","analysis","full_dataset","run_write_tables")
     options.TimingEvidenceFile (1,1) string = ""
     options.SignalMap (1,1) struct = ecu.s3b.offline_tools.descriptorSignalMap()
 end
@@ -13,8 +15,16 @@ descriptors = cell(numel(prepared.Selections),1);
 outcomes = cell(numel(prepared.Selections),1);
 traces = cell(numel(prepared.Selections),1);
 columnSets = struct();
+recordingStatus = repmat("pending",height(prepared.Manifest),1);
+recordingReason = strings(height(prepared.Manifest),1);
+outcomeStatus = repmat("unavailable",height(prepared.Manifest),1);
 for runIndex = 1:numel(prepared.Selections)
     selection = prepared.Selections{runIndex};
+    if isempty(selection) || strlength(string(prepared.Issues(runIndex))) > 0
+        recordingStatus(runIndex) = "blocked_preparation";
+        recordingReason(runIndex) = string(prepared.Issues(runIndex));
+        continue
+    end
     readable = load(selection.SourceFile,'record');
     descriptor = ecu.s4.preparation.buildDescriptors(selection,readable.record,options.SignalMap);
     descriptors{runIndex} = descriptor.Table;
@@ -36,7 +46,10 @@ for runIndex = 1:numel(prepared.Selections)
         trial = saved.artifact;
 
         assert(isequaln(trial.Record,selection.Records(sampleIndex)) && ...
-            isequaln(trial.Config,selection.Config) && trial.Profile == options.ReferenceProfile, ...
+            isequaln(trial.Config,selection.Config) && trial.Profile == options.ReferenceProfile && ...
+            string(trial.Recording) == string(selection.Recording) && ...
+            trial.Instance == selection.Instance && trial.k == k && ...
+            string(trial.BuildIdentity) == string(selection.ManifestRow.BuildIdentity), ...
             'ecu:s4:TrialIdentity', 'Saved trial has different frozen inputs or reference profile.');
 
         pair = trial.Labels;
@@ -66,7 +79,12 @@ for runIndex = 1:numel(prepared.Selections)
         end
         labels{end+1,1} = pair; %#ok<AGROW>
     end
-    evidence = load(selection.ManifestRow.RunEvidenceFile,'outcome','trace');
+    recordingStatus(runIndex) = "assembled";
+    evidenceFile = string(selection.ManifestRow.RunEvidenceFile);
+    if ismissing(evidenceFile) || strlength(evidenceFile) == 0 || ~isfile(evidenceFile)
+        continue
+    end
+    evidence = load(evidenceFile,'outcome','trace');
 
     assert(istable(evidence.outcome) && height(evidence.outcome) == 1 && ...
         all(ismember({'Recording','Completed','Collision','Stopped','RunOff','SoftwareFailure', ...
@@ -77,7 +95,18 @@ for runIndex = 1:numel(prepared.Selections)
 
     outcomes{runIndex} = evidence.outcome;
     traces{runIndex} = evidence.trace;
+    outcomeStatus(runIndex) = "available";
 end
+assert(~isempty(labels),'ecu:s4:AssemblyEmpty','No prepared trial labels were assembled.');
+descriptors = descriptors(~cellfun(@isempty,descriptors));
+outcomes = outcomes(~cellfun(@isempty,outcomes));
+runOutcomes = table();
+if ~isempty(outcomes)
+    runOutcomes = vertcat(outcomes{:});
+end
+assemblyReport = table(prepared.Manifest.Recording,prepared.Manifest.Split, ...
+    recordingStatus,recordingReason,outcomeStatus, ...
+    VariableNames={'Recording','Split','Status','Reason','OutcomeStatus'});
 artifact = struct( ...
     'Labels', ...
     vertcat(labels{:}), ...
@@ -88,7 +117,7 @@ artifact = struct( ...
     'Manifest', ...
     prepared.Manifest, ...
     'RunOutcomes', ...
-    vertcat(outcomes{:}), ...
+    runOutcomes, ...
     'Traces', ...
     {traces}, ...
     'Timing', ...
@@ -99,19 +128,36 @@ artifact = struct( ...
         "Load same-machine/session A9.12 calibration separately."), ...
     'ReferenceProfile', ...
     options.ReferenceProfile);
+artifact.AssemblyReport = assemblyReport;
+artifact.TableOutputFolder = options.TableOutputFolder;
+featureNames = string(columnSets.DS2);
+featureMissing = zeros(numel(featureNames),1);
+for featureIndex = 1:numel(featureNames)
+    featureMissing(featureIndex) = nnz(~isfinite(artifact.Descriptors.(featureNames(featureIndex))));
+end
+artifact.FeatureAvailability = table(featureNames(:),featureMissing, ...
+    VariableNames={'Feature','MissingLaunches'});
+artifact.Readiness = ecu.s4.preparation.datasetReadiness(artifact);
 if strlength(options.TimingEvidenceFile) > 0
     artifact.Timing = ecu.s4.support.readArtifact(options.TimingEvidenceFile);
 end
 ecu.s4.support.saveArtifact(options.OutputFolder,"dataset_v1",artifact);
 ecu.s4.preparation.writeDatacard(artifact,options.OutputFolder);
 if strlength(options.OutputFolder) > 0
+    writetable(assemblyReport,fullfile(options.OutputFolder,'assembly_coverage.csv'));
+    writetable(artifact.FeatureAvailability,fullfile(options.OutputFolder,'descriptor_availability.csv'));
+    ecu.s4.support.saveArtifact(options.OutputFolder,'dataset_readiness',artifact.Readiness);
+    writetable(artifact.Readiness.HT,fullfile(options.OutputFolder,'dataset_readiness_HT.csv'));
+    writetable(artifact.Readiness.HF,fullfile(options.OutputFolder,'dataset_readiness_HF.csv'));
     ecu.s3b.reporting.writeTables( ...
         artifact.Labels, ...
         artifact.Descriptors, ...
         artifact.ColumnSets, ...
-        OutputFolder=options.OutputFolder);
+        OutputFolder=options.TableOutputFolder);
     identity = artifact.Labels(:,{'instance','recording','k','start'});
     identity.A8Row = (1:height(identity)).';
-    writetable(identity,fullfile(options.OutputFolder,"labels_row_identity.csv"));
+    if strlength(options.TableOutputFolder) > 0
+        writetable(identity,fullfile(options.TableOutputFolder,"labels_row_identity.csv"));
+    end
 end
 end

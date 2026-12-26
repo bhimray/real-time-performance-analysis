@@ -14,10 +14,15 @@ assert(isempty(regexp(name, '[^A-Za-z0-9_-]', 'once')), ...
     'ecu:s4:ArtifactName', 'Use a simple objective name.');
 
 ecu.s4.support.ensureReadmeMap(folder);
+%save mat file
 save(fullfile(folder, name + ".mat"), 'artifact', '-v7.3');
+
+% Get the field name from artifact 
+% then create a CSV files for it
 fields = fieldnames(artifact);
 for index = 1:numel(fields)
     if options.ExportTables && istable(artifact.(fields{index}))
+        %write csv files
         writetable(artifact.(fields{index}), fullfile(folder, name + "_" + fields{index} + ".csv"));
     end
 end

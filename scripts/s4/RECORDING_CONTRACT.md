@@ -5,7 +5,7 @@ One row per complete acquired trajectory. Required columns:
 
 | Column | Meaning |
 | --- | --- |
-| Instance | Numeric scenario ID; first batch 1Ã¢â‚¬â€œ20 or 151Ã¢â‚¬â€œ160 |
+| Instance | Numeric scenario ID; first batch 1-20 or 151-160 for family1 |
 | Split | training or calibration; determined by the verified instance definition |
 | Recording | Unique source recording name, preserving warm/cold recording identity |
 | ReadableFile | Existing full readable MAT, variable record; raw input remains untouched |
@@ -15,14 +15,18 @@ One row per complete acquired trajectory. Required columns:
 | SampleMapFile | CSV with k and RecordIndex; bind to native task counters/job IDs |
 | DescriptorFile | Verified feature supplement MAT; no fabricated default values |
 | RunEvidenceFile | Measured closed-loop outcomes and full history trace |
-| BuildIdentity | Actual recording build identity; current source revision is not a substitute |
+| BuildIdentity | Actual recording build identity |
 
-Write file columns relative to the source checkout using forward slashes. Existing absolute paths are accepted for older manifests. Preserve acquisition build identity as provenance. See [portable path rules](HOWTO_regenerate_v1.md#portable-paths). Preserve
-native millisecond/sub-millisecond timestamps. A missing acquisition sample is not
-an early-finished run; record each case honestly rather than renumbering rows.
+Write file columns relative to the source checkout using forward slashes. Existing 
+absolute paths are accepted for older manifests. Preserve acquisition build identity 
+as provenance. See [portable path rules](HOWTO_regenerate_v1.md#portable-paths). Preserve
+native millisecond/sub-millisecond timestamps.
 
 ## Frozen evidence MAT
-Variables: `frozenEvidence` struct array, `provenance` struct.
+Variables: <br>
+    - `frozenEvidence` struct array,<br> 
+    - `provenance` struct.<br>
+
 Provenance: Recording, BuildIdentity, source channel names, dimensions, and original
 native clock/job association. Each element has Index and Time_s matching the importer.
 Extra canonical fields must agree with existing imported values, never replace them.
@@ -45,7 +49,8 @@ The existing descriptor builders supply scene/launch/history features first; the
 supplement supplies verified additional features by exact original RecordIndex.
 Supply provenance per replaced column, physical units, stage/job identity and method.
 
-Important expected columns: lead_speed_mps, lead_acceleration_mps2, target_speed_mps,
+Important expected columns: 
+lead_speed_mps, lead_acceleration_mps2, target_speed_mps,
 prediction_error_norm and, where needed, actual returned activity counts/changes.
 Prediction error is the scaled measured current state minus that same sample's
 prediction from its identified usable plan; store base job and prediction age.

@@ -66,17 +66,7 @@ for field = fields
     end
     xlabel(field,Interpreter="none"); ylabel('Required SQP iterations'); grid on
 end
-warm = labels(string(labels.start) == "warm",:);
-cold = labels(string(labels.start) == "cold",:);
-keys = {'instance','recording','k'};
-[found,order] = ismember(warm(:,keys),cold(:,keys),'rows');
-figures(end+1) = figure(Name="S4 cold versus warm");
-scatter( ...
-    warm.l_needed(found), ...
-    cold.l_needed(order(found)), ...
-    18, ...
-    'filled');
-xlabel('Warm required iterations'); ylabel('Cold required iterations'); grid on
+figures(end+1) = ecu.s4.plotting.plotRequiredIterations(labels);
 if isfield(dataset,'Traces') && ~isempty(dataset.Traces)
     figures(end+1) = figure(Name="S4 online effort over time");
     traces = dataset.Traces;
