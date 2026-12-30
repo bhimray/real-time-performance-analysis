@@ -14,3 +14,5 @@ Updated 2026-12-06. These items describe open work, not completed checks.
 Unresolved research requirements remain in [OPEN_QUESTIONS](../policies/OPEN_QUESTIONS.md).
 
 - Gate A target commissioning remains open: study IDs/arming/repetitions, timing instrumentation audit, load model/core mapping, acquisition/calibration and separate-day sessions. Convention check paused by user. See [completion plan](active/gate-a-completion-2026-12-17.md).
+
+- [Gate B-prime](active/gate-b-prime-sustained-2026-12-29.md) requires an isolated reset-and-solve wrapper and on-target cadence verification.

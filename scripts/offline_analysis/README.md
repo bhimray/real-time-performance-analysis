@@ -34,7 +34,7 @@ figures = plot_offline_analysis(results, ...
     SampleIndex=sampleIndex, Cap=iterationCap, Start=startMode);
 ```
 
-`create_solver` puts generated compiler files under `%LOCALAPPDATA%/ECUControl/offline/replay/` or the named reference profile folder to avoid Windows compiler path-length failures under the long OneDrive project path. All authored code and saved analysis results remain in the project. A matching build is reused. A change in configuration, source or toolchain rebuilds in the same named folder. The fingerprint is recorded inside `offline_build.mat`. `setup_environment` verifies the installed acados/library commit and compiler version, using valid local paths or the installed SDV dependency fallback. It does not rewrite `config/local.json`. The ready script saves `ConfigSourceFile` with its results. Neither the core nor this script modifies Simulink or the online solver build.
+`create_solver` puts generated compiler files under `<project-parent>/ECUControl/offline/replay/` or the named reference profile folder to avoid Windows compiler path-length failures under the long OneDrive project path. All authored code and saved analysis results remain in the project. A matching build is reused. A change in configuration, source or toolchain rebuilds in the same named folder. The fingerprint is recorded inside `offline_build.mat`. `setup_environment` verifies the installed acados/library commit and compiler version, using valid local paths or the installed SDV dependency fallback. It does not rewrite `config/local.json`. The ready script saves `ConfigSourceFile` with its results. Neither the core nor this script modifies Simulink or the online solver build.
 
 ## Run
 

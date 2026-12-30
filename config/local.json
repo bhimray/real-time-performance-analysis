@@ -1,12 +1,11 @@
 {
   "acados_root": "C:/Users/zxw240006/Documents/bxr240009/real-time-performance-analysis/dependencies/acados-v054",
   "casadi_root": "C:/Users/zxw240006/Documents/bxr240009/real-time-performance-analysis/dependencies/casadi-3.7.0",
-  "external_build_root": "C:\\Users\\bxr240009\\Downloads\\bim\\real-time-performance-analysis\\build\\desktop",
+  "acados_build_root": "C:/Users/zxw240006/Documents/bxr240009/real-time-performance-analysis-R2024b/buildSCALEXIO/host/acados",
+  "acados_install_root": "C:/Users/zxw240006/Documents/bxr240009/real-time-performance-analysis-R2024b/buildSCALEXIO/host/install",
+  "mingw_root": "C:/PROGRA~1/COMMON~1/dSPACE/GCC/14.2/x86_64",
+  "external_build_root": "",
   "external_results_root": "",
-  "notes": "Validated R2026b / MinGW 14.2.0 / acados 0.5.4 / CasADi 3.7.0 on 2026-10-29. Restart MATLAB after Java configuration.",
-  "mingw_root": "C:\\ProgramData\\MATLAB\\SupportPackages\\R2026b\\3P.instrset\\mingw_w64.instrset",
-  "tool_paths": [
-    "C:\\Users\\bxr240009\\AppData\\Local\\Programs\\Git\\cmd",
-    "C:\\Users\\bxr240009\\Downloads\\bim\\real-time-performance-analysis\\dependencies\\cmake\\cmake-3.31.8-windows-x86_64\\bin"
-  ]
+  "notes": "R2024b lab PC. Existing acados 0.5.4 Windows host libraries built with dSPACE GCC 14.2.0. OpenMP OFF. MATLAB MEX compatibility pending validation.",
+  "tool_paths": []
 }

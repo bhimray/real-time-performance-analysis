@@ -1,6 +1,6 @@
 function status = solverCacheStatus(config)
     %SOLVERCACHESTATUS Inspect existing online build files without loading or building a solver.
-    folder=fullfile(getenv('LOCALAPPDATA'),'ECUControl','offline','replay');
+    folder=fullfile(fileparts(ecu.project.root()),'ECUControl','offline','replay');
     recordFile=fullfile(folder,'offline_build.mat');
     status=struct('Folder',string(folder),'BuildRecordExists',isfile(recordFile), ...
         'JsonExists',isfile(fullfile(folder,'ocp.json')), ...

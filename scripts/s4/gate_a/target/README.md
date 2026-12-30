@@ -36,7 +36,7 @@ Use the existing target build toolchain. Header/API source is supplied; no targe
 library is prebuilt and no ConfigurationDesk project/core mapping is guessed.
 The standalone wsload.c under docs/wsload is a desktop reference, not a periodic
 target thread to launch inside this application. Reapply the cap patch after each
-solver regeneration. Build artifacts use LOCALAPPDATA/ECUControl/offline/eo_gate_timing*.
+solver regeneration. Build artifacts use <project-parent>/ECUControl/offline/eo_gate_timing*.
 
 ## Follow-on S6 (not performed by S4 preparation)
 Use the frozen library: 20 solves per record/load level, three sessions on separate
@@ -65,4 +65,12 @@ Reference docs/wsload/wsload.c is preserved. docs/wsload/README.md prescribes th
 
 Saved model: models/components/gateA_memory_load.slx. Tunable model-workspace gateLoadCacheLines defaults to 0. Outputs: cache_lines_applied, load_init_status, load_step_status, buffer_bytes. The native load task turnaround/counters/overruns must be selected separately in ControlDesk. K is a calibrated cache-line count, not a percentage. Set it from measured target calibration. The separate no-load-model application must omit this model entirely.
 
-Build command: run("scripts/s4/gate_a/run_build_gate_load.m"). It compiles the Windows test MEX and installs C/header/DSRT registration under LOCALAPPDATA/ECUControl/gate_a/memory_load; it does not build or deploy Linux. PC checks K=0 and K=100 passed with successful repeated initialization/termination at 1 ms. No target calibration/core mapping is certified.
+Build command: run("scripts/s4/gate_a/run_build_gate_load.m"). It compiles the Windows test MEX and installs C/header/DSRT registration under <project-parent>/ECUControl/gate_a/memory_load; it does not build or deploy Linux. PC checks K=0 and K=100 passed with successful repeated initialization/termination at 1 ms. No target calibration/core mapping is certified.
+
+
+Cache relocation (2026-12-29): ECUControl now resides at C:/Users/zxw240006/Documents/bxr240009/ECUControl, alongside the project checkout. Maintained MATLAB cache callers derive this location from fileparts(ecu.project.root()). Generated text manifests and saved report paths were relocated; historical build fingerprints retain their original source evidence. Regenerate SIC packaging when it still references the former LOCALAPPDATA directory. No target application was rebuilt or deployed by the relocation.
+
+
+## Tunable iteration cap (2026-12-29)
+The target replay model owns scalar double Simulink.Parameter gateIterationCap, default 5, Min=1, Max=200, ExportedGlobal. ReplayDriver consumes it as a tunable chart Parameter; existing signal ports and solver wiring are preserved. The driver rounds finite requests and clamps them to [1,200], latches the effective cap on the arm rising edge, overrides packed solver input 3166 (S-function input 14), logs it as commanded_cap, and compares returned iterations against it. Nonfinite requests cannot arm. Changing the effective cap while busy faults with failure_reason=7; change while idle, dearm/rearm for the next batch. Legacy function calls without the optional ninth cap argument retain default 5. Gate A uses 5; the sustained test can request 10, but sustained scheduling is separate work.
+Regenerate/rebuild the controller SIC/application and reload its SDF before locating gateIterationCap in ControlDesk. Parameter Min/Max are metadata; runtime rounding/clamping enforces the actual solver range. Diagram update and synthetic driver boundary/rounding/completion checks passed; target tunability and variable-path binding remain to be verified on the new build.

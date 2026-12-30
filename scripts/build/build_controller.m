@@ -48,7 +48,7 @@ if isfield(localConfig, 'external_build_root') && ...
 elseif ispc
     % A short cache avoids Windows compiler path-length failures and keeps
     % generated files away from OneDrive synchronization.
-    cacheRoot = fullfile(getenv('LOCALAPPDATA'), 'ECUControl', 'build');
+    cacheRoot = fullfile(fileparts(ecu.project.root()), 'ECUControl', 'build');
 
 else
     cacheRoot = fullfile(projectRoot, 'build');

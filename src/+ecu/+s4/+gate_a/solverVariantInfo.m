@@ -1,4 +1,4 @@
-﻿function info = solverVariantInfo(variant, options)
+function info = solverVariantInfo(variant, options)
 %SOLVERVARIANTINFO Explicit identities and stable S-function port contract.
 arguments
     variant (1,1) string {mustBeMember(variant,["full_iterates","no_iterates"])}
@@ -13,7 +13,7 @@ if variant == "no_iterates"
     label = "min";
 end
 name = "eo_gate_timing_" + label + "_" + suffix;
-folder = fullfile(getenv('LOCALAPPDATA'),'ECUControl','offline',name);
+folder = fullfile(fileparts(ecu.project.root()),'ECUControl','offline',name);
 outputs = ["u0","utraj","xtraj","pi_all","slack_values","solver_status", ...
     "cost_value","kkt_residuals","x1","cpu_time","cpu_time_qp","cpu_time_lin", ...
     "sqp_iter","qp_iteration_history","residual_history","history_length", ...

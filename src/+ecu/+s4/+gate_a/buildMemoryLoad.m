@@ -1,11 +1,11 @@
-﻿function report = buildMemoryLoad(options)
+function report = buildMemoryLoad(options)
 %BUILDMEMORYLOAD Compile the PC load MEX and register its target C dependencies.
 arguments
     options.AllowBuild (1,1) logical = false
 end
 root = ecu.project.root();
 source = fullfile(root,'scripts','s4','gate_a','target');
-folder = fullfile(getenv('LOCALAPPDATA'),'ECUControl','gate_a','memory_load');
+folder = fullfile(fileparts(ecu.project.root()),'ECUControl','gate_a','memory_load');
 assert(options.AllowBuild,'ecu:s4:LoadBuild','Enable AllowBuild to compile the load interface.');
 if ~isfolder(folder)
     mkdir(folder);

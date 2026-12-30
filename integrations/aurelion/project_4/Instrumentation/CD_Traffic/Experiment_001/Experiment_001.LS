@@ -54,8 +54,8 @@
         &lt;property name="DocumentGroup.Pinned" OwnerType="DevExpress.Xpf.Docking.DocumentGroup" DependencyPropertyType="System.Boolean"&gt;false&lt;/property&gt;
         &lt;property name="Name"&gt;Instrumentatioǹ7c̀095aab4c̀2d̀1b27̀2d̀4a30̀2d̀95b5̀2d̀4f98bc7b2ae9̀2f̀1&lt;/property&gt;
         &lt;property name="SerializableMDIBounds"&gt;0,0,NaN,NaN&lt;/property&gt;
-        &lt;property name="TabCaption" type="System.String"&gt;dashboard*&lt;/property&gt;
-        &lt;property name="Caption" type="System.String"&gt;dashboard*&lt;/property&gt;
+        &lt;property name="TabCaption" type="System.String"&gt;dashboard&lt;/property&gt;
+        &lt;property name="Caption" type="System.String"&gt;dashboard&lt;/property&gt;
       &lt;/property&gt;
       &lt;property name="Item4" isnull="true" iskey="true"&gt;
         &lt;property name="MDILocation"&gt;0,0&lt;/property&gt;
@@ -160,7 +160,7 @@
     &lt;/property&gt;
     &lt;property name="ManualClosedPanelsBarVisibility"&gt;false&lt;/property&gt;
     &lt;property name="ShowFloatWindowsInTaskbar"&gt;true&lt;/property&gt;
-    &lt;property name="RestoreLayoutOptions.FloatPanelsRestoreOffset" OwnerType="DevExpress.Xpf.Docking.RestoreLayoutOptions" DependencyPropertyType="System.Windows.Point"&gt;957,252&lt;/property&gt;
+    &lt;property name="RestoreLayoutOptions.FloatPanelsRestoreOffset" OwnerType="DevExpress.Xpf.Docking.RestoreLayoutOptions" DependencyPropertyType="System.Windows.Point"&gt;425,164&lt;/property&gt;
   &lt;/property&gt;
 &lt;/XtraSerializer&gt;</RelativeDocumentPlacement>
 		</window>
@@ -239,7 +239,7 @@
 					<ViewFlags type="key">1</ViewFlags>
 					<item>
 						<Name type="key">2d6b583b-84fb-4faa-a77f-2008991a3174</Name>
-						<ViewFlags type="key">65</ViewFlags>
+						<ViewFlags type="key">1</ViewFlags>
 						<item>
 							<Name type="key">Application_001.sdf</Name>
 							<ViewFlags type="key">1</ViewFlags>
@@ -282,7 +282,7 @@
 						</item>
 						<item>
 							<Name type="key">6526de05-00e5-4cc3-ad4c-7618efbe38ff</Name>
-							<ViewFlags type="key">4</ViewFlags>
+							<ViewFlags type="key">1</ViewFlags>
 							<item>
 								<ViewFlags type="key">1</ViewFlags>
 								<item>
@@ -293,7 +293,7 @@
 						</item>
 						<item>
 							<Name type="key">57526677-9d24-426b-ba16-7de5d5d1bac8</Name>
-							<ViewFlags type="key">0</ViewFlags>
+							<ViewFlags type="key">5</ViewFlags>
 							<item>
 								<ViewFlags type="key">1</ViewFlags>
 								<item>
@@ -430,8 +430,8 @@
 			</Layout13>
 		</Layouts>
 	</Instrumentation>
+	<PythonScriptComponent/>
 	<XILAPIEESPort>
 		<ErrorConfigurationDocuments Version="1"/>
 	</XILAPIEESPort>
-	<PythonScriptComponent/>
 </Root>

@@ -87,7 +87,7 @@ buildConfig.model_name = ['eo_' folderName];
 buildSettings = ecu.offline_analysis.solver_build_settings(buildConfig,projectRoot,environment);
 
 % A short local path avoids Windows compiler path-length limits.
-buildFolder = fullfile(getenv('LOCALAPPDATA'), 'ECUControl', 'offline', folderName);
+buildFolder = fullfile(fileparts(ecu.project.root()), 'ECUControl', 'offline', folderName);
 sourceFolder = fullfile(buildFolder, 'c_generated_code');
 mexFolder = fullfile(buildFolder, 'mex_interface');
 solverJson = fullfile(buildFolder, 'ocp.json');

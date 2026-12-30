@@ -19,7 +19,7 @@ run("scripts/s4/gate_a/run_build_gate_solver.m")
 
 The script creates `gateSolver` and `gateBuild`. `allowBuild=true` authorizes compilation when needed; set false for reuse only. The saved cache must match numerical settings, templates, patches and generated compilation inputs. The S-function MEX is compiled separately from the native solver. Linux registration prepares dependency packaging; it does not build or deploy the SCALEXIO application.
 
-Caches are under `%LOCALAPPDATA%/ECUControl/offline/eo_gate_timing_full_target` and `eo_gate_timing_min_target`. Each contains offline_build.mat, variant_build_manifest.mat/json, its own generated code/MEX and gate_target_registration.json. The native-only identities use `_pc` instead of `_target`; the systematic entry builds the Simulink-capable variant.
+Caches are under `<project-parent>/ECUControl/offline/eo_gate_timing_full_target` and `eo_gate_timing_min_target`. Each contains offline_build.mat, variant_build_manifest.mat/json, its own generated code/MEX and gate_target_registration.json. The native-only identities use `_pc` instead of `_target`; the systematic entry builds the Simulink-capable variant.
 
 BuildId identifies variant plus MEX hash. MAT manifests retain configuration, factory/template source evidence and generated C/header hashes. Linux registration retains source/header/archive hashes and avoids ordinary-controller solver sources. A changed source/header/settings/MEX requires rebuilding; do not hand-edit a MEX/cache and call it validated.
 

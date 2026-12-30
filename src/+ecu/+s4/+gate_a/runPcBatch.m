@@ -44,7 +44,7 @@ end
 assert(all(isfinite(packed), 'all'), 'ecu:s4:ReplayFinite', 'Nonfinite replay input.');
 %% Resolve the PC solver interface
 sFunctionName = 'acados_solver_sfunction_eo_gate_timing_target';
-folder = fullfile(getenv('LOCALAPPDATA'), 'ECUControl', 'offline', 'eo_gate_timing_target');
+folder = fullfile(fileparts(ecu.project.root()), 'ECUControl', 'offline', 'eo_gate_timing_target');
 addpath(fullfile(folder, 'c_generated_code'));
 assert(exist(sFunctionName, 'file') == 3, 'ecu:s4:ReplayMex', 'Build the timing S-function MEX first.');
 %% Load the existing replay harness and assign this library

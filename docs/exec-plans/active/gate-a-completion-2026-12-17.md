@@ -194,3 +194,9 @@ Deliverable tracking: scripts/s4/gate_a/DELIVERABLES.md lists PC passes, prepare
 Target rec1_003 audit: operational zero-load replay passed all 200 result/count/iteration checks. 79 controller overruns; load zero. Next-sample turnaround association observed with exact one-call counter increment in all 200. Nine recorder channels and provenance manifest remain open. Report: data/S4/F1/gate_a/dry_run/commission_rec1_003/README.md. No calibration/study verdict or overrun-policy change.
 
 2026-12-18: Reconciled tracker/plan, added standalone rec1_004 audit with explicit limitations; original filename/checksum reconciliation remains pending, separated S4 preparation from S6 execution. No new target work performed.
+
+## Presentation maintenance | 2026-12-29
+
+At each verified study milestone update the [S6 presentation](../../build-and-platforms/S6_PRESENTATION.md) alongside the [lab runbook](../../build-and-platforms/S6_SCALEXIO_PROCEDURE.md). Preserve the decision history. Record source paths and checksums, hardware/build settings, capture flow, measured counts and exceptions, supporting tables, reason for the decision and next action. Keep operator reports, lab calibration, formal acquisition and office analysis distinct.
+
+Current order supersedes earlier scheduling notes. Verify the proposed 121 ms setting derived from the 50 ms pilot, collect three sustained runs, restore Day 1 settings and collect Gate A Day 2 including controller only. Day 1 is operator-reported. Day 3 remains deferred and the two-day reading provisional. No formal conclusions yet.

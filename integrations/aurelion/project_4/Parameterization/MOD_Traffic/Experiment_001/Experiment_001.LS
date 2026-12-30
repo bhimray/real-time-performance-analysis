@@ -74,5 +74,4 @@
 			</item>
 		</viewflags>
 	</ProjectExperiment>
-	<Interpreter/>
 </Root>

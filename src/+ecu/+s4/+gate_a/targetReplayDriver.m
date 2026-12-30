@@ -1,12 +1,21 @@
 function [inputs, done, fault, execute, meta] = targetReplayDriver( ...
-    data, schedule, controls, ack, valid, resultId, iterations, status)
+    data, schedule, controls, ack, valid, resultId, iterations, status, requestedCap)
 %TARGETREPLAYDRIVER Armed fixed-work replay with explicit trial identities.
 %#codegen
 % controls: arm, abort, session, condition, load%, K, repetitions, warmup, settleSteps.
 % schedule: one [record_id, repetition_id] row per measured attempt.
 % Phases: idle=0, reset=1, solve=2, await=3, done=4, fault=5.
-persistent phase trial completed nextId activeId saved lastArm errorCode settling resetWait
+if nargin < 9
+    requestedCap = 5;
+end
+capFinite = isfinite(requestedCap);
+cap = 5;
+if capFinite
+    cap = min(200, max(1, round(requestedCap)));
+end
+persistent phase trial completed nextId activeId saved lastArm errorCode settling resetWait savedCap
 if isempty(phase)
+    savedCap = 5;
     phase = 0;
     trial = 1;
     completed = 0;
@@ -23,12 +32,13 @@ busy = phase >= 1 && phase <= 3;
 if busy && controls(2) ~= 0
     phase = 5;
     errorCode = 6;
-elseif busy && any(controls(3:9) ~= saved(3:9))
+elseif busy && (~capFinite || cap ~= savedCap || any(controls(3:9) ~= saved(3:9)))
     phase = 5;
     errorCode = 7;
 elseif arm && ~lastArm && ~busy
     saved = controls;
-    legal = all(isfinite(controls)) && all(controls == floor(controls)) && ...
+    savedCap = cap;
+    legal = capFinite && all(isfinite(controls)) && all(controls == floor(controls)) && ...
         controls(2) == 0 && controls(3) >= 1 && any(controls(4) == [0; 1]) && ...
         any(controls(5) == [0; 1; 2; 5; 10; 25; 50; 75; 100]) && ...
         controls(6) >= 0 && controls(7) >= 1 && ...
@@ -72,7 +82,7 @@ elseif phase == 2
     elseif resultId ~= activeId
         phase = 5;
         errorCode = 3;
-    elseif iterations ~= 5
+    elseif iterations ~= savedCap
         phase = 5;
         errorCode = 4;
     elseif ~any(status == [0; 2; 3; 7])
@@ -119,13 +129,14 @@ inputs = zeros(3169, 1);
 inputs(1:1189) = data(1:1189, recordId);
 inputs(1190) = double(phase == 1);
 inputs(1191:3166) = data(1190:3165, recordId);
+inputs(3166) = savedCap; % Runtime cap overrides the frozen cap-5 payload.
 inputs(3167) = double(phase == 2);
 inputs(3168) = activeId;
 inputs(3169) = trial - 1;
 execute = double((phase == 1 && settling == 0) || phase == 2);
 done = double(phase == 4);
 fault = double(phase == 5);
-meta = [saved(3); saved(4); repetitionId; activeId; recordId; 5; ...
+meta = [saved(3); saved(4); repetitionId; activeId; recordId; savedCap; ...
     phase; double(arm); double(phase >= 1 && phase <= 3); errorCode; ...
     saved(5); saved(6); saved(4); saved(8); expected; completed; recordId];
 end
