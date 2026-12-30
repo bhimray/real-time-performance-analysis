@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<VariableDescriptionMetaData SchemaVersion="1">
+  <SerializedFileName>Application_002_No_Load_Model.vdp</SerializedFileName>
+  <IsActive>true</IsActive>
+  <FileName>Application_002_No_Load_Model.sdf</FileName>
+  <VariableDescriptionSourcePathAndFileName>..\Project_001_GATE_A_PREP\Application_002_No_Load_Model\Build Results\Application_002_No_Load_Model.sdf</VariableDescriptionSourcePathAndFileName>
+  <ImportOptions>
+    <DisableLookupDetection>false</DisableLookupDetection>
+    <MeasurementArrayOmitThreshold>10000</MeasurementArrayOmitThreshold>
+    <ValueBlockOmitThreshold>10000</ValueBlockOmitThreshold>
+  </ImportOptions>
+  <BuildResultXilMapping>
+    <IsActive>false</IsActive>
+    <FileName />
+    <SourcePathAndFileName />
+  </BuildResultXilMapping>
+</VariableDescriptionMetaData>

@@ -1,0 +1,1078 @@
+<*GNU-Linker-generated-mapfile*>
+generated for SCALEXIO platform
+collect2 version 13.3.0
+C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../lib/gcc/x86_64-linux-gnu/13.3.0/../../../../x86_64-linux-gnu/bin/ld.exe -plugin C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../libexec/gcc/x86_64-linux-gnu/13.3.0/liblto_plugin.dll -plugin-opt=C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../libexec/gcc/x86_64-linux-gnu/13.3.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\Users\ZXW240~1\AppData\Local\Temp\cc5SGIXj.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --sysroot=C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu --build-id --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o C:/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/Compile/results/gateA_memory_load.lkversion C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/crt1.o C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/crti.o C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../lib/gcc/x86_64-linux-gnu/13.3.0/crtbegin.o -LC:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../lib/gcc/x86_64-linux-gnu/13.3.0 -LC:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../lib/gcc -LC:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/../lib64 -LC:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../lib/gcc/x86_64-linux-gnu/13.3.0/../../../../x86_64-linux-gnu/lib -LC:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib -v --unresolved-symbols=ignore-all -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../lib/gcc/x86_64-linux-gnu/13.3.0/crtend.o C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/crtn.o
+GNU ld (GNU Binutils) 2.41
+Archive member included to satisfy reference by file (symbol)
+
+lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load_dsrtmdlfcn.c.o)
+                              CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/dssimengine_accesspoint.cpp.o (gateA_memory_load_DSRTInitMdl)
+lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load_dsrttf.c.o)
+                              CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_task.cpp.o (gateA_memory_load_DSRTMdlOutputs0)
+lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load.c.o)
+                              lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load_dsrttf.c.o) (gateA_memory_load_output)
+lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load_data.c.o)
+                              lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load.c.o) (gateA_memory_load_P)
+lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load_dsrtvdf.c.o)
+                              lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load.c.o) (gateA_memory_load_rti_init_trc_pointers)
+lib/gateA_memory_load/libgateA_memory_load.a(gate_memory_load_sfun.c.o)
+                              lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load.c.o) (gate_memory_load_sfun)
+lib/gateA_memory_load/libgateA_memory_load.a(gate_memory_load.c.o)
+                              lib/gateA_memory_load/libgateA_memory_load.a(gate_memory_load_sfun.c.o) (gate_memory_init)
+
+Merging program properties
+
+Removed property 0xc0010001 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../lib/gcc/x86_64-linux-gnu/13.3.0/crtbeginS.o (0x1)
+Removed property 0xc0010002 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../lib/gcc/x86_64-linux-gnu/13.3.0/crtbeginS.o (0x0)
+Removed property 0xc0000002 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (0x3) and CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/mdladapter_mdlfunctions.cpp.o (not found)
+Removed property 0xc0010001 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/mdladapter_mdlfunctions.cpp.o (0x1)
+Removed property 0xc0010002 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/mdladapter_mdlfunctions.cpp.o (0x0)
+Removed property 0xc0010001 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/mdlCode_ap.cpp.o (0x1)
+Removed property 0xc0010002 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/mdlCode_ap.cpp.o (0x0)
+Removed property 0xc0010001 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/data_in_ap.cpp.o (0x1)
+Removed property 0xc0010002 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/data_in_ap.cpp.o (0x0)
+Removed property 0xc0010001 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/data_out_ap.cpp.o (0x1)
+Removed property 0xc0010002 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/data_out_ap.cpp.o (0x0)
+Removed property 0xc0010001 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/fm_entry_ap.cpp.o (0x1)
+Removed property 0xc0010002 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/fm_entry_ap.cpp.o (0x0)
+Removed property 0xc0010001 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/fm_exit_ap.cpp.o (0x1)
+Removed property 0xc0010002 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/fm_exit_ap.cpp.o (0x0)
+Removed property 0xc0010001 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/dssimengine_accesspoint.cpp.o (0x9)
+Removed property 0xc0010002 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/dssimengine_accesspoint.cpp.o (0x5)
+Removed property 0xc0010001 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and CMakeFiles/gateA_memory_load_2.dir/C_/Program_Files/dSPACE_ConfigurationDesk_2025-B_(25.4)/ConfigurationDesk/EmbeddedSW/Src/dssimengine_api.cpp.o (0x1)
+Removed property 0xc0010002 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and CMakeFiles/gateA_memory_load_2.dir/C_/Program_Files/dSPACE_ConfigurationDesk_2025-B_(25.4)/ConfigurationDesk/EmbeddedSW/Src/dssimengine_api.cpp.o (0x0)
+Removed property 0xc0010001 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and CMakeFiles/gateA_memory_load_2.dir/C_/Program_Files/dSPACE_ConfigurationDesk_2025-B_(25.4)/ConfigurationDesk/EmbeddedSW/Src/dssimengine_main.cpp.o (0x19)
+Removed property 0xc0010002 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and CMakeFiles/gateA_memory_load_2.dir/C_/Program_Files/dSPACE_ConfigurationDesk_2025-B_(25.4)/ConfigurationDesk/EmbeddedSW/Src/dssimengine_main.cpp.o (0x5)
+Removed property 0xc0010001 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_task.cpp.o (0x19)
+Removed property 0xc0010002 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_task.cpp.o (0x5)
+Removed property 0xc0010001 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_taskap.cpp.o (0x19)
+Removed property 0xc0010002 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_taskap.cpp.o (0x5)
+Removed property 0xc0010001 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_simengineap.cpp.o (0x19)
+Removed property 0xc0010002 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_simengineap.cpp.o (0x5)
+Removed property 0xc0010001 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/IOCode_Data.cpp.o (0x1)
+Removed property 0xc0010002 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/IOCode_Data.cpp.o (0x0)
+Removed property 0xc0010001 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load_dsrtmdlfcn.c.o) (0x1)
+Removed property 0xc0010002 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load_dsrtmdlfcn.c.o) (0x0)
+Removed property 0xc0010001 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load_dsrttf.c.o) (0x1)
+Removed property 0xc0010002 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load_dsrttf.c.o) (0x0)
+Removed property 0xc0010001 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load.c.o) (0x19)
+Removed property 0xc0010002 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load.c.o) (0x5)
+Removed property 0xc0010001 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load_data.c.o) (0x1)
+Removed property 0xc0010002 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load_data.c.o) (0x0)
+Removed property 0xc0010001 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load_dsrtvdf.c.o) (0x1)
+Removed property 0xc0010002 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load_dsrtvdf.c.o) (0x0)
+Removed property 0xc0010001 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and lib/gateA_memory_load/libgateA_memory_load.a(gate_memory_load_sfun.c.o) (0x19)
+Removed property 0xc0010002 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and lib/gateA_memory_load/libgateA_memory_load.a(gate_memory_load_sfun.c.o) (0x5)
+Removed property 0xc0010001 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and lib/gateA_memory_load/libgateA_memory_load.a(gate_memory_load.c.o) (0x1)
+Removed property 0xc0010002 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and lib/gateA_memory_load/libgateA_memory_load.a(gate_memory_load.c.o) (0x1)
+Removed property 0xc0000002 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../lib/gcc/x86_64-linux-gnu/13.3.0/crtendS.o (0x3)
+Removed property 0xc0010001 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../lib/gcc/x86_64-linux-gnu/13.3.0/crtendS.o (0x1)
+Removed property 0xc0010002 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../lib/gcc/x86_64-linux-gnu/13.3.0/crtendS.o (0x0)
+Removed property 0xc0000002 to merge C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o (not found) and C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/crtn.o (0x3)
+
+As-needed library included to satisfy reference by file (symbol)
+
+libDsRealTimeTestingRP.so.1   CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_task.cpp.o (dsrtt_script_service_post_computation)
+
+Discarded input sections
+
+ .note.GNU-stack
+                0x0000000000000000        0x0 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+ .note.gnu.property
+                0x0000000000000000       0x20 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/crti.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/crti.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../lib/gcc/x86_64-linux-gnu/13.3.0/crtbeginS.o
+ .note.gnu.property
+                0x0000000000000000       0x50 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../lib/gcc/x86_64-linux-gnu/13.3.0/crtbeginS.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/mdladapter_mdlfunctions.cpp.o
+ .note.gnu.property
+                0x0000000000000000       0x30 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/mdladapter_mdlfunctions.cpp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/mdlCode_ap.cpp.o
+ .note.gnu.property
+                0x0000000000000000       0x30 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/mdlCode_ap.cpp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/data_in_ap.cpp.o
+ .note.gnu.property
+                0x0000000000000000       0x30 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/data_in_ap.cpp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/data_out_ap.cpp.o
+ .note.gnu.property
+                0x0000000000000000       0x30 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/data_out_ap.cpp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/fm_entry_ap.cpp.o
+ .note.gnu.property
+                0x0000000000000000       0x30 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/fm_entry_ap.cpp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/fm_exit_ap.cpp.o
+ .note.gnu.property
+                0x0000000000000000       0x30 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/fm_exit_ap.cpp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/dssimengine_accesspoint.cpp.o
+ .note.gnu.property
+                0x0000000000000000       0x30 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/dssimengine_accesspoint.cpp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 CMakeFiles/gateA_memory_load_2.dir/C_/Program_Files/dSPACE_ConfigurationDesk_2025-B_(25.4)/ConfigurationDesk/EmbeddedSW/Src/dssimengine_api.cpp.o
+ .note.gnu.property
+                0x0000000000000000       0x30 CMakeFiles/gateA_memory_load_2.dir/C_/Program_Files/dSPACE_ConfigurationDesk_2025-B_(25.4)/ConfigurationDesk/EmbeddedSW/Src/dssimengine_api.cpp.o
+ .group         0x0000000000000000        0x8 CMakeFiles/gateA_memory_load_2.dir/C_/Program_Files/dSPACE_ConfigurationDesk_2025-B_(25.4)/ConfigurationDesk/EmbeddedSW/Src/dssimengine_main.cpp.o
+ .group         0x0000000000000000        0xc CMakeFiles/gateA_memory_load_2.dir/C_/Program_Files/dSPACE_ConfigurationDesk_2025-B_(25.4)/ConfigurationDesk/EmbeddedSW/Src/dssimengine_main.cpp.o
+ .group         0x0000000000000000        0xc CMakeFiles/gateA_memory_load_2.dir/C_/Program_Files/dSPACE_ConfigurationDesk_2025-B_(25.4)/ConfigurationDesk/EmbeddedSW/Src/dssimengine_main.cpp.o
+ .group         0x0000000000000000        0xc CMakeFiles/gateA_memory_load_2.dir/C_/Program_Files/dSPACE_ConfigurationDesk_2025-B_(25.4)/ConfigurationDesk/EmbeddedSW/Src/dssimengine_main.cpp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 CMakeFiles/gateA_memory_load_2.dir/C_/Program_Files/dSPACE_ConfigurationDesk_2025-B_(25.4)/ConfigurationDesk/EmbeddedSW/Src/dssimengine_main.cpp.o
+ .note.gnu.property
+                0x0000000000000000       0x30 CMakeFiles/gateA_memory_load_2.dir/C_/Program_Files/dSPACE_ConfigurationDesk_2025-B_(25.4)/ConfigurationDesk/EmbeddedSW/Src/dssimengine_main.cpp.o
+ .group         0x0000000000000000        0x8 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_task.cpp.o
+ .group         0x0000000000000000        0xc CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_task.cpp.o
+ .group         0x0000000000000000        0xc CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_task.cpp.o
+ .group         0x0000000000000000        0xc CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_task.cpp.o
+ .data.rel.local.DW.ref.__gxx_personality_v0
+                0x0000000000000000        0x8 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_task.cpp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_task.cpp.o
+ .note.gnu.property
+                0x0000000000000000       0x30 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_task.cpp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_taskap.cpp.o
+ .note.gnu.property
+                0x0000000000000000       0x30 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_taskap.cpp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_simengineap.cpp.o
+ .note.gnu.property
+                0x0000000000000000       0x30 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_simengineap.cpp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/IOCode_Data.cpp.o
+ .note.gnu.property
+                0x0000000000000000       0x30 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/IOCode_Data.cpp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load_dsrtmdlfcn.c.o)
+ .note.gnu.property
+                0x0000000000000000       0x30 lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load_dsrtmdlfcn.c.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load_dsrttf.c.o)
+ .note.gnu.property
+                0x0000000000000000       0x30 lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load_dsrttf.c.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load.c.o)
+ .note.gnu.property
+                0x0000000000000000       0x30 lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load.c.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load_data.c.o)
+ .note.gnu.property
+                0x0000000000000000       0x30 lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load_data.c.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load_dsrtvdf.c.o)
+ .note.gnu.property
+                0x0000000000000000       0x30 lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load_dsrtvdf.c.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 lib/gateA_memory_load/libgateA_memory_load.a(gate_memory_load_sfun.c.o)
+ .note.gnu.property
+                0x0000000000000000       0x30 lib/gateA_memory_load/libgateA_memory_load.a(gate_memory_load_sfun.c.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 lib/gateA_memory_load/libgateA_memory_load.a(gate_memory_load.c.o)
+ .note.gnu.property
+                0x0000000000000000       0x30 lib/gateA_memory_load/libgateA_memory_load.a(gate_memory_load.c.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../lib/gcc/x86_64-linux-gnu/13.3.0/crtendS.o
+ .note.gnu.property
+                0x0000000000000000       0x50 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../lib/gcc/x86_64-linux-gnu/13.3.0/crtendS.o
+ .note.gnu.property
+                0x0000000000000000       0x20 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/crtn.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/crtn.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+LOAD C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+LOAD C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/crti.o
+LOAD C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../lib/gcc/x86_64-linux-gnu/13.3.0/crtbeginS.o
+                0x0000000000000000                _DSPACE_START = 0x0
+LOAD CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/mdladapter_mdlfunctions.cpp.o
+LOAD CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/mdlCode_ap.cpp.o
+LOAD CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/data_in_ap.cpp.o
+LOAD CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/data_out_ap.cpp.o
+LOAD CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/fm_entry_ap.cpp.o
+LOAD CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/fm_exit_ap.cpp.o
+LOAD CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/dssimengine_accesspoint.cpp.o
+LOAD CMakeFiles/gateA_memory_load_2.dir/C_/Program_Files/dSPACE_ConfigurationDesk_2025-B_(25.4)/ConfigurationDesk/EmbeddedSW/Src/dssimengine_api.cpp.o
+LOAD CMakeFiles/gateA_memory_load_2.dir/C_/Program_Files/dSPACE_ConfigurationDesk_2025-B_(25.4)/ConfigurationDesk/EmbeddedSW/Src/dssimengine_main.cpp.o
+LOAD CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_task.cpp.o
+LOAD CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_taskap.cpp.o
+LOAD CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_simengineap.cpp.o
+LOAD CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/IOCode_Data.cpp.o
+START GROUP
+LOAD C:/Program Files/dSPACE ConfigurationDesk 2025-B (25.4)/SCALEXIO/lib64/libdscandrv.so
+LOAD C:/Program Files/dSPACE ConfigurationDesk 2025-B (25.4)/SCALEXIO/lib64/libdslindrv.so
+LOAD C:/Program Files/dSPACE ConfigurationDesk 2025-B (25.4)/SCALEXIO/lib64/libdsethernetinterfacemanagementdrv.so
+END GROUP
+LOAD C:/Program Files/dSPACE ConfigurationDesk 2025-B (25.4)/SCALEXIO/lib64/libDsRtLib.so
+LOAD lib/gateA_memory_load/libgateA_memory_load.a
+LOAD C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/../lib64/libstdc++.so
+LOAD C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/lib/libm.so
+START GROUP
+LOAD C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/lib\libm.so.6
+LOAD C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/lib\libmvec.so.1
+END GROUP
+LOAD C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/../lib64/libgcc_s.so
+START GROUP
+LOAD C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/../lib64\libgcc_s.so.1
+LOAD C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../lib/gcc/x86_64-linux-gnu/13.3.0\libgcc.a
+END GROUP
+LOAD C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../lib/gcc/x86_64-linux-gnu/13.3.0\libgcc.a
+LOAD C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/lib/libc.so
+START GROUP
+LOAD C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/lib\libc.so.6
+LOAD C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/lib\libc_nonshared.a
+LOAD C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/lib\ld-linux-x86-64.so.2
+END GROUP
+LOAD C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/../lib64/libgcc_s.so
+START GROUP
+LOAD C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/../lib64\libgcc_s.so.1
+LOAD C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../lib/gcc/x86_64-linux-gnu/13.3.0\libgcc.a
+END GROUP
+LOAD C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../lib/gcc/x86_64-linux-gnu/13.3.0\libgcc.a
+LOAD C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../lib/gcc/x86_64-linux-gnu/13.3.0/crtendS.o
+LOAD C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/crtn.o
+                [!provide]                        PROVIDE (__executable_start = SEGMENT_START ("text-segment", 0x0))
+                0x0000000000000318                . = (SEGMENT_START ("text-segment", 0x0) + SIZEOF_HEADERS)
+
+.interp         0x0000000000000318       0x1c
+ *(.interp)
+ .interp        0x0000000000000318       0x1c C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+
+.note.gnu.property
+                0x0000000000000338       0x20
+ .note.gnu.property
+                0x0000000000000338       0x20 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+
+.note.gnu.build-id
+                0x0000000000000358       0x24
+ *(.note.gnu.build-id)
+ .note.gnu.build-id
+                0x0000000000000358       0x24 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+
+.note.ABI-tag   0x000000000000037c       0x20
+ .note.ABI-tag  0x000000000000037c       0x20 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+
+.hash           0x00000000000003a0      0x184
+ *(.hash)
+ .hash          0x00000000000003a0      0x184 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+
+.gnu.hash       0x0000000000000528       0x24
+ *(.gnu.hash)
+ .gnu.hash      0x0000000000000528       0x24 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+
+.dynsym         0x0000000000000550      0x570
+ *(.dynsym)
+ .dynsym        0x0000000000000550      0x570 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+
+.dynstr         0x0000000000000ac0      0x880
+ *(.dynstr)
+ .dynstr        0x0000000000000ac0      0x880 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+
+.gnu.version    0x0000000000001340       0x74
+ *(.gnu.version)
+ .gnu.version   0x0000000000001340       0x74 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+
+.gnu.version_d  0x00000000000013b8        0x0
+ *(.gnu.version_d)
+ .gnu.version_d
+                0x00000000000013b8        0x0 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+
+.gnu.version_r  0x00000000000013b8       0xa0
+ *(.gnu.version_r)
+ .gnu.version_r
+                0x00000000000013b8       0xa0 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+
+.rela.dyn       0x0000000000001458      0x858
+ *(.rela.init)
+ *(.rela.text .rela.text.* .rela.gnu.linkonce.t.*)
+ *(.rela.fini)
+ *(.rela.rodata .rela.rodata.* .rela.gnu.linkonce.r.*)
+ *(.rela.data .rela.data.* .rela.gnu.linkonce.d.*)
+ .rela.data.rel.ro
+                0x0000000000001458        0x0 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+ .rela.data.rel.local
+                0x0000000000001458       0x18 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+ .rela.data.rel.ro._ZTI18DsCApplicationMain
+                0x0000000000001470       0x48 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+ .rela.data.rel.ro._ZTV18DsCApplicationMain
+                0x00000000000014b8       0xd8 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+ .rela.data.rel
+                0x0000000000001590       0xa8 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+ .rela.data.rel.local.DW.ref.__gxx_personality_v0
+                0x0000000000001638       0x18 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+ .rela.data.rel.ro._ZTI24DsCRtosAlPeriodic_Task_2
+                0x0000000000001650       0x48 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+ .rela.data.rel.ro._ZTV24DsCRtosAlPeriodic_Task_2
+                0x0000000000001698       0x78 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+ .rela.data.rel.ro.local
+                0x0000000000001710       0x18 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+ *(.rela.tdata .rela.tdata.* .rela.gnu.linkonce.td.*)
+ *(.rela.tbss .rela.tbss.* .rela.gnu.linkonce.tb.*)
+ *(.rela.ctors)
+ *(.rela.dtors)
+ *(.rela.got)
+ .rela.got      0x0000000000001728      0x4f8 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+ *(.rela.bss .rela.bss.* .rela.gnu.linkonce.b.*)
+ .rela.bss      0x0000000000001c20        0x0 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+ *(.rela.ldata .rela.ldata.* .rela.gnu.linkonce.l.*)
+ *(.rela.lbss .rela.lbss.* .rela.gnu.linkonce.lb.*)
+ *(.rela.lrodata .rela.lrodata.* .rela.gnu.linkonce.lr.*)
+ *(.rela.ifunc)
+ .rela.ifunc    0x0000000000001c20        0x0 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+ .rela.fini_array
+                0x0000000000001c20       0x18 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+ .rela.init_array
+                0x0000000000001c38       0x78 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+ .rela.eh_frame
+                0x0000000000001cb0        0x0 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+
+.rela.plt       0x0000000000001cb0        0x0
+ *(.rela.plt)
+ .rela.plt      0x0000000000001cb0        0x0 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+ *(.rela.iplt)
+
+.relr.dyn
+ *(.relr.dyn)
+                0x0000000000002000                . = ALIGN (CONSTANT (MAXPAGESIZE))
+
+.init           0x0000000000002000       0x1b
+ *(SORT_NONE(.init))
+ .init          0x0000000000002000       0x16 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/crti.o
+                0x0000000000002000                _init
+ .init          0x0000000000002016        0x5 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/crtn.o
+
+.plt            0x0000000000002020       0x10
+ *(.plt)
+ .plt           0x0000000000002020       0x10 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+ *(.iplt)
+
+.plt.got        0x0000000000002030        0x8
+ *(.plt.got)
+ .plt.got       0x0000000000002030        0x8 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+                0x0000000000002030                __cxa_finalize@@GLIBC_2.2.5
+
+.plt.sec
+ *(.plt.sec)
+
+.text           0x0000000000002040     0x1dd2
+ *(.text.unlikely .text.*_unlikely .text.unlikely.*)
+ .text.unlikely
+                0x0000000000002040       0x1a CMakeFiles/gateA_memory_load_2.dir/C_/Program_Files/dSPACE_ConfigurationDesk_2025-B_(25.4)/ConfigurationDesk/EmbeddedSW/Src/dssimengine_main.cpp.o
+ .text.unlikely
+                0x000000000000205a       0x1a CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_task.cpp.o
+ *(.text.exit .text.exit.*)
+ *(.text.startup .text.startup.*)
+ *fill*         0x0000000000002074        0xc 
+ .text.startup  0x0000000000002080       0x29 CMakeFiles/gateA_memory_load_2.dir/C_/Program_Files/dSPACE_ConfigurationDesk_2025-B_(25.4)/ConfigurationDesk/EmbeddedSW/Src/dssimengine_main.cpp.o
+                0x0000000000002080                __registerApplDsCApplicationMain()
+ *fill*         0x00000000000020a9        0x7 
+ .text.startup  0x00000000000020b0       0x12 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_simengineap.cpp.o
+                0x00000000000020b0                __registerRTTMPConfig()
+ *fill*         0x00000000000020c2        0xe 
+ .text.startup  0x00000000000020d0       0x14 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/IOCode_Data.cpp.o
+                0x00000000000020d0                __registerResourceg_ResourceMap()
+ *(.text.hot .text.hot.*)
+ *(SORT_BY_NAME(.text.sorted.*))
+ *(.text .stub .text.* .gnu.linkonce.t.*)
+ *fill*         0x00000000000020e4        0xc 
+ .text          0x00000000000020f0       0x26 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+                0x00000000000020f0                _start
+ .text          0x0000000000002116        0x0 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/crti.o
+ *fill*         0x0000000000002116        0xa 
+ .text          0x0000000000002120       0xb9 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../lib/gcc/x86_64-linux-gnu/13.3.0/crtbeginS.o
+ *fill*         0x00000000000021d9        0x7 
+ .text          0x00000000000021e0       0x48 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/mdladapter_mdlfunctions.cpp.o
+                0x00000000000021e0                gateA_memory_load_APTerminateSimulation
+                0x00000000000021f0                gateA_memory_load_APLastApplStateStopped
+                0x0000000000002210                gateA_memory_load_APStopSimulation
+                0x0000000000002220                gateA_memory_load_APPrintMessage
+ .text          0x0000000000002228        0x0 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/mdlCode_ap.cpp.o
+ .text          0x0000000000002228        0x0 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/data_in_ap.cpp.o
+ *fill*         0x0000000000002228        0x8 
+ .text          0x0000000000002230       0x31 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/data_out_ap.cpp.o
+                0x0000000000002230                ap_write_gateA_memory_load_Outport1_P1
+                0x0000000000002240                ap_write_gateA_memory_load_Outport2_P1
+                0x0000000000002250                ap_write_gateA_memory_load_Outport3_P1
+                0x0000000000002260                ap_write_gateA_memory_load_Outport4_P1
+ *fill*         0x0000000000002261        0xf 
+ .text          0x0000000000002270       0x10 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/fm_entry_ap.cpp.o
+                0x0000000000002270                ap_Entry_gateA_memory_load_0
+ .text          0x0000000000002280       0x10 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/fm_exit_ap.cpp.o
+                0x0000000000002280                ap_Exit_gateA_memory_load_0
+ .text          0x0000000000002290      0x5c7 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/dssimengine_accesspoint.cpp.o
+                0x0000000000002290                ApSimEngineOnInitMdl
+                0x00000000000022b0                ApSimEngineOnStartMdl
+                0x00000000000022d0                ApSimEngineOnStopMdl
+                0x00000000000022f0                ApSimEngineOnTerminateMdl
+                0x0000000000002300                ApSimEngineOnUnloadMdl
+                0x0000000000002310                ApSimEngineOnInitImc
+                0x0000000000002320                ApSimEngineOnStartImc
+                0x0000000000002330                ApSimEngineOnStopImc
+                0x0000000000002340                ApSimEngineOnTerminateImc
+                0x0000000000002350                ApSimEngineOnUnloadImc
+                0x0000000000002360                ApSimEngineOnInitIoPreRtosInit
+                0x00000000000023a0                ApSimEngineOnInitHwDiagnostics
+                0x0000000000002530                ApSimEngineOnStopIo
+                0x0000000000002540                ApSimEngineOnTerminateIo
+                0x0000000000002550                ApSimEngineOnUnloadIo
+                0x0000000000002560                ApSimEngineOnInitRtos
+                0x00000000000025b0                ApSimEngineOnStartRtos
+                0x00000000000025d0                ApSimEngineOnStopRtos
+                0x00000000000025e0                ApSimEngineOnStop
+                0x0000000000002630                ApSimEngineOnTerminateRtos
+                0x0000000000002640                ApSimEngineOnTerminate
+                0x0000000000002690                ApSimEngineOnUnloadRtos
+                0x00000000000026a0                ApSimEngineOnUnload
+                0x00000000000026f0                ApSimEngineIdle
+                0x0000000000002700                ApSimEngineRunTimeInit(DsCErrorListPool&, int)
+                0x0000000000002710                ApSimEngineOnInitIoPostRtosInit
+                0x0000000000002740                ApSimEngineOnInit
+                0x00000000000027d0                ApSimEngineOnStartIo
+                0x0000000000002810                ApSimEngineOnStart
+ *fill*         0x0000000000002857        0x9 
+ .text          0x0000000000002860       0x57 CMakeFiles/gateA_memory_load_2.dir/C_/Program_Files/dSPACE_ConfigurationDesk_2025-B_(25.4)/ConfigurationDesk/EmbeddedSW/Src/dssimengine_api.cpp.o
+                0x0000000000002860                SimEngineLastApplStateGet()
+                0x0000000000002870                SimEngineApplGet()
+                0x0000000000002880                SimEngineApplStop()
+                0x00000000000028a0                SimEngineApplTerminate()
+ *fill*         0x00000000000028b7        0x9 
+ .text          0x00000000000028c0      0x185 CMakeFiles/gateA_memory_load_2.dir/C_/Program_Files/dSPACE_ConfigurationDesk_2025-B_(25.4)/ConfigurationDesk/EmbeddedSW/Src/dssimengine_main.cpp.o
+                0x00000000000028c0                destroyApplication
+                0x00000000000028e0                getApplicationErrorList
+                0x00000000000028f0                DsCApplicationMain::~DsCApplicationMain()
+                0x00000000000028f0                DsCApplicationMain::~DsCApplicationMain()
+                0x0000000000002920                DsCApplicationMain::~DsCApplicationMain()
+                0x0000000000002940                DsCApplicationMain::onInit(DsCErrorListPool&)
+                0x0000000000002960                DsCApplicationMain::onStart(DsCErrorListPool&)
+                0x0000000000002980                DsCApplicationMain::onStop(DsCErrorListPool&)
+                0x00000000000029a0                DsCApplicationMain::onTerminate(DsCErrorListPool&)
+                0x00000000000029c0                DsCApplicationMain::onUnload(DsCErrorListPool&)
+                0x00000000000029d0                DsCApplicationMain::onIdle(DsCErrorListPool&)
+                0x00000000000029e0                DsCApplicationMain::DsCApplicationMain(DsCErrorListPool&)
+                0x00000000000029e0                DsCApplicationMain::DsCApplicationMain(DsCErrorListPool&)
+                0x0000000000002a10                createApplication
+ *fill*         0x0000000000002a45        0xb 
+ .text          0x0000000000002a50      0x3f2 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_task.cpp.o
+                0x0000000000002a50                DsCRtosAlPeriodic_Task_2::~DsCRtosAlPeriodic_Task_2()
+                0x0000000000002a50                DsCRtosAlPeriodic_Task_2::~DsCRtosAlPeriodic_Task_2()
+                0x0000000000002a70                DsCRtosAlPeriodic_Task_2::~DsCRtosAlPeriodic_Task_2()
+                0x0000000000002a90                DsCRtosAlPeriodic_Task_2::onRun(DsCErrorListPool&)
+                0x0000000000002b70                DsCRtosAlPeriodic_Task_2::DsCRtosAlPeriodic_Task_2(DsCErrorListPool&, DsCApplication*, char const*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, DsCTask*, unsigned int)
+                0x0000000000002b70                DsCRtosAlPeriodic_Task_2::DsCRtosAlPeriodic_Task_2(DsCErrorListPool&, DsCApplication*, char const*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, DsCTask*, unsigned int)
+                0x0000000000002bc0                DsCRtosAlPeriodic_Task_2::create(DsCErrorListPool&, DsCApplication*, char const*, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, unsigned int, DsCTask*, unsigned int)
+                0x0000000000002c70                RtosAlDefaultDeadlineViolationHandler(DsCErrorListPool&, DsCTask*)
+                0x0000000000002d30                RtosAlProfilerSourcesInitialization()
+                0x0000000000002d40                RtosAlHandleOverruns(DsCTask*, int)
+                0x0000000000002e30                DsCRtosAlPeriodic_Task_2::onOverrun(DsCErrorListPool&)
+ *fill*         0x0000000000002e42        0xe 
+ .text          0x0000000000002e50       0xa7 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_taskap.cpp.o
+                0x0000000000002e50                RtosAlTask_02_TaskEntry
+                0x0000000000002e60                RtosAlTask_02_TaskExit
+ *fill*         0x0000000000002ef7        0x9 
+ .text          0x0000000000002f00      0x289 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_simengineap.cpp.o
+                0x0000000000002f00                RtosAlOnInit(DsCErrorListPool&)
+                0x0000000000002fd0                RtosAlOnStart(DsCErrorListPool&)
+ .text          0x0000000000003189        0x0 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/IOCode_Data.cpp.o
+ *fill*         0x0000000000003189        0x7 
+ .text          0x0000000000003190      0x160 lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load_dsrtmdlfcn.c.o)
+                0x0000000000003190                gateA_memory_load_DSRTCheckForErrorStatus
+                0x00000000000031e0                gateA_memory_load_DSRTInitMdl
+                0x0000000000003210                gateA_memory_load_DSRTStartMdl
+                0x0000000000003240                gateA_memory_load_DSRTStopMdl
+                0x0000000000003260                gateA_memory_load_DSRTCheckForSimulationStopCondition
+ .text          0x00000000000032f0       0x56 lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load_dsrttf.c.o)
+                0x00000000000032f0                gateA_memory_load_DSRTMdlOutputs0
+                0x0000000000003340                gateA_memory_load_DSRTMdlUpdate0
+ *fill*         0x0000000000003346        0xa 
+ .text          0x0000000000003350      0x650 lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load.c.o)
+                0x0000000000003350                gateA_memory_load_output
+                0x00000000000033a0                gateA_memory_load_update
+                0x00000000000033f0                gateA_memory_load_initialize
+                0x0000000000003990                gateA_memory_load_terminate
+ .text          0x00000000000039a0        0x0 lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load_data.c.o)
+ .text          0x00000000000039a0       0x57 lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load_dsrtvdf.c.o)
+                0x00000000000039f0                gateA_memory_load_rti_init_trc_pointers
+ *fill*         0x00000000000039f7        0x9 
+ .text          0x0000000000003a00      0x2c7 lib/gateA_memory_load/libgateA_memory_load.a(gate_memory_load_sfun.c.o)
+                0x0000000000003c80                gate_memory_load_sfun
+ *fill*         0x0000000000003cc7        0x9 
+ .text          0x0000000000003cd0      0x142 lib/gateA_memory_load/libgateA_memory_load.a(gate_memory_load.c.o)
+                0x0000000000003cd0                gate_memory_init
+                0x0000000000003d60                gate_memory_step
+                0x0000000000003dd0                gate_memory_free
+ .text          0x0000000000003e12        0x0 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../lib/gcc/x86_64-linux-gnu/13.3.0/crtendS.o
+ .text          0x0000000000003e12        0x0 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/crtn.o
+ *(.gnu.warning)
+
+.fini           0x0000000000003e14        0xd
+ *(SORT_NONE(.fini))
+ .fini          0x0000000000003e14        0x8 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/crti.o
+                0x0000000000003e14                _fini
+ .fini          0x0000000000003e1c        0x5 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/crtn.o
+                [!provide]                        PROVIDE (__etext = .)
+                [!provide]                        PROVIDE (_etext = .)
+                [!provide]                        PROVIDE (etext = .)
+                0x0000000000004000                . = ALIGN (CONSTANT (MAXPAGESIZE))
+                0x0000000000004000                . = SEGMENT_START ("rodata-segment", (ALIGN (CONSTANT (MAXPAGESIZE)) + (. & (CONSTANT (MAXPAGESIZE) - 0x1))))
+
+.rodata         0x0000000000004000      0x400
+ *(.rodata .rodata.* .gnu.linkonce.r.*)
+ .rodata.cst4   0x0000000000004000        0x4 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+                0x0000000000004000                _IO_stdin_used
+ *fill*         0x0000000000004004        0x4 
+ .rodata        0x0000000000004008        0x8 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/dssimengine_accesspoint.cpp.o
+ .rodata._ZTS18DsCApplicationMain
+                0x0000000000004010       0x15 CMakeFiles/gateA_memory_load_2.dir/C_/Program_Files/dSPACE_ConfigurationDesk_2025-B_(25.4)/ConfigurationDesk/EmbeddedSW/Src/dssimengine_main.cpp.o
+                0x0000000000004010                typeinfo name for DsCApplicationMain
+ .rodata.str1.1
+                0x0000000000004025      0x10d CMakeFiles/gateA_memory_load_2.dir/C_/Program_Files/dSPACE_ConfigurationDesk_2025-B_(25.4)/ConfigurationDesk/EmbeddedSW/Src/dssimengine_main.cpp.o
+                                         0x25 (size before relaxing)
+ .rodata.str1.1
+                0x0000000000004132       0x3c CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_task.cpp.o
+ *fill*         0x0000000000004132        0x6 
+ .rodata.str1.8
+                0x0000000000004138      0x25a CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_task.cpp.o
+                                         0xee (size before relaxing)
+ *fill*         0x0000000000004392        0xe 
+ .rodata._ZTS24DsCRtosAlPeriodic_Task_2
+                0x00000000000043a0       0x1b CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_task.cpp.o
+                0x00000000000043a0                typeinfo name for DsCRtosAlPeriodic_Task_2
+ *fill*         0x00000000000043bb        0x5 
+ .rodata.cst8   0x00000000000043c0       0x40 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_taskap.cpp.o
+                                          0x8 (size before relaxing)
+ .rodata.str1.8
+                0x0000000000004400       0x62 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_simengineap.cpp.o
+ .rodata.str1.1
+                0x0000000000004400       0x44 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_simengineap.cpp.o
+ .rodata.cst8   0x0000000000004400       0x10 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_simengineap.cpp.o
+ .rodata.str1.1
+                0x0000000000004400        0xe CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/IOCode_Data.cpp.o
+ .rodata.str1.1
+                0x0000000000004400       0x14 lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load_dsrtmdlfcn.c.o)
+ .rodata.str1.8
+                0x0000000000004400       0x79 lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load_dsrtmdlfcn.c.o)
+ .rodata.str1.1
+                0x0000000000004400       0x3a lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load.c.o)
+ .rodata.cst8   0x0000000000004400       0x20 lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load.c.o)
+ .rodata.str1.8
+                0x0000000000004400       0x82 lib/gateA_memory_load/libgateA_memory_load.a(gate_memory_load_sfun.c.o)
+ .rodata.str1.1
+                0x0000000000004400       0x17 lib/gateA_memory_load/libgateA_memory_load.a(gate_memory_load_sfun.c.o)
+ .rodata.cst8   0x0000000000004400       0x20 lib/gateA_memory_load/libgateA_memory_load.a(gate_memory_load_sfun.c.o)
+
+.rodata1
+ *(.rodata1)
+
+.eh_frame_hdr   0x0000000000004400      0x324
+ *(.eh_frame_hdr)
+ .eh_frame_hdr  0x0000000000004400      0x324 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+                0x0000000000004400                __GNU_EH_FRAME_HDR
+ *(.eh_frame_entry .eh_frame_entry.*)
+
+.eh_frame       0x0000000000004728      0xacc
+ *(.eh_frame)
+ .eh_frame      0x0000000000004728       0x30 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+                                         0x2c (size before relaxing)
+ *fill*         0x0000000000004758        0x0 
+ .eh_frame      0x0000000000004758       0x28 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+                                         0x40 (size before relaxing)
+ .eh_frame      0x0000000000004780       0x18 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+                                         0x30 (size before relaxing)
+ .eh_frame      0x0000000000004798       0x58 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/mdladapter_mdlfunctions.cpp.o
+                                         0x70 (size before relaxing)
+ .eh_frame      0x00000000000047f0       0x50 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/data_out_ap.cpp.o
+                                         0x68 (size before relaxing)
+ .eh_frame      0x0000000000004840       0x18 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/fm_entry_ap.cpp.o
+                                         0x30 (size before relaxing)
+ .eh_frame      0x0000000000004858       0x18 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/fm_exit_ap.cpp.o
+                                         0x30 (size before relaxing)
+ .eh_frame      0x0000000000004870      0x280 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/dssimengine_accesspoint.cpp.o
+                                        0x298 (size before relaxing)
+ .eh_frame      0x0000000000004af0       0x58 CMakeFiles/gateA_memory_load_2.dir/C_/Program_Files/dSPACE_ConfigurationDesk_2025-B_(25.4)/ConfigurationDesk/EmbeddedSW/Src/dssimengine_api.cpp.o
+                                         0x70 (size before relaxing)
+ .eh_frame      0x0000000000004b48      0x198 CMakeFiles/gateA_memory_load_2.dir/C_/Program_Files/dSPACE_ConfigurationDesk_2025-B_(25.4)/ConfigurationDesk/EmbeddedSW/Src/dssimengine_main.cpp.o
+                                        0x1b0 (size before relaxing)
+ .eh_frame      0x0000000000004ce0      0x1b8 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_task.cpp.o
+                                        0x1f0 (size before relaxing)
+ .eh_frame      0x0000000000004e98       0x30 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_taskap.cpp.o
+                                         0x48 (size before relaxing)
+ .eh_frame      0x0000000000004ec8       0xb8 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_simengineap.cpp.o
+                                         0xd0 (size before relaxing)
+ .eh_frame      0x0000000000004f80       0x18 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/IOCode_Data.cpp.o
+                                         0x30 (size before relaxing)
+ .eh_frame      0x0000000000004f98       0xa8 lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load_dsrtmdlfcn.c.o)
+                                         0xc0 (size before relaxing)
+ .eh_frame      0x0000000000005040       0x30 lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load_dsrttf.c.o)
+                                         0x48 (size before relaxing)
+ .eh_frame      0x0000000000005070       0x78 lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load.c.o)
+                                         0x90 (size before relaxing)
+ .eh_frame      0x00000000000050e8       0x28 lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load_dsrtvdf.c.o)
+                                         0x40 (size before relaxing)
+ .eh_frame      0x0000000000005110       0x98 lib/gateA_memory_load/libgateA_memory_load.a(gate_memory_load_sfun.c.o)
+                                         0xb0 (size before relaxing)
+ .eh_frame      0x00000000000051a8       0x48 lib/gateA_memory_load/libgateA_memory_load.a(gate_memory_load.c.o)
+                                         0x60 (size before relaxing)
+ .eh_frame      0x00000000000051f0        0x4 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../lib/gcc/x86_64-linux-gnu/13.3.0/crtendS.o
+ *(.eh_frame.*)
+
+.sframe         0x00000000000051f4        0x0
+ *(.sframe)
+ .sframe        0x00000000000051f4        0x0 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+ *(.sframe.*)
+
+.gcc_except_table
+                0x00000000000051f4       0x2a
+ *(.gcc_except_table .gcc_except_table.*)
+ .gcc_except_table
+                0x00000000000051f4       0x14 CMakeFiles/gateA_memory_load_2.dir/C_/Program_Files/dSPACE_ConfigurationDesk_2025-B_(25.4)/ConfigurationDesk/EmbeddedSW/Src/dssimengine_main.cpp.o
+ .gcc_except_table
+                0x0000000000005208       0x16 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_task.cpp.o
+
+.gnu_extab
+ *(.gnu_extab*)
+
+.exception_ranges
+ *(.exception_ranges*)
+                0x0000000000006b08                . = DATA_SEGMENT_ALIGN (CONSTANT (MAXPAGESIZE), CONSTANT (COMMONPAGESIZE))
+
+.eh_frame
+ *(.eh_frame)
+ *(.eh_frame.*)
+
+.sframe
+ *(.sframe)
+ *(.sframe.*)
+
+.gnu_extab
+ *(.gnu_extab)
+
+.gcc_except_table
+ *(.gcc_except_table .gcc_except_table.*)
+
+.exception_ranges
+ *(.exception_ranges*)
+
+.tdata          0x0000000000006b08        0x0
+                [!provide]                        PROVIDE (__tdata_start = .)
+ *(.tdata .tdata.* .gnu.linkonce.td.*)
+
+.tbss
+ *(.tbss .tbss.* .gnu.linkonce.tb.*)
+ *(.tcommon)
+
+.preinit_array  0x0000000000006b08        0x0
+                [!provide]                        PROVIDE (__preinit_array_start = .)
+ *(.preinit_array)
+                [!provide]                        PROVIDE (__preinit_array_end = .)
+
+.init_array     0x0000000000006b08       0x28
+                [!provide]                        PROVIDE (__init_array_start = .)
+ *(SORT_BY_INIT_PRIORITY(.init_array.*) SORT_BY_INIT_PRIORITY(.ctors.*))
+ *(.init_array EXCLUDE_FILE(*crtend?.o *crtend.o *crtbegin?.o *crtbegin.o) .ctors)
+ .init_array    0x0000000000006b08        0x8 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../lib/gcc/x86_64-linux-gnu/13.3.0/crtbeginS.o
+ .init_array    0x0000000000006b10       0x10 CMakeFiles/gateA_memory_load_2.dir/C_/Program_Files/dSPACE_ConfigurationDesk_2025-B_(25.4)/ConfigurationDesk/EmbeddedSW/Src/dssimengine_main.cpp.o
+ .init_array    0x0000000000006b20        0x8 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_simengineap.cpp.o
+ .init_array    0x0000000000006b28        0x8 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/IOCode_Data.cpp.o
+                [!provide]                        PROVIDE (__init_array_end = .)
+
+.fini_array     0x0000000000006b30        0x8
+                [!provide]                        PROVIDE (__fini_array_start = .)
+ *(SORT_BY_INIT_PRIORITY(.fini_array.*) SORT_BY_INIT_PRIORITY(.dtors.*))
+ *(.fini_array EXCLUDE_FILE(*crtend?.o *crtend.o *crtbegin?.o *crtbegin.o) .dtors)
+ .fini_array    0x0000000000006b30        0x8 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../lib/gcc/x86_64-linux-gnu/13.3.0/crtbeginS.o
+                [!provide]                        PROVIDE (__fini_array_end = .)
+
+.ctors
+ *crtbegin.o(.ctors)
+ *crtbegin?.o(.ctors)
+ *(EXCLUDE_FILE(*crtend?.o *crtend.o) .ctors)
+ *(SORT_BY_NAME(.ctors.*))
+ *(.ctors)
+
+.dtors
+ *crtbegin.o(.dtors)
+ *crtbegin?.o(.dtors)
+ *(EXCLUDE_FILE(*crtend?.o *crtend.o) .dtors)
+ *(SORT_BY_NAME(.dtors.*))
+ *(.dtors)
+
+.jcr
+ *(.jcr)
+
+.data.rel.ro    0x0000000000006b38       0xb8
+ *(.data.rel.ro.local* .gnu.linkonce.d.rel.ro.local.*)
+ .data.rel.ro.local
+                0x0000000000006b38        0x8 lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load.c.o)
+                0x0000000000006b38                gateA_memory_load_M
+ *(.data.rel.ro .data.rel.ro.* .gnu.linkonce.d.rel.ro.*)
+ .data.rel.ro   0x0000000000006b40        0x0 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+ .data.rel.ro._ZTI18DsCApplicationMain
+                0x0000000000006b40       0x18 CMakeFiles/gateA_memory_load_2.dir/C_/Program_Files/dSPACE_ConfigurationDesk_2025-B_(25.4)/ConfigurationDesk/EmbeddedSW/Src/dssimengine_main.cpp.o
+                0x0000000000006b40                typeinfo for DsCApplicationMain
+ .data.rel.ro._ZTV18DsCApplicationMain
+                0x0000000000006b58       0x50 CMakeFiles/gateA_memory_load_2.dir/C_/Program_Files/dSPACE_ConfigurationDesk_2025-B_(25.4)/ConfigurationDesk/EmbeddedSW/Src/dssimengine_main.cpp.o
+                0x0000000000006b58                vtable for DsCApplicationMain
+ .data.rel.ro._ZTI24DsCRtosAlPeriodic_Task_2
+                0x0000000000006ba8       0x18 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_task.cpp.o
+                0x0000000000006ba8                typeinfo for DsCRtosAlPeriodic_Task_2
+ .data.rel.ro._ZTV24DsCRtosAlPeriodic_Task_2
+                0x0000000000006bc0       0x30 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_task.cpp.o
+                0x0000000000006bc0                vtable for DsCRtosAlPeriodic_Task_2
+
+.dynamic        0x0000000000006bf0      0x250
+ *(.dynamic)
+ .dynamic       0x0000000000006bf0      0x250 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+                0x0000000000006bf0                _DYNAMIC
+
+.got            0x0000000000006e40      0x1a8
+ *(.got)
+ .got           0x0000000000006e40      0x1a8 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+ *(.igot)
+                0x0000000000006fe8                . = DATA_SEGMENT_RELRO_END (., (SIZEOF (.got.plt) >= 0x18)?0x18:0x0)
+
+.got.plt        0x0000000000006fe8       0x18
+ *(.got.plt)
+ .got.plt       0x0000000000006fe8       0x18 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+                0x0000000000006fe8                _GLOBAL_OFFSET_TABLE_
+ *(.igot.plt)
+
+.data           0x0000000000007000       0xc4
+ *(.data .data.* .gnu.linkonce.d.*)
+ .data          0x0000000000007000        0x4 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+                0x0000000000007000                __data_start
+                0x0000000000007000                data_start
+ .data          0x0000000000007004        0x0 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/crti.o
+ .data          0x0000000000007004        0x0 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../lib/gcc/x86_64-linux-gnu/13.3.0/crtbeginS.o
+ *fill*         0x0000000000007004        0x4 
+ .data.rel.local
+                0x0000000000007008        0x8 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../lib/gcc/x86_64-linux-gnu/13.3.0/crtbeginS.o
+                0x0000000000007008                __dso_handle
+ .data          0x0000000000007010        0x0 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/mdladapter_mdlfunctions.cpp.o
+ .data          0x0000000000007010        0x0 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/mdlCode_ap.cpp.o
+ .data          0x0000000000007010        0x0 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/data_in_ap.cpp.o
+ .data          0x0000000000007010        0x0 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/data_out_ap.cpp.o
+ .data          0x0000000000007010        0x0 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/fm_entry_ap.cpp.o
+ .data          0x0000000000007010        0x0 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/fm_exit_ap.cpp.o
+ .data          0x0000000000007010        0x1 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/dssimengine_accesspoint.cpp.o
+                0x0000000000007010                isFirstSimulation
+ .data          0x0000000000007011        0x0 CMakeFiles/gateA_memory_load_2.dir/C_/Program_Files/dSPACE_ConfigurationDesk_2025-B_(25.4)/ConfigurationDesk/EmbeddedSW/Src/dssimengine_api.cpp.o
+ *fill*         0x0000000000007011        0x3 
+ .data          0x0000000000007014        0xc CMakeFiles/gateA_memory_load_2.dir/C_/Program_Files/dSPACE_ConfigurationDesk_2025-B_(25.4)/ConfigurationDesk/EmbeddedSW/Src/dssimengine_main.cpp.o
+                0x0000000000007014                DsFwIfVersion
+                0x0000000000007018                DsApplIfVersion
+                0x000000000000701c                SimEngineLastApplState
+ .data.rel      0x0000000000007020       0x58 CMakeFiles/gateA_memory_load_2.dir/C_/Program_Files/dSPACE_ConfigurationDesk_2025-B_(25.4)/ConfigurationDesk/EmbeddedSW/Src/dssimengine_main.cpp.o
+                0x0000000000007020                ApplInfoDsCApplicationMain
+ .data.rel.local.DW.ref.__gxx_personality_v0
+                0x0000000000007078        0x8 CMakeFiles/gateA_memory_load_2.dir/C_/Program_Files/dSPACE_ConfigurationDesk_2025-B_(25.4)/ConfigurationDesk/EmbeddedSW/Src/dssimengine_main.cpp.o
+                0x0000000000007078                DW.ref.__gxx_personality_v0
+ .data          0x0000000000007080        0x8 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_task.cpp.o
+                0x0000000000007080                rampUpTimeInit
+ .data          0x0000000000007088        0x0 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_taskap.cpp.o
+ .data          0x0000000000007088       0x14 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_simengineap.cpp.o
+                0x0000000000007088                ScalingFactor
+                0x0000000000007090                g_dsrtt_comm_enabled
+ *fill*         0x000000000000709c        0x4 
+ .data          0x00000000000070a0       0x24 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/IOCode_Data.cpp.o
+                0x00000000000070a0                g_ResourceMap
+ .data          0x00000000000070c4        0x0 lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load_dsrtmdlfcn.c.o)
+ .data          0x00000000000070c4        0x0 lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load_dsrttf.c.o)
+ .data          0x00000000000070c4        0x0 lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load.c.o)
+ .data          0x00000000000070c4        0x0 lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load_data.c.o)
+ .data          0x00000000000070c4        0x0 lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load_dsrtvdf.c.o)
+ .data          0x00000000000070c4        0x0 lib/gateA_memory_load/libgateA_memory_load.a(gate_memory_load_sfun.c.o)
+ .data          0x00000000000070c4        0x0 lib/gateA_memory_load/libgateA_memory_load.a(gate_memory_load.c.o)
+ .data          0x00000000000070c4        0x0 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../lib/gcc/x86_64-linux-gnu/13.3.0/crtendS.o
+ .data          0x00000000000070c4        0x0 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/crtn.o
+
+.tm_clone_table
+                0x00000000000070c8        0x0
+ .tm_clone_table
+                0x00000000000070c8        0x0 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../lib/gcc/x86_64-linux-gnu/13.3.0/crtbeginS.o
+ .tm_clone_table
+                0x00000000000070c8        0x0 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../lib/gcc/x86_64-linux-gnu/13.3.0/crtendS.o
+
+.data1
+ *(.data1)
+                0x00000000000070c4                _edata = .
+                [!provide]                        PROVIDE (edata = .)
+                0x00000000000070c8                . = .
+                0x00000000000070c4                __bss_start = .
+
+.bss            0x00000000000070e0      0xdb8
+ *(.dynbss)
+ .dynbss        0x00000000000070e0        0x0 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+ *(.bss .bss.* .gnu.linkonce.b.*)
+ .bss           0x00000000000070e0        0x0 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+ .bss           0x00000000000070e0        0x0 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/crti.o
+ .bss           0x00000000000070e0        0x1 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../lib/gcc/x86_64-linux-gnu/13.3.0/crtbeginS.o
+ .bss           0x00000000000070e1        0x0 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/mdladapter_mdlfunctions.cpp.o
+ .bss           0x00000000000070e1        0x0 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/mdlCode_ap.cpp.o
+ .bss           0x00000000000070e1        0x0 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/data_in_ap.cpp.o
+ .bss           0x00000000000070e1        0x0 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/data_out_ap.cpp.o
+ .bss           0x00000000000070e1        0x0 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/fm_entry_ap.cpp.o
+ .bss           0x00000000000070e1        0x0 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/fm_exit_ap.cpp.o
+ *fill*         0x00000000000070e1        0x7 
+ .bss           0x00000000000070e8       0x88 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/dssimengine_accesspoint.cpp.o
+                0x00000000000070e8                xilApiEesPortTrigger
+                0x00000000000070f0                xilApiEesPortFlags
+                0x00000000000070f8                pXilApiEesPortFsxErrorSwitching
+                0x0000000000007100                pXilApiEesPortFsxErrorActivated
+                0x0000000000007108                pXilApiEesPortFsxActiveErrorSet
+                0x0000000000007110                pXilApiEesPortErrorSwitching
+                0x0000000000007118                pXilApiEesPortErrorActivated
+                0x0000000000007120                pXilApiEesPortActiveErrorSet
+                0x0000000000007128                pFailureSimulationRelaySwitching
+                0x0000000000007130                pFailureSimulationSequenceCount
+                0x0000000000007138                pFailureSimulationFailureActivated
+                0x0000000000007140                pFailureSimulationFailureConfigured
+                0x0000000000007148                pFailureSimulationClientConnected
+                0x0000000000007150                pAppMaximumMemoryUsage
+                0x0000000000007158                pAppCurrentMemoryUsage
+                0x0000000000007160                pFuseRestoreRequest
+                0x0000000000007168                pFuseActualStatus
+ .bss           0x0000000000007170        0x0 CMakeFiles/gateA_memory_load_2.dir/C_/Program_Files/dSPACE_ConfigurationDesk_2025-B_(25.4)/ConfigurationDesk/EmbeddedSW/Src/dssimengine_api.cpp.o
+ .bss           0x0000000000007170       0x10 CMakeFiles/gateA_memory_load_2.dir/C_/Program_Files/dSPACE_ConfigurationDesk_2025-B_(25.4)/ConfigurationDesk/EmbeddedSW/Src/dssimengine_main.cpp.o
+                0x0000000000007170                DsCApplicationMain::s_pInstance
+                0x0000000000007178                ErrorList
+ .bss           0x0000000000007180       0x40 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_task.cpp.o
+                0x0000000000007180                gateA_memory_load_DSRTMdlOutputs0_MaxTurnaroundTime
+                0x0000000000007188                RtosAlCompFuncTime_gateA_memory_load_DSRTMdlOutputs0
+                0x0000000000007190                StepCounter_Periodic_Task_2
+                0x0000000000007198                RtosAlTaskSimTime_Periodic_Task_2
+                0x00000000000071a0                rampUpTime
+                0x00000000000071a8                pRtosAlTimer_Periodic_Task_2
+                0x00000000000071b0                pRtosAlPeriodic_Task_2
+                0x00000000000071b8                DsCRtosAlPeriodic_Task_2::m_pInstance
+ .bss           0x00000000000071c0        0x0 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_taskap.cpp.o
+ .bss           0x00000000000071c0       0x78 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_simengineap.cpp.o
+                0x00000000000071c0                Periodic_Task_2Vars_MaxTurnaroundTime
+                0x00000000000071e0                Periodic_Task_2Vars
+                0x00000000000071e0                Periodic_Task_2Vars_OvnCounter
+                0x00000000000071e8                Periodic_Task_2Vars_TurnaroundTime
+                0x00000000000071f0                Periodic_Task_2Vars_Calls
+                0x00000000000071f8                Periodic_Task_2Vars_QueueCounter
+                0x0000000000007200                Periodic_Task_2Vars_AbsoluteTime
+                0x0000000000007230                ScaledTimeInterval
+ .bss           0x0000000000007238        0x8 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/IOCode_Data.cpp.o
+                0x0000000000007238                gatea_memory_load_fcnModule_FM0
+ .bss           0x0000000000007240        0x4 lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load_dsrtmdlfcn.c.o)
+                0x0000000000007240                DSRTStopSimulation
+ .bss           0x0000000000007244        0x0 lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load_dsrttf.c.o)
+ *fill*         0x0000000000007244       0x1c 
+ .bss           0x0000000000007260      0xbe8 lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load.c.o)
+                0x0000000000007260                gateA_memory_load_Y
+                0x0000000000007280                gateA_memory_load_DW
+                0x00000000000072a0                gateA_memory_load_B
+ .bss           0x0000000000007e48        0x8 lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load_data.c.o)
+                0x0000000000007e48                gateA_memory_load_P
+ .bss           0x0000000000007e50       0x20 lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load_dsrtvdf.c.o)
+                0x0000000000007e50                p_0_gateA_memory_load_real_T_0
+                0x0000000000007e58                p_1_gateA_memory_load_real_T_0
+                0x0000000000007e60                p_2_gateA_memory_load_real_T_0
+                0x0000000000007e68                p_3_gateA_memory_load_real_T_0
+ .bss           0x0000000000007e70        0x0 lib/gateA_memory_load/libgateA_memory_load.a(gate_memory_load_sfun.c.o)
+ .bss           0x0000000000007e70       0x28 lib/gateA_memory_load/libgateA_memory_load.a(gate_memory_load.c.o)
+ .bss           0x0000000000007e98        0x0 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../lib/gcc/x86_64-linux-gnu/13.3.0/crtendS.o
+ .bss           0x0000000000007e98        0x0 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/crtn.o
+ *(COMMON)
+                0x0000000000007e98                . = ALIGN ((. != 0x0)?0x8:0x1)
+
+.lbss
+ *(.dynlbss)
+ *(.lbss .lbss.* .gnu.linkonce.lb.*)
+ *(LARGE_COMMON)
+                0x0000000000007e98                . = ALIGN (0x8)
+                0x0000000000007e98                . = SEGMENT_START ("ldata-segment", .)
+
+.lrodata
+ *(.lrodata .lrodata.* .gnu.linkonce.lr.*)
+
+.ldata          0x0000000000009e98        0x0
+ *(.ldata .ldata.* .gnu.linkonce.l.*)
+                0x0000000000009e98                . = ALIGN ((. != 0x0)?0x8:0x1)
+                0x0000000000009e98                . = ALIGN (0x8)
+                0x0000000000007e98                _end = .
+                [!provide]                        PROVIDE (end = .)
+                0x0000000000009e98                . = DATA_SEGMENT_END (.)
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+
+.stab.excl
+ *(.stab.excl)
+
+.stab.exclstr
+ *(.stab.exclstr)
+
+.stab.index
+ *(.stab.index)
+
+.stab.indexstr
+ *(.stab.indexstr)
+
+.comment        0x0000000000000000       0x6c
+ *(.comment)
+ .comment       0x0000000000000000       0x6c C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+                                         0x58 (size before relaxing)
+ .comment       0x000000000000006c       0x30 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../lib/gcc/x86_64-linux-gnu/13.3.0/crtbeginS.o
+ .comment       0x000000000000006c       0x13 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/mdladapter_mdlfunctions.cpp.o
+ .comment       0x000000000000006c       0x13 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/mdlCode_ap.cpp.o
+ .comment       0x000000000000006c       0x13 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/data_in_ap.cpp.o
+ .comment       0x000000000000006c       0x13 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/data_out_ap.cpp.o
+ .comment       0x000000000000006c       0x13 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/fm_entry_ap.cpp.o
+ .comment       0x000000000000006c       0x13 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/fm_exit_ap.cpp.o
+ .comment       0x000000000000006c       0x13 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/dssimengine_accesspoint.cpp.o
+ .comment       0x000000000000006c       0x13 CMakeFiles/gateA_memory_load_2.dir/C_/Program_Files/dSPACE_ConfigurationDesk_2025-B_(25.4)/ConfigurationDesk/EmbeddedSW/Src/dssimengine_api.cpp.o
+ .comment       0x000000000000006c       0x13 CMakeFiles/gateA_memory_load_2.dir/C_/Program_Files/dSPACE_ConfigurationDesk_2025-B_(25.4)/ConfigurationDesk/EmbeddedSW/Src/dssimengine_main.cpp.o
+ .comment       0x000000000000006c       0x13 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_task.cpp.o
+ .comment       0x000000000000006c       0x13 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_taskap.cpp.o
+ .comment       0x000000000000006c       0x13 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/rtosal_simengineap.cpp.o
+ .comment       0x000000000000006c       0x13 CMakeFiles/gateA_memory_load_2.dir/C_/Users/zxw240006/AppData/Local/Temp/dSPACE/CfgDesk/AppCache/m/Build/gateA_memory_load/SysIntCode/IOCode_Data.cpp.o
+ .comment       0x000000000000006c       0x13 lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load_dsrtmdlfcn.c.o)
+ .comment       0x000000000000006c       0x13 lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load_dsrttf.c.o)
+ .comment       0x000000000000006c       0x13 lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load.c.o)
+ .comment       0x000000000000006c       0x13 lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load_data.c.o)
+ .comment       0x000000000000006c       0x13 lib/gateA_memory_load/libgateA_memory_load.a(gateA_memory_load_dsrtvdf.c.o)
+ .comment       0x000000000000006c       0x13 lib/gateA_memory_load/libgateA_memory_load.a(gate_memory_load_sfun.c.o)
+ .comment       0x000000000000006c       0x13 lib/gateA_memory_load/libgateA_memory_load.a(gate_memory_load.c.o)
+ .comment       0x000000000000006c       0x30 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../lib/gcc/x86_64-linux-gnu/13.3.0/crtendS.o
+
+.gnu.build.attributes
+ *(.gnu.build.attributes .gnu.build.attributes.*)
+
+.debug
+ *(.debug)
+
+.line
+ *(.line)
+
+.debug_srcinfo
+ *(.debug_srcinfo)
+
+.debug_sfnames
+ *(.debug_sfnames)
+
+.debug_aranges  0x0000000000000000       0xf0
+ *(.debug_aranges)
+ .debug_aranges
+                0x0000000000000000       0x70 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+ .debug_aranges
+                0x0000000000000070       0x40 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/crti.o
+ .debug_aranges
+                0x00000000000000b0       0x40 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/crtn.o
+
+.debug_pubnames
+ *(.debug_pubnames)
+
+.debug_info     0x0000000000000000      0x585
+ *(.debug_info .gnu.linkonce.wi.*)
+ .debug_info    0x0000000000000000      0x53f C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+ .debug_info    0x000000000000053f       0x23 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/crti.o
+ .debug_info    0x0000000000000562       0x23 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/crtn.o
+
+.debug_abbrev   0x0000000000000000      0x198
+ *(.debug_abbrev)
+ .debug_abbrev  0x0000000000000000      0x174 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+ .debug_abbrev  0x0000000000000174       0x12 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/crti.o
+ .debug_abbrev  0x0000000000000186       0x12 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/crtn.o
+
+.debug_line     0x0000000000000000      0x1da
+ *(.debug_line .debug_line.* .debug_line_end)
+ .debug_line    0x0000000000000000      0x111 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+ .debug_line    0x0000000000000111       0x67 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/crti.o
+ .debug_line    0x0000000000000178       0x62 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/crtn.o
+
+.debug_frame
+ *(.debug_frame)
+
+.debug_str      0x0000000000000000      0x477
+ *(.debug_str)
+ .debug_str     0x0000000000000000      0x477 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+                                        0x5c3 (size before relaxing)
+ .debug_str     0x0000000000000477       0x58 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/crti.o
+ .debug_str     0x0000000000000477       0x58 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/crtn.o
+
+.debug_loc
+ *(.debug_loc)
+
+.debug_macinfo
+ *(.debug_macinfo)
+
+.debug_weaknames
+ *(.debug_weaknames)
+
+.debug_funcnames
+ *(.debug_funcnames)
+
+.debug_typenames
+ *(.debug_typenames)
+
+.debug_varnames
+ *(.debug_varnames)
+
+.debug_pubtypes
+ *(.debug_pubtypes)
+
+.debug_ranges
+ *(.debug_ranges)
+
+.debug_addr
+ *(.debug_addr)
+
+.debug_line_str
+                0x0000000000000000      0x149
+ *(.debug_line_str)
+ .debug_line_str
+                0x0000000000000000      0x149 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/Scrt1.o
+                                        0x233 (size before relaxing)
+ .debug_line_str
+                0x0000000000000149       0x53 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/crti.o
+ .debug_line_str
+                0x0000000000000149       0x53 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/crtn.o
+
+.debug_loclists
+ *(.debug_loclists)
+
+.debug_macro
+ *(.debug_macro)
+
+.debug_names
+ *(.debug_names)
+
+.debug_rnglists
+                0x0000000000000000       0x42
+ *(.debug_rnglists)
+ .debug_rnglists
+                0x0000000000000000       0x21 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/crti.o
+ .debug_rnglists
+                0x0000000000000021       0x21 C:/Program Files/Common Files/dSPACE/CFD Compiler 24.1/target/x86_64-linux-gnu/bin/../../x86_64-linux-gnu/lib/crtn.o
+
+.debug_str_offsets
+ *(.debug_str_offsets)
+
+.debug_sup
+ *(.debug_sup)
+
+.gnu.attributes
+ *(.gnu.attributes)
+
+/DISCARD/
+ *(.note.GNU-stack)
+ *(.gnu_debuglink)
+ *(.gnu.lto_*)
+OUTPUT(results\gateA_memory_load.x64 elf64-x86-64)

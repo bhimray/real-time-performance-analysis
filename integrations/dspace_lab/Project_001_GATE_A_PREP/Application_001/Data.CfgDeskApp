@@ -1,0 +1,42 @@
+[
+   {
+      "Key": "MetaData",
+      "Value": [
+         {
+            "Key": "ProjectManager",
+            "Value": "v3"
+         },
+         {
+            "Key": "ApplicationIdentifier",
+            "Value": "ceae8f51f924420692c862064df5f003"
+         },
+         {
+            "Key": "AccessIdentifier",
+            "Value": "ca5c7030f7b34cd89282cb7a75471d35"
+         },
+         {
+            "Key": "ApplicationAuthor",
+            "Value": "zxw240006"
+         },
+         {
+            "Key": "ApplicationModifiedTimeStamp",
+            "Value": "639331651605849817"
+         },
+         {
+            "Key": "ApplicationCreatedVersion",
+            "Value": "25.4"
+         },
+         {
+            "Key": "ApplicationModifiedVersion",
+            "Value": "25.4"
+         },
+         {
+            "Key": "TopologyState",
+            "ValueCollection": [
+               "Hardware",
+               "Model"
+            ]
+         }
+      ]
+   }
+]

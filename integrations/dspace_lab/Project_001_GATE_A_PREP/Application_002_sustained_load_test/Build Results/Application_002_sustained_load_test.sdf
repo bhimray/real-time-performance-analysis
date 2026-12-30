@@ -1,0 +1,15 @@
+[System]
+Version=2.2
+SystemType=SingleProcessorSystem
+DAQService=DsDAQ
+DsDAQBackground=1
+Status=Start
+File=Application_002_sustained_load_test.rta
+RTP=1
+
+[1]
+ID=e2e83aa4-e93d-4b75-8b91-233f7b1fb0e9
+Type=DSRTPC
+ServiceID=1
+TraceFile=gateB_sustained_replay.trc
+

@@ -1,0 +1,15 @@
+[System]
+Version=2.2
+SystemType=SingleProcessorSystem
+DAQService=DsDAQ
+DsDAQBackground=1
+Status=Start
+File=Application_002_No_Load_Model.rta
+RTP=1
+
+[1]
+ID=54017fd9-9100-4748-ae1a-7276c5470929
+Type=DSRTPC
+ServiceID=1
+TraceFile=gateA_target_replay.trc
+

@@ -1,0 +1,144 @@
+{
+  "SchemaVersion": "1.2.0",
+  "DevicesAndLoads": {
+    "Devices": [],
+    "Loads": []
+  },
+  "HilSystem": {
+    "HilSignalGroups": [],
+    "Potentials": [],
+    "FiuBoards": []
+  },
+  "HilMappingGroups": [],
+  "SimulatorTopology": {
+    "Version": "1.3.0",
+    "ElementRef": "HardwareTopology",
+    "HardwareSystems": [
+      {
+        "Name": "SCALEXIO Rack (1)",
+        "Height": 20,
+        "BatterySimulationPowerSystems": [],
+        "FsxFanUnits": [],
+        "IsReadOnly": false,
+        "ElementRef": "HardwareTopology\\SCALEXIO Rack (1)"
+      }
+    ],
+    "ProcessingUnits": [
+      {
+        "Name": "SCALEXIO Processing Unit (1)",
+        "DsNumber": "DSx86_32",
+        "ProductVariant": "HCP P04",
+        "ParentName": "SCALEXIO Rack (1)",
+        "SystemName": "SCALEXIO System (1)",
+        "NumberOfDownlinks": 4,
+        "ApplicationCores": 5,
+        "ChannelSets": [
+          {
+            "Channels": [
+              {
+                "Name": "Eth0_1",
+                "Number": 1,
+                "Configurations": [],
+                "ElementRef": "HardwareTopology\\SCALEXIO Rack (1)\\SCALEXIO Processing Unit (1)\\EthernetOnboard\\Eth0_1"
+              },
+              {
+                "Name": "Eth0_2",
+                "Number": 2,
+                "Configurations": [],
+                "ElementRef": "HardwareTopology\\SCALEXIO Rack (1)\\SCALEXIO Processing Unit (1)\\EthernetOnboard\\Eth0_2"
+              }
+            ],
+            "Name": "EthernetOnboard",
+            "ElementRef": "HardwareTopology\\SCALEXIO Rack (1)\\SCALEXIO Processing Unit (1)\\EthernetOnboard"
+          }
+        ],
+        "Boards": [
+          {
+            "DsNumber": "DS6334",
+            "SlotNumbers": "1",
+            "Modules": [],
+            "ChannelSets": [
+              {
+                "Channels": [
+                  {
+                    "Name": "Eth1_1",
+                    "Number": 1,
+                    "Configurations": [],
+                    "ElementRef": "HardwareTopology\\SCALEXIO Rack (1)\\SCALEXIO Processing Unit (1)\\DS6334-PE Ethernet Board (1)\\EthernetAdapter\\Eth1_1"
+                  },
+                  {
+                    "Name": "Eth1_2",
+                    "Number": 2,
+                    "Configurations": [],
+                    "ElementRef": "HardwareTopology\\SCALEXIO Rack (1)\\SCALEXIO Processing Unit (1)\\DS6334-PE Ethernet Board (1)\\EthernetAdapter\\Eth1_2"
+                  },
+                  {
+                    "Name": "Eth1_3",
+                    "Number": 3,
+                    "Configurations": [],
+                    "ElementRef": "HardwareTopology\\SCALEXIO Rack (1)\\SCALEXIO Processing Unit (1)\\DS6334-PE Ethernet Board (1)\\EthernetAdapter\\Eth1_3"
+                  },
+                  {
+                    "Name": "Eth1_4",
+                    "Number": 4,
+                    "Configurations": [],
+                    "ElementRef": "HardwareTopology\\SCALEXIO Rack (1)\\SCALEXIO Processing Unit (1)\\DS6334-PE Ethernet Board (1)\\EthernetAdapter\\Eth1_4"
+                  }
+                ],
+                "Name": "EthernetAdapter",
+                "ElementRef": "HardwareTopology\\SCALEXIO Rack (1)\\SCALEXIO Processing Unit (1)\\DS6334-PE Ethernet Board (1)\\EthernetAdapter"
+              }
+            ],
+            "Configurations": [],
+            "Connectors": [],
+            "Descendants": [],
+            "Name": "DS6334-PE Ethernet Board (1)",
+            "ElementRef": "HardwareTopology\\SCALEXIO Rack (1)\\SCALEXIO Processing Unit (1)\\DS6334-PE Ethernet Board (1)"
+          }
+        ],
+        "Downlinks": [
+          {
+            "Number": 1,
+            "ConnectionRef": "",
+            "ElementRef": "HardwareTopology\\SCALEXIO Rack (1)\\SCALEXIO Processing Unit (1)\\Port 1"
+          },
+          {
+            "Number": 2,
+            "ConnectionRef": "",
+            "ElementRef": "HardwareTopology\\SCALEXIO Rack (1)\\SCALEXIO Processing Unit (1)\\Port 2"
+          },
+          {
+            "Number": 3,
+            "ConnectionRef": "",
+            "ElementRef": "HardwareTopology\\SCALEXIO Rack (1)\\SCALEXIO Processing Unit (1)\\Port 3"
+          },
+          {
+            "Number": 4,
+            "ConnectionRef": "",
+            "ElementRef": "HardwareTopology\\SCALEXIO Rack (1)\\SCALEXIO Processing Unit (1)\\Port 4"
+          }
+        ],
+        "ConnectionModules": [],
+        "Descendants": [
+          {
+            "InstanceType": "Harddrive",
+            "Name": "SCALEXIO SSD 480GB",
+            "Configurations": [
+              {
+                "Property": "HarddriveMemorySize",
+                "Type": "System.UInt64",
+                "Value": 465320923136,
+                "ElementRef": "HardwareTopology\\SCALEXIO Rack (1)\\SCALEXIO Processing Unit (1)\\SCALEXIO SSD 480GB"
+              }
+            ],
+            "ElementRef": "HardwareTopology\\SCALEXIO Rack (1)\\SCALEXIO Processing Unit (1)\\SCALEXIO SSD 480GB"
+          }
+        ],
+        "Configurations": [],
+        "ElementRef": "HardwareTopology\\SCALEXIO Rack (1)\\SCALEXIO Processing Unit (1)"
+      }
+    ],
+    "Units": [],
+    "LinkBoards": []
+  }
+}
