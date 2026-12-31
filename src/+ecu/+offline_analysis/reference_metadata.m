@@ -7,13 +7,13 @@ inputNames=["Fx","Fy","Mz"]; nonlinear=["vy","yaw rate","road","obstacle 1","obs
 for stage=0:config.N-1
     x=result.X(:,stage+1); u=result.U(:,stage+1);
     h=ecu.control.constraint_expressions(x,record.P(:,stage+1));
-    lam=result.FinalIterate.lam{stage+1}; nbx=0; if stage==0, nbx=5; end
+    lam=result.FinalIterate.lam{stage+1}; nbx=0; if stage==0, nbx=config.nx; end
     m=3+nbx+5;
     lower=config.lbu; upper=config.ubu;
     if isfield(record,'InputLowerBounds') && ~isempty(record.InputLowerBounds), lower=record.InputLowerBounds(:,stage+1); end
     if isfield(record,'InputUpperBounds') && ~isempty(record.InputUpperBounds), upper=record.InputUpperBounds(:,stage+1); end
-    append(inputNames,"lower",u-lower,zeros(3,1),lam(1:3),[9000;9000;6000]);
-    append(inputNames,"upper",upper-u,zeros(3,1),lam(m+(1:3)),[9000;9000;6000]);
+    append(inputNames,"lower",(u-lower)./config.input_scale,zeros(3,1),lam(1:3),ones(3,1));
+    append(inputNames,"upper",(upper-u)./config.input_scale,zeros(3,1),lam(m+(1:3)),ones(3,1));
     append(nonlinear,"lower",h-record.LowerBounds(:,stage+1),result.LowerSlack(:,stage+1), ...
         lam(3+nbx+(1:5)),[1;.5;1;1;1]);
     % Numerical-infinity sides are not meaningful inactive constraints.
@@ -36,7 +36,7 @@ metadata=struct('Rows',rows,'RowsAtBound',nnz(bound), ...
     'PassingSides',zeros(1,2),'Scope',"Input/nonlinear rows only; launch equality and slack positivity excluded.");
 for obstacle=1:2
     position=10+4*(obstacle-1);
-    first=find(record.P(2,:)>=record.P(position,:),1);
+    first=find(result.X(6,:)>=record.P(position,:),1);
     if ~isempty(first)
         metadata.PassingSides(obstacle)=2*(result.X(1,first)>record.P(position+1,first))-1;
     end

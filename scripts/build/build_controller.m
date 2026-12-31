@@ -5,7 +5,7 @@ function bundle = build_controller(config, initial, stableSimulinkName)
 %   synthetic code-generation fixture.
 %
 %   BUNDLE = BUILD_CONTROLLER(CONFIG, INITIAL) accepts explicit settings and
-%   initialization. INITIAL contains x0 (5-by-1), P (19-by-(N+1)) and mu.
+%   initialization. INITIAL contains x0 (6-by-1), P (19-by-(N+1)) and mu.
 %
 %   Returned bundle fields include:
 %     solver       : AcadosOcpSolver handle.

@@ -1,13 +1,16 @@
 function stateDerivative = vehicle_rhs(state, input, parameters, config)
-%VEHICLE_RHS Evaluate the five-state prediction dynamics in Sheet A3.
+%VEHICLE_RHS Evaluate the six-state prediction dynamics in Sheet A3.
 %
-%   state      : [e; psi; v; vy; gamma]          (5-by-1)
+%   state      : [e; psi; v; vy; gamma; s]       (6-by-1)
 %   input      : [Fx; Fy; Mz]                    (3-by-1)
 %   parameters : Stage vector from Sheet A5      (19-by-1)
 %   config     : Structure from CONTROLLER_CONFIG
 %
 %   Inputs may be numeric arrays or CasADi symbolic expressions.
 %   Longitudinal speed vx is a parameter, not a prediction-model state.
+
+assert(size(state, 1) == 6 && size(input, 1) == 3, ...
+    'ecu:StateInputLayout', 'Expected six prediction states and three physical force/moment inputs.');
 
 %% Read the state, input and path quantities
 
@@ -69,7 +72,8 @@ stateDerivative = vertcat( ...
     headingErrorRate, ...
     speedErrorRate, ...
     lateralVelocityRate, ...
-    yawRateDerivative ...
+    yawRateDerivative, ...
+    stationRate ...
 );
 
 end

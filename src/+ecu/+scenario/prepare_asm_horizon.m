@@ -7,8 +7,8 @@ function parameters = prepare_asm_horizon( ...
 % actors(:,i) = [station; lateral error; forward station speed].
 % Current maneuver target and fellow station speeds are held over the horizon.
 
-assert(controllerConfig.N==40 && controllerConfig.np==19 && controllerConfig.nx==5, ...
-    'ASM horizon requires the five-state, N=40, np=19 solver.');
+assert(controllerConfig.N==40 && controllerConfig.np==19 && controllerConfig.nx==6, ...
+    'ASM horizon requires the six-state, N=40, np=19 solver.');
 validateattributes(previewDistances,{'double'},{'vector','numel',15,'real','finite'});
 validateattributes(previewCurvature,{'double'},{'vector','numel',15,'real','finite'});
 

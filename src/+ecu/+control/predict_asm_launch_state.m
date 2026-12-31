@@ -7,7 +7,7 @@ function [xLaunch, sLaunch] = predict_asm_launch_state( ...
 assert(roadFamilyId == 1 || roadFamilyId == 2, ...
     'Expected ASM road family 1 or 2.');
 
-x = reshape(xMeasured, 5, 1);
+x = [reshape(xMeasured, 5, 1); sMeasured];
 u = reshape(uApplied, 3, 1);
 Ts = config.Ts;
 
@@ -37,6 +37,5 @@ k4 = ecu.model.vehicle_rhs(x4, u, p, config);
 xLaunch = x + (Ts / 6) * (k1 + 2*k2 + 2*k3 + k4);
 
 % Integrate ds/dt = speed error + reference speed at the same RK4 stages.
-sLaunch = sMeasured + Ts * (referenceSpeed + ...
-    (x(3) + 2*x2(3) + 2*x3(3) + x4(3)) / 6);
+sLaunch = xLaunch(6);
 end

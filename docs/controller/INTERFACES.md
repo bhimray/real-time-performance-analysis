@@ -4,7 +4,7 @@ All physical fields use SI units; angles use radians.
 
 | Interface | Contents | Shape |
 |---|---|---|
-| Measurement | x = [e, psi, v, vy, gamma], vx, s, sample index, timestamp | x: 5 by 1 |
+| Measurement | x = [e, psi, v, vy, gamma, s], vx, sample index, timestamp | x: 6 by 1 |
 | Control | u = [Fx, Fy, Mz], validity and applied-command source | u: 3 by 1 |
 | Horizon | all A5 stage parameters, feedforward references and stage times | N+1 stages; packing order must be versioned |
 | Solver diagnostics | cap, actual iterations, QP counts, status, cost, residuals, timing, slacks | variable histories retained |
@@ -13,6 +13,9 @@ All physical fields use SI units; angles use radians.
 
 Preserve additional initialization state used by the pinned solver, including dual/slack iterates when relevant. Record whether replay reconstructs the full internal state or only the prescribed primal warm start.
 The A3 plant state order is [e, psi, v, vy, gamma, vx, s]. Prediction freezes vx over the horizon.
+Solver controls are normalized; physical command plans remain N/Nm. See
+[the explicit conversion/port contract](OCP_SIX_STATE_MIGRATION.md).
+
 Controller period: 50 ms. Baseline plant step: 1 ms. Horizon: 40 intervals.
 Define indexing, initial-sample handling, constraint ordering/scaling and status interpretation before collecting data.
 Failure policy, reset semantics, ASM actuator conventions, hardware scheduling and AURELION synchronization remain open decisions.

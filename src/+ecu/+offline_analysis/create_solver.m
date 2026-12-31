@@ -45,6 +45,8 @@ if nargin < 1 || isempty(config)
     manifest = jsondecode(fileread(configFile));
     config = manifest.config;
 end
+% Reject archived five-state manifests before loading or building a solver.
+ecu.control.validate_config(config);
 environment = ecu.offline_analysis.setup_environment(projectRoot, config);
 buildConfig = config;
 buildConfig.offline_profile = profile;

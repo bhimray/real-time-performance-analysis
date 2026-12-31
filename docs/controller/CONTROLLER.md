@@ -1,6 +1,9 @@
 # Week 2 NMPC controller
 
-This controller implements A3-A5. Its mathematical model differs from the older SDV project: five tracking states and three force/moment inputs, with no actuator-rate augmentation.
+This controller implements A3-A5. Its mathematical model differs from the older SDV project: six prediction states (five tracking states plus station), normalized solver inputs and physical command interfaces, with no actuator-rate augmentation.
+
+Current branch migration and port/unit contract: [six-state OCP](OCP_SIX_STATE_MIGRATION.md).
+Historical five-state results use the preserved baseline branch.
 
 ## Start
 Open the MATLAB project, then run:

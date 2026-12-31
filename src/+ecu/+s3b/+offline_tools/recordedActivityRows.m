@@ -87,7 +87,7 @@ end
 % activity classification does not require duals or fabricate returned duals.
 lam = cell(config.N+1,1);
 for stage = 1:config.N
-    lam{stage} = NaN(26+10*(stage==1),1);
+    lam{stage} = NaN(26+2*config.nx*(stage==1),1);
 end
 lam{end} = zeros(0,1); % no terminal inequality rows.
 result.FinalIterate.lam = lam;

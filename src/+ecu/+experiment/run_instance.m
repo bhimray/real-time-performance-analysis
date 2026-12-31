@@ -88,7 +88,7 @@ plantState = [
     instance.ego.initial_station_m
 ];
 
-run.schema_version = 1;
+run.schema_version = 2;
 run.id = sprintf('F%d_%04d', instance.family_id, instance.instance_id);
 
 run.instance = instance;
@@ -128,7 +128,7 @@ termination = ecu.scenario.check_termination( ...
     instance, time, plantState(7), plantState(1));
 
 abortReason = '';
-previousPrediction = nan(5, 1);
+previousPrediction = nan(config.nx, 1);
 previousWarmStart = [];
 
 %% Construct the first horizon and cold start
@@ -137,7 +137,7 @@ initialParameters = options.prepare_horizon( ...
     instance, 0, plantState(7), plantState(6), [], config, laneData);
 
 warmStart = ecu.control.initial_guess( ...
-    plantState(1:5), initialParameters, config);
+    plantState([1:5, 7]), initialParameters, config);
 
 settings = struct( ...
     'cap', options.iteration_cap, ...
@@ -151,7 +151,7 @@ solver.reset();
 
 for warmupIndex = 1:options.warmup_solves
     options.controller_step( ...
-        solver, config, plantState(1:5), initialParameters, ...
+        solver, config, plantState([1:5, 7]), initialParameters, ...
         instance.friction_coefficient, warmStart, settings);
 end
 
@@ -188,7 +188,7 @@ for sample = 1:maximumSamples
         horizonPreparationTime = toc(horizonTimer);
 
         result = options.controller_step( ...
-            solver, config, plantState(1:5), parameters, ...
+            solver, config, plantState([1:5, 7]), parameters, ...
             instance.friction_coefficient, warmStart, settings);
 
         fullControllerStepTime = toc(controllerTimer);

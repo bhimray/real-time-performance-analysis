@@ -9,11 +9,11 @@ log.instance = nan(1, maximumSamples);
 log.k = nan(1, maximumSamples);
 log.t = nan(1, maximumSamples);
 
-log.x = nan(5, maximumSamples);
+log.x = nan(config.nx, maximumSamples);
 log.vx = nan(1, maximumSamples);
 log.s = nan(1, maximumSamples);
-log.x_pred_prev = nan(5, maximumSamples);
-log.dx = nan(5, maximumSamples);
+log.x_pred_prev = nan(config.nx, maximumSamples);
+log.dx = nan(config.nx, maximumSamples);
 log.dx_norm = nan(1, maximumSamples);
 
 log.u_candidate = nan(3, maximumSamples);
@@ -40,7 +40,7 @@ for fieldIndex = 1:numel(scalarFields)
     log.(scalarFields{fieldIndex}) = nan(1, maximumSamples);
 end
 
-log.lam0 = nan(5, maximumSamples);
+log.lam0 = nan(config.nx, maximumSamples);
 log.active = false(8 * config.N, maximumSamples);
 log.obstacles = cell(1, maximumSamples);
 

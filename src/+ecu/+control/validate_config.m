@@ -1,7 +1,7 @@
 function validate_config(config)
 %VALIDATE_CONFIG Check controller dimensions and settings before a build.
 %
-%   The five-state, three-input, nineteen-parameter layout is fixed by A3-A5.
+%   The six-state, three-input, nineteen-parameter layout is fixed by A3-A5.
 %   This function catches inconsistent settings before acados generates code.
 
 %% Model and horizon dimensions
@@ -12,9 +12,9 @@ validateattributes(config.N, {'double'}, ...
 validateattributes(config.Ts, {'double'}, ...
     {'scalar', 'positive', 'finite'});
 
-assert(config.nx == 5 && config.nu == 3 && config.np == 19, ...
+assert(config.nx == 6 && config.nu == 3 && config.np == 19, ...
     'ecu:Dimensions', ...
-    'A3-A5 require nx=5, nu=3, np=19.');
+    'This formulation requires nx=6, nu=3, np=19.');
 
 %% Symmetric positive-definite cost matrices
 
@@ -52,10 +52,15 @@ validateattributes(config.tolerance, {'double'}, ...
     {'scalar', 'positive', 'finite'});
 
 validateattributes(config.slack_linear, {'double'}, ...
-    {'scalar', 'positive', 'finite'});
+    {'size', [5, 1], 'positive', 'finite'});
 
 validateattributes(config.slack_quadratic, {'double'}, ...
-    {'scalar', 'positive', 'finite'});
+    {'size', [5, 1], 'positive', 'finite'});
+
+validateattributes(config.input_scale, {'double'}, ...
+    {'size', [3, 1], 'positive', 'finite'});
+assert(isequal(config.input_scale, [9000; 9000; 6000]), 'ecu:InputScale', ...
+    'The normalized formulation requires the prescribed fixed input scales.');
 
 %% Physical constants
 

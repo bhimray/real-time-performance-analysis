@@ -39,10 +39,10 @@ for fieldIndex = 1:numel(fields)
     end
 end
 
-stateNames = {'e_m', 'psi_rad', 'v_mps', 'vy_mps', 'gamma_radps'};
+stateNames = {'e_m', 'psi_rad', 'v_mps', 'vy_mps', 'gamma_radps', 'station_m'};
 inputNames = {'Fx_N', 'Fy_N', 'Mz_Nm'};
 
-for stateIndex = 1:5
+for stateIndex = 1:run.config.nx
     scalarTable.(stateNames{stateIndex}) = run.log.x(stateIndex, :).';
     scalarTable.(['dx_', stateNames{stateIndex}]) = ...
         run.log.dx(stateIndex, :).';

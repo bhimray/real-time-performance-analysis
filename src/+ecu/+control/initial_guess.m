@@ -1,7 +1,7 @@
 function warmStart = initial_guess(measuredState, parameterTrajectory, config)
 %INITIAL_GUESS Construct the canonical cold start defined in Sheet A8.
 %
-%   State guesses repeat the current measurement at every node.
+%   The first five guesses repeat the launch state; station advances by ds/dt.
 %   Input guesses use the feedforward reference at each input stage.
 
 %% Validate trajectory dimensions
@@ -16,6 +16,10 @@ validateattributes(parameterTrajectory, {'double'}, ...
 
 warmStart.x = repmat(measuredState, 1, config.N + 1);
 warmStart.u = zeros(config.nu, config.N);
+for column = 1:config.N
+    warmStart.x(6, column + 1) = warmStart.x(6, column) + config.Ts * ...
+        (measuredState(3) + parameterTrajectory(8, column));
+end
 
 for column = 1:config.N
     warmStart.u(:, column) = ecu.control.feedforward( ...

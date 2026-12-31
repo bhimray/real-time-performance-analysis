@@ -14,7 +14,9 @@ index = ecu.control.parameter_layout();
 lateralError = state(1);
 lateralVelocity = state(4);
 yawRate = state(5);
-station = parameters(index.s);
+assert(size(state, 1) == 6, 'ecu:StateLayout', ...
+    'Expected [e; psi; v; vy; gamma; s]. Five-state data requires the original branch.');
+station = state(6); % Optimized station, not the frozen path-lookup parameter.
 
 obstacle1 = parameters(index.obstacle1);
 obstacle2 = parameters(index.obstacle2);

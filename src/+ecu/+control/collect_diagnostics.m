@@ -58,10 +58,10 @@ diagnostics.slack_max = max(allSlacks);
 diagnostics.lam0_raw = solver.get('lam', 0);
 
 % For this formulation, each side of the multiplier vector contains:
-%   3 input bounds, 5 initial-state bounds, 0 general constraints,
+%   3 input bounds, 6 initial-state bounds, 0 general constraints,
 %   and 5 nonlinear constraints.
 numberOfInputBounds = 3;
-numberOfStateBounds = 5;
+numberOfStateBounds = solver.ocp.dims.nx;
 numberOfNonlinearBounds = 5;
 
 stateEntries = 1:numberOfStateBounds;

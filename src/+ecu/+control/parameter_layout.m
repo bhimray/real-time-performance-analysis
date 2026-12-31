@@ -10,7 +10,7 @@ function index = parameter_layout()
 %% Measured speed and predicted path signals
 
 index.vx = 1;           % Measured longitudinal speed [m/s], frozen in horizon.
-index.s = 2;            % Predicted station [m].
+index.s = 2;            % Path-lookup grid station [m]; optimized station is x(6).
 index.psi_pvr = 3;      % Reference sideslip correction [rad].
 index.dpsi_pr = 4;      % Path-heading derivative d(psi_pr)/ds [1/m].
 index.dpsi_pvr = 5;     % First derivative of sideslip correction [rad/m].

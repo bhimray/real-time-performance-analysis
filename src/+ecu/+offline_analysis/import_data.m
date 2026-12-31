@@ -42,7 +42,8 @@ else
     error('ecu:offline:Input','Unsupported input structure.');
 end
 data.Source = source;
-assert(data.Config.nx==5,'Only the five-state model is supported.');
+assert(data.Config.nx==6, 'ecu:offline:Formulation', ...
+    'Six-state normalized formulation required; historical five-state data stays on the baseline branch.');
 for k = 1:numel(data.Records) % after processing the data, it is recorded in Records table
     ecu.offline_analysis.validate_record(data.Records(k),data.Config); % validate data matches config file
 end

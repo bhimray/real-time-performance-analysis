@@ -4,7 +4,7 @@ function derivative = plant_rhs(plantState, appliedInput, context)
 %   plantState   : [e; psi; v; vy; gamma; vx; s] (7-by-1).
 %   appliedInput : [Fx; Fy; Mz]                   (3-by-1).
 %
-%   Reuses the controller's five-state equations and adds the physical
+%   Reuses the controller's tracking/station equations and adds the physical
 %   longitudinal-velocity and station equations. No state is clamped.
 %   Unlike prediction, vx evolves at every integration substage.
 
@@ -24,7 +24,7 @@ parameters(context.index.vx) = longitudinalVelocity;
 parameters(context.index.s) = station;
 
 trackingDerivative = ecu.model.vehicle_rhs( ...
-    plantState(1:5), appliedInput, parameters, context.config);
+    plantState([1:5, 7]), appliedInput, parameters, context.config);
 
 %% A3.6 and station propagation
 
@@ -40,7 +40,7 @@ referenceSpeed = parameters(context.index.vr);
 stationDerivative = plantState(3) + referenceSpeed;
 
 derivative = [
-    trackingDerivative
+    trackingDerivative(1:5)
     longitudinalDerivative
     stationDerivative
 ];

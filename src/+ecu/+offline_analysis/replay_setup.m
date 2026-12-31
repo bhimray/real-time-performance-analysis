@@ -25,7 +25,7 @@ else
     guess=ecu.control.initial_guess(record.X0,record.P,config);
 end
 solver.set('init_x',guess.x);
-solver.set('init_u',guess.u);
+solver.set('init_u',guess.u ./ config.input_scale);
 % Optional complete recorded initialization, when actually available.
 available=["x";"u"];
 if start=="warm" && isfield(record,'InitialIterate') && ~isempty(record.InitialIterate)
@@ -56,8 +56,8 @@ for stage=0:config.N-1
     if isfield(record,'InputUpperBounds') && ~isempty(record.InputUpperBounds)
         upper=record.InputUpperBounds(:,stage+1);
     end
-    solver.set('constr_lbu',lower,stage);
-    solver.set('constr_ubu',upper,stage);
+    solver.set('constr_lbu',lower ./ config.input_scale,stage);
+    solver.set('constr_ubu',upper ./ config.input_scale,stage);
 end
 solver.set('nlp_solver_max_iter',cap);
 setup=struct( ...
@@ -70,7 +70,7 @@ setup=struct( ...
     'RecordedInitializationComplete', ...
     start=="warm" && all(ismember(["x","u","sl","su","lam","pi"],available)), ...
     'ColdAdaptation', ...
-    "Five states: repeat launch x; keep frozen recorded P (no station state).", ...
+    "Six states: repeat tracking coordinates; advance station using frozen vr and launch speed error.", ...
     'MissingInitializationPolicy', ...
     "Reset missing fields to zero; never reuse post-solve telemetry as incoming guesses.");
 end

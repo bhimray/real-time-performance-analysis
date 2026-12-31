@@ -19,8 +19,10 @@ model.p = SX.sym('p', config.np, 1);
 
 %% Continuous-time dynamics
 
+% Solver decisions are dimensionless; dynamics and cost use physical N/Nm.
+physicalInput = config.input_scale .* model.u;
 model.f_expl_expr = ecu.model.vehicle_rhs( ...
-    model.x, model.u, model.p, config);
+    model.x, physicalInput, model.p, config);
 
 assert(isequal(size(model.f_expl_expr), [config.nx, 1]));
 
@@ -32,11 +34,11 @@ referenceInput = ecu.control.feedforward(model.p, config);
 
 % Subtract feedforward inside the output expression. Using a zero yref is
 % equivalent to A5's y = [x; u], yref = [zeros(5,1); referenceInput].
-model.cost_y_expr = [model.x; model.u - referenceInput];
+model.cost_y_expr = [model.x(1:5); physicalInput - referenceInput];
 model.cost_y_expr_0 = model.cost_y_expr;
 
 % The terminal term contains state tracking only.
-model.cost_y_expr_e = model.x;
+model.cost_y_expr_e = model.x(1:5); % Station has no tracking penalty.
 
 %% Nonlinear constraint expressions
 

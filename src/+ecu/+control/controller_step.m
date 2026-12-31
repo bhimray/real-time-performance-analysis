@@ -5,11 +5,11 @@ function result = controller_step( ...
 %
 %   solver              : Generated AcadosOcpSolver handle.
 %   config              : Configuration returned in the solver bundle.
-%   measuredState       : [e; psi; v; vy; gamma] (5-by-1).
+%   measuredState       : [e; psi; v; vy; gamma; s] (6-by-1).
 %   parameterTrajectory : A5 parameters at nodes 0:N (19-by-(N+1)).
 %   frictionCoefficient : Scenario friction coefficient mu.
-%   warmStart.x         : Initial state trajectory (5-by-(N+1)).
-%   warmStart.u         : Initial input trajectory (3-by-N).
+%   warmStart.x         : Initial state trajectory (6-by-(N+1)).
+%   warmStart.u         : Physical input trajectory [N; N; Nm] (3-by-N).
 %   settings.cap        : Requested SQP iteration limit.
 %
 %   Optional settings:
@@ -31,10 +31,13 @@ if ~isfield(settings, 'reset_solver')
     settings.reset_solver = false;
 end
 
+assert(config.nx == 6 && isfield(config, 'input_scale'), ...
+    'ecu:SolverFormulation', 'This branch requires a rebuilt six-state normalized-input solver.');
+
 %% Validate inputs before changing solver state
 
 validateattributes(measuredState, {'double'}, ...
-    {'size', [5, 1], 'finite', 'real'});
+    {'size', [config.nx, 1], 'finite', 'real'});
 
 validateattributes(parameterTrajectory, {'double'}, ...
     {'size', [config.np, config.N + 1], 'finite', 'real'});
@@ -43,7 +46,7 @@ validateattributes(settings.cap, {'double'}, ...
     {'scalar', 'integer', '>=', 1, '<=', config.max_iter});
 
 validateattributes(warmStart.x, {'double'}, ...
-    {'size', [5, config.N + 1], 'finite', 'real'});
+    {'size', [config.nx, config.N + 1], 'finite', 'real'});
 
 validateattributes(warmStart.u, {'double'}, ...
     {'size', [3, config.N], 'finite', 'real'});
@@ -52,6 +55,11 @@ validateattributes(warmStart.u, {'double'}, ...
 assert(all(parameterTrajectory(1, :) == parameterTrajectory(1, 1)), ...
     'ecu:FrozenVx', ...
     'A3 prediction vx must be frozen over the horizon.');
+
+assert(solver.ocp.dims.nx == config.nx && ...
+    isequal(solver.ocp.constraints.lbu(:), config.lbu ./ config.input_scale), ...
+    'ecu:SolverFormulation', ...
+    'Solver dimensions/input units do not match this branch. Rebuild; do not reuse the five-state binary.');
 
 %% Prepare stage-dependent nonlinear bounds
 
@@ -94,7 +102,7 @@ end
 %% Apply the primal warm start and requested SQP cap
 
 solver.set('init_x', warmStart.x);
-solver.set('init_u', warmStart.u);
+solver.set('init_u', warmStart.u ./ config.input_scale);
 solver.set('nlp_solver_max_iter', settings.cap);
 
 result.parameter_and_initialization_time = toc(updateTimer);
@@ -128,7 +136,8 @@ result.solve_call_time = toc(solveTimer);
 result.diagnostics = ecu.control.collect_diagnostics(solver);
 
 result.x = solver.get('x');
-result.u = solver.get('u');
+result.u_solver = solver.get('u'); % Dimensionless NLP decisions.
+result.u = config.input_scale .* result.u_solver; % Physical plans and commands.
 result.u_candidate = result.u(:, 1);
 
 result.finite_solution = ...

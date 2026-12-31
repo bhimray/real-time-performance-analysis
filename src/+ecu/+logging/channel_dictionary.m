@@ -1,7 +1,7 @@
 function dictionary = channel_dictionary()
 %CHANNEL_DICTIONARY Describe array axes, units and their offline plot roles.
 
-dictionary.schema_version = 1;
+dictionary.schema_version = 2;
 dictionary.orientation = 'Columns are samples; rows are state/input channels';
 
 dictionary.plant_state.order = {'e', 'psi', 'v', 'vy', 'gamma', 'vx', 's'};
@@ -22,11 +22,11 @@ dictionary.trajectory.fields = {'plant.state(7,:)', 'plant.state(1,:)'};
 dictionary.trajectory.axes = {'Station s [m]', 'Lateral error e [m]'};
 dictionary.trajectory.plot_id = 'trajectory';
 
-dictionary.controller_state.order = {'e', 'psi', 'v', 'vy', 'gamma'};
+dictionary.controller_state.order = {'e', 'psi', 'v', 'vy', 'gamma', 's'};
 dictionary.controller_state.field = 'log.x';
 dictionary.controller_state.time_field = 'log.t';
 dictionary.controller_state.csv_columns = ...
-    {'e_m', 'psi_rad', 'v_mps', 'vy_mps', 'gamma_radps'};
+    {'e_m', 'psi_rad', 'v_mps', 'vy_mps', 'gamma_radps', 'station_m'};
 
 dictionary.solver.fields = {
     'log.sqp_iter', 'log.time_tot', 'log.active', 'log.slack_max'

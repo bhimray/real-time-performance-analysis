@@ -31,7 +31,7 @@ parameters = [
 
 %% Extend to all state nodes, including the terminal node
 
-initial.x0 = zeros(5, 1);
+initial.x0 = zeros(config.nx, 1);
 initial.P = repmat(parameters, 1, config.N + 1);
 initial.P(2, :) = 25 * config.Ts * (0:config.N);
 initial.mu = 0.9;

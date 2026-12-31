@@ -1,13 +1,15 @@
 function data = import_scalexio(raw, config)
 %IMPORT_SCALEXIO Preserve native times, parameters, bounds and recorded outputs.
 h = raw.horizon;
+assert(size(h.X, 1) == 6, 'ecu:offline:RecordingSchema', ...
+    'The legacy five-state readable converter is incompatible with this solver. Recommission six-state acquisition first.');
 inputOnly=~h.Available; % is raw data available, ~1 means yes
 if inputOnly
     h=ecu.offline_analysis.read_frozen_inputs(raw,config);
 end
 N = config.N;
 %% get the state and time for the given variable/base from the raw data for given dimension
-[warmX, tx] = ecu.offline_analysis.read_recorded_grid(raw,"solverInputs.x_init",5,N+1);
+[warmX, tx] = ecu.offline_analysis.read_recorded_grid(raw,"solverInputs.x_init",config.nx,N+1);
 [warmU, tu] = ecu.offline_analysis.read_recorded_grid(raw,"solverInputs.u_init",config.nu,N);
 assert(isequal(tx,h.Time_s(:)) && isequal(tu,tx), ...
     'Input and output native clocks differ; alignment must be inspected first.');
@@ -26,10 +28,11 @@ for k = 1:numel(tx)
     end
     r.InputTimeEstimate_s = h.EstimatedInputTime_s(k);
     r.X0 = h.X0(:,k); r.P = h.P(:,:,k);
-    r.WarmX = warmX(:,:,k); r.WarmU = warmU(:,:,k);
+    r.WarmX = warmX(:,:,k); r.WarmU = config.input_scale .* warmU(:,:,k);
     if initialization.Available
         incoming=struct();
-        incoming.x=num2cell(r.WarmX,1).'; incoming.u=num2cell(r.WarmU,1).';
+        incoming.x=num2cell(r.WarmX,1).';
+        incoming.u=num2cell(warmU(:,:,k),1).'; % Full iterate retains normalized solver units.
         incoming.z=repmat({zeros(0,1)},N,1); % Current model has nz=0.
         incoming.pi=num2cell(initialization.PiBefore(:,:,k),1).';
         incoming.sl=[num2cell(initialization.SlBefore(:,:,k),1).';{zeros(0,1)}];
@@ -51,7 +54,7 @@ for k = 1:numel(tx)
     if ~returnedX0
         r.RecordedX(:,1) = NaN;
     end
-    r.RecordedU = h.U(:,:,k); % Unrecorded returned U0 stays NaN.
+    r.RecordedU = config.input_scale .* h.U(:,:,k); % Unrecorded returned U0 stays NaN.
     r.RecordedLowerSlack = h.LowerSlack(:,:,k);
     r.RecordedUpperSlack = h.UpperSlack(:,:,k);
     r.RecordedStatus = h.SolverStatus(k); r.RecordedCost = h.SolverCost(k);

@@ -86,3 +86,5 @@ acceptance checks pass, and update this index. Execution plans preserve history.
 - [S4 full-run activity](completed/s4-full-run-activity.md): returned activity transitions and paired Figure 4.
 
 - [S4 Figure 2](completed/s4-situation-figure2.md): pooled situation/iteration comparisons and archived current-return activity.
+
+- [Six-state normalized-input OCP](completed/ocp-six-state-normalized-inputs.md): user-authorized DEV-01/03/05/06 corrections on a new branch.

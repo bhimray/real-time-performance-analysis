@@ -7,7 +7,7 @@ function log = record_control_sample( ...
 %   3 input bounds and 5 nonlinear constraints per stage, stages 0:N-1.
 %   Initial-state equalities are not counted as operating active constraints.
 
-stateScale = [1; 0.1; 5; 1; 0.5];
+stateScale = config.state_scale;
 inputScale = [9000; 9000; 6000];
 constraintScale = [1; 0.5; 1; 1; 1];
 activeTolerance = 1e-4;
@@ -21,12 +21,12 @@ log.instance(column) = instance.instance_id;
 log.k(column) = column - 1;
 log.t(column) = time;
 
-log.x(:, column) = plantState(1:5);
+log.x(:, column) = plantState([1:5, 7]);
 log.vx(column) = plantState(6);
 log.s(column) = plantState(7);
 
 log.x_pred_prev(:, column) = previousPrediction;
-log.dx(:, column) = plantState(1:5) - previousPrediction;
+log.dx(:, column) = plantState([1:5, 7]) - previousPrediction;
 log.dx_norm(column) = norm(log.dx(:, column) ./ stateScale);
 
 log.u_candidate(:, column) = result.u_candidate;

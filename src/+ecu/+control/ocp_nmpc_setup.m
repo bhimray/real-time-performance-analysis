@@ -3,7 +3,7 @@ function ocp = ocp_nmpc_setup( ...
 %OCP_NMPC_SETUP Construct the optimal-control problem in Sheets A4 and A5.
 %
 %   config              : Settings from CONTROLLER_CONFIG.
-%   initialState        : Measured state [e; psi; v; vy; gamma] (5-by-1).
+%   initialState        : Measured state [e; psi; v; vy; gamma; s] (6-by-1).
 %   initialParameters   : Initial A5 stage-parameter vector (19-by-1).
 %   frictionCoefficient : Scenario friction coefficient mu.
 %   exportDirectory     : Destination for generated solver source.
@@ -48,8 +48,8 @@ ocp.constraints.x0 = initialState;
 
 % acados indices are zero-based: [0; 1; 2] selects Fx, Fy and Mz.
 ocp.constraints.idxbu = (0:2)';
-ocp.constraints.lbu = config.lbu;
-ocp.constraints.ubu = config.ubu;
+ocp.constraints.lbu = config.lbu ./ config.input_scale;
+ocp.constraints.ubu = config.ubu ./ config.input_scale;
 
 %% Soft stability, road and obstacle constraints
 
@@ -65,13 +65,9 @@ ocp.constraints.idxsh = (0:4)';
 
 %% Linear and quadratic penalties for lower and upper slacks
 
-numberOfSoftConstraints = 5;
-
-linearPenalty = ...
-    config.slack_linear * ones(numberOfSoftConstraints, 1);
-
-quadraticPenalty = ...
-    config.slack_quadratic * ones(numberOfSoftConstraints, 1);
+% Each entry corresponds to [vy; yaw rate; road; obstacle 1; obstacle 2].
+linearPenalty = config.slack_linear;
+quadraticPenalty = config.slack_quadratic;
 
 ocp.cost.zl_0 = linearPenalty;
 ocp.cost.zu_0 = linearPenalty;

@@ -23,7 +23,7 @@ parameters(7) = -1e-6;
 parameters(8) = 24;
 parameters(9) = 0.01;
 
-state = [0.3; 0.04; -1; 0.2; 0.03];
+state = [0.3; 0.04; -1; 0.2; 0.03; 0];
 input = [1000; 1500; 200];
 
 theta = 0.06;
@@ -38,9 +38,11 @@ expectedDerivative = [
         + (1 / 400) * stationRate * lateralErrorRate - 0.01 * stationRate
     1500 / 1723 - 22 * 0.03
     200 / 1960
+    stationRate
 ];
 
 actualDerivative = ecu.model.vehicle_rhs(state, input, parameters, config);
+solverInput = input ./ config.input_scale;
 
 assert(norm(actualDerivative - expectedDerivative, inf) < 1e-12);
 
@@ -74,20 +76,20 @@ jacobianFunction = Function( ...
     {jacobian(model.f_expl_expr, model.x)} ...
 );
 
-finiteDifferenceJacobian = zeros(5);
+finiteDifferenceJacobian = zeros(config.nx);
 
-for stateIndex = 1:5
-    perturbation = zeros(5, 1);
+for stateIndex = 1:config.nx
+    perturbation = zeros(config.nx, 1);
     perturbation(stateIndex) = 1e-6;
 
-    upperValue = dynamicsFunction(state + perturbation, input, parameters);
-    lowerValue = dynamicsFunction(state - perturbation, input, parameters);
+    upperValue = dynamicsFunction(state + perturbation, solverInput, parameters);
+    lowerValue = dynamicsFunction(state - perturbation, solverInput, parameters);
 
     finiteDifferenceJacobian(:, stateIndex) = ...
         full(upperValue - lowerValue) / (2e-6);
 end
 
-symbolicJacobian = full(jacobianFunction(state, input, parameters));
+symbolicJacobian = full(jacobianFunction(state, solverInput, parameters));
 
 jacobianError = ...
     norm(symbolicJacobian - finiteDifferenceJacobian, inf);
@@ -99,12 +101,15 @@ assert(jacobianError < 1e-7);
 parameters = parameterTrajectory(:, 1);
 parameters(2) = parameters(10);
 
-centerValues = ecu.control.constraint_expressions(zeros(5, 1), parameters);
+geometryState = zeros(config.nx, 1);
+geometryState(6) = parameters(10);
+centerValues = ecu.control.constraint_expressions(geometryState, parameters);
 assert(abs(centerValues(4) + 1) < 1e-12);
 
 parameters(2) = parameters(10) + parameters(13);
 
-boundaryValues = ecu.control.constraint_expressions(zeros(5, 1), parameters);
+geometryState(6) = parameters(10) + parameters(13);
+boundaryValues = ecu.control.constraint_expressions(geometryState, parameters);
 assert(abs(boundaryValues(4)) < 1e-12);
 
 %% Check how the stability envelope changes with friction
@@ -123,10 +128,10 @@ assert(isequal(lowerBounds(3:5), [-1.75; 0; 0]));
 %% Check horizon-dependent parameter packing
 
 warmStart = ecu.control.initial_guess( ...
-    zeros(5, 1), parameterTrajectory, config);
+    zeros(config.nx, 1), parameterTrajectory, config);
 
 ports = ecu.control.format_simulink_inputs( ...
-    zeros(5, 1), parameterTrajectory, 0.9, warmStart, config);
+    zeros(config.nx, 1), parameterTrajectory, 0.9, warmStart, config);
 
 assert(numel(ports.parameter_traj) == 19 * (config.N + 1));
 assert(numel(ports.lh) == 5 * (config.N - 1));
@@ -136,7 +141,7 @@ assert(isequal(unpackedParameters, parameterTrajectory));
 
 %% Check warm-start column shifting
 
-stateTrajectory = reshape(1:(5 * (config.N + 1)), 5, []);
+stateTrajectory = reshape(1:(config.nx * (config.N + 1)), config.nx, []);
 inputTrajectory = reshape(1:(3 * config.N), 3, []);
 
 shifted = ecu.control.shift_warm_start(stateTrajectory, inputTrajectory);
@@ -154,7 +159,7 @@ settings = struct( ...
 );
 
 nominal = ecu.control.controller_step( ...
-    solver, config, zeros(5, 1), ...
+    solver, config, zeros(config.nx, 1), ...
     parameterTrajectory, 0.9, warmStart, settings);
 
 assert(nominal.diagnostics.status == 0, ...
@@ -165,7 +170,7 @@ assert(norm(nominal.u_candidate, inf) < 1, ...
 
 %% Solve a perturbed tracking problem and check hard input bounds
 
-measuredState = [0.2; 0.01; 0; 0; 0];
+measuredState = [0.2; 0.01; 0; 0; 0; 0];
 
 warmStart = ecu.control.initial_guess( ...
     measuredState, parameterTrajectory, config);
@@ -192,7 +197,7 @@ for column = 1:config.N
         parameterTrajectory(:, column), config);
 
     trackingOutput = [
-        perturbed.x(:, column)
+        perturbed.x(1:5, column)
         perturbed.u(:, column) - referenceInput
     ];
 
@@ -201,14 +206,14 @@ for column = 1:config.N
 
     stageCost = 0.5 * trackingOutput' * config.W * trackingOutput;
 
-    slackCost = config.slack_linear * sum(lowerSlack + upperSlack) ...
-        + 0.5 * config.slack_quadratic ...
-        * sum(lowerSlack.^2 + upperSlack.^2);
+    slackCost = config.slack_linear.' * (lowerSlack + upperSlack) ...
+        + 0.5 * config.slack_quadratic.' ...
+        * (lowerSlack.^2 + upperSlack.^2);
 
     reconstructedCost = reconstructedCost + stageCost + slackCost;
 end
 
-terminalState = perturbed.x(:, end);
+terminalState = perturbed.x(1:5, end);
 
 reconstructedCost = reconstructedCost ...
     + 0.5 * terminalState' * config.We * terminalState;
@@ -283,7 +288,7 @@ solver.set('constr_x0', captured.x0);
 solver.set('nlp_solver_max_iter', 200);
 solver.solve();
 
-replayError = norm(solver.get('u') - perturbed.u, inf);
+replayError = norm(config.input_scale .* solver.get('u') - perturbed.u, inf);
 
 assert(solver.get('status') == 0 && replayError < 1e-10);
 

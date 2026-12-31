@@ -11,16 +11,19 @@ function instance = capture_instance( ...
 
 %% Problem definition and prescribed primal initialization
 
-instance.schema_version = 1;
+instance.schema_version = 2;
+instance.formulation_id = config.formulation_id;
+instance.input_units = 'init_u physical; nlp_initialization.u normalized solver units';
 instance.x0 = measuredState;
 instance.vx = parameterTrajectory(1, 1);
-instance.s = parameterTrajectory(2, 1);
+instance.s = measuredState(6);
 instance.P = parameterTrajectory;
 instance.mu = frictionCoefficient;
 instance.config = config;
 
 instance.init_x = warmStart.x;
 instance.init_u = warmStart.u;
+instance.init_u_solver = warmStart.u ./ config.input_scale;
 instance.obstacles = parameterTrajectory(10:17, :);
 
 %% Preserve the initialized NLP iterate without storing solver handles

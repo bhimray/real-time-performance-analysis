@@ -9,7 +9,9 @@ output.Cost=solver.get_cost();
 output.Time_s=solver.get('time_tot');
 output.QpTime_s=solver.get('time_qp_sol');
 output.LinearizationTime_s=solver.get('time_lin');
-output.X=solver.get('x'); output.U=solver.get('u');
+output.X=solver.get('x');
+output.U_solver=solver.get('u'); % Stored solver decisions are dimensionless.
+output.U=config.input_scale .* output.U_solver; % Public diagnostics use N/Nm.
 output.Statistics=solver.get('stat');
 output.Residuals=output.Statistics(:,2:5);
 output.LowerSlack=zeros(5,config.N); output.UpperSlack=zeros(5,config.N);
