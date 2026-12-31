@@ -29,20 +29,22 @@ assert(startsWith(config.required_acados_commit,libraryCommit), ...
     'Installed acados library has a different commit.');
 
 policy = jsondecode(fileread(fullfile(projectRoot,'dependencies','toolchain.json')));
+% Select the approved compiler that matches the existing native library.
+libraryToolchain = ecu.control.check_acados_toolchain(acadosRoot);
+allowedVersions = string(policy.compiler_policy.allowed_versions);
+requiredVersion = string(libraryToolchain.compiler_version);
+assert(ismember(requiredVersion,allowedVersions), ...
+    'ecu:AcadosCompilerMismatch', ...
+    'Native acados GCC %s is not approved. Allowed versions: %s.', ...
+    requiredVersion,strjoin(allowedVersions,", "));
 compilerConfig = struct();
-if isfield(local,'mingw_root') && isfolder(local.mingw_root)
+if isfield(local,'mingw_root') && strlength(string(local.mingw_root)) > 0
     compilerConfig.mingw_root = local.mingw_root;
-else
-    % This machine's native acados library was built with this GCC 14.2 package.
-    compilerRoot = fullfile(getenv('ProgramData'),'MATLAB','SupportPackages', ...
-        'R2026a','3P.instrset','mingw_w64.instrset');
-    if isfolder(compilerRoot), compilerConfig.mingw_root=compilerRoot; end
 end
-compiler = ecu.control.select_mingw_compiler(compilerConfig, ...
-    policy.compiler_policy.required_version);
-libraryToolchain = ecu.control.check_acados_toolchain(acadosRoot,compiler);
+compiler = ecu.control.select_mingw_compiler(compilerConfig,char(requiredVersion));
 assert(strcmp(libraryToolchain.compiler_version,compiler.version), ...
     'Native library and selected compiler versions differ.');
+fprintf('Offline toolchain: GCC/G++ %s (%s)\n',compiler.version,compiler.root);
 addpath(fullfile(acadosRoot,'interfaces','acados_matlab_octave'), ...
     fullfile(acadosRoot,'external','jsonlab'),casadiRoot);
 addpath(fullfile(projectRoot,'dependencies','acados_v054_compat'),'-begin');
