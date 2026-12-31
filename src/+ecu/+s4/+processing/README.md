@@ -7,6 +7,8 @@ calibrateTiming.m
 joinDescriptors.m
 loadDataset.m
 processDataset.m
+prepareSituationRows.m
+situationMedian.m
 rateFits.m
 ```
 

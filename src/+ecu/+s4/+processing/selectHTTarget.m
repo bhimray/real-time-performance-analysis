@@ -1,4 +1,4 @@
-,function selected = selectHTTarget(combined, target, fitSet)
+function selected = selectHTTarget(combined, target, fitSet)
 %SELECTHTTARGET Select existing H-T scores, comparisons and models by target.
 % Preserve fitted coefficients/scaling/penalties and bootstrap metadata exactly.
 % This only partitions an artifact; it performs no fitting or file operations.
@@ -28,6 +28,11 @@ for index = 1:numel(combined.Models)
     keep(index) = string(model.Target) == target;
 end
 selected.Models = combined.Models(keep);
+% Partition newly recorded per-solve values as well as aggregate tables.
+if isfield(combined,'Predictions')
+    selected.Predictions = combined.Predictions(string(combined.Predictions.Target) == target,:);
+    selected.Predictions.FitSet = repmat(fitSet,height(selected.Predictions),1);
+end
 selected.Target = target;
 selected.FitSet = fitSet;
 selected.Scores.FitSet = repmat(fitSet,height(selected.Scores),1);

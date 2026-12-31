@@ -1,16 +1,16 @@
-function artifact = buildDescriptors(selection, readable, signals)
+function artifact = buildDescriptors(selection, readable, signals, options)
 %BUILDDESCRIPTORS Reuse S3b feature builders; retain source availability explicitly.
-signals = ecu.s3b.offline_tools.resolveDescriptorSignals(readable,signals);
-metadataFile = fullfile( ...
-    ecu.io.dataRoot(), ...
-    "S4", ...
-    "F1", ...
-    "dataset", ...
-    "instances", ...
-    "recording_scene_metadata.json");
-if ~isfile(metadataFile)
-    metadataFile = ""; % Other/full cohorts may not yet have verified acquisition metadata.
+arguments
+    selection (1,1) struct
+    readable (1,1) struct
+    signals (1,1) struct
+    options.SceneMetadataFile (1,1) string = fullfile( ...
+        ecu.io.dataRoot(), "S4", "F1", "dataset", "instances", "recording_scene_metadata.json")
 end
+% Resolve configured channel identities against the actual readable recording.
+signals = ecu.s3b.offline_tools.resolveDescriptorSignals(readable,signals);
+metadataFile = options.SceneMetadataFile;
+% Acquisition settings supply verified commanded scene quantities.
 metadata = ecu.s4.preparation.readSceneMetadata(selection,metadataFile);
 [scene,sceneProvenance] = ecu.s3b.offline_tools.sceneDescriptorTable( ...
     selection, ...
@@ -45,8 +45,10 @@ result = ecu.s3b.offline_tools.descriptors( ...
     history, ...
     sets);
 data = result.Measurements.Table;
-supplementFile = selection.ManifestRow.DescriptorFile;
-if strlength(supplementFile) > 0 && isfile(supplementFile)
+supplementFile = ecu.s4.support.dataPath(selection.ManifestRow.DescriptorFile);
+if strlength(supplementFile) > 0
+    assert(isfile(supplementFile), 'ecu:s4:SupplementMissing', ...
+        'Declared descriptor supplement is missing: %s', supplementFile);
     saved = load(supplementFile,'supplement','provenance');
 
     assert(isfield(saved,'provenance') && isfield(saved,'supplement') && ...
@@ -85,7 +87,26 @@ data.recording = repmat(selection.Recording,height(data),1);
 assert(all(found), 'ecu:s4:DescriptorMap', 'Descriptor record IDs differ from the declared sample map.');
 
 data.k = selection.SampleMap.k(order);
+% Availability describes recorded evidence; regression checks finite predictors separately.
+allColumns = sets.DS2;
+featureValues = data{:,cellstr(allColumns)};
+featurePresent = isfinite(featureValues);
+residualColumn = allColumns == "last_log10_rdiag";
+featurePresent(:,residualColumn) = featurePresent(:,residualColumn) | ...
+    featureValues(:,residualColumn) == -Inf;
+availability = data(:,{'family','instance','recording','k'});
+availability.DS0Complete = all(isfinite(data{:,cellstr(ds0)}),2);
+availability.DS1Complete = all(isfinite(data{:,cellstr(ds1)}),2);
+availability.DS2Complete = all(featurePresent,2);
+availability.ZeroResidual = data.last_log10_rdiag == -Inf;
+missing = strings(height(data),1);
+for row = 1:height(data)
+    missing(row) = strjoin(allColumns(~featurePresent(row,:)), ", ");
+end
+availability.MissingFeatures = missing;
 artifact = struct( ...
+    'Availability', ...
+    availability, ...
     'Table', ...
     data, ...
     'ColumnSets', ...

@@ -86,7 +86,7 @@ Read-only integration checks of warm samples 183/184 produced 0.237241589810 and
 0.639252244855, with age 1 and stage 0. Three MATLAB files passed Code Analyzer.
 No solver or saved descriptor generation was run.
 
-When ready, the user can run `run_s4_descriptors`, then `run_s4_assemble_dataset`.
+When ready, the user can run `run_s4_descriptors`, then `run_assemble_dataset`.
 Existing saved descriptors and assembled/exported outputs retain old values until
 explicitly regenerated. Labels, references and solver studies need no rerun solely
 for these extraction changes. H-T/H-F calibration/fold requirements still apply.

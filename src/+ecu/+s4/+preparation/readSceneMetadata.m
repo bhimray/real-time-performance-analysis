@@ -31,9 +31,9 @@ assert(isscalar(row), 'ecu:s4:SceneMetadata', 'Duplicate scene metadata recordin
 
 entry = entries(row);
 root = metadataRoot;
-manifestFile = fullfile(root,string(entry.RunManifestFile));
-requestedFile = fullfile(root,string(entry.RequestedInstanceFile));
-appliedFile = fullfile(root,string(entry.AppliedConfigurationFile));
+manifestFile = evidencePath(string(entry.RunManifestFile),root);
+requestedFile = evidencePath(string(entry.RequestedInstanceFile),root);
+appliedFile = evidencePath(string(entry.AppliedConfigurationFile),root);
 manifest = jsondecode(fileread(manifestFile));
 requested = jsondecode(fileread(requestedFile));
 applied = jsondecode(fileread(appliedFile));
@@ -89,4 +89,15 @@ metadata.Reason = "";
 metadata.SourceFile = file;
 metadata.Source = "verified acquisition/ModelDesk commanded acceleration; not measured acceleration";
 metadata.SourceFiles = [string(file);string(manifestFile);string(requestedFile);string(appliedFile)];
+end
+
+function path = evidencePath(file, root)
+% Resolve current data-root references and older checkout-relative S4 references.
+normalized = replace(file,"\","/");
+if startsWith(normalized,"S4/") || startsWith(normalized,"data/S4/") || ...
+        contains(normalized,"/data/S4/")
+    path = ecu.s4.support.dataPath(file);
+else
+    path = fullfile(root,file);
+end
 end

@@ -1,5 +1,5 @@
 function artifact = assembleDataset(prepared, studyRoot, options)
-%ASSEMBLEDATASET Join saved trials and existing descriptor/table writer contracts.
+%ASSEMBLEDATASET Validate and join saved label trials and descriptor artifacts.
 arguments
     prepared (1,1) struct
     studyRoot (1,1) string
@@ -9,7 +9,12 @@ arguments
         ecu.io.dataRoot(),"S4","F1","analysis","full_dataset","run_write_tables")
     options.TimingEvidenceFile (1,1) string = ""
     options.SignalMap (1,1) struct = ecu.s3b.offline_tools.descriptorSignalMap()
+    options.DescriptorRoot (1,1) string = fullfile(ecu.io.dataRoot(),"S4","F1","descriptors")
+    options.SceneMetadataFile (1,1) string = fullfile( ...
+        ecu.io.dataRoot(),"S4","F1","dataset","instances","recording_scene_metadata.json")
 end
+assert(isfield(prepared,'PreparedHash'), 'ecu:s4:AssemblyPreparation', ...
+    'Load prepared_dataset.mat using ecu.s4.support.readArtifact.');
 labels = cell(0,1);
 descriptors = cell(numel(prepared.Selections),1);
 outcomes = cell(numel(prepared.Selections),1);
@@ -25,8 +30,15 @@ for runIndex = 1:numel(prepared.Selections)
         recordingReason(runIndex) = string(prepared.Issues(runIndex));
         continue
     end
-    readable = load(selection.SourceFile,'record');
-    descriptor = ecu.s4.preparation.buildDescriptors(selection,readable.record,options.SignalMap);
+    % Validate saved descriptors against current prepared data, metadata and code.
+    identity = ecu.s4.preparation.descriptorIdentity( ...
+        selection, prepared.PreparedHash, options.SignalMap, options.SceneMetadataFile);
+    descriptor = ecu.s4.preparation.readDescriptors( ...
+        fullfile(options.DescriptorRoot,selection.Recording,'descriptors.mat'), identity);
+    expectedK = selection.SampleMap.k;
+    assert(height(descriptor.Table) == numel(expectedK) && ...
+        isequal(descriptor.Table.k(:),expectedK(:)), ...
+        'ecu:s4:DescriptorSamples', 'Saved descriptor jobs differ from the prepared selection.');
     descriptors{runIndex} = descriptor.Table;
     if isempty(fieldnames(columnSets))
         columnSets = descriptor.ColumnSets;
@@ -137,11 +149,13 @@ for featureIndex = 1:numel(featureNames)
 end
 artifact.FeatureAvailability = table(featureNames(:),featureMissing, ...
     VariableNames={'Feature','MissingLaunches'});
+%% readiness dataset
 artifact.Readiness = ecu.s4.preparation.datasetReadiness(artifact);
 if strlength(options.TimingEvidenceFile) > 0
     artifact.Timing = ecu.s4.support.readArtifact(options.TimingEvidenceFile);
 end
-ecu.s4.support.saveArtifact(options.OutputFolder,"dataset_v1",artifact);
+% The MAT keeps full tables; canonical A8 CSVs are written once below.
+ecu.s4.support.saveArtifact(options.OutputFolder,"dataset_v1",artifact,ExportTables=false);
 ecu.s4.preparation.writeDatacard(artifact,options.OutputFolder);
 if strlength(options.OutputFolder) > 0
     writetable(assemblyReport,fullfile(options.OutputFolder,'assembly_coverage.csv'));

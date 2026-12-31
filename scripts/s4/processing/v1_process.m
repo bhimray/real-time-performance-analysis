@@ -11,3 +11,6 @@ outputFolder = fullfile(dataRoot, "processing");
 % for all data.
 %Pass dataset which contains labels, descriptor
 result = ecu.s4.processing.processDataset(dataset, OutputFolder=outputFolder);
+
+% Log Table 1A-C: compare warm/cold iteration labels and their availability/evidence.
+table1 = ecu.s4.processing.summarizeTable1(dataset.Labels, OutputFolder=outputFolder);

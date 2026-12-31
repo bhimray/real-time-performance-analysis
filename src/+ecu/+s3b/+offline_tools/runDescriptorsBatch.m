@@ -152,6 +152,7 @@ for fileIndex = 1:numel(files)
     catch exception
         summary.Status(fileIndex) = "blocked";
         summary.Error(fileIndex) = string(exception.identifier) + ": " + string(exception.message);
+        fprintf(2, '[%s] %s\n', name, summary.Error(fileIndex));
     end
 end
 ecu.s3b.support.reportProgress( ...

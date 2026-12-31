@@ -11,6 +11,7 @@ end
 
 assert(options.AllowExecution, 'ecu:s4:SweepExecution', 'State sweeps execute new solves; enable explicitly.');
 
+% perturbation for lateral and speed error
 lateral = [-0.5 -0.25 0 0.25 0.5];
 speed = [-2 -1 0 1 2];
 rows = cell(height(selected)*25,1);
@@ -21,13 +22,13 @@ for recordIndex = 1:height(selected)
     trial = saved.artifact;
     original = trial.Record;
     originalLabel = trial.Labels(string(trial.Labels.start) == "cold",:);
-    centreSides = trial.Pairs{2}.Reference.Metadata.PassingSides;
+    centreSides = trial.Pairs{2}.Reference.Metadata.PassingSides; % cold solver data
     values = nan(25,1);
     statuses = strings(25,1);
     sameSides = false(25,1);
     for lateralIndex = 1:5
         for speedIndex = 1:5
-            point = (lateralIndex-1)*5+speedIndex;
+            point = (lateralIndex-1)*5+speedIndex; % 1, 2 , 3, ....
             position = position+1;
             record = ecu.s4.state_sweep.perturbRecord(original,lateral(lateralIndex),speed(speedIndex));
             online = ecu.offline_analysis.online_run( ...
@@ -68,6 +69,9 @@ for recordIndex = 1:height(selected)
                 sides(1), ...
                 'Side2', ...
                 sides(2));
+            % when lateral is 0 and v_error is 0 then perturbed and 
+            % original solution of them will
+            % have same l_needed and status since there is no perturbation
             if lateralIndex == 3 && speedIndex == 3
                 centreEqual = isequaln(label.l_needed,originalLabel.l_needed) && ...
                     string(label.l_needed_status) == string(originalLabel.l_needed_status) && ...

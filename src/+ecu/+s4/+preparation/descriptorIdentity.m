@@ -1,0 +1,59 @@
+function identity = descriptorIdentity(selection, preparedHash, signalMap, metadataFile)
+%DESCRIPTORIDENTITY Bind cached descriptors to prepared inputs and source contents.
+arguments
+    selection (1,1) struct
+    preparedHash (1,1) string
+    signalMap (1,1) struct
+    metadataFile (1,1) string
+end
+assert(strlength(preparedHash) > 0 && isfield(selection, 'SourceHash'), ...
+    'ecu:s4:DescriptorPreparation', ...
+    'Run run_prepare_dataset to capture readable-source hashes, then reload prepared_dataset.mat.');
+% Hashing checks file contents even when a copied file has a different timestamp.
+sourceFile = ecu.s4.support.dataPath(selection.SourceFile);
+sourceHash = string(ecu.io.fileSha256(sourceFile));
+assert(sourceHash == string(selection.SourceHash), ...
+    'ecu:s4:DescriptorSourceChanged', ...
+    'Readable recording changed after preparation. Run run_prepare_dataset for %s.', selection.Recording);
+% Scene metadata rechecks acquisition identities and ModelDesk readbacks.
+metadata = ecu.s4.preparation.readSceneMetadata(selection, metadataFile);
+assert(metadata.Available, 'ecu:s4:DescriptorScene', ...
+    'Verified scene metadata is required for %s: %s', selection.Recording, metadata.Reason);
+sourceFiles = string(metadata.SourceFiles(:));
+supplement = ecu.s4.support.dataPath(selection.ManifestRow.DescriptorFile);
+if strlength(supplement) > 0
+    sourceFiles(end+1) = supplement;
+end
+paths = strings(numel(sourceFiles),1);
+hashes = strings(numel(sourceFiles),1);
+for index = 1:numel(sourceFiles)
+    paths(index) = ecu.s4.support.dataPath(sourceFiles(index), Relative=true);
+    hashes(index) = string(ecu.io.fileSha256(sourceFiles(index)));
+end
+% These packages contain descriptor calculations and their shared numerical helpers.
+root = ecu.project.root();
+folders = ["src/+ecu/+s4/+preparation", "src/+ecu/+s3b/+offline_tools", ...
+    "src/+ecu/+offline_analysis"];
+codePaths = strings(0,1);
+codeHashes = strings(0,1);
+for folder = folders
+    entries = dir(fullfile(root, folder, '*.m'));
+    for index = 1:numel(entries)
+        codePaths(end+1,1) = folder + "/" + string(entries(index).name); %#ok<AGROW>
+        codeHashes(end+1,1) = string(ecu.io.fileSha256( ...
+            fullfile(entries(index).folder, entries(index).name))); %#ok<AGROW>
+    end
+end
+identity = struct( ...
+    'Schema', "s4-prepared-descriptors-1", ...
+    'Recording', string(selection.Recording), ...
+    'Instance', selection.Instance, ...
+    'Split', string(selection.Split), ...
+    'PreparedHash', preparedHash, ...
+    'SourceFile', ecu.s4.support.dataPath(sourceFile, Relative=true), ...
+    'SourceHash', sourceHash, ...
+    'SignalMap', signalMap, ...
+    'ActivitySource', "returned", ...
+    'EvidenceFiles', table(paths, hashes), ...
+    'CalculationFiles', table(codePaths, codeHashes));
+end

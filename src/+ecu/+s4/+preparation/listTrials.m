@@ -3,6 +3,17 @@ function candidates = listTrials(prepared, studyRoot, profile)
 rows = cell(0,1);
 for runIndex = 1:numel(prepared.Selections)
     selection = prepared.Selections{runIndex};
+    % Exclude preparation-blocked recordings while retaining their error evidence.
+    issue = string(prepared.Issues(runIndex));
+    if isempty(selection) || strlength(issue) > 0
+        warning('ecu:s4:TrialPreparationBlocked', ...
+            'Excluded recording %s from trial discovery: %s', ...
+            string(prepared.Manifest.Recording(runIndex)),issue);
+        continue
+    end
+    assert(isstruct(selection) && isscalar(selection) && isfield(selection,'Records'), ...
+        'ecu:s4:TrialSelection','Nonempty selection is malformed for recording %s.', ...
+        string(prepared.Manifest.Recording(runIndex)));
     for sampleIndex = 1:numel(selection.Records)
         k = selection.SampleMap.k(sampleIndex);
         file = fullfile( ...
@@ -18,10 +29,13 @@ for runIndex = 1:numel(prepared.Selections)
             trial.Instance == selection.Instance && trial.Recording == selection.Recording, ...
             'ecu:s4:TrialIdentity', 'Trial and manifest source problem disagree.');
 
-        cold = trial.Pairs{2};
+        cold = trial.Pairs{2}; % get the cold data: online solve and reference solve; status, route
         active = false;
         if ~isempty(cold.Reference)
             activity = cold.Reference.Metadata.Rows;
+            %it will select the obstacles and see if that is at_bound and
+            %violated, if not then that data would probably less useful for
+            %state_sweep analysis 
             obstacles = startsWith(string(activity.Name),"obstacle");
             active = any(obstacles & ismember(string(activity.State),["at_bound","violated"]));
         end
@@ -42,5 +56,7 @@ for runIndex = 1:numel(prepared.Selections)
             string(cold.ReferenceStatus)); %#ok<AGROW>
     end
 end
+assert(~isempty(rows),'ecu:s4:NoPreparedTrials', ...
+    'No prepared trials remain after excluding preparation-blocked recordings.');
 candidates = struct2table(vertcat(rows{:}));
 end

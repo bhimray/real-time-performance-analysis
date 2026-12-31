@@ -31,3 +31,5 @@ Producer: [S4 preparation](../../../src/+ecu/+s4/+preparation/). Follow scripts/
 - [studies](studies/README.md)
 
 - [analysis](analysis/README.md)
+
+- [descriptors](descriptors/README.md)

@@ -6,7 +6,7 @@ else
     file = fullfile(analysisRoot,'selected_recordings.csv');
 end
 
-assert(isfile(file), 'ecu:s4:SubsetIndex', 'Run run_s4_prepare_selected_records first.');
+assert(isfile(file), 'ecu:s4:SubsetIndex', 'For historical inspection selections run run_s4_collect_time_window; official S4 uses run_prepare_dataset.');
 
 index = readtable( ...
     file, ...

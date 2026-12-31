@@ -100,7 +100,9 @@ for row = 1:height(manifest)
 
         selection.Config = config;
         selection.Preparation = saved.record.preparation;
-        selection.SourceFile = manifest.ReadableFile(row);
+        % Save the data-root-relative location and exact readable-content identity.
+        selection.SourceFile = ecu.s4.support.dataPath(manifest.ReadableFile(row), Relative=true);
+        selection.SourceHash = string(ecu.io.fileSha256(manifest.ReadableFile(row)));
         selection.Recording = manifest.Recording(row);
         selection.Instance = manifest.Instance(row);
         selection.Split = manifest.Split(row);
@@ -114,6 +116,21 @@ for row = 1:height(manifest)
         end
     catch exception
         issues(row) = string(exception.identifier) + ": " + string(exception.message);
+    end
+end
+% Persist portable file references in both the manifest and per-recording selections.
+fileColumns = ["ReadableFile","ConfigFile","InstanceFile","FrozenEvidenceFile", ...
+    "SampleMapFile","DescriptorFile","RunEvidenceFile","SourceRunManifest"];
+for column = fileColumns
+    if ismember(column, string(manifest.Properties.VariableNames))
+        for row = 1:height(manifest)
+            manifest.(column)(row) = ecu.s4.support.dataPath(manifest.(column)(row), Relative=true);
+        end
+    end
+end
+for row = 1:numel(selections)
+    if ~isempty(selections{row})
+        selections{row}.ManifestRow = manifest(row,:);
     end
 end
 artifact = struct( ...

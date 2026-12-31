@@ -3,7 +3,8 @@ dataRoot = fullfile(ecu.io.dataRoot(), "S4", "F1");
 selectionFile = fullfile(dataRoot, "state_sweep", "selection.mat");
 selection = ecu.s4.support.readArtifact(selectionFile);
 selected = selection.Selected;
-configFile = fullfile(dataRoot, "dataset", "recording_config.mat");
+configFile = fullfile(dataRoot, "dataset", "recorded_solver_config.mat");
+% Load the archived five-state N=40 solver configuration used by the dataset.
 config = ecu.s3b.offline_tools.loadStudyConfig(configFile);
 allowBuild = false;
 onlineSolver = ecu.offline_analysis.create_solver( ...
@@ -18,10 +19,11 @@ referenceSolver = ecu.offline_analysis.create_solver( ...
     "reference_mirror", ...
     [], ...
     allowBuild);
-allowExecution = false;
+allowExecution = true;
 outputFolder = fullfile(dataRoot, "state_sweep");
 
-%% Run one objective
+%% Run 5x5 perturb launch for each record and record the table for 
+% passing sides and range of l_needed for valid values
 result = ecu.s4.state_sweep.runSweep( ...
     selected, ...
     onlineSolver, ...

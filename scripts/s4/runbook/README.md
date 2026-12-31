@@ -1,3 +1,7 @@
+> The [maintained S4 workflow](../README.md) supersedes the subset orchestration
+> described below. Use prepared_dataset.mat for selections, run_s4_descriptors for
+> saved features, and run_assemble_dataset for joining saved artifacts.
+
 # S4 Family 1: complete study runbook
 
 [S4 map](../README.md) · [Incremental implementation plan](../../../docs/exec-plans/active/s4-f1-incremental-development-pipeline.md) · [Recording contract](../RECORDING_CONTRACT.md)
@@ -168,9 +172,8 @@ official selections. Read `prepared.IncrementalReadiness` and `prepared.Issues`.
 Legacy selections lacking source-version evidence remain saved and unverified.
 
 The five-sample time-window pilot stays separate. The alternative entry
-`analysis/preparation/run_s4_prepare_selected_records.m` now has an official-dataset
-branch; do not run both preparation entries unnecessarily. Use the preparation
-runner above as the standard full-dataset path.
+The former duplicate subset preparation entry has been removed. Use the
+preparation runner above as the standard full-dataset path.
 
 ## 4. Run the missing offline study stages
 
@@ -249,7 +252,7 @@ and analysis folders. The bundle is committed last. A failed transaction retains
 recovery information; do not delete an unresolved recovery directory or force a
 second publication over it. Review it before using the explicit recovery helper.
 
-`analysis/preparation/run_s4_assemble_dataset.m` retains a pilot branch; the standard
+The former duplicate subset assembly entry has been removed; the standard
 full-dataset entry is the preparation runner above. `run_s4_write_tables` can later
 re-export a saved official bundle without solving or relabeling.
 

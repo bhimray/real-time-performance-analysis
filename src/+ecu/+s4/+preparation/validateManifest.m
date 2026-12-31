@@ -12,6 +12,16 @@ for name = required(2:end)
     manifest.(name) = string(manifest.(name));
     manifest.(name)(ismissing(manifest.(name))) = "";
 end
+% Resolve only file-reference columns. BuildIdentity remains acquisition provenance.
+fileColumns = ["ReadableFile","ConfigFile","InstanceFile","FrozenEvidenceFile", ...
+    "SampleMapFile","DescriptorFile","RunEvidenceFile","SourceRunManifest"];
+for column = fileColumns
+    if ismember(column, string(manifest.Properties.VariableNames))
+        for row = 1:height(manifest)
+            manifest.(column)(row) = ecu.s4.support.dataPath(manifest.(column)(row));
+        end
+    end
+end
 expected = repmat("training", height(manifest), 1);
 expected(manifest.Instance >= 151) = "calibration";
 

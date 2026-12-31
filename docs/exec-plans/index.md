@@ -1,5 +1,7 @@
 # Execution plans
 
+- [S4 prepared-cohort descriptor refactor](active/s4-cohort-descriptor-refactor.md) ? implementation, scoped verification and cleanup approval.
+
 - [Selected S4 table-export destination repair](completed/s4-selected-table-export.md): reuse analysis campaign exports while retaining the existing dataset input path.
 
 - [Temporary job-based prediction error](completed/job-based-prediction-error.md): user-approved descriptor timing convention, provenance and targeted validation.
@@ -74,3 +76,13 @@ acceptance checks pass, and update this index. Execution plans preserve history.
 - [S4 selected dataset handoff](active/s4-selected-dataset-handoff.md): saved labels/descriptors to dataset_v1; scoped MATLAB tests passed, current feature/calibration gaps recorded.
 
 - [Direct descriptor bindings](completed/direct-descriptor-bindings.md): recorded traffic speeds, verified acquisition metadata and same-run returned history; targeted tests/read-only warm/cold validation only.
+
+- [S4 table names and dictionary](completed/s4-table-names-and-dictionary.md): output schema and traceability documentation.
+
+- [S4 H-T/H-F presentation plots](completed/s4-htf-presentation-plots.md): modular saved-result figures and verification.
+
+- [New Gate A MAT audit](completed/gate-a-new-mat-audit-2026-12-29.md): calibration/dry-run evidence, lab-branch context and output readiness.
+
+- [S4 full-run activity](completed/s4-full-run-activity.md): returned activity transitions and paired Figure 4.
+
+- [S4 Figure 2](completed/s4-situation-figure2.md): pooled situation/iteration comparisons and archived current-return activity.

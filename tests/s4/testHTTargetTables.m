@@ -22,7 +22,7 @@ verifyEqual(testCase, primary.Scores.MAE, source.Scores.MAE([1 3]));
 verifyEqual(testCase, secondary.Scores.MAE, source.Scores.MAE([2 4]));
 verifyEqual(testCase, primary.FitSet, "F1");
 verifyTrue(testCase, all(secondary.Scores.FitSet == "F1"));
-verifyEqual(testCase, primary.Comparisons.Improvement, source.Comparisons.Improvement([1 3]));
+verifyEqual(testCase, primary.Comparisons.MAEReduction, source.Comparisons.MAEReduction([1 3]));
 end
 
 function testFitSetIdentifierAndEmptySelection(testCase)
@@ -49,15 +49,15 @@ targets = ["l_needed";"l_needed_plus";"l_needed";"l_needed_plus"];
 starts = ["warm";"warm";"cold";"cold"];
 hard = [false;false;true;true];
 scores = table(targets,starts,hard,(1:4).', ...
-    'VariableNames',{'Target','Start','HardOnly','MAE'});
+    'VariableNames',{'Target','Start','RestrictToLNeededPlusGE2','MAE'});
 comparisons = table(targets,starts,hard,(1:4).'/10, ...
-    'VariableNames',{'Target','Start','HardOnly','Improvement'});
+    'VariableNames',{'Target','Start','RestrictToLNeededPlusGE2','MAEReduction'});
 models = cell(4,1);
 for index = 1:4
     models{index} = struct('Target',targets(index),'Start',starts(index), ...
-        'HardOnly',hard(index),'Set',"DS1", ...
+        'RestrictToLNeededPlusGE2',hard(index),'Set',"DS1", ...
         'Model',struct('Coefficient',index,'Mean',2,'Std',3, ...
-        'Penalty',0.01,'Kept',true));
+        'RidgeLambda',0.01,'Kept',true));
 end
 artifact = struct('Scores',scores,'Comparisons',comparisons, ...
     'Models',{models},'BootstrapSeed',20261116,'BootstrapResamples',2000);

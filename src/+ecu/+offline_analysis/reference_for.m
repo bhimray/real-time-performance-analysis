@@ -3,7 +3,7 @@ function result = reference_for(record, start, onlineSolver, referenceSolver, co
 % Both solvers must be dedicated offline handles. Reference variant is chosen
 % by caller/campaign, never by this function based on an individual record.
 % A paired reference comparison can reuse the original online result.
-if nargin < 6
+if nargin < 6 % if online problem is not solved; solve it
     online = ecu.offline_analysis.online_run(record, start, onlineSolver, config);
 else
     assert(isequaln(online.Record, record) && isequaln(online.Config, config) && ...
