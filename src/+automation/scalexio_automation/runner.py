@@ -69,6 +69,8 @@ def run_campaign(
 
         backend_factory = LabBackend
     root = Path(campaign["data_root"]) / "S4" / "F1" / "acquisition"
+    if "acquisition_subfolder" in campaign:
+        root = root / campaign["acquisition_subfolder"]
     root = root.resolve()
     results = []
     backend = None

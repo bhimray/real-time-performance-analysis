@@ -9,6 +9,7 @@ import subprocess
 import sys
 from .storage import read_json, write_json
 from .runner import run_campaign
+from .definitions import validate_campaign
 
 
 def main(argv=None):
@@ -24,6 +25,7 @@ def main(argv=None):
     args = parser.parse_args(argv)
     campaign = read_json(args.campaign)
     profile = read_json(args.profile)
+    validate_campaign(campaign)
     if args.mode == "preview":
         result = run_campaign(campaign, profile, mode="preview")
         print(json.dumps(result, indent=2))
@@ -70,6 +72,8 @@ def main(argv=None):
                 / "F1"
                 / "acquisition"
             )
+            if "acquisition_subfolder" in campaign:
+                root = root / campaign["acquisition_subfolder"]
             write_json(
                 root / "supervisor_interruption.json",
                 {

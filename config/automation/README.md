@@ -43,3 +43,13 @@ not merely present in ControlDesk. This existence check alone cannot validate a 
 
 Set application_build_identity to the actual loaded application identity. The Git
 reference is not an SDF/binary fingerprint. No source change rebuilds that application.
+
+
+## Six-state branch
+
+For scripts/automation/run_family1_campaign.py, also set six_state_ports_verified
+only after checking the actual loaded six-state model and normalized-output gains.
+The runner checks the selected SCALEXIO build manifest against the campaign's
+controller_contract before live calls. This flag does not generate ports, rebuild
+the application or verify a loaded binary automatically. The original instance-
+driven entry point remains available for its original campaign definitions.

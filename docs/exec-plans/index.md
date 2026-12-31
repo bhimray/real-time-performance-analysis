@@ -88,3 +88,5 @@ acceptance checks pass, and update this index. Execution plans preserve history.
 - [S4 Figure 2](completed/s4-situation-figure2.md): pooled situation/iteration comparisons and archived current-return activity.
 
 - [Six-state normalized-input OCP](completed/ocp-six-state-normalized-inputs.md): user-authorized DEV-01/03/05/06 corrections on a new branch.
+
+- [Family 1 lab automation](completed/family1-lab-automation.md): scoped six-state20+30 campaign and lab adapter synchronization.

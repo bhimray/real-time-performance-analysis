@@ -1,6 +1,7 @@
 """Recorder/reset adapter following scalexio_model_lab and the supplied MATLAB loop."""
 
 import math
+import json
 from pathlib import Path
 import time
 from .waiting import wait_until
@@ -13,6 +14,11 @@ class ControlDesk:
         self.application = None
         self.measurement = None
         self.recorder = None
+        self.health_fault = False
+        self.native_path = None
+        self.cleanup_evidence = {}
+        self.task_health = None
+        self.health_warning = "Passive task-health collection disabled in local adapter."
 
     def connect(self):
         from win32com.client import GetActiveObject
@@ -82,12 +88,36 @@ class ControlDesk:
                 "Online calibration did not start.",
             )
         if not self.measurement.IsMeasuring:
-            self.measurement.Start()
-            self.wait(
-                lambda: bool(self.measurement.IsMeasuring),
-                "start",
-                "Measurement did not start.",
-            )
+            try:
+                self.measurement.Start()
+                self.wait(lambda: bool(self.measurement.IsMeasuring), "start",
+                          "Measurement did not start.")
+            except Exception as error:
+                details = {}
+                for label, read in (
+                    ("calibration_state", lambda: calibration.State),
+                    ("is_measuring", lambda: bool(self.measurement.IsMeasuring)),
+                    ("recorder_state", lambda: self.recorder.State),
+                ):
+                    try:
+                        details[label] = read()
+                    except Exception as diagnostic_error:
+                        details[label] = "unavailable: " + str(diagnostic_error)
+                self.cleanup_evidence["measurement_start_failure"] = details
+                error.add_note("ControlDesk measurement-start diagnostics: " + json.dumps(details, default=str)
+                               + ". Inspect ControlDesk application logs under %LOCALAPPDATA%/dSPACE."
+                               + " No automatic retry or application restart was attempted.")
+                raise
+
+    def stop_measurement(self):
+        if self.measurement is not None and self.measurement.IsMeasuring:
+            self.measurement.Stop()
+            self.wait(lambda: not self.measurement.IsMeasuring, "save",
+                      "Measurement did not stop after recording finalization.")
+
+    def health_sample(self):
+        # Compatibility only: no target counter reads or periodic health collection.
+        return {"warning": self.health_warning}
 
     def reset_controller(self):
         self.write("enable", 0)
@@ -143,6 +173,7 @@ class ControlDesk:
         self.recorder.StopCondition.Enabled = False
         # Absolute BaseFileName is used by the lab branch's run_single_experiment.
         self.recorder.BaseFileName = str(path)
+        self.native_path = path
         self.recorder.Start(False, False)
         self.wait(
             lambda: self.recorder.State == self.profile["recorder_states"]["running"],
@@ -190,18 +221,33 @@ class ControlDesk:
         return found
 
     def stop_owned_run(self):
-        self.write("enable", 0)
-        if self.read("maneuver_state") != 5:
-            self.pulse("maneuver_stop")
-        self.wait(
-            lambda: self.read("maneuver_state") == 5,
-            "reset",
-            "Owned maneuver did not stop.",
-        )
-        self.recorder.Stop()
-        self.wait(
-            lambda: self.recorder.State == self.profile["recorder_states"]["idle"],
-            "save",
-            "Owned recorder did not finalize during cleanup.",
-        )
-        self.write("reset", 0)
+        errors = []
+        def attempt(label, action):
+            try:
+                action()
+            except Exception as error:
+                errors.append(label + ": " + str(error))
+        # Never let a stopped target prevent host-side recorder finalization.
+        if not self.health_fault:
+            attempt("disable controller", lambda: self.write("enable", 0))
+            def stop_maneuver():
+                if self.read("maneuver_state") != 5:
+                    self.pulse("maneuver_stop")
+                self.wait(lambda: self.read("maneuver_state") == 5, "reset",
+                          "Owned maneuver did not stop.")
+            attempt("stop maneuver", stop_maneuver)
+        else:
+            errors.append("Target commands skipped after health failure; target state unverified.")
+        if self.native_path is not None:
+            def finalize():
+                file = self.finish_recording(self.native_path)
+                self.cleanup_evidence["partial_recording"] = str(file)
+            attempt("finalize partial recording", finalize)
+        else:
+            attempt("stop recorder", self.recorder.Stop)
+        if not self.health_fault:
+            attempt("release reset", lambda: self.write("reset", 0))
+        attempt("stop measurement", self.stop_measurement)
+        self.cleanup_evidence.update(errors=errors, task_health=self.health_sample())
+        if errors:
+            raise RuntimeError("; ".join(errors))

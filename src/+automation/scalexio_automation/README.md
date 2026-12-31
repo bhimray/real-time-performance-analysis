@@ -139,3 +139,15 @@ fabricated complete recordings.csv for S4 analyses.
 
 No live readiness, generated scenario copy, scientific completion or target timing
 certification is inferred from code presence or synthetic tests.
+
+
+### Six-state campaign entry
+
+The current branch adds scripts/automation/prepare_family1_campaign.m and
+run_family1_campaign.py. See scripts/automation/README.md for the explicit20+30
+cohort, expected solver contract, isolated acquisition_subfolder and preview.
+ControlDesk/waiting adapters are imported from lab aa2445d0. Terminal native-clock
+reset is logged and bounded; two Waiting-at-zero confirmations may finalize a
+host transaction when Stopping was not sampled, with stopping_observed=false.
+Native file verification must still establish actual maneuver coverage. This
+supersedes the strict host-polling completion description above for this branch.

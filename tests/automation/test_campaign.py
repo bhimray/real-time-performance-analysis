@@ -215,6 +215,17 @@ class CampaignTests(unittest.TestCase):
             self.execute(FakeBackend(self.profile))
         self.assertEqual(list(self.root.iterdir()), [])
 
+    def test_named_campaign_keeps_old_acquisitions_separate(self):
+        self.campaign["acquisition_subfolder"] = "six_state_20train_30cal"
+        result = self.execute(FakeBackend(self.profile))
+        self.assertEqual(Path(result["acquisition_root"]).name, "six_state_20train_30cal")
+        self.assertTrue(Path(result["runs"][0]["native_recording"]["path"]).is_relative_to(Path(result["acquisition_root"])))
+
+    def test_campaign_folder_cannot_escape_data_root(self):
+        self.campaign["acquisition_subfolder"] = "../old_data"
+        with self.assertRaisesRegex(ValueError, "simple campaign name"):
+            validate_campaign(self.campaign)
+
     def test_stopping_tail_and_native_identity_are_preserved(self):
         backend = FakeBackend(self.profile)
         result = self.execute(backend)

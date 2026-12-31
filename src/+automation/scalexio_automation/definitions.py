@@ -50,6 +50,10 @@ def validate_campaign(campaign):
         raise ValueError(
             "data_root must be resolved by the MATLAB exporter on the execution computer."
         )
+    if "acquisition_subfolder" in campaign:
+        folder = campaign["acquisition_subfolder"]
+        if not isinstance(folder, str) or not re.fullmatch(r"[A-Za-z0-9_-]+", folder):
+            raise ValueError("acquisition_subfolder must be a simple campaign name.")
     jobs = campaign["jobs"]
     if isinstance(jobs, dict):
         jobs = [jobs]  # MATLAB jsonencode scalar-struct convention.

@@ -7,6 +7,8 @@ arguments
     options.Repetitions (1,1) double {mustBeInteger,mustBePositive} = 1
     options.InstanceIds (1,:) double = []
     options.OutputFolder (1,1) string = ""
+    options.ControllerConfig (1,1) struct = struct()
+    options.AcquisitionSubfolder (1,1) string = ""
 end
 
 assert(all(isfield(library,{'Cohort','Instances'})) && ...
@@ -84,6 +86,20 @@ campaign.units = struct( ...
     "s");
 campaign.jobs = jobs;
 campaign.scope = "Existing Family 1 definitions; retained five-state/N40 baseline; acquisition and offline start are distinct.";
+if strlength(options.AcquisitionSubfolder) > 0
+    assert(~isempty(regexp(options.AcquisitionSubfolder, '^[A-Za-z0-9_-]+$', 'once')), ...
+        'ecu:automation:CampaignFolder', 'Use a simple acquisition folder name.');
+    campaign.acquisition_subfolder = options.AcquisitionSubfolder;
+end
+if ~isempty(fieldnames(options.ControllerConfig))
+    config = options.ControllerConfig;
+    ecu.control.validate_config(config);
+    campaign.controller_contract = struct( ...
+        'formulation_id', string(config.formulation_id), 'state_dimension', config.nx, ...
+        'solver_input_units', "normalized", 'physical_input_scale', config.input_scale, ...
+        'horizon', config.N, 'sample_time_s', config.Ts, 'condensing_horizon', config.cond_N);
+    campaign.scope = "Family 1 physical scene definitions for six-state normalized-input acquisition; application/model commissioning required.";
+end
 if strlength(options.OutputFolder) > 0
     ecu.s4.support.ensureReadmeMap(options.OutputFolder);
     for row = indices.'
