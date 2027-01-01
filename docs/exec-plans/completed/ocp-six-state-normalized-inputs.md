@@ -45,3 +45,14 @@ No binaries, SLX files, raw recordings or historic scientific outputs were chang
 Hardware/model commissioning remains separate. The migration contract documents
 six-state wiring, physical/dimensionless gains, converter commissioning and rebuilds.
 
+
+
+## VEOS rebuild prerequisite correction, 2026-12-31
+User's Windows library worker stopped before compilation: local.json omitted
+cmake_executable and the assumed bundled executable was absent in this checkout.
+Set the machine-local field to the existing CMake3.31.8 installation already used
+with the sibling dependency checkout. Removed the worker's implicit bundled-path
+selection; absent settings now name the exact profile field to fill. Verified
+MATLAB/PowerShell resolve the same executable, CMake3.31.8 runs, and dSPACE GCC
+reports x86_64-w64-mingw32/14.2.0. Negative missing-field check passed. No native
+library/controller/application build was rerun as part of this prerequisite fix.

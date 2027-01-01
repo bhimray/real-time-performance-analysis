@@ -21,8 +21,7 @@ if (!(Test-Path -LiteralPath $configFile -PathType Leaf)) {
 $config = Get-Content -LiteralPath $configFile -Raw | ConvertFrom-Json
 if (!$config.acados_root) { throw "Set acados_root in $configFile." }
 if (!$config.cmake_executable) {
-    $bundledCmake = 'dependencies/cmake/cmake-3.31.8-windows-x86_64/bin/cmake.exe'
-    $config | Add-Member -NotePropertyName cmake_executable -NotePropertyValue $bundledCmake -Force
+    throw "Set cmake_executable in $configFile to the intended CMake executable. No automatic tool selection is performed."
 }
 foreach ($name in @('acados_root', 'cmake_executable')) {
     if ($config.$name -notmatch '^(?:[a-z]:[/\\]|[/\\]{2})') {

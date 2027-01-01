@@ -6,6 +6,11 @@ Open the project in MATLAB R2026a. Build the controller with one command:
 build_veos_windows
 ```
 
+Set `cmake_executable` explicitly in the active machine-local JSON profile
+returned by `ecu.read_local_config`. Point it to the intended installed CMake
+executable; the PowerShell worker does not assume a bundled copy or select a
+replacement automatically. Machine-local paths are not committed to Git.
+
 This command does not initialize, inspect, edit or build ASM. It builds the
 Windows static numerical libraries with the dSPACE GCC 14.2 toolchain,
 generates the current controller from controller_config/prepare_controller
