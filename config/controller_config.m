@@ -11,6 +11,8 @@ function config = controller_config()
 
 config.schema_version = 2;
 config.formulation_id = 'six_state_normalized_inputs_v2';
+config.sfunction_schema_version = 2;
+config.export_iterate_history = true; % Seven extra ports; explicit rebuild needed to change.
 config.input_scale = [9000; 9000; 6000]; % Physical u = input_scale .* solver u.
 config.state_scale = [1; 0.1; 5; 1; 0.5; 10];
 config.vehicle = vehicle_parameters();

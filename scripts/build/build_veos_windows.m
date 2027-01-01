@@ -86,6 +86,9 @@ ocp.make_consistent();
 ocp.generate_external_functions();
 ocp.dump_to_json();
 ocp.render_templates();
+% Publish the run-control/history interface beside the generated source.
+portContract = ecu.control.sfunction_port_contract(config);
+write_json(fullfile(buildDirectory, 'sfunction_ports.json'), portContract);
 sourceMatches = regexp(fileread(fullfile(generatedDirectory,'make_sfun.m')),'''([^'']+\.c)''','tokens');
 sourceNames = unique(cellfun(@(t) t{1},sourceMatches,'UniformOutput',false),'stable');
 assert(any(strcmp(sourceNames,[sfunctionName '.c'])) && ...

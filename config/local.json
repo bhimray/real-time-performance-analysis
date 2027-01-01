@@ -8,5 +8,6 @@
   "tool_paths": [
     "C:\\Users\\bxr240009\\AppData\\Local\\Programs\\Git\\cmd",
     "C:\\Users\\bxr240009\\Downloads\\bim\\real-time-performance-analysis\\dependencies\\cmake\\cmake-3.31.8-windows-x86_64\\bin"
-  ]
+  ],
+  "cmake_executable": "C:/Users/bxr240009/Downloads/bim/real-time-performance-analysis/dependencies/cmake/cmake-3.31.8-windows-x86_64/bin/cmake.exe"
 }

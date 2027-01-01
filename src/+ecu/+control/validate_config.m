@@ -62,6 +62,10 @@ validateattributes(config.input_scale, {'double'}, ...
 assert(isequal(config.input_scale, [9000; 9000; 6000]), 'ecu:InputScale', ...
     'The normalized formulation requires the prescribed fixed input scales.');
 
+validateattributes(config.export_iterate_history, {'logical'}, {'scalar'});
+assert(config.sfunction_schema_version == 2, 'ecu:SfunctionSchema', ...
+    'Require the run-control S-function interface, schema 2.');
+
 %% Physical constants
 
 parameterNames = fieldnames(config.vehicle);

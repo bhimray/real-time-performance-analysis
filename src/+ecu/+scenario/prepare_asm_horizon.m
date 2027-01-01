@@ -1,5 +1,5 @@
 function parameters = prepare_asm_horizon( ...
-    measuredStation, measuredLongitudinalSpeed, previousSpeedErrors, ...
+    launchStation, measuredLongitudinalSpeed, previousSpeedErrors, ...
     controllerConfig, previewDistances, previewCurvature, previewOriginStation, ...
     vr, actors, roadBounds, safetyAxes)
 %#codegen
@@ -14,8 +14,9 @@ validateattributes(previewCurvature,{'double'},{'vector','numel',15,'real','fini
 
 idx = ecu.control.parameter_layout();
 Ts = controllerConfig.Ts;
-predictionTime = (0:40)*Ts;
-station = measuredStation + [0, cumsum(Ts*(vr + reshape(previousSpeedErrors,1,40)))];
+% Fellows are measured at t_k. Node zero is the launch state at t_k + Ts.
+predictionTime = (1:41)*Ts;
+station = launchStation + [0, cumsum(Ts*(vr + reshape(previousSpeedErrors,1,40)))];
 
 parameters = zeros(19,41); % number of variables X number of prediction steps
 parameters(idx.vx,:) = measuredLongitudinalSpeed;

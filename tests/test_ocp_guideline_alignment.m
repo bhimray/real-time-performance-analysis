@@ -72,7 +72,9 @@ w = ecu.control.initial_guess(x, i.P, c);
 verifyEqual(testCase, w.x(6, :), 42 + (0:c.N) * 25 * c.Ts, AbsTol=1e-12);
 w.u = repmat([900; -1800; 600], 1, c.N);
 w.pi = zeros(c.nx, c.N);
-ports = ecu.control.format_simulink_inputs(x, i.P, i.mu, w, c);
+runControl = struct('reset_solver', 0, 'iteration_cap', 200, ...
+    'solve_enable', 1, 'run_id', 1, 'job_tick', 1);
+ports = ecu.control.format_simulink_inputs(x, i.P, i.mu, w, c, runControl);
 verifyEqual(testCase, reshape(ports.u_init, 3, []), repmat([0.1; -0.2; 0.1], 1, c.N), AbsTol=1e-12);
 verifyEqual(testCase, numel(ports.x_init), 6 * 41);
 verifyEqual(testCase, numel(ports.pi_init), 6 * 40);

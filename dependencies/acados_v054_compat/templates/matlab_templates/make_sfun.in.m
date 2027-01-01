@@ -478,6 +478,9 @@ input_note = sprintf( ...
      '%d) iteration_cap - runtime SQP iteration limit\n'], ...
     input_note, numel(sfun_input_names) - 1, numel(sfun_input_names));
 
+sfun_input_names = [sfun_input_names; ...
+    {'solve_enable [1]'; 'run_id [1]'; 'job_tick [1]'}];
+input_note = [input_note 'Run lifecycle inputs appended: solve_enable, run_id, job_tick.\n'];
 fprintf(input_note)
 
 disp(' ')
@@ -633,6 +636,17 @@ output_note = sprintf( ...
      'stage-zero multipliers, incoming pi/lam/sl/su, and returned pi/lam.\n'], ...
     output_note);
     
+sfun_output_names = [sfun_output_names; ...
+    {'solver_reset_ack'; 'result_valid'; 'result_run_id'; 'result_job_tick'}];
+output_note = [output_note 'Run lifecycle outputs appended: solver_reset_ack, result_valid, result_run_id, result_job_tick.\n'];
+
+{% if solver_options.store_iterates %}
+sfun_output_names = [sfun_output_names; ...
+    {'iterate_x'; 'iterate_u'; 'iterate_pi'; 'iterate_lam'; ...
+     'iterate_sl'; 'iterate_su'; 'iterate_history_length'}];
+output_note = [output_note 'Full SQP iterate histories appended: x, u, pi, lam, sl, su, valid count. Flat vectors; iteration-major layout.\n'];
+{% endif %}
+
 fprintf(output_note)
 
 {%- if simulink_opts.generate_simulink_block == 1 %}

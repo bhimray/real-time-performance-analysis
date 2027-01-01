@@ -104,6 +104,10 @@ options.globalization = 'FIXED_STEP';
 options.globalization_fixed_step_length = 1;
 
 options.nlp_solver_max_iter = config.max_iter;
+options.store_iterates = config.export_iterate_history;
+options.eval_residual_at_max_iter = true;
+options.qp_solver_warm_start = 0;
+options.nlp_solver_warm_start_first_qp = false;
 options.nlp_solver_tol_stat = config.tolerance;
 options.nlp_solver_tol_eq = config.tolerance;
 options.nlp_solver_tol_ineq = config.tolerance;

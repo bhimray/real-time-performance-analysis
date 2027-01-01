@@ -92,3 +92,5 @@ acceptance checks pass, and update this index. Execution plans preserve history.
 - [Six-state normalized-input OCP](completed/ocp-six-state-normalized-inputs.md): user-authorized DEV-01/03/05/06 corrections on a new branch.
 
 - [Family 1 lab automation](completed/family1-lab-automation.md): scoped six-state20+30 campaign and lab adapter synchronization.
+
+- [Lab S-function interface](active/lab-sfunction-interface.md): reset/run identity and optional full SQP histories for the six-state solver.

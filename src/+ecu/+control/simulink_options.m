@@ -24,7 +24,7 @@ end
 
 enabledInputs = {
     'lbx_0', 'ubx_0', 'parameter_traj', ...
-    'lh_0', 'uh_0', 'lh', 'uh', 'x_init', 'u_init', 'pi_init', 'slacks_init'
+    'lh_0', 'uh_0', 'lh', 'uh', 'reset_solver', 'x_init', 'u_init', 'pi_init', 'slacks_init'
 };
 
 for input = 1:numel(enabledInputs)

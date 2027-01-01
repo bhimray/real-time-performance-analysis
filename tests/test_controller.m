@@ -130,8 +130,10 @@ assert(isequal(lowerBounds(3:5), [-1.75; 0; 0]));
 warmStart = ecu.control.initial_guess( ...
     zeros(config.nx, 1), parameterTrajectory, config);
 
+runControl = struct('reset_solver', 0, 'iteration_cap', 200, ...
+    'solve_enable', 1, 'run_id', 1, 'job_tick', 1);
 ports = ecu.control.format_simulink_inputs( ...
-    zeros(config.nx, 1), parameterTrajectory, 0.9, warmStart, config);
+    zeros(config.nx, 1), parameterTrajectory, 0.9, warmStart, config, runControl);
 
 assert(numel(ports.parameter_traj) == 19 * (config.N + 1));
 assert(numel(ports.lh) == 5 * (config.N - 1));
