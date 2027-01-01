@@ -1,5 +1,7 @@
 # Recordings, offline analysis, results and plots
 
+- [S5 implementation plan](S5_IMPLEMENTATION_PLAN.md)
+
 [Back to documentation](../README.md)
 
 Choose a guide below. Edit the linked source document; avoid copying its contents.

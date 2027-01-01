@@ -1,5 +1,7 @@
 # Execution plans
 
+- [S5 paired interventions](active/s5-paired.md)
+
 - [S4 prepared-cohort descriptor refactor](active/s4-cohort-descriptor-refactor.md) ? implementation, scoped verification and cleanup approval.
 
 - [Selected S4 table-export destination repair](completed/s4-selected-table-export.md): reuse analysis campaign exports while retaining the existing dataset input path.

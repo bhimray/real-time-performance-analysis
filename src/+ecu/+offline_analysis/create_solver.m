@@ -1,4 +1,4 @@
-function solver = create_solver(config, projectRoot, profile, robustQpLimit, allowBuild)
+function solver = create_solver(config, projectRoot, profile, robustQpLimit, allowBuild, campaign)
 %CREATE_SOLVER Load a matching desktop solver or build it if needed.
 % Use "online" for replay, or "reference_mirror" / "reference_project"
 % for reference solves. Pass 100 or 200 as the fourth argument to build
@@ -85,6 +85,11 @@ if isfield(config,'offline_reference_fallback')
 % END OPTIONAL FALLBACK QP200 PATH
 end
 % END OPTIONAL FALLBACK CACHE
+% S5 uses distinct MEX names and directories to preserve archived S3b builds.
+if nargin >= 6
+    assert(isequal(campaign, "s5"), 'Unsupported offline campaign.');
+    folderName = ['s5_' folderName];
+end
 buildConfig.model_name = ['eo_' folderName];
 buildSettings = ecu.offline_analysis.solver_build_settings(buildConfig,projectRoot,environment);
 
