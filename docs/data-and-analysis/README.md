@@ -4,6 +4,7 @@
 
 Choose a guide below. Edit the linked source document; avoid copying its contents.
 
+- [S5 paired interventions: purpose, mathematics and analysis protocol](S5_PAIRED_INTERVENTIONS.md)
 - [Recorded A4 constraint analysis](A4_RECORDED_CONSTRAINTS.md)
 - [Experiment stage folders](EXPERIMENT_STAGES.md)
 - [Grouped simulation data](GROUPED_DATA.md)
